@@ -137,9 +137,25 @@ public sealed unsafe partial class FeatureRegistry : global::System.IDisposable
     public static nint UNDERGROUND_PASS() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint _featureIdentifierFromInput(nint filePath, nint jsonDefinition) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static string _featureIdentifierFromInput(string filePath, global::Hosihikari.Binding.Bedrock.Interop.Json.Value jsonDefinition)
+    {
+        var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(filePath);
+        scoped global::System.Span<byte> __hs_stringBytes0;
+        if (__hs_stringByteCount0 <= 256)
+        {
+            __hs_stringBytes0 = stackalloc byte[__hs_stringByteCount0 == 0 ? 1 : __hs_stringByteCount0];
+        }
+        else
+        {
+            __hs_stringBytes0 = new byte[__hs_stringByteCount0];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(filePath, __hs_stringBytes0);
+        fixed (byte* __hs_stringData0 = __hs_stringBytes0)
+        {
+            var __hs_view = NativeMethods.TablePtr->C1.hs_method_f9ec54f2(__hs_stringData0, (nuint)__hs_stringByteCount0, (void*)jsonDefinition.Handle);
+            return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
+        }
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void _registerFeature(nint name, nint featurePtr) =>
@@ -164,13 +180,29 @@ public sealed unsafe partial class FeatureRegistry : global::System.IDisposable
         }
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool isFeaturePassDefined(nint featurePass) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool isFeaturePassDefined(string featurePass)
+    {
+        var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(featurePass);
+        scoped global::System.Span<byte> __hs_stringBytes0;
+        if (__hs_stringByteCount0 <= 256)
+        {
+            __hs_stringBytes0 = stackalloc byte[__hs_stringByteCount0 == 0 ? 1 : __hs_stringByteCount0];
+        }
+        else
+        {
+            __hs_stringBytes0 = new byte[__hs_stringByteCount0];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(featurePass, __hs_stringBytes0);
+        fixed (byte* __hs_stringData0 = __hs_stringBytes0)
+        {
+            return NativeMethods.TablePtr->C1.hs_method_ad647d65((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+        }
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void loadFromDefinitions(nint worldRegistries, nint rpm, bool clientSideGenEnabled) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void loadFromDefinitions(global::Hosihikari.Binding.Bedrock.Interop.IWorldRegistriesProvider worldRegistries, global::Hosihikari.Binding.Bedrock.Interop.ResourcePackManager rpm, bool clientSideGenEnabled)
+    {
+        NativeMethods.TablePtr->C1.hs_method_e66fed8e((void*)__hosihikari_shim_handle, (void*)worldRegistries.Handle, (void*)rpm.Handle, clientSideGenEnabled);
+    }
 
     public global::Hosihikari.Binding.Abi.SharedHandle? lookupByName(string name)
     {

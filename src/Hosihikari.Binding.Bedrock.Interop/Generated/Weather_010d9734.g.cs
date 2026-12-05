@@ -186,9 +186,10 @@ public sealed unsafe partial class Weather : global::System.IDisposable
     public void serverTick() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void tick() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void tick()
+    {
+        NativeMethods.TablePtr->C4.hs_method_73c20dd8((void*)__hosihikari_shim_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool tryToPlaceTopSnow(nint region, nint pos, bool fromFallingSnow, bool fillLowerNeighborsFirst) =>

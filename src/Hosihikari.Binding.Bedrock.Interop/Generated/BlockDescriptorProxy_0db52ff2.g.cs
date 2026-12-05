@@ -4,8 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop.BlockDescriptorSerializer;
 
-[global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class BlockDescriptorProxy
+public sealed unsafe partial class BlockDescriptorProxy : global::System.IDisposable
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
@@ -53,17 +52,33 @@ public sealed partial class BlockDescriptorProxy
     public void _dtor() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static BlockDescriptorProxy Create() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public static BlockDescriptorProxy? Create()
+    {
+        var handle = NativeMethods.TablePtr->C0.hs_create_da08b43a();
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new BlockDescriptorProxy((nint)handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static BlockDescriptorProxy Create_3a07689c(nint desc) =>
+    public static BlockDescriptorProxy Create(nint desc) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static BlockDescriptorProxy Create_e1e3694f(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public static BlockDescriptorProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.BlockDescriptorSerializer.BlockDescriptorProxy arg0)
+    {
+        var handle = NativeMethods.TablePtr->C0.hs_create_e1e3694f((void*)arg0.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new BlockDescriptorProxy((nint)handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static BlockDescriptorProxy Create(nint name, nint states, nint tags) =>
@@ -73,28 +88,35 @@ public sealed partial class BlockDescriptorProxy
     public static void bindType(nint ctx) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mName
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mName_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C0.hs_get_12b95d19((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mStates
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mStates_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C0.hs_get_c4fc713a((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mTags
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mTags_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C0.hs_get_ee43f5b8((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void Destroy() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+
+    public void Dispose()
+    {
+        if (__hosihikari_shim_handle != 0)
+        {
+            if (_ownsHandle)
+            {
+                NativeMethods.TablePtr->C0.hs_destroy_0db52ff2((void*)__hosihikari_shim_handle);
+            }
+
+            __hosihikari_shim_handle = 0;
+        }
+    }
 }

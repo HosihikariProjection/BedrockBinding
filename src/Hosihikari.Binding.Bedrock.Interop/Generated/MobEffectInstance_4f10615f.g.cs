@@ -92,9 +92,16 @@ public sealed unsafe partial class MobEffectInstance : global::System.IDisposabl
         return new MobEffectInstance((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint NO_EFFECT() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static global::Hosihikari.Binding.Bedrock.Interop.MobEffectInstance? NO_EFFECT()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d108a266();
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.MobEffectInstance((nint)__hs_handle, false);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.", false)]
     public static nint getAverageColorValue(nint effects) =>

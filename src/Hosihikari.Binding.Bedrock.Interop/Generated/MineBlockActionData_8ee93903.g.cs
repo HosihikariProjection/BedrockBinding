@@ -60,14 +60,14 @@ public sealed unsafe partial class MineBlockActionData : global::System.IDisposa
 
     public int mPredictedDurability
     {
-        get => NativeMethods.TablePtr->C1.hs_get_805b0081((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_805b0081((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_805b0081((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_805b0081((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSlot
     {
-        get => NativeMethods.TablePtr->C1.hs_get_45bbeafb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_45bbeafb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_45bbeafb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_45bbeafb((void*)__hosihikari_shim_handle, value);
     }
 
 

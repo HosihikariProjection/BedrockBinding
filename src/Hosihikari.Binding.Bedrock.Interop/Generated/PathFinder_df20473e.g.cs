@@ -40,13 +40,21 @@ public sealed unsafe partial class PathFinder : global::System.IDisposable
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint region, nint navigation) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.NavigationComponent navigation)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_339d3e6f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)navigation.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _dtor() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _dtor()
+    {
+        NativeMethods.TablePtr->C2.hs_method_eb2b59fa((void*)__hosihikari_shim_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint DEFAULT_DESC() =>
@@ -64,9 +72,17 @@ public sealed unsafe partial class PathFinder : global::System.IDisposable
         return new PathFinder((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static PathFinder Create(nint region, nint navigation) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static PathFinder? Create(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.NavigationComponent navigation)
+    {
+        var handle = NativeMethods.TablePtr->C2.hs_create_3f6b2d7b((void*)region.Handle, (void*)navigation.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new PathFinder((nint)handle);
+    }
 
     public static PathFinder? Create(global::Hosihikari.Binding.Bedrock.Interop.PathFinder arg0)
     {
@@ -153,9 +169,16 @@ public sealed unsafe partial class PathFinder : global::System.IDisposable
     public nint _reconstructPath(nint to, nint completionType, nint actorId) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint extractPathingData(nint mutableActor, nint purpose, nint targetPos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static global::Hosihikari.Binding.Bedrock.Interop.ActorPathingData? extractPathingData(global::Hosihikari.Binding.Bedrock.Interop.Actor mutableActor, byte purpose, global::Hosihikari.Binding.Bedrock.Interop.Vec3? targetPos)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b6d08768((void*)mutableActor.Handle, purpose, (void*)(targetPos?.Handle ?? 0), targetPos is not null);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ActorPathingData((nint)__hs_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'Path' has no accessible destructor.", false)]
     public nint findPath(nint from, nint to, float maxDist) =>

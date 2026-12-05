@@ -4,8 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop.br.worldgen;
 
-[global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class StructureProcessor
+public sealed unsafe partial class StructureProcessor : global::System.IDisposable
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
@@ -81,13 +80,22 @@ public sealed partial class StructureProcessor
     public static nint Rule(nint rules) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static StructureProcessor Create(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public static StructureProcessor? Create(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.StructureProcessor arg0)
+    {
+        var handle = NativeMethods.TablePtr->C4.hs_create_4ddfb8af((void*)arg0.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void appendMetadataKey(nint hash) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        return new StructureProcessor((nint)handle);
+    }
+
+    public void appendMetadataKey(global::Hosihikari.Binding.Bedrock.Interop.Util.XXHash hash)
+    {
+        NativeMethods.TablePtr->C4.hs_method_99de623c((void*)__hosihikari_shim_handle, (void*)hash.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static void bootstrap() =>
@@ -101,11 +109,22 @@ public sealed partial class StructureProcessor
     public nint process(nint arg0, nint arg1, nint arg2, nint arg3, nint processedBlockInfo, nint arg5) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'br::worldgen::StructureBlockInfo' is not supported.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint type() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public byte type()
+    {
+        return NativeMethods.TablePtr->C4.hs_method_03cd8d4c((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void Destroy() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+
+    public void Dispose()
+    {
+        if (__hosihikari_shim_handle != 0)
+        {
+            if (_ownsHandle)
+            {
+                NativeMethods.TablePtr->C4.hs_destroy_91854e72((void*)__hosihikari_shim_handle);
+            }
+
+            __hosihikari_shim_handle = 0;
+        }
+    }
 }

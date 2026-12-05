@@ -312,9 +312,16 @@ public sealed unsafe partial class LevelChunk : global::System.IDisposable
     public nint getTimingDataDiagnosticOnly() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getTopRainBlockPos(nint pos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getTopRainBlockPos(global::Hosihikari.Binding.Bedrock.Interop.ChunkBlockPos pos)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_66912e5b((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.BlockPos((nint)__hs_handle);
+    }
 
     public bool mActorStorageUpdatedAfterCheckingForReplacementData
     {
@@ -1001,9 +1008,24 @@ public sealed unsafe partial class LevelChunk : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.Block((nint)__hs_handle, false);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void setPendingEntities(nint entitiesData) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void setPendingEntities(string entitiesData)
+    {
+        var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(entitiesData);
+        scoped global::System.Span<byte> __hs_stringBytes0;
+        if (__hs_stringByteCount0 <= 256)
+        {
+            __hs_stringBytes0 = stackalloc byte[__hs_stringByteCount0 == 0 ? 1 : __hs_stringByteCount0];
+        }
+        else
+        {
+            __hs_stringBytes0 = new byte[__hs_stringByteCount0];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(entitiesData, __hs_stringBytes0);
+        fixed (byte* __hs_stringData0 = __hs_stringBytes0)
+        {
+            NativeMethods.TablePtr->C2.hs_method_1d445c8a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+        }
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'std::vector<short>' has no generated wrapper.", false)]
     public void setPreWorldGenHeightMap(nint heightmap) =>

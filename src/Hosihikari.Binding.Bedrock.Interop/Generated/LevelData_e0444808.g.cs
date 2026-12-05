@@ -744,9 +744,10 @@ public sealed unsafe partial class LevelData : global::System.IDisposable
     public void setCommandsEnabled(bool commandsEnabled) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void setDaylightCycle(nint daylightCycle) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void setDaylightCycle(byte daylightCycle)
+    {
+        NativeMethods.TablePtr->C2.hs_method_8d90e12c((void*)__hosihikari_shim_handle, daylightCycle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void setEduSharedUriResource(nint eduSharedUriResource) =>

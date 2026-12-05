@@ -110,9 +110,10 @@ public sealed unsafe partial class ContainerManagerModel : global::System.IDispo
         return NativeMethods.TablePtr->C1.hs_method_15d13d87((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _isValid(float pickRange) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _isValid(float pickRange)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_4e87481f((void*)__hosihikari_shim_handle, pickRange) != 0;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public nint _registerContainerTypeListener(nint callback) =>

@@ -1,6 +1,8 @@
 using System;
 using System.IO;
 using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
 using Hosihikari;
 using Hosihikari.Binding.Bedrock.Interop;
 using Microsoft.Extensions.Logging;
@@ -9,15 +11,19 @@ using Microsoft.Extensions.Logging;
 // name-resolved surface: static string accessors, a constructed packet, an instance
 // method, and a by-value TextPacket returned from a factory that also takes a string.
 // HashedString's constructors and Core::Random::Random are not in the 1.26.60.6 runtime
-// data snapshot (v26.60.6-server.1), so the 26.51 checks that build those values do not
+// data snapshot (v26.60.6-server.19), so the 26.51 checks that build those values do not
 // apply here.
 public sealed class BedrockSmokePlugin : IPlugin
 {
     private IPluginContext _context = null!;
 
-    public void OnLoad(IPluginContext context) => _context = context;
+    public ValueTask OnLoad(IPluginContext context, CancellationToken ct)
+    {
+        _context = context;
+        return default;
+    }
 
-    public PluginHookResult OnEnable()
+    public ValueTask<PluginHookResult> OnEnable(CancellationToken ct)
     {
         System.IO.Directory.CreateDirectory(_context.DataDirectory);
         var resultPath = System.IO.Path.Combine(_context.DataDirectory, "bedrock-smoke.txt");
@@ -118,10 +124,10 @@ public sealed class BedrockSmokePlugin : IPlugin
         }
 
         System.IO.File.WriteAllText(resultPath, log.ToString());
-        return PluginHookResult.Allow();
+        return ValueTask.FromResult(PluginHookResult.Allow());
     }
 
-    public PluginHookResult OnDisable() => PluginHookResult.Allow();
+    public ValueTask<PluginHookResult> OnDisable(CancellationToken ct) => ValueTask.FromResult(PluginHookResult.Allow());
 
-    public void OnUnload() { }
+    public ValueTask OnUnload(CancellationToken ct) => default;
 }

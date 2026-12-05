@@ -40,9 +40,9 @@ public sealed unsafe partial class Motif : global::System.IDisposable
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'glm::vec<4, float>' is not a known bindable declaration.", false)]
     public nint _ctor(nint name, int w, int h, nint UVs, bool isPublic, bool isSplitMeshPainting) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'glm::vec<4, float>' is not a known bindable declaration.");
 
     public static Motif? Create()
     {
@@ -68,13 +68,15 @@ public sealed unsafe partial class Motif : global::System.IDisposable
         return new Motif((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'glm::vec<4, float>' is not a known bindable declaration.", false)]
     public static Motif Create(nint name, int w, int h, nint UVs, bool isPublic, bool isSplitMeshPainting) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'glm::vec<4, float>' is not a known bindable declaration.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getName() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public string getName()
+    {
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_8e955565((void*)__hosihikari_shim_handle);
+        return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint mAlban() =>

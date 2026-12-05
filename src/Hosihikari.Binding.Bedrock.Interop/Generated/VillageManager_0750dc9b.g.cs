@@ -102,9 +102,10 @@ public sealed unsafe partial class VillageManager : global::System.IDisposable
     public void _removeEligibleVillages() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _saveAllVillages(nint levelStorage) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _saveAllVillages(global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
+    {
+        NativeMethods.TablePtr->C4.hs_method_8e228fb6((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle);
+    }
 
     public void _tryAssignPOIOrCreateVillage(global::Hosihikari.Binding.Abi.SharedHandle? pi)
     {
@@ -236,9 +237,10 @@ public sealed unsafe partial class VillageManager : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.VillageManager((nint)__hs_handle, false);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void submitFindPOIQuery(nint actorID) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void submitFindPOIQuery(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID actorID)
+    {
+        NativeMethods.TablePtr->C4.hs_method_eb08aefb((void*)__hosihikari_shim_handle, (void*)actorID.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void tick(nint tick) =>

@@ -89,9 +89,16 @@ public sealed unsafe partial class UpdateAttributesPacket : global::System.IDisp
     public nint __read(nint stream, nint reflectionCtx) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint payload) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.UpdateAttributesPacketPayload payload)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e2caa2fb((void*)__hosihikari_shim_handle, (void*)payload.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _disallowBatching() =>
@@ -157,9 +164,17 @@ public sealed unsafe partial class UpdateAttributesPacket : global::System.IDisp
         return new UpdateAttributesPacket((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static UpdateAttributesPacket Create(nint payload) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static UpdateAttributesPacket? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateAttributesPacketPayload payload)
+    {
+        var handle = NativeMethods.TablePtr->C4.hs_create_4ceda2cd((void*)payload.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new UpdateAttributesPacket((nint)handle);
+    }
 
     public static UpdateAttributesPacket? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateAttributesPacket arg0)
     {

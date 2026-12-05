@@ -40,9 +40,10 @@ public sealed unsafe partial class ActorPathingData : global::System.IDisposable
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _dtor() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _dtor()
+    {
+        NativeMethods.TablePtr->C0.hs_method_cb893d57((void*)__hosihikari_shim_handle);
+    }
 
     public static ActorPathingData? Create(global::Hosihikari.Binding.Bedrock.Interop.ActorPathingData arg0)
     {

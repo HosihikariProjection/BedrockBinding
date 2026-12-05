@@ -120,9 +120,16 @@ public sealed unsafe partial class HudContainerManagerModel : global::System.IDi
     public void _broadcastChanges() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint containerId, nint player) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(sbyte containerId, global::Hosihikari.Binding.Bedrock.Interop.Player player)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3fd3dfed((void*)__hosihikari_shim_handle, containerId, (void*)player.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getItemCopies() =>
@@ -156,9 +163,17 @@ public sealed unsafe partial class HudContainerManagerModel : global::System.IDi
         return new HudContainerManagerModel((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static HudContainerManagerModel Create(nint containerId, nint player) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static HudContainerManagerModel? Create(sbyte containerId, global::Hosihikari.Binding.Bedrock.Interop.Player player)
+    {
+        var handle = NativeMethods.TablePtr->C1.hs_create_d02145f5(containerId, (void*)player.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new HudContainerManagerModel((nint)handle);
+    }
 
     public static HudContainerManagerModel? Create(global::Hosihikari.Binding.Bedrock.Interop.HudContainerManagerModel arg0)
     {

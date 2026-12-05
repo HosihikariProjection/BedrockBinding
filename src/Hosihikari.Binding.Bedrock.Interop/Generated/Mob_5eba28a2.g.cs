@@ -1387,9 +1387,10 @@ public sealed unsafe partial class Mob : global::System.IDisposable
     public float getJumpEffectAmplifierValue() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public float getJumpMultiplier() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public float getJumpMultiplier()
+    {
+        return NativeMethods.TablePtr->C2.hs_method_d714666e((void*)__hosihikari_shim_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint getJumpPrevention() =>
@@ -1474,9 +1475,10 @@ public sealed unsafe partial class Mob : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_fced4a8f((void*)__hosihikari_shim_handle, method, (void*)@params.Handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool isAbleToMove() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool isAbleToMove()
+    {
+        return NativeMethods.TablePtr->C2.hs_method_40fc9ab1((void*)__hosihikari_shim_handle) != 0;
+    }
 
     public bool isAlive()
     {

@@ -49,9 +49,16 @@ public sealed unsafe partial class VanillaOffsetSystem : global::System.IDisposa
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint getCameraPosition(nint actor, float alpha) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static global::Hosihikari.Binding.Bedrock.Interop.Vec3? getCameraPosition(global::Hosihikari.Binding.Bedrock.Interop.Actor actor, float alpha)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fa3cf48a((void*)actor.Handle, alpha);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.Vec3((nint)__hs_handle);
+    }
 
     public bool mIsClientSide
     {

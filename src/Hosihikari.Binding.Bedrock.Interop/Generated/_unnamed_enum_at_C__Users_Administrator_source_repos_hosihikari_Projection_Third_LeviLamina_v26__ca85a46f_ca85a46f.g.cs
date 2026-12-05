@@ -4,7 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop.RakNet.RakPeer_Nested.BufferedCommandStruct_Nested;
 
-public enum _unnamed_enum_at_C__Users_root_source_repos_hosihikari_Projection_Third_LeviLamina_v26_60_9_src__4188e9f6 : int
+public enum _unnamed_enum_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26__ca85a46f : int
 {
     Send = 0,
     CloseConnection = 1,

@@ -106,9 +106,16 @@ public sealed unsafe partial class Noises : global::System.IDisposable
         get => (nint)NativeMethods.TablePtr->C2.hs_get_ba38feb0((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint make(nint randomFactory) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static global::Hosihikari.Binding.Bedrock.Interop.OverworldGeneratorMultinoise_Nested.Noises? make(global::Hosihikari.Binding.Bedrock.Interop.XoroshiroPositionalRandomFactory randomFactory)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_60cf8515((void*)randomFactory.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.OverworldGeneratorMultinoise_Nested.Noises((nint)__hs_handle);
+    }
 
 
     public void Dispose()

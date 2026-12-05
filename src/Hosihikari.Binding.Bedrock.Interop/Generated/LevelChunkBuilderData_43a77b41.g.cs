@@ -4,8 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop;
 
-[global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class LevelChunkBuilderData
+public sealed unsafe partial class LevelChunkBuilderData : global::System.IDisposable
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
@@ -53,85 +52,93 @@ public sealed partial class LevelChunkBuilderData
     public static LevelChunkBuilderData Create() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static LevelChunkBuilderData Create(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public static LevelChunkBuilderData? Create(global::Hosihikari.Binding.Bedrock.Interop.LevelChunkBuilderData arg0)
+    {
+        var handle = NativeMethods.TablePtr->C2.hs_create_c70d83d2((void*)arg0.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new LevelChunkBuilderData((nint)handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void enqueueChunkForProcessing(nint pos, nint state) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunkGenerationGridMap
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunkGenerationGridMap_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_24c6ca5d((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunkGenerationGridMapSpinLock
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunkGenerationGridMapSpinLock_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bfe7b3c9((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunkGenerationTasksInFlight
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunkGenerationTasksInFlight_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6581e4f8((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunkQueueDepth
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunkQueueDepth_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_383b0f33((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunkSortVector
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunkSortVector_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4272f608((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunksReadyForProcessing
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunksReadyForProcessing_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a476cd20((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunksReadyForProcessingSpinLock
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunksReadyForProcessingSpinLock_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_56cce409((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunksToAddToProcessing
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunksToAddToProcessing_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_f6c7139d((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mChunksToAddToProcessingSpinLock
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mChunksToAddToProcessingSpinLock_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bed6592b((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mSpawnTasksLock
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mSpawnTasksLock_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d2c8d9b4((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void Destroy() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+
+    public void Dispose()
+    {
+        if (__hosihikari_shim_handle != 0)
+        {
+            if (_ownsHandle)
+            {
+                NativeMethods.TablePtr->C2.hs_destroy_43a77b41((void*)__hosihikari_shim_handle);
+            }
+
+            __hosihikari_shim_handle = 0;
+        }
+    }
 }

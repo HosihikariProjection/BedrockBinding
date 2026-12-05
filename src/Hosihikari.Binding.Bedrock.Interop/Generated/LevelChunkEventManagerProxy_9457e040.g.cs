@@ -4,8 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop;
 
-[global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class LevelChunkEventManagerProxy
+public sealed unsafe partial class LevelChunkEventManagerProxy : global::System.IDisposable
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
@@ -61,47 +60,73 @@ public sealed partial class LevelChunkEventManagerProxy
     public void _onTickingStopped(nint levelChunk) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public bool _setOnChunkLoadedCalled(nint levelChunk) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public bool _setOnChunkLoadedCalled(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_a0faf9e8((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle) != 0;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void _setupRedstoneCircuit(nint chunkSource, nint levelChunk) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static LevelChunkEventManagerProxy Create(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public static LevelChunkEventManagerProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.LevelChunkEventManagerProxy arg0)
+    {
+        var handle = NativeMethods.TablePtr->C2.hs_create_424bb490((void*)arg0.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public int getClosestPlayerDistanceSquared(nint levelChunk) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        return new LevelChunkEventManagerProxy((nint)handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public bool isOwnedByTickingThread(nint levelChunk) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public int getClosestPlayerDistanceSquared(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_5e9babe8((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public bool isReadOnly(nint levelChunk) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public bool isOwnedByTickingThread(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_51f40858((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle) != 0;
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void onTickingStarted(nint levelChunk) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public bool isReadOnly(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_629558e1((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle) != 0;
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void onTickingStopped(nint levelChunk) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public void onTickingStarted(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk)
+    {
+        NativeMethods.TablePtr->C2.hs_method_f2ac1beb((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public bool setOnChunkLoadedCalled(nint levelChunk) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public void onTickingStopped(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk)
+    {
+        NativeMethods.TablePtr->C2.hs_method_470d020d((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void setupRedstoneCircuit(nint chunkSource, nint levelChunk) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public bool setOnChunkLoadedCalled(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_4f7f1632((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle) != 0;
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void Destroy() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public void setupRedstoneCircuit(global::Hosihikari.Binding.Bedrock.Interop.ChunkSource chunkSource, global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk)
+    {
+        NativeMethods.TablePtr->C2.hs_method_4db946ee((void*)__hosihikari_shim_handle, (void*)chunkSource.Handle, (void*)levelChunk.Handle);
+    }
+
+
+    public void Dispose()
+    {
+        if (__hosihikari_shim_handle != 0)
+        {
+            if (_ownsHandle)
+            {
+                NativeMethods.TablePtr->C2.hs_destroy_9457e040((void*)__hosihikari_shim_handle);
+            }
+
+            __hosihikari_shim_handle = 0;
+        }
+    }
 }

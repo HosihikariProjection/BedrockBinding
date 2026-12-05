@@ -131,9 +131,10 @@ public sealed unsafe partial class Village : global::System.IDisposable
     public void _saveVillageDwellers(nint levelStorage) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _saveVillagePOIs(nint levelStorage) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _saveVillagePOIs(global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
+    {
+        NativeMethods.TablePtr->C4.hs_method_a8820ca9((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void _saveVillagePlayerStanding(nint levelStorage) =>
@@ -143,9 +144,10 @@ public sealed unsafe partial class Village : global::System.IDisposable
     public void _saveVillageRaid(nint levelStorage) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _tryAddPoiToVillage(nint villager, nint pi) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _tryAddPoiToVillage(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID villager, global::Hosihikari.Binding.Abi.SharedHandle? pi)
+    {
+        NativeMethods.TablePtr->C4.hs_method_9e05afd5((void*)__hosihikari_shim_handle, (void*)villager.Handle, pi?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void addActorToVillage(nint role, nint actorID) =>

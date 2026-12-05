@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "name": "bedrock-smoke",
+  "entry": "main.cs",
+  "version": "1.0.0",
+  "loader": "csharp",
+  "kind": "plugin",
+  "apiVersion": 3,
+  "dependencies": [{ "name": "hosihikari" }, { "name": "hosihikari-csharp" }]
+}

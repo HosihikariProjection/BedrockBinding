@@ -30,10 +30,13 @@ $InteropDll = Join-Path $RepoRoot "src\Hosihikari.Binding.Bedrock.Interop\bin\Re
 $AbiDll = Join-Path (Split-Path $InteropDll -Parent) "Hosihikari.Binding.Abi.dll"
 $ShimDll = Join-Path $Output "Hosihikari.Binding.Bedrock.Shim.dll"
 $PluginSource = Join-Path $RepoRoot "tests\runtime-smoke"
-$PluginTarget = Join-Path $ServerRoot "plugins\bedrock-smoke"
+# The host receives plugins as mods: LeviLamina only scans the configured mods
+# path, and the C# loader is then handed those mods by its parent. A copy under
+# plugins/ is never scanned while modsPath points at ./mods/.
+$PluginTarget = Join-Path $ServerRoot "mods\bedrock-smoke"
 $DataTarget = Join-Path $ServerRoot "data\hosihikari\bedrock-smoke"
 
-foreach ($file in @($InteropDll, $AbiDll, $ShimDll, (Join-Path $PluginSource "main.cs"), (Join-Path $PluginSource "manifest.json"))) {
+foreach ($file in @($InteropDll, $AbiDll, $ShimDll, (Join-Path $PluginSource "main.cs"), (Join-Path $PluginSource "manifest.json"), (Join-Path $PluginSource "hosihikari.json"))) {
     if (-not (Test-Path $file)) {
         throw "Runtime smoke input is missing: $file"
     }
@@ -45,6 +48,7 @@ if (Test-Path $PluginTarget) {
 New-Item -ItemType Directory -Force -Path $PluginTarget | Out-Null
 Copy-Item (Join-Path $PluginSource "main.cs") $PluginTarget -Force
 Copy-Item (Join-Path $PluginSource "manifest.json") $PluginTarget -Force
+Copy-Item (Join-Path $PluginSource "hosihikari.json") $PluginTarget -Force
 Copy-Item $InteropDll $PluginTarget -Force
 Copy-Item $AbiDll $PluginTarget -Force
 Copy-Item $ShimDll $PluginTarget -Force

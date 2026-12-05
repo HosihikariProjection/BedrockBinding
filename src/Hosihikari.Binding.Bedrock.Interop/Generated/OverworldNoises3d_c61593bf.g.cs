@@ -40,9 +40,10 @@ public sealed unsafe partial class OverworldNoises3d : global::System.IDisposabl
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _dtor() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _dtor()
+    {
+        NativeMethods.TablePtr->C2.hs_method_60113ce3((void*)__hosihikari_shim_handle);
+    }
 
     public static OverworldNoises3d? Create()
     {
@@ -72,9 +73,16 @@ public sealed unsafe partial class OverworldNoises3d : global::System.IDisposabl
     public nint _computeBaseValueSetForCacheEntry(nint worldQuartPos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint computeNoiseValues(nint worldQuartPos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache_Nested.CacheEntry? computeNoiseValues(nint worldQuartPos)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_701a9607((void*)__hosihikari_shim_handle, (void*)worldQuartPos);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache_Nested.CacheEntry((nint)__hs_handle);
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mContinentalnessNoise_Address
@@ -124,9 +132,16 @@ public sealed unsafe partial class OverworldNoises3d : global::System.IDisposabl
         get => (nint)NativeMethods.TablePtr->C2.hs_get_9c159c16((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint make(nint randomFactory) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static global::Hosihikari.Binding.Bedrock.Interop.OverworldNoises3d? make(global::Hosihikari.Binding.Bedrock.Interop.XoroshiroPositionalRandomFactory randomFactory)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_282e1020((void*)randomFactory.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.OverworldNoises3d((nint)__hs_handle);
+    }
 
     public global::Hosihikari.Binding.Bedrock.Interop.OverworldNoises3d? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.OverworldNoises3d arg0)
     {

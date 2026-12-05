@@ -4,8 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop;
 
-[global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class LevelChunkEventManager
+public sealed unsafe partial class LevelChunkEventManager : global::System.IDisposable
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
@@ -61,16 +60,32 @@ public sealed partial class LevelChunkEventManager
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static LevelChunkEventManager Create() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public static LevelChunkEventManager? Create()
+    {
+        var handle = NativeMethods.TablePtr->C2.hs_create_75f52515();
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static LevelChunkEventManager Create_26d85dab(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        return new LevelChunkEventManager((nint)handle);
+    }
+
+    public static LevelChunkEventManager? Create(global::Hosihikari.Binding.Bedrock.Interop.LevelChunkEventManager arg0)
+    {
+        var handle = NativeMethods.TablePtr->C2.hs_create_26d85dab((void*)arg0.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new LevelChunkEventManager((nint)handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static LevelChunkEventManager Create_d1db7560(nint levelChunkEventManagerProxy) =>
+    public static LevelChunkEventManager Create(nint levelChunkEventManagerProxy) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record returns are not supported by symbol dispatch.", false)]
@@ -85,35 +100,41 @@ public sealed partial class LevelChunkEventManager
     public nint getOnChunkReloadedConnector() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record returns are not supported by symbol dispatch.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mLevelChunkEventManagerProxy
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mLevelChunkEventManagerProxy_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d41a76a5((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mOnChunkDiscardedPublisher
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mOnChunkDiscardedPublisher_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_61e45660((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mOnChunkLoadedPublisher
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mOnChunkLoadedPublisher_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e30c60c3((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mOnChunkReloadedPublisher
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mOnChunkReloadedPublisher_Address
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0565b689((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void Destroy() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+
+    public void Dispose()
+    {
+        if (__hosihikari_shim_handle != 0)
+        {
+            if (_ownsHandle)
+            {
+                NativeMethods.TablePtr->C2.hs_destroy_4fb6c52e((void*)__hosihikari_shim_handle);
+            }
+
+            __hosihikari_shim_handle = 0;
+        }
+    }
 }

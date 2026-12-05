@@ -263,12 +263,13 @@ public sealed unsafe partial class LevelSoundManager : global::System.IDisposabl
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void playPredictiveSynchronizedSound_c328e85c(nint dimension, nint type, nint pos, nint targetPlayer, int data, nint actorSoundIdentifier, bool isGlobal, nint fireAtPosition) =>
+    public void playPredictiveSynchronizedSound(nint dimension, nint type, nint pos, nint targetPlayer, int data, nint actorSoundIdentifier, bool isGlobal, nint fireAtPosition) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void playPredictiveSynchronizedSound_eedcfcfa(nint dimension, nint soundEvent, nint pos, nint targetPlayer, int data, nint actorSoundIdentifier, bool isGlobal, nint fireAtPosition) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void playPredictiveSynchronizedSound(global::Hosihikari.Binding.Bedrock.Interop.IDimension dimension, global::Hosihikari.Binding.Bedrock.Interop.SoundEventIdentifier soundEvent, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, global::Hosihikari.Binding.Bedrock.Interop.Player? targetPlayer, int data, nint actorSoundIdentifier, bool isGlobal, global::Hosihikari.Binding.Bedrock.Interop.Vec3? fireAtPosition)
+    {
+        NativeMethods.TablePtr->C2.hs_method_eedcfcfa((void*)__hosihikari_shim_handle, (void*)dimension.Handle, (void*)soundEvent.Handle, (void*)pos.Handle, (void*)(targetPlayer?.Handle ?? 0), data, (void*)actorSoundIdentifier, isGlobal, (void*)(fireAtPosition?.Handle ?? 0), fireAtPosition is not null);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void playSynchronizedSound_DEPRECATED(nint dimension, nint type, nint pos, nint primaryLocalPlayer, int data, nint actorSoundIdentifier, bool isGlobal, nint fireAtPosition) =>

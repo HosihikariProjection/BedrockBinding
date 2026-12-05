@@ -4,8 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop.br.worldgen;
 
-[global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class StructureHeightProvider
+public sealed unsafe partial class StructureHeightProvider : global::System.IDisposable
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
@@ -49,22 +48,40 @@ public sealed partial class StructureHeightProvider
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static StructureHeightProvider Create(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mData
+    public static StructureHeightProvider? Create(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.StructureHeightProvider arg0)
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        var handle = NativeMethods.TablePtr->C4.hs_create_55a4662b((void*)arg0.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new StructureHeightProvider((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public int sample(nint randomSource, nint heightAccessor) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mData_Address
+    {
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c757ebd6((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void Destroy() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public int sample(global::Hosihikari.Binding.Bedrock.Interop.IRandom randomSource, global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.WorldGenContext heightAccessor)
+    {
+        return NativeMethods.TablePtr->C4.hs_method_f0cba9a3((void*)__hosihikari_shim_handle, (void*)randomSource.Handle, (void*)heightAccessor.Handle);
+    }
+
+
+    public void Dispose()
+    {
+        if (__hosihikari_shim_handle != 0)
+        {
+            if (_ownsHandle)
+            {
+                NativeMethods.TablePtr->C4.hs_destroy_091dd93e((void*)__hosihikari_shim_handle);
+            }
+
+            __hosihikari_shim_handle = 0;
+        }
+    }
 }
