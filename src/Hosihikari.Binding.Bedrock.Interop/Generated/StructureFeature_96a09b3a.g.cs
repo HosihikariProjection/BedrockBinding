@@ -133,21 +133,22 @@ public sealed unsafe partial class StructureFeature : global::System.IDisposable
         return new StructureFeature((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void createBlueprints(nint dimension, nint cp, nint biomeSource, nint preliminarySurfaceLevel) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void createBlueprints(global::Hosihikari.Binding.Bedrock.Interop.Dimension dimension, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos cp, global::Hosihikari.Binding.Bedrock.Interop.BiomeSource biomeSource, global::Hosihikari.Binding.Bedrock.Interop.IPreliminarySurfaceProvider preliminarySurfaceLevel)
+    {
+        NativeMethods.TablePtr->C3.hs_method_ba202a54((void*)__hosihikari_shim_handle, (void*)dimension.Handle, (void*)cp.Handle, (void*)biomeSource.Handle, (void*)preliminarySurfaceLevel.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'StructureStart' has no accessible destructor.", false)]
     public nint createStructureStart(nint generator, nint biomeSource, nint random, nint lc, nint preliminarySurfaceLevel) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'StructureStart' has no accessible destructor.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public static bool findNearestFeaturePositionBySpacing(nint dimension, nint preliminarySurfaceLevel, nint feature, nint biomeTag, nint biomeSource, nint origin, nint result, int featureSpacing, int minFeatureSeparation, int randomSalt, bool tiltedSpacing, int maxSearchRadius, bool mustBeInNewChunks) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void foreachIntersectingStructureStart(nint bb, nint fn) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
     [global::System.Obsolete("BindingShim cannot project this member: span element type 'ChunkPos' is not supported.", false)]
     public void garbageCollectBlueprints(nint activeChunks, uint safetyBorder) =>

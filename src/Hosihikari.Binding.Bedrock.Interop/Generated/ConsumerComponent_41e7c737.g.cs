@@ -259,12 +259,12 @@ public sealed unsafe partial class ConsumerComponent : global::System.IDisposabl
     public bool mUpdatedByOtherConsumer
     {
         get => NativeMethods.TablePtr->C0.hs_get_e8975165((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_e8975165((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C1.hs_set_e8975165((void*)__hosihikari_shim_handle, value);
     }
 
     public bool needsUpdate()
     {
-        return NativeMethods.TablePtr->C0.hs_method_6402f0a2((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_6402f0a2((void*)__hosihikari_shim_handle) != 0;
     }
 
 

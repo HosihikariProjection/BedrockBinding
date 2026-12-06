@@ -76,9 +76,10 @@ public sealed unsafe partial class IFeature : global::System.IDisposable
         return new IFeature((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static bool isExposedTo(nint target, nint candidatePos, nint exposedTo) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static bool isExposedTo(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockPos candidatePos, global::Hosihikari.Binding.Bedrock.Interop.BlockDescriptor exposedTo)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_e69ae355((void*)target.Handle, (void*)candidatePos.Handle, (void*)exposedTo.Handle) != 0;
+    }
 
     public bool isValidPlacement(string pass)
     {

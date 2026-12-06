@@ -4,8 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop.Bedrock;
 
-[global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class UniqueOwnerPointer_PlayerTickManager_
+public sealed unsafe partial class UniqueOwnerPointer_PlayerTickManager_ : global::System.IDisposable
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
@@ -41,77 +40,134 @@ public sealed partial class UniqueOwnerPointer_PlayerTickManager_
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static UniqueOwnerPointer_PlayerTickManager_ Create() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public static UniqueOwnerPointer_PlayerTickManager_? Create()
+    {
+        var handle = NativeMethods.TablePtr->C0.hs_create_98050e75();
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new UniqueOwnerPointer_PlayerTickManager_((nint)handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
     public static UniqueOwnerPointer_PlayerTickManager_ Create_3a2b77b6(nint arg0) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public static UniqueOwnerPointer_PlayerTickManager_ Create_cb6f2a82(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public static UniqueOwnerPointer_PlayerTickManager_? Create_cb6f2a82()
+    {
+        var handle = NativeMethods.TablePtr->C0.hs_create_cb6f2a82();
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new UniqueOwnerPointer_PlayerTickManager_((nint)handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public static UniqueOwnerPointer_PlayerTickManager_ Create_c406b97a(nint ptr) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint get() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public bool isValid() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mEnableNonOwnerReferences
+    public global::Hosihikari.Binding.Bedrock.Interop.PlayerTickManager? get()
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_25414e9a((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.PlayerTickManager((nint)__hs_handle, false);
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint mValue
+    public bool isValid()
     {
-        get => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
-        set => throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+        return NativeMethods.TablePtr->C0.hs_method_d271a511((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public bool operator_bool() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mEnableNonOwnerReferences_Address
+    {
+        get => (nint)NativeMethods.TablePtr->C0.hs_get_0588f4bc((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint operator_multiply() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    // The native field type is not projected; this is the address of the field storage.
+    public nint mValue_Address
+    {
+        get => (nint)NativeMethods.TablePtr->C0.hs_get_d4722ea9((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint operator_operator__() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public bool operator_bool()
+    {
+        return NativeMethods.TablePtr->C0.hs_method_add64458((void*)__hosihikari_shim_handle) != 0;
+    }
+
+    public global::Hosihikari.Binding.Bedrock.Interop.PlayerTickManager? operator_multiply()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e8209832((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.PlayerTickManager((nint)__hs_handle, false);
+    }
+
+    public global::Hosihikari.Binding.Bedrock.Interop.PlayerTickManager? operator_operator__()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_953767d4((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.PlayerTickManager((nint)__hs_handle, false);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
-    public nint operator_assign_4f7c7c28(nint arg0) =>
+    public nint operator_assign(nint arg0) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.");
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public nint operator_assign_5e8298d9(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.UniqueOwnerPointer_PlayerTickManager_? operator_assign()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_5e8298d9((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.Bedrock.UniqueOwnerPointer_PlayerTickManager_((nint)__hs_handle, false);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public bool operator_equal_64171361(nint other) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.Bedrock.UniqueOwnerPointer_PlayerTickManager_ other)
+    {
+        return NativeMethods.TablePtr->C0.hs_method_64171361((void*)__hosihikari_shim_handle, (void*)other.Handle) != 0;
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public bool operator_equal_31b2f70f(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public bool operator_equal()
+    {
+        return NativeMethods.TablePtr->C0.hs_method_31b2f70f((void*)__hosihikari_shim_handle) != 0;
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void reset() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+    public void reset()
+    {
+        NativeMethods.TablePtr->C0.hs_method_e8317977((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim does not expose this member.", false)]
-    public void Destroy() =>
-        throw new global::System.NotSupportedException("BindingShim does not expose this member.");
+
+    public void Dispose()
+    {
+        if (__hosihikari_shim_handle != 0)
+        {
+            if (_ownsHandle)
+            {
+                NativeMethods.TablePtr->C0.hs_destroy_c9600b6e((void*)__hosihikari_shim_handle);
+            }
+
+            __hosihikari_shim_handle = 0;
+        }
+    }
 }

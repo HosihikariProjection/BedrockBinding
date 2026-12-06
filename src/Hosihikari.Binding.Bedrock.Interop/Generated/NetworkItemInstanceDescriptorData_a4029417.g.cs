@@ -46,7 +46,7 @@ public sealed unsafe partial class NetworkItemInstanceDescriptorData : global::S
 
     public static NetworkItemInstanceDescriptorData? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_f8c86711();
+        var handle = NativeMethods.TablePtr->C2.hs_create_f8c86711();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,31 +62,31 @@ public sealed unsafe partial class NetworkItemInstanceDescriptorData : global::S
 
     public uint mBlockRuntimeId
     {
-        get => NativeMethods.TablePtr->C1.hs_get_3b984b2f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_3b984b2f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_3b984b2f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_3b984b2f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_073bdb3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_073bdb3c((void*)__hosihikari_shim_handle);
     }
 
     public ushort mStackSize
     {
-        get => NativeMethods.TablePtr->C1.hs_get_0836b185((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_0836b185((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_0836b185((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_0836b185((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUserDataBuffer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_1ee6a835((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_1ee6a835((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestCereal.NetworkItemInstanceDescriptorData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestCereal.NetworkItemInstanceDescriptorData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_5b57af88((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5b57af88((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class NetworkItemInstanceDescriptorData : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_a4029417((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_a4029417((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

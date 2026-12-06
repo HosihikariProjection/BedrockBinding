@@ -40,9 +40,10 @@ public sealed unsafe partial class TerrainShaper : global::System.IDisposable
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _dtor() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _dtor()
+    {
+        NativeMethods.TablePtr->C3.hs_method_f8a087d7((void*)__hosihikari_shim_handle);
+    }
 
     public float FACTOR_SCALER
     {
@@ -66,33 +67,40 @@ public sealed unsafe partial class TerrainShaper : global::System.IDisposable
         return new TerrainShaper((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.", false)]
     public static nint buildErosionJaggednessSpline(nint jaggednessFactorAtPeakRidgeAndErosionIndex0, nint jaggednessFactorAtPeakRidgeAndErosionIndex1, nint jaggednessFactorAtHighRidgeAndErosionIndex0, nint jaggednessFactorAtHighRidgeAndErosionIndex1) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.", false)]
     public static nint buildErosionOffsetSpline(nint name, float lowValley, float hill, float tallHill, float mountainFactor, float plain, float swamp, bool includeExtremeHills, bool saddle) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.", false)]
     public static nint buildMountainRidgeSplineWithPoints(float modulation, bool saddle) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint buildOverworld() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static global::Hosihikari.Binding.Bedrock.Interop.TerrainShaper? buildOverworld()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b807c3a3();
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.TerrainShaper((nint)__hs_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.", false)]
     public static nint buildRidgeJaggednessSpline(nint jaggednessFactorAtPeakRidge, nint jaggednessFactorAtHighRidge) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.", false)]
     public static nint buildWeirdnessJaggednessSpline(nint jaggednessFactor) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.", false)]
     public static nint getErosionFactor(float baseValue, bool shatteredTerrain) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.");
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFactorSpline_Address
@@ -112,9 +120,9 @@ public sealed unsafe partial class TerrainShaper : global::System.IDisposable
         get => (nint)NativeMethods.TablePtr->C3.hs_get_54e10eb9((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.", false)]
     public static nint ridgeSpline(nint name, float valley, float low, float mid, float high, float peaks, float minValleySteepness) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'ToFloatFunction<TerrainShaper::Point>' requires --link-carrier or --virtual-dispatch.");
 
 
     public void Dispose()

@@ -40,37 +40,69 @@ public sealed unsafe partial class Point : global::System.IDisposable
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint CONTINENTS_EXTRACTOR() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static nint? CONTINENTS_EXTRACTOR()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ea608caf();
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint EROSION_EXTRACTOR() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static nint? EROSION_EXTRACTOR()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d6b12ee4();
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint RIDGES_EXTRACTOR() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static nint? RIDGES_EXTRACTOR()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8a562008();
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint WEIRDNESS_EXTRACTOR() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static nint? WEIRDNESS_EXTRACTOR()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_01e38274();
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static float getContinents(nint point) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static float getContinents(global::Hosihikari.Binding.Bedrock.Interop.TerrainShaper_Nested.Point point)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_8fc02d15((void*)point.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static float getErosion(nint point) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static float getErosion(global::Hosihikari.Binding.Bedrock.Interop.TerrainShaper_Nested.Point point)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_75131f8a((void*)point.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static float getRidges(nint point) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static float getRidges(global::Hosihikari.Binding.Bedrock.Interop.TerrainShaper_Nested.Point point)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_7152b53a((void*)point.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static float getWeirdness(nint point) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static float getWeirdness(global::Hosihikari.Binding.Bedrock.Interop.TerrainShaper_Nested.Point point)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_06ba697c((void*)point.Handle);
+    }
 
     public float mContinents
     {

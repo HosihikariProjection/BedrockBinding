@@ -40,13 +40,21 @@ public sealed unsafe partial class AttributeData : global::System.IDisposable
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint instance) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.AttributeInstance instance)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_3471790c((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _dtor() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _dtor()
+    {
+        NativeMethods.TablePtr->C0.hs_method_d96396b8((void*)__hosihikari_shim_handle);
+    }
 
     public static AttributeData? Create()
     {
@@ -72,9 +80,17 @@ public sealed unsafe partial class AttributeData : global::System.IDisposable
         return new AttributeData((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static AttributeData Create(nint instance) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static AttributeData? Create(global::Hosihikari.Binding.Bedrock.Interop.AttributeInstance instance)
+    {
+        var handle = NativeMethods.TablePtr->C0.hs_create_c0d43a2a((void*)instance.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new AttributeData((nint)handle);
+    }
 
     public float mCurrentValue
     {

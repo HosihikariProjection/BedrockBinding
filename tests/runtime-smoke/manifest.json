@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "dependencies": [{ "name": "hosihikari" }, { "name": "hosihikari-csharp" }],
   "extraInfo": {
-    "api_version": "2",
+    "api_version": "3",
     "manifest_version": "1",
     "loader": "csharp"
   }

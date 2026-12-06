@@ -115,9 +115,16 @@ public sealed unsafe partial class ResourceLocation : global::System.IDisposable
         return new ResourceLocation((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getFullPath() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.Core.PathBuffer_std__basic_string_char__? getFullPath()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0d8dcc2a((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.Core.PathBuffer_std__basic_string_char__((nint)__hs_handle);
+    }
 
     public int mFileSystem
     {

@@ -148,7 +148,7 @@ public sealed unsafe partial class RaidBossComponent : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.RaidBossComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.RaidBossComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_142db2f6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_142db2f6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

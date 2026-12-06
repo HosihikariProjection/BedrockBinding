@@ -99,9 +99,16 @@ public sealed unsafe partial class BiomeRegistry : global::System.IDisposable
     public bool biomeHasTag(nint biome, ulong tagHash) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getBiomesInDimension(nint type) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint[] getBiomesInDimension(global::Hosihikari.Binding.Bedrock.Interop.DimensionType type)
+    {
+        var __hs_view = NativeMethods.TablePtr->C0.hs_method_ebb3331f((void*)__hosihikari_shim_handle, (void*)type.Handle);
+        var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<nint>() : new nint[checked((int)__hs_view.Size)];
+        if (__hs_view.Size > 0)
+        {
+            new global::System.ReadOnlySpan<nint>(__hs_view.Data, checked((int)__hs_view.Size)).CopyTo(__hs_result);
+        }
+        return __hs_result;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void initializeWithLevelStorageManagerConnector(nint levelStorageManagerConnector) =>

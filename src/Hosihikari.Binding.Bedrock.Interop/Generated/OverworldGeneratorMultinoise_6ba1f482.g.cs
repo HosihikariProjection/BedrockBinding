@@ -139,17 +139,24 @@ public sealed unsafe partial class OverworldGeneratorMultinoise : global::System
     public void __clearBlendingCache() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void __prepareHeights(nint box, nint chunkPos, nint chunkLocalNoiseCache, nint aquiferPtr, nint tickUpdateFn, bool factorInBeardsAndShavers, nint ZXheights) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _chunkPosNeedsBlending(nint cp) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _createNoiseCache(nint chunkPos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache? _createNoiseCache(global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d8672e14((void*)__hosihikari_shim_handle, (void*)chunkPos.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache((nint)__hs_handle);
+    }
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.Dimension dimension, global::Hosihikari.Binding.Bedrock.Interop.LevelSeed64 seed, global::Hosihikari.Binding.Bedrock.Interop.Biome? biomeOverride)
     {
@@ -171,9 +178,9 @@ public sealed unsafe partial class OverworldGeneratorMultinoise : global::System
     public nint _findSpawnPosition() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'Util::MultidimensionalArray<float, 5, 5, 41>' requires --link-carrier or --virtual-dispatch.", false)]
     public nint _generateDensityCellsForChunk(nint chunkPos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'Util::MultidimensionalArray<float, 5, 5, 41>' requires --link-carrier or --virtual-dispatch.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getBiomeSource() =>
@@ -187,9 +194,9 @@ public sealed unsafe partial class OverworldGeneratorMultinoise : global::System
     public nint _getMaterialAdjNoise() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'DividedPos2d<4>' is not a known bindable declaration.", false)]
     public nint _getPreliminarySurfaceLevel(nint worldQuartPos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'DividedPos2d<4>' is not a known bindable declaration.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getSurfaceNoise() =>
@@ -231,18 +238,18 @@ public sealed unsafe partial class OverworldGeneratorMultinoise : global::System
         return new OverworldGeneratorMultinoise((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'TerrainInfo' requires --link-carrier or --virtual-dispatch.", false)]
     public static nint _attenuateOffsetAndFactor(nint worldQuartPos, nint defaultTerrainInfo, nint testFixedChunkBlender, nint chunkBlenderFactory) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'TerrainInfo' requires --link-carrier or --virtual-dispatch.");
 
     public void _clearBlendingCache()
     {
         NativeMethods.TablePtr->C2.hs_method_1db7e7e5((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'Util::MultidimensionalArray<float, 5, 5, 41>' requires --link-carrier or --virtual-dispatch.", false)]
     public nint _generateDensityCellsForChunk(nint chunkPos, nint chunkLocalNoiseCache, nint noodleCavifier, nint oreVeinifier) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'Util::MultidimensionalArray<float, 5, 5, 41>' requires --link-carrier or --virtual-dispatch.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void _prepareHeights(nint box, nint chunkPos, nint chunkLocalNoiseCache, nint aquiferPtr, nint tickUpdateFn, bool factorInBeardsAndShavers, nint ZXheights) =>
@@ -264,9 +271,16 @@ public sealed unsafe partial class OverworldGeneratorMultinoise : global::System
         return new global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache((nint)__hs_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint createNoiseCache(nint chunkPos, nint overworldNoises3d, nint testFixedChunkBlender, nint chunkBlenderFactory) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache? createNoiseCache(global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos, global::Hosihikari.Binding.Bedrock.Interop.OverworldNoises3d overworldNoises3d, global::Hosihikari.Binding.Bedrock.Interop.ChunkBlender? testFixedChunkBlender, global::Hosihikari.Binding.Bedrock.Interop.ChunkBlenderFactory chunkBlenderFactory)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5f04b43f((void*)chunkPos.Handle, (void*)overworldNoises3d.Handle, (void*)(testFixedChunkBlender?.Handle ?? 0), (void*)chunkBlenderFactory.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache((nint)__hs_handle);
+    }
 
     public void decorateWorldGenPostProcess(global::Hosihikari.Binding.Bedrock.Interop.Biome arg0, global::Hosihikari.Binding.Bedrock.Interop.LevelChunk lc, global::Hosihikari.Binding.Bedrock.Interop.BlockSource source, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {

@@ -192,9 +192,10 @@ public sealed unsafe partial class PulseCapacitor : global::System.IDisposable
     public int _getStrength() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _setStrength(int strength) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _setStrength(int strength)
+    {
+        NativeMethods.TablePtr->C2.hs_method_8164143b((void*)__hosihikari_shim_handle, strength);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint _vftable() =>

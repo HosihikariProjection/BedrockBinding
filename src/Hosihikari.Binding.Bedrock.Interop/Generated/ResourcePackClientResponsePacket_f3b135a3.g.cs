@@ -89,9 +89,16 @@ public sealed unsafe partial class ResourcePackClientResponsePacket : global::Sy
     public nint __read(nint stream, nint reflectionCtx) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint payload) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.ResourcePackClientResponsePacketPayload payload)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_44a6779e((void*)__hosihikari_shim_handle, (void*)payload.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _disallowBatching() =>
@@ -157,9 +164,17 @@ public sealed unsafe partial class ResourcePackClientResponsePacket : global::Sy
         return new ResourcePackClientResponsePacket((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static ResourcePackClientResponsePacket Create(nint payload) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static ResourcePackClientResponsePacket? Create(global::Hosihikari.Binding.Bedrock.Interop.ResourcePackClientResponsePacketPayload payload)
+    {
+        var handle = NativeMethods.TablePtr->C3.hs_create_5cca4d3c((void*)payload.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new ResourcePackClientResponsePacket((nint)handle);
+    }
 
     public static ResourcePackClientResponsePacket? Create(global::Hosihikari.Binding.Bedrock.Interop.ResourcePackClientResponsePacket arg0)
     {

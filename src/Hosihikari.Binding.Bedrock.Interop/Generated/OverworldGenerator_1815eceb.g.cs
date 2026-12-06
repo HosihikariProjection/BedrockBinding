@@ -104,9 +104,10 @@ public sealed unsafe partial class OverworldGenerator : global::System.IDisposab
     public nint _createNoiseCache(nint chunkPos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _decorateWorldGenLoadChunk(nint biome, nint lc, nint target, nint random, nint pos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _decorateWorldGenLoadChunk(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, global::Hosihikari.Binding.Bedrock.Interop.LevelChunk lc, global::Hosihikari.Binding.Bedrock.Interop.BlockVolumeTarget target, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos pos)
+    {
+        NativeMethods.TablePtr->C2.hs_method_1deb7ee9((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)lc.Handle, (void*)target.Handle, (void*)random.Handle, (void*)pos.Handle);
+    }
 
     public bool _decorationPostProcessChunk(global::Hosihikari.Binding.Bedrock.Interop.ChunkViewSource neighborhoodIn)
     {

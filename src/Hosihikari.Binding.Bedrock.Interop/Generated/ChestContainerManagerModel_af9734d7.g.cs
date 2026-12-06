@@ -44,9 +44,10 @@ public sealed unsafe partial class ChestContainerManagerModel : global::System.I
     public nint __postInit() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _isValid(float pickRange) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _isValid(float pickRange)
+    {
+        return NativeMethods.TablePtr->C0.hs_method_8476c6f2((void*)__hosihikari_shim_handle, pickRange) != 0;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint _vftable() =>

@@ -158,9 +158,9 @@ public sealed unsafe partial class BaseAttributeMap : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_8ffae6fc((void*)__hosihikari_shim_handle, (void*)attribute.Handle, value) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'AttributeInstanceRef' is not a known bindable declaration.", false)]
     public static void updateAttribute(nint attributeData, nint attributeRef, nint context) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'AttributeInstanceRef' is not a known bindable declaration.");
 
 
     public void Dispose()

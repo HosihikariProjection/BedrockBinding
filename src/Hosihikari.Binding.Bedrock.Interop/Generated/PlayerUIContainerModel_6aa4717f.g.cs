@@ -103,9 +103,16 @@ public sealed unsafe partial class PlayerUIContainerModel : global::System.IDisp
     public int __getContainerOffset() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint containerName, nint player) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(byte containerName, global::Hosihikari.Binding.Bedrock.Interop.Player player)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_db2756d2((void*)__hosihikari_shim_handle, containerName, (void*)player.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint _vftable() =>
@@ -123,9 +130,17 @@ public sealed unsafe partial class PlayerUIContainerModel : global::System.IDisp
         return new PlayerUIContainerModel((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static PlayerUIContainerModel Create(nint containerName, nint player) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static PlayerUIContainerModel? Create(byte containerName, global::Hosihikari.Binding.Bedrock.Interop.Player player)
+    {
+        var handle = NativeMethods.TablePtr->C2.hs_create_35d791a9(containerName, (void*)player.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new PlayerUIContainerModel((nint)handle);
+    }
 
     public static PlayerUIContainerModel? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerUIContainerModel arg0)
     {

@@ -189,9 +189,10 @@ public sealed unsafe partial class ItemStackNetManagerServer : global::System.ID
     public void handleRequest(nint request, nint textFilteringProcessor) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void handleRequestBatch(nint requestBatch, nint textFilteringProcessor) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void handleRequestBatch(global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestBatch requestBatch, global::Hosihikari.Binding.Abi.SharedHandle? textFilteringProcessor)
+    {
+        NativeMethods.TablePtr->C1.hs_method_4837ae18((void*)__hosihikari_shim_handle, (void*)requestBatch.Handle, textFilteringProcessor?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnContainerScreenCloseCB_Address
@@ -261,9 +262,9 @@ public sealed unsafe partial class ItemStackNetManagerServer : global::System.ID
         return NativeMethods.TablePtr->C1.hs_method_1610a3b5((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public nint tryCloseContainerScreen(nint onContainerScreenCloseCB) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
 
     public void Dispose()
