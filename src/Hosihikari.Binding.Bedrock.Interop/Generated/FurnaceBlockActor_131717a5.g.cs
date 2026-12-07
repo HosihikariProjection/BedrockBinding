@@ -201,9 +201,10 @@ public sealed unsafe partial class FurnaceBlockActor : global::System.IDisposabl
     public bool _isTypeOrDerived(nint type) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _load(nint level, nint @base, nint dataLoadHelper) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _load(global::Hosihikari.Binding.Bedrock.Interop.ILevel level, global::Hosihikari.Binding.Bedrock.Interop.CompoundTag @base, global::Hosihikari.Binding.Bedrock.Interop.DataLoadHelper dataLoadHelper)
+    {
+        NativeMethods.TablePtr->C1.hs_method_1f4b83ea((void*)__hosihikari_shim_handle, (void*)level.Handle, (void*)@base.Handle, (void*)dataLoadHelper.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void _onCustomTagLoadDone(nint region) =>
@@ -221,9 +222,10 @@ public sealed unsafe partial class FurnaceBlockActor : global::System.IDisposabl
     public void _onRemoved(nint arg0) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _save(nint tag, nint saveContext) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _save(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag, nint saveContext)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_fe07f834((void*)__hosihikari_shim_handle, (void*)tag.Handle, (void*)saveContext) != 0;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void _serverInitItemStackIds(int containerSlot, int count, nint onNetIdChanged) =>
@@ -348,9 +350,10 @@ public sealed unsafe partial class FurnaceBlockActor : global::System.IDisposabl
         NativeMethods.TablePtr->C1.hs_method_c1760bce((void*)__hosihikari_shim_handle, (void*)data.Handle, (void*)region.Handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool canBurn(nint recipes) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool canBurn(global::Hosihikari.Binding.Bedrock.Interop.Recipes recipes)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_4cb85f2a((void*)__hosihikari_shim_handle, (void*)recipes.Handle) != 0;
+    }
 
     public bool canPullOutItem(int slot, int face, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
     {

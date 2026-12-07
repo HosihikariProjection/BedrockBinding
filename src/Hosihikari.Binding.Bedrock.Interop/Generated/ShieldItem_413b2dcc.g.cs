@@ -303,9 +303,10 @@ public sealed unsafe partial class ShieldItem : global::System.IDisposable
         set => NativeMethods.TablePtr->C3.hs_set_dbcce68b((void*)__hosihikari_shim_handle, value);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _appendFormattedHovertext(nint stack, nint level, nint hovertext, nint showCategory) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _appendFormattedHovertext(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase stack, global::Hosihikari.Binding.Bedrock.Interop.Level level, global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Safety.RedactableString hovertext, bool showCategory)
+    {
+        NativeMethods.TablePtr->C3.hs_method_933311aa((void*)__hosihikari_shim_handle, (void*)stack.Handle, (void*)level.Handle, (void*)hovertext.Handle, showCategory);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _buildDescriptionId(nint arg0, nint userData) =>
@@ -315,9 +316,16 @@ public sealed unsafe partial class ShieldItem : global::System.IDisposable
     public bool _dispense(nint region, nint container, int slot, nint pos, byte arg4) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _getCooldownCategory() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.HashedString? _getCooldownCategory()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4598d339((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.HashedString((nint)__hs_handle, false);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public int _getCooldownDuration() =>

@@ -77,9 +77,10 @@ public sealed unsafe partial class BlockActor : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_ebcc967e((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _dtor() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _dtor()
+    {
+        NativeMethods.TablePtr->C0.hs_method_660196bd((void*)__hosihikari_shim_handle);
+    }
 
     public void _getDebugText(string[] outputInfo, global::Hosihikari.Binding.Bedrock.Interop.BlockPos debugPos, global::Hosihikari.Binding.Bedrock.Interop.BlockSource? region)
     {
@@ -112,9 +113,10 @@ public sealed unsafe partial class BlockActor : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_e3e3533b((void*)__hosihikari_shim_handle, type) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _load(nint level, nint tag, nint helper) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _load(global::Hosihikari.Binding.Bedrock.Interop.ILevel level, global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag, global::Hosihikari.Binding.Bedrock.Interop.DataLoadHelper helper)
+    {
+        NativeMethods.TablePtr->C0.hs_method_1dd05b27((void*)__hosihikari_shim_handle, (void*)level.Handle, (void*)tag.Handle, (void*)helper.Handle);
+    }
 
     public void _loadBlockData(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.DataLoadHelper dataLoadHelper)
     {
@@ -425,9 +427,10 @@ public sealed unsafe partial class BlockActor : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_2e58cc02((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool onUpdatePacket(nint data, nint region, nint fromPlayer) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool onUpdatePacket(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag data, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Player? fromPlayer)
+    {
+        return NativeMethods.TablePtr->C0.hs_method_baefcd31((void*)__hosihikari_shim_handle, (void*)data.Handle, (void*)region.Handle, (void*)(fromPlayer?.Handle ?? 0)) != 0;
+    }
 
     public void refresh(global::Hosihikari.Binding.Bedrock.Interop.BlockSource? blockSource)
     {

@@ -65,9 +65,10 @@ public sealed unsafe partial class MolangVariable : global::System.IDisposable
     public static void _updateLowWaterMark() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint getVariableIndex(ulong nameHash) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static ushort getVariableIndex(ulong nameHash)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_5cab2aac(nameHash);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static void initVariableMaps() =>

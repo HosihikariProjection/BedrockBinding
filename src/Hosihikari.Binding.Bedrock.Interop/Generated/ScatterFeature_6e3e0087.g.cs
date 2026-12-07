@@ -52,9 +52,17 @@ public sealed unsafe partial class ScatterFeature : global::System.IDisposable
         set => NativeMethods.TablePtr->C3.hs_set_805e4062((void*)__hosihikari_shim_handle, value);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _place(nint context) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? _place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4ec3da7f((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.BlockPos((nint)__hs_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint _vftable() =>
@@ -100,21 +108,24 @@ public sealed unsafe partial class ScatterFeature : global::System.IDisposable
     public void addCoordinateRangeDataZExpression(nint scatterParamsData, nint expressionNode) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void addIterations(nint scatterParamsData, nint iterations) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void addIterations(nint scatterParamsData, global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Legacy.ExpressionNode iterations)
+    {
+        NativeMethods.TablePtr->C3.hs_method_6367394e((void*)__hosihikari_shim_handle, (void*)scatterParamsData, (void*)iterations.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void addScatterChance(nint scatterParamsData, nint scatterChance) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void addScatterChance(nint scatterParamsData, nint scatterChance)
+    {
+        NativeMethods.TablePtr->C3.hs_method_13f0da90((void*)__hosihikari_shim_handle, (void*)scatterParamsData, (void*)scatterChance);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void addScatterChanceExpression(nint scatterParamsData, nint scatterChance) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void addScatterParams(nint scatterParams) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void addScatterParams(global::Hosihikari.Binding.Bedrock.Interop.ScatterParams scatterParams)
+    {
+        NativeMethods.TablePtr->C3.hs_method_f21d17f2((void*)__hosihikari_shim_handle, (void*)scatterParams.Handle);
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFeatureToScatter_Address

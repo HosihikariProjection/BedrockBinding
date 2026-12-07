@@ -109,12 +109,14 @@ public sealed unsafe partial class ActorFactory : global::System.IDisposable
         }
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint createBornActor_80f99a39(nint identifier, nint parent) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Abi.SharedHandle? createBornActor(global::Hosihikari.Binding.Bedrock.Interop.ActorDefinitionIdentifier identifier, global::Hosihikari.Binding.Bedrock.Interop.Actor? parent)
+    {
+        var __hs_shared = NativeMethods.TablePtr->C0.hs_method_80f99a39((void*)__hosihikari_shim_handle, (void*)identifier.Handle, (void*)(parent?.Handle ?? 0));
+        return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint createBornActor_8f4b4ea7(nint identifier, nint pos) =>
+    public nint createBornActor(nint identifier, nint pos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
     public global::Hosihikari.Binding.Abi.SharedHandle? createSpawnedActor(global::Hosihikari.Binding.Bedrock.Interop.ActorDefinitionIdentifier identifier, global::Hosihikari.Binding.Bedrock.Interop.Actor? spawner, global::Hosihikari.Binding.Bedrock.Interop.Vec3 position, global::Hosihikari.Binding.Bedrock.Interop.Vec2 rotation)

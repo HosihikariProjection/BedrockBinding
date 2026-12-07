@@ -50,7 +50,7 @@ public sealed unsafe partial class ThirdPartyInfo : global::System.IDisposable
 
     public static ThirdPartyInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ec0c73b5();
+        var handle = NativeMethods.TablePtr->C4.hs_create_ec0c73b5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,31 +67,31 @@ public sealed unsafe partial class ThirdPartyInfo : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1440c1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_69d94656((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_69d94656((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk56c10f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_54357e36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_54357e36((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk857f57_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_00b91328((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_00b91328((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8ba434_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e74ad880((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e74ad880((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfff32d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cc3c18a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cc3c18a4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -105,7 +105,7 @@ public sealed unsafe partial class ThirdPartyInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b512c58a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b512c58a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

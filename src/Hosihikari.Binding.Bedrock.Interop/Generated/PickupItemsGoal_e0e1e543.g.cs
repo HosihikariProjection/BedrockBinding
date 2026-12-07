@@ -127,9 +127,16 @@ public sealed unsafe partial class PickupItemsGoal : global::System.IDisposable
     public nint _filterValidTargets(nint entities) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _getShareableItem(nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.ShareableComponentDefinition_Nested.ShareableData? _getShareableItem(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b840b09f((void*)__hosihikari_shim_handle, (void*)item.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.ShareableComponentDefinition_Nested.ShareableData((nint)__hs_handle, false);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _hasRoomForCarriedItem() =>

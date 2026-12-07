@@ -56,9 +56,10 @@ public sealed unsafe partial class ArmorContainerValidation : global::System.IDi
     public int _getContainerSize(nint screenContext, nint container) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _isItemAllowedInSlot(nint arg0, nint slot, nint item, nint amount, bool arg4) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext arg0, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
+    {
+        return NativeMethods.TablePtr->C0.hs_method_3def7194((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _isItemAllowedToRemove(nint screenContext, nint item) =>

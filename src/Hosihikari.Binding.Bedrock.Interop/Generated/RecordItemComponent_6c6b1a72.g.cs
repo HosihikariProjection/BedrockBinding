@@ -82,9 +82,10 @@ public sealed unsafe partial class RecordItemComponent : global::System.IDisposa
         return new RecordItemComponent((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void appendFormattedHovertext(nint hovertext) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void appendFormattedHovertext(global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Safety.RedactableString hovertext)
+    {
+        NativeMethods.TablePtr->C3.hs_method_8d5947f0((void*)__hosihikari_shim_handle, (void*)hovertext.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static void bindType(nint ctx, nint requiredToggles, nint releasedMinFormatVersion) =>

@@ -348,9 +348,10 @@ public sealed unsafe partial class Actor : global::System.IDisposable
     public float _getPassengerYRotation(nint passenger) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public float _getShadowRadius() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public float _getShadowRadius()
+    {
+        return NativeMethods.TablePtr->C0.hs_method_15ce3784((void*)__hosihikari_shim_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getSourceUniqueID() =>
@@ -979,9 +980,10 @@ public sealed unsafe partial class Actor : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_4604aba9((void*)__hosihikari_shim_handle, ya, onGround, recheckLiquid);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void chorusFruitTeleport(nint range) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void chorusFruitTeleport(global::Hosihikari.Binding.Bedrock.Interop.Vec3 range)
+    {
+        NativeMethods.TablePtr->C0.hs_method_f56fb24e((void*)__hosihikari_shim_handle, (void*)range.Handle);
+    }
 
     public global::Hosihikari.Binding.Bedrock.Interop.optional_ref_Actor_? clone(global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, global::Hosihikari.Binding.Bedrock.Interop.DimensionType? dimId)
     {
@@ -3670,9 +3672,16 @@ public sealed unsafe partial class Actor : global::System.IDisposable
     public nint tryCreateAddActorPacket() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'Packet' has no accessible destructor.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint tryGetEquippableSlotAllowedItems(int slotNumber) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? tryGetEquippableSlotAllowedItems(int slotNumber)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e1ebc12b((void*)__hosihikari_shim_handle, slotNumber);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint tryGetEquippableSlotForItem(nint item) =>

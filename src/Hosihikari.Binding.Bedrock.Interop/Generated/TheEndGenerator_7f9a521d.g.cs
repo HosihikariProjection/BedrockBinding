@@ -141,9 +141,9 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
     public nint _getBlockVolumeDimensions() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'DividedPos2d<4>' is not a known bindable declaration.", false)]
     public nint _getPreliminarySurfaceLevel(nint worldQuartPos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'DividedPos2d<4>' is not a known bindable declaration.");
 
     public void _loadChunk(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk, bool forceImmediateReplacementDataLoad)
     {
@@ -154,9 +154,10 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
     public void _postProcessMobsAt(nint region, int chunkWestBlock, int chunkNorthBlock, nint random) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _prepareHeights(nint box, nint chunkPos, nint ZXheights, bool factorInBeardsAndShavers) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _prepareHeights(global::Hosihikari.Binding.Bedrock.Interop.BlockVolume box, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos, nint ZXheights, bool factorInBeardsAndShavers)
+    {
+        NativeMethods.TablePtr->C3.hs_method_e9204a96((void*)__hosihikari_shim_handle, (void*)box.Handle, (void*)chunkPos.Handle, (void*)ZXheights, factorInBeardsAndShavers);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _structurePostProcessChunk(nint neighborhoodIn) =>

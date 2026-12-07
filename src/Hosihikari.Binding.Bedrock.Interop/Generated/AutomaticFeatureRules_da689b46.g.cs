@@ -80,9 +80,9 @@ public sealed unsafe partial class AutomaticFeatureRules : global::System.IDispo
     public nint _parseAndInsertUnsorted(nint filename, nint data, nint minEngineVersion, nint worldRegistries, nint bucketedFeatures, bool isBasePack) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'Puv::LoadResult<SharedTypes::v1_21_20::AutomaticFeatureRulesData>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: map key type 'HashedString' is not supported.", false)]
     public void attachAutomaticFeatures(nint resourcePackManager, nint worldRegistries, nint biomeDecorationFeatureMap) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: map key type 'HashedString' is not supported.");
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEventing_Address

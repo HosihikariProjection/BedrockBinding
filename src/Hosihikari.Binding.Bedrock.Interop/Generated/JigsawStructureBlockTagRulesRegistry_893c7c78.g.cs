@@ -68,9 +68,9 @@ public sealed unsafe partial class JigsawStructureBlockTagRulesRegistry : global
         get => (nint)NativeMethods.TablePtr->C2.hs_get_20d65f25((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'std::vector<std::unique_ptr<StructurePoolBlockTagRule>>' has no generated wrapper.", false)]
     public void registerBlockTagRules(nint name, nint ruleList) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'std::vector<std::unique_ptr<StructurePoolBlockTagRule>>' has no generated wrapper.");
 
 
     public void Dispose()

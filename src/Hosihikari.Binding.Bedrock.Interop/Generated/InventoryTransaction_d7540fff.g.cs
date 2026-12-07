@@ -70,9 +70,10 @@ public sealed unsafe partial class InventoryTransaction : global::System.IDispos
     public static bool checkTransactionItemsMatch(nint serverItem, nint clientItem) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void forceBalanceTransaction() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void forceBalanceTransaction()
+    {
+        NativeMethods.TablePtr->C1.hs_method_28b12211((void*)__hosihikari_shim_handle);
+    }
 
     public nint? getActions(global::Hosihikari.Binding.Bedrock.Interop.InventorySource source)
     {

@@ -52,12 +52,18 @@ if (-not (($env:PATH -split ';') -contains $VsInstaller)) {
 
 # The shim calls inline member bodies of template instances, so it needs the carrier
 # headers and the packages the carrier builds with. The paths mirror those the IR
-# frontend used; nothing else in the shim includes game headers.
-$Includes = @(
-    "-I", (Join-Path $LeviLaminaRoot "src"),
-    "-I", (Join-Path $LeviLaminaRoot "src\mc"),
-    "-I", (Join-Path $LeviLaminaRoot "src-server")
-)
+# frontend used; nothing else in the shim includes game headers. Since v26.60.13 the
+# carrier splits shared and server-only headers into src\common\common and
+# src\server\common.
+$Includes = @()
+foreach ($candidate in @("src\common\common", "src")) {
+    $path = Join-Path $LeviLaminaRoot $candidate
+    if (Test-Path $path) { $Includes += @("-I", $path, "-I", (Join-Path $path "mc")) }
+}
+foreach ($candidate in @("src\server\common", "src-server")) {
+    $path = Join-Path $LeviLaminaRoot $candidate
+    if (Test-Path $path) { $Includes += @("-I", $path) }
+}
 # entt is pinned as a source checkout locally, but CI only has the xmake package of it.
 $EnttRoot = "$env:LOCALAPPDATA\Temp\entt-41aab92\src"
 if (Test-Path $EnttRoot) {

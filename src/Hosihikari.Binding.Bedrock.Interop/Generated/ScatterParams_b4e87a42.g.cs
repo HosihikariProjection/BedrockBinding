@@ -131,9 +131,16 @@ public sealed unsafe partial class ScatterParams : global::System.IDisposable
     public void readSerializedScatterParamData(nint data, nint stringList) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint scatter(nint molangParams, nint pos, nint random) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ScatterParams_Nested.ScatteredPositions? scatter(global::Hosihikari.Binding.Bedrock.Interop.RenderParams molangParams, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Random random)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_747f0605((void*)__hosihikari_shim_handle, (void*)molangParams.Handle, (void*)pos.Handle, (void*)random.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ScatterParams_Nested.ScatteredPositions((nint)__hs_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void serializeScatterParamData(nint data, nint stringList) =>

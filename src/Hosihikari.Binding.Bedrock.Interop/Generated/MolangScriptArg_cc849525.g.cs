@@ -200,9 +200,9 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
         set => NativeMethods.TablePtr->C2.hs_set_bd7f2008((void*)__hosihikari_shim_handle, value);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
     public nint operator_assign(nint other) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.");
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg other)
     {

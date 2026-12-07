@@ -52,9 +52,16 @@ public sealed unsafe partial class HealableComponent : global::System.IDisposabl
         return new HealableComponent((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getInteraction(nint owner, nint player, nint handSlot) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.Interaction? getInteraction(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.Player player, byte handSlot)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_36b3f688((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)player.Handle, handSlot);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.Interaction((nint)__hs_handle);
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilter_Address

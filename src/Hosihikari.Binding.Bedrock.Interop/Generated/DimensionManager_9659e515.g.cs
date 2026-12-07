@@ -120,9 +120,11 @@ public sealed unsafe partial class DimensionManager : global::System.IDisposable
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getDimensionIdentifier(nint type) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public string getDimensionIdentifier(global::Hosihikari.Binding.Bedrock.Interop.DimensionType type)
+    {
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_5bd6e3c5((void*)__hosihikari_shim_handle, (void*)type.Handle);
+        return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record returns are not supported by symbol dispatch.", false)]
     public nint getOnNewDimensionCreatedConnector() =>

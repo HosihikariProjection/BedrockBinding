@@ -92,9 +92,10 @@ public sealed unsafe partial class ContainerScreenValidation : global::System.ID
     public nint _tryRemoveItem(nint slotInfo, int amount) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int _trySetItem(nint slotInfo, nint stack, bool isWholeStackTransfer, bool allowPartialSuccess, bool isInternalTransfer) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int _trySetItem(global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationSlotInfo slotInfo, global::Hosihikari.Binding.Bedrock.Interop.ItemStack stack, bool isWholeStackTransfer, bool allowPartialSuccess, bool isInternalTransfer)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_18bf7c3b((void*)__hosihikari_shim_handle, (void*)slotInfo.Handle, (void*)stack.Handle, isWholeStackTransfer, allowPartialSuccess, isInternalTransfer);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _tryTransferSpecial(nint srcSlotData, int transferAmount, nint actionType) =>
@@ -190,13 +191,27 @@ public sealed unsafe partial class ContainerScreenValidation : global::System.ID
     public nint tryDrop(nint srcSlotData, int transferAmount, bool dropRandomly) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint trySwap(nint srcSlotData, nint dstSlotData) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationResult? trySwap(global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationSlotData srcSlotData, global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationSlotData dstSlotData)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a9776eea((void*)__hosihikari_shim_handle, (void*)srcSlotData.Handle, (void*)dstSlotData.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationResult((nint)__hs_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint tryTransfer(nint srcSlotData, nint dstSlotData, int transferAmount, bool isAllowingPartialTransfer) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationResult? tryTransfer(global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationSlotData srcSlotData, global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationSlotData dstSlotData, int transferAmount, bool isAllowingPartialTransfer)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_58c36007((void*)__hosihikari_shim_handle, (void*)srcSlotData.Handle, (void*)dstSlotData.Handle, transferAmount, isAllowingPartialTransfer);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ContainerValidationResult((nint)__hs_handle);
+    }
 
 
     public void Dispose()

@@ -51,9 +51,10 @@ public sealed unsafe partial class GroundedConstraint : global::System.IDisposab
         return (nint)__hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _isSatisfied(nint target, nint structurePos, nint structureRot, nint centeringOffset) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _isSatisfied(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockPos structurePos, nint structureRot, global::Hosihikari.Binding.Bedrock.Interop.BlockPos centeringOffset)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_a79232f0((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)structurePos.Handle, (void*)structureRot, (void*)centeringOffset.Handle) != 0;
+    }
 
     public static GroundedConstraint? Create()
     {

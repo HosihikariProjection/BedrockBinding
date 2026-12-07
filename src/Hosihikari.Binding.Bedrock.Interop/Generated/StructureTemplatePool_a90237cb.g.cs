@@ -76,13 +76,20 @@ public sealed unsafe partial class StructureTemplatePool : global::System.IDispo
     public static StructureTemplatePool Create(nint name, nint fallback, nint templates) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'StructureTemplatePool' has no accessible destructor.", false)]
     public static nint create(nint context, nint name, nint fallback, nint pieces, nint projection) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'StructureTemplatePool' has no accessible destructor.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getShuffledTemplateIndexes(nint random) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public ulong[] getShuffledTemplateIndexes(global::Hosihikari.Binding.Bedrock.Interop.Random random)
+    {
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_4018dc0e((void*)__hosihikari_shim_handle, (void*)random.Handle);
+        var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<ulong>() : new ulong[checked((int)__hs_view.Size)];
+        if (__hs_view.Size > 0)
+        {
+            new global::System.ReadOnlySpan<ulong>(__hs_view.Data, checked((int)__hs_view.Size)).CopyTo(__hs_result);
+        }
+        return __hs_result;
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFallback_Address

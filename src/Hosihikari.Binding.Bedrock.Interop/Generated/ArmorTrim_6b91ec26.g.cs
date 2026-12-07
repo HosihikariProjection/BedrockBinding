@@ -92,9 +92,10 @@ public sealed unsafe partial class ArmorTrim : global::System.IDisposable
     public static nint WRONG_VERSION_OR_ITEM_ERROR() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static void appendUpgradeHoverText(nint stack, nint level, nint hovertext) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static void appendUpgradeHoverText(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase stack, global::Hosihikari.Binding.Bedrock.Interop.Level level, global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Safety.RedactableString hovertext)
+    {
+        NativeMethods.TablePtr->C0.hs_method_08954a1f((void*)stack.Handle, (void*)level.Handle, (void*)hovertext.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint getTrim(nint instance) =>

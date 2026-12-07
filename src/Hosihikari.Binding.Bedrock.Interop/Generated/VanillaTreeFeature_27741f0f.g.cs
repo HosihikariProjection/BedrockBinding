@@ -76,9 +76,17 @@ public sealed unsafe partial class VanillaTreeFeature : global::System.IDisposab
         get => (nint)NativeMethods.TablePtr->C4.hs_get_c9e2a064((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _place(nint context) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? _place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_83fea30c((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.BlockPos((nint)__hs_handle);
+    }
 
     public static VanillaTreeFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.VanillaTreeFeature arg0)
     {

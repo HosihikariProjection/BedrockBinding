@@ -76,13 +76,29 @@ public sealed unsafe partial class JigsawPlacement : global::System.IDisposable
     public void _addPiece(nint sourcePiece, nint position, nint rotation, nint refPos, ulong contextDepth, nint poolAliasLookup) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _tryPlacingPiece(nint sourcePiece, nint sourceBB, nint sourceJigsaw, nint attachPos, nint targetPool, nint refPos, ulong contextDepth, nint poolAliasLookup) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _tryPlacingPiece(global::Hosihikari.Binding.Bedrock.Interop.PoolElementStructurePiece sourcePiece, global::Hosihikari.Binding.Bedrock.Interop.BoundingBox sourceBB, global::Hosihikari.Binding.Bedrock.Interop.JigsawBlockInfo sourceJigsaw, global::Hosihikari.Binding.Bedrock.Interop.BlockPos attachPos, global::Hosihikari.Binding.Bedrock.Interop.StructureTemplatePool? targetPool, global::Hosihikari.Binding.Bedrock.Interop.BlockPos refPos, ulong contextDepth, global::Hosihikari.Binding.Bedrock.Interop.PoolAliasBinding_Nested.PoolAliasLookup poolAliasLookup)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_0798e948((void*)__hosihikari_shim_handle, (void*)sourcePiece.Handle, (void*)sourceBB.Handle, (void*)sourceJigsaw.Handle, (void*)attachPos.Handle, (void*)(targetPool?.Handle ?? 0), (void*)refPos.Handle, contextDepth, (void*)poolAliasLookup.Handle) != 0;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void addPieces(nint initialElement, nint startPosition, nint rotation, nint startAnchorName, nint poolAliasLookup) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void addPieces(global::Hosihikari.Binding.Bedrock.Interop.StructurePoolElement initialElement, global::Hosihikari.Binding.Bedrock.Interop.BlockPos startPosition, nint rotation, string startAnchorName, global::Hosihikari.Binding.Bedrock.Interop.PoolAliasBinding_Nested.PoolAliasLookup poolAliasLookup)
+    {
+        var __hs_stringByteCount3 = global::System.Text.Encoding.UTF8.GetByteCount(startAnchorName);
+        scoped global::System.Span<byte> __hs_stringBytes3;
+        if (__hs_stringByteCount3 <= 256)
+        {
+            __hs_stringBytes3 = stackalloc byte[__hs_stringByteCount3 == 0 ? 1 : __hs_stringByteCount3];
+        }
+        else
+        {
+            __hs_stringBytes3 = new byte[__hs_stringByteCount3];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(startAnchorName, __hs_stringBytes3);
+        fixed (byte* __hs_stringData3 = __hs_stringBytes3)
+        {
+            NativeMethods.TablePtr->C2.hs_method_8b7a7418((void*)__hosihikari_shim_handle, (void*)initialElement.Handle, (void*)startPosition.Handle, (void*)rotation, __hs_stringData3, (nuint)__hs_stringByteCount3, (void*)poolAliasLookup.Handle);
+        }
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockBuffer_Address

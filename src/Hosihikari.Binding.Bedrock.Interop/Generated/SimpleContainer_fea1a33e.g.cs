@@ -126,9 +126,10 @@ public sealed unsafe partial class SimpleContainer : global::System.IDisposable
     public void _serverInitItemStackIds(int containerSlot, int count, nint onNetIdChanged) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _setItem(int slot, nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _setItem(int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
+    {
+        NativeMethods.TablePtr->C3.hs_method_8bff2503((void*)__hosihikari_shim_handle, slot, (void*)item.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void _startOpen(nint arg0) =>

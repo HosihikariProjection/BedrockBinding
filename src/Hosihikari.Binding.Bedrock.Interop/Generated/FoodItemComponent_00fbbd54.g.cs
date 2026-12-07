@@ -71,9 +71,10 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
     public float _getSaturationModifier() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _use(nint result, nint instance, nint player, nint handSlot) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _use(nint result, global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Player player, byte handSlot)
+    {
+        NativeMethods.TablePtr->C1.hs_method_24717896((void*)__hosihikari_shim_handle, (void*)result, (void*)instance.Handle, (void*)player.Handle, handSlot);
+    }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Item? _useTimeDepleted(nint itemUseMethod, global::Hosihikari.Binding.Bedrock.Interop.ItemStack initialInstance, global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.Level level)
     {

@@ -52,9 +52,10 @@ public sealed unsafe partial class JigsawStructureRegistry : global::System.IDis
     public static JigsawStructureRegistry Create() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void initialize(nint structureSpawnRegistry, nint baseGameVersion, nint registries) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void initialize(nint structureSpawnRegistry, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion baseGameVersion, global::Hosihikari.Binding.Bedrock.Interop.IWorldRegistriesProvider registries)
+    {
+        NativeMethods.TablePtr->C2.hs_method_d18165f6((void*)__hosihikari_shim_handle, (void*)structureSpawnRegistry, (void*)baseGameVersion.Handle, (void*)registries.Handle);
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mJigsawActorRulesRegistry_Address
@@ -104,9 +105,9 @@ public sealed unsafe partial class JigsawStructureRegistry : global::System.IDis
         get => (nint)NativeMethods.TablePtr->C2.hs_get_3d0b44ca((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void registerPool(nint pool) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
 
     public void Dispose()

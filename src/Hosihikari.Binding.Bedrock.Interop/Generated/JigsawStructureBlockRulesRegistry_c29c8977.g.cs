@@ -82,9 +82,9 @@ public sealed unsafe partial class JigsawStructureBlockRulesRegistry : global::S
     public void record(nint key, nint processors) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'std::vector<std::unique_ptr<StructurePoolBlockRule>>' has no generated wrapper.", false)]
     public void registerBlockRules(nint name, nint ruleList) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'std::vector<std::unique_ptr<StructurePoolBlockRule>>' has no generated wrapper.");
 
 
     public void Dispose()

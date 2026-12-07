@@ -1624,9 +1624,10 @@ public sealed unsafe partial class Item : global::System.IDisposable
         return NativeMethods.TablePtr->C1.hs_method_0fc25e32((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static bool isFlyEnabled(nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static bool isFlyEnabled(global::Hosihikari.Binding.Bedrock.Interop.ItemInstance item)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_a93f8a8b((void*)item.Handle) != 0;
+    }
 
     public bool isFood()
     {
@@ -2093,9 +2094,10 @@ public sealed unsafe partial class Item : global::System.IDisposable
         return NativeMethods.TablePtr->C1.hs_method_aeeca92d((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void updateCustomBlockEntityTag(nint region, nint instance, nint pos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void updateCustomBlockEntityTag(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase instance, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
+    {
+        NativeMethods.TablePtr->C1.hs_method_48b802a3((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)instance.Handle, (void*)pos.Handle);
+    }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemStack? use(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.Player player, byte handSlot)
     {

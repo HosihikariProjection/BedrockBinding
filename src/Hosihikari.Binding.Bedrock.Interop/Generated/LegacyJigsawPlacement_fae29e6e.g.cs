@@ -80,9 +80,9 @@ public sealed unsafe partial class LegacyJigsawPlacement : global::System.IDispo
     public bool _tryPlacingPiece(nint pieces, nint sourcePiece, nint random, nint sourceJigsaw, nint sourceBB, nint sourceInternalBBs, nint attachPos, nint targetPool, nint pools, nint dimension, nint box, nint refPos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: vector parameter type 'std::unique_ptr<StructurePiece>' is not supported.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: vector parameter type 'std::unique_ptr<StructurePiece>' is not supported.", false)]
     public void addPieces(nint pieces, nint initialElement, nint random, nint position, nint rotation, nint pools, nint dimension) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector parameter type 'std::unique_ptr<StructurePiece>' is not supported.");
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mChunkHeightCache_Address

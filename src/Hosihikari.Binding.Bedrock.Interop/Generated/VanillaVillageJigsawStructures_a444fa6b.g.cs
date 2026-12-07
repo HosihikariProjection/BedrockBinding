@@ -40,9 +40,10 @@ public sealed unsafe partial class VanillaVillageJigsawStructures : global::Syst
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static void initialize(nint manager, nint featureRegistry, nint registry) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static void initialize(global::Hosihikari.Binding.Abi.SharedHandle? manager, global::Hosihikari.Binding.Bedrock.Interop.FeatureRegistry featureRegistry, global::Hosihikari.Binding.Bedrock.Interop.JigsawStructureRegistry registry)
+    {
+        NativeMethods.TablePtr->C4.hs_method_3cc82b7e(manager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)featureRegistry.Handle, (void*)registry.Handle);
+    }
 
     public void Dispose()
     {
