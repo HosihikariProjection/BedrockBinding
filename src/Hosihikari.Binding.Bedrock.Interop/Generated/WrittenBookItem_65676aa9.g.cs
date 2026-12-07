@@ -303,9 +303,10 @@ public sealed unsafe partial class WrittenBookItem : global::System.IDisposable
         set => NativeMethods.TablePtr->C4.hs_set_ccc6fbe8((void*)__hosihikari_shim_handle, value);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _appendFormattedHovertext(nint stack, nint level, nint hovertext, nint showCategory) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _appendFormattedHovertext(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase stack, global::Hosihikari.Binding.Bedrock.Interop.Level level, global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Safety.RedactableString hovertext, bool showCategory)
+    {
+        NativeMethods.TablePtr->C4.hs_method_db220f29((void*)__hosihikari_shim_handle, (void*)stack.Handle, (void*)level.Handle, (void*)hovertext.Handle, showCategory);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _buildDescriptionId(nint item, nint userData) =>

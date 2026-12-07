@@ -920,9 +920,10 @@ public sealed unsafe partial class Player : global::System.IDisposable
     public void _emitCriticalHitParticles(nint target, int particleCount) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _feed(int itemId) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _feed(int itemId)
+    {
+        NativeMethods.TablePtr->C2.hs_method_52c8099d((void*)__hosihikari_shim_handle, itemId);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getActorRendererId() =>
@@ -964,17 +965,20 @@ public sealed unsafe partial class Player : global::System.IDisposable
     public nint _getInterpolatedRidingOffset(float arg0, nint arg1) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int _getItemUseDuration() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int _getItemUseDuration()
+    {
+        return NativeMethods.TablePtr->C2.hs_method_369a815f((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public float _getItemUseIntervalProgress() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public float _getItemUseIntervalProgress()
+    {
+        return NativeMethods.TablePtr->C2.hs_method_3e371ec6((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public float _getItemUseStartupProgress() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public float _getItemUseStartupProgress()
+    {
+        return NativeMethods.TablePtr->C2.hs_method_9af70d9f((void*)__hosihikari_shim_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getLastDeathDimension() =>
@@ -1058,9 +1062,10 @@ public sealed unsafe partial class Player : global::System.IDisposable
     public bool _isAutoJumpEnabled() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _isBlocking() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _isBlocking()
+    {
+        return NativeMethods.TablePtr->C2.hs_method_82ece6ac((void*)__hosihikari_shim_handle) != 0;
+    }
 
     public bool _isDamageBlocked(global::Hosihikari.Binding.Bedrock.Interop.ActorDamageSource source)
     {
@@ -1564,9 +1569,10 @@ public sealed unsafe partial class Player : global::System.IDisposable
         return NativeMethods.TablePtr->C2.hs_method_0e39e404((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool canStackInOffhand(nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool canStackInOffhand(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_78ec6926((void*)__hosihikari_shim_handle, (void*)item.Handle) != 0;
+    }
 
     public bool canStartSleepInBed()
     {
@@ -3452,13 +3458,15 @@ public sealed unsafe partial class Player : global::System.IDisposable
         }
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void playPredictiveSynchronizedSound_3e35a99f(nint type, nint pos, int data, bool isGlobal) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void playPredictiveSynchronizedSound(uint type, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, int data, bool isGlobal)
+    {
+        NativeMethods.TablePtr->C2.hs_method_3e35a99f((void*)__hosihikari_shim_handle, type, (void*)pos.Handle, data, isGlobal);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void playPredictiveSynchronizedSound_af3a0efa(nint soundEvent, nint pos, int data, bool isGlobal) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void playPredictiveSynchronizedSound(global::Hosihikari.Binding.Bedrock.Interop.SoundEventIdentifier soundEvent, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, int data, bool isGlobal)
+    {
+        NativeMethods.TablePtr->C2.hs_method_af3a0efa((void*)__hosihikari_shim_handle, (void*)soundEvent.Handle, (void*)pos.Handle, data, isGlobal);
+    }
 
     public void prepareRegion(global::Hosihikari.Binding.Bedrock.Interop.ChunkSource mainChunkSource)
     {

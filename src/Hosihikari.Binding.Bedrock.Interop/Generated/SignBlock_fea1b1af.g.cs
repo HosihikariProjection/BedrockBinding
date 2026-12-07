@@ -503,9 +503,16 @@ public sealed unsafe partial class SignBlock : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.AABB((nint)__hs_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static nint getSignTextColorFromDyeItem(nint dyeItem) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static global::Hosihikari.Binding.Bedrock.Interop.mce.Color? getSignTextColorFromDyeItem(global::Hosihikari.Binding.Bedrock.Interop.Item dyeItem)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bd5dd9a6((void*)dyeItem.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.mce.Color((nint)__hs_handle);
+    }
 
     public global::Hosihikari.Binding.Bedrock.Interop.AABB? getVisualShape(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.AABB bufferAABB)
     {

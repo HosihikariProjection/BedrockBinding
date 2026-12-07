@@ -303,9 +303,10 @@ public sealed unsafe partial class MapItem : global::System.IDisposable
         set => NativeMethods.TablePtr->C2.hs_set_7e38a3e5((void*)__hosihikari_shim_handle, value);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _appendFormattedHovertext(nint stack, nint level, nint hovertext, nint arg3) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _appendFormattedHovertext(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase stack, global::Hosihikari.Binding.Bedrock.Interop.Level level, global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Safety.RedactableString hovertext, bool arg3)
+    {
+        NativeMethods.TablePtr->C2.hs_method_e10eb562((void*)__hosihikari_shim_handle, (void*)stack.Handle, (void*)level.Handle, (void*)hovertext.Handle, arg3);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _buildDescriptionId(nint itemDescriptor, nint userData) =>
@@ -446,9 +447,10 @@ public sealed unsafe partial class MapItem : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_d47bbd7b((void*)dimension.Handle, (void*)data.Handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static bool sampleMapData(nint region, int blocksPerTexel, nint worldOrigin, nint updateOrigin, int imageWidth, int imageHeight, nint output, nint mapData, nint clientPixels) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static bool sampleMapData(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, int blocksPerTexel, global::Hosihikari.Binding.Bedrock.Interop.BlockPos worldOrigin, global::Hosihikari.Binding.Bedrock.Interop.BlockPos updateOrigin, int imageWidth, int imageHeight, nint output, global::Hosihikari.Binding.Bedrock.Interop.MapItemSavedData? mapData, nint clientPixels)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_1ae99c63((void*)region.Handle, blocksPerTexel, (void*)worldOrigin.Handle, (void*)updateOrigin.Handle, imageWidth, imageHeight, (void*)output, (void*)(mapData?.Handle ?? 0), (void*)clientPixels) != 0;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static void serializeMapData(nint mapSamples, nint output) =>

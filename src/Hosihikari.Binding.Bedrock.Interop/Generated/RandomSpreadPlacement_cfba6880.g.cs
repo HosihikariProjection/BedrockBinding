@@ -58,9 +58,16 @@ public sealed unsafe partial class RandomSpreadPlacement : global::System.IDispo
         set => NativeMethods.TablePtr->C4.hs_set_93d80dfb((void*)__hosihikari_shim_handle, value);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint placementChunk(nint def, nint state, nint chunkPos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ChunkPos? placementChunk(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.StructurePlacement def, global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.ChunkGeneratorStructureState state, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_60887232((void*)__hosihikari_shim_handle, (void*)def.Handle, (void*)state.Handle, (void*)chunkPos.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ChunkPos((nint)__hs_handle);
+    }
 
     public void Dispose()
     {

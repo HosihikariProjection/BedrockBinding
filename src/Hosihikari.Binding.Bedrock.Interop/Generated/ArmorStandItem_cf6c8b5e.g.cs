@@ -40,9 +40,16 @@ public sealed unsafe partial class ArmorStandItem : global::System.IDisposable
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint __useOn(nint instance, nint spawningActor, nint pos, byte face, nint handSlot, nint clickPos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.InteractionResult? __useOn(global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Actor spawningActor, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot, global::Hosihikari.Binding.Bedrock.Interop.Vec3 clickPos)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_f5235634((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)spawningActor.Handle, (void*)pos.Handle, face, handSlot, (void*)clickPos.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.InteractionResult((nint)__hs_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint _vftable() =>

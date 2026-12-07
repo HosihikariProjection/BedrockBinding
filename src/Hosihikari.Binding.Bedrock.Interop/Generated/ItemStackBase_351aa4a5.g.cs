@@ -701,9 +701,10 @@ public sealed unsafe partial class ItemStackBase : global::System.IDisposable
         set => NativeMethods.TablePtr->C1.hs_set_e7183c64((void*)__hosihikari_shim_handle, value);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool matchesEitherWearableCase(nint userData) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool matchesEitherWearableCase(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag? userData)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_ac238aa0((void*)__hosihikari_shim_handle, (void*)(userData?.Handle ?? 0)) != 0;
+    }
 
     public bool matchesItem(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase other)
     {

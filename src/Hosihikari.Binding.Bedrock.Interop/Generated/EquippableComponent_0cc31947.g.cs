@@ -78,9 +78,10 @@ public sealed unsafe partial class EquippableComponent : global::System.IDisposa
         get => (nint)NativeMethods.TablePtr->C1.hs_get_36917a2f((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool onItemChanged(nint owner, ulong slotIdx, nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool onItemChanged(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, ulong slotIdx, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_83cf6d86((void*)__hosihikari_shim_handle, (void*)owner.Handle, slotIdx, (void*)item.Handle) != 0;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint operator_assign(nint other) =>

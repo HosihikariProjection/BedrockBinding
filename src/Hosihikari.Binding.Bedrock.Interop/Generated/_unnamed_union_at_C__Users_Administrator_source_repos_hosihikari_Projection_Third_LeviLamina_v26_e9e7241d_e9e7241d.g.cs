@@ -5,20 +5,20 @@
 namespace Hosihikari.Binding.Bedrock.Interop.AnimationComponentID_Nested;
 
 [global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_a3ff1e0f
+public sealed partial class _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_e9e7241d
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
 
-    public _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_a3ff1e0f(nint handle) : this(handle, true) { }
+    public _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_e9e7241d(nint handle) : this(handle, true) { }
 
-    internal _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_a3ff1e0f(nint handle, bool ownsHandle)
+    internal _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_e9e7241d(nint handle, bool ownsHandle)
     {
         __hosihikari_shim_handle = handle;
         _ownsHandle = ownsHandle;
     }
 
-    public static _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_a3ff1e0f Borrow(nint handle) => new _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_a3ff1e0f(handle, false);
+    public static _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_e9e7241d Borrow(nint handle) => new _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_e9e7241d(handle, false);
 
     public nint Handle => __hosihikari_shim_handle;
 

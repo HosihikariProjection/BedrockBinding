@@ -4,7 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop.FurnaceBlockActor_Nested;
 
-public enum _unnamed_enum_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26__575a57bf : int
+public enum _unnamed_enum_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26__54cda117 : int
 {
     SlotIngredient = 0,
     SlotFuel = 1,

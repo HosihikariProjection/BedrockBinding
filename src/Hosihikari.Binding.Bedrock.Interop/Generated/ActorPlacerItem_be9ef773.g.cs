@@ -48,13 +48,21 @@ public sealed unsafe partial class ActorPlacerItem : global::System.IDisposable
     public nint _buildDescriptionId(nint arg0, nint arg1) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _dispense(nint region, nint container, int slot, nint pos, byte face) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _dispense(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Container container, int slot, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, byte face)
+    {
+        return NativeMethods.TablePtr->C0.hs_method_519af281((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)container.Handle, slot, (void*)pos.Handle, face) != 0;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _getActorIdentifier(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ActorDefinitionIdentifier? _getActorIdentifier(global::Hosihikari.Binding.Bedrock.Interop.ItemStack arg0)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_f6e0d29a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ActorDefinitionIdentifier((nint)__hs_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getIconInfo(nint arg0, int arg1, bool arg2) =>
@@ -88,9 +96,16 @@ public sealed unsafe partial class ActorPlacerItem : global::System.IDisposable
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _getActorID(nint region) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ActorDefinitionIdentifier? _getActorID(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_d177a11e((void*)__hosihikari_shim_handle, (void*)region.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ActorDefinitionIdentifier((nint)__hs_handle);
+    }
 
     public global::Hosihikari.Binding.Bedrock.Interop.InteractionResult? _useOn(global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Actor entity, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot, global::Hosihikari.Binding.Bedrock.Interop.Vec3 clickPos)
     {

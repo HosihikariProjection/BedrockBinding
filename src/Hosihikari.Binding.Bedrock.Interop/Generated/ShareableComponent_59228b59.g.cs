@@ -64,21 +64,25 @@ public sealed unsafe partial class ShareableComponent : global::System.IDisposab
     public static bool _useLegacySurplusRules(nint level) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int getCountToPickUp(nint owner, nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int getCountToPickUp(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_0449a484((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)item.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int getSlotToSwap(nint owner, nint itemActor) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int getSlotToSwap(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ItemActor itemActor)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_e2dbea6e((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)itemActor.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int hasSurplus(nint owner, nint item, nint resultStack, bool includeStackSizeofItem) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int hasSurplus(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.ItemStack resultStack, bool includeStackSizeofItem)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_5956380c((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)item.Handle, (void*)resultStack.Handle, includeStackSizeofItem);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool itemBelongsInInventory(nint owner, nint item, bool canPickupToHandOrEquipment) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool itemBelongsInInventory(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, bool canPickupToHandOrEquipment)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_fdc7e39b((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)item.Handle, canPickupToHandOrEquipment) != 0;
+    }
 
     public int mAllItemMaxAmount
     {
@@ -120,13 +124,15 @@ public sealed unsafe partial class ShareableComponent : global::System.IDisposab
     public static bool tryBuildDescriptor(nint name, nint itemDescriptorOut) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int wantsMore(nint owner, nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int wantsMore(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_7440e53a((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)item.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool willPickup(nint owner, nint item, bool canPickupAnyItem, bool canPickupToHandOrEquipment) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool willPickup(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, bool canPickupAnyItem, bool canPickupToHandOrEquipment)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_d56bee7a((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)item.Handle, canPickupAnyItem, canPickupToHandOrEquipment) != 0;
+    }
 
 
     public void Dispose()

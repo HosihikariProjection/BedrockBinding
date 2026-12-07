@@ -98,9 +98,16 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
     public void _fillEmpty(nint size) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _getTransformedBounds(nint loadPosition, nint structureSettings) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.BoundingBox? _getTransformedBounds(global::Hosihikari.Binding.Bedrock.Interop.BlockPos loadPosition, global::Hosihikari.Binding.Bedrock.Interop.StructureSettings structureSettings)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8c9f8322((void*)__hosihikari_shim_handle, (void*)loadPosition.Handle, (void*)structureSettings.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.BoundingBox((nint)__hs_handle);
+    }
 
     public bool _load(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
@@ -246,9 +253,9 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
         NativeMethods.TablePtr->C3.hs_method_3ef5c43f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)capturePosition.Handle, (void*)structureSettings.Handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: vector return type 'JigsawStructureBlockInfo' is not supported.", false)]
     public nint getJigsawMarkers() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'JigsawStructureBlockInfo' is not supported.");
 
     public global::Hosihikari.Binding.Bedrock.Interop.BoundingBox? getTransformedBounds(global::Hosihikari.Binding.Bedrock.Interop.BlockPos loadPosition, global::Hosihikari.Binding.Bedrock.Interop.StructureSettings structureSettings)
     {

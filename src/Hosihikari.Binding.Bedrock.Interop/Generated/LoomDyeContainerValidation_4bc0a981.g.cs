@@ -44,9 +44,10 @@ public sealed unsafe partial class LoomDyeContainerValidation : global::System.I
     public int _getContainerOffset(nint screenContext) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _isItemAllowedInSlot(nint screenContext, nint slot, nint item, nint amount, bool arg4) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_feef93cc((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+    }
 
     public static LoomDyeContainerValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.LoomDyeContainerValidation arg0)
     {

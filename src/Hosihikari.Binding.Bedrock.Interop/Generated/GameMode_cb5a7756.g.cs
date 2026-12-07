@@ -204,9 +204,10 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
         return NativeMethods.TablePtr->C1.hs_method_7a18ab85((void*)__hosihikari_shim_handle, (void*)item.Handle, handSlot) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool baseUseItemAsAttack(nint item, nint aimDirection, nint handSlot) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool baseUseItemAsAttack(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.Vec3 aimDirection, byte handSlot)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_40cd0dd9((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)aimDirection.Handle, handSlot) != 0;
+    }
 
     public bool buildBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot, bool isSimTick)
     {

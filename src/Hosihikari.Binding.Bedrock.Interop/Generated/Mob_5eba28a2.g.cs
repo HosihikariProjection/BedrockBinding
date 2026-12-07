@@ -814,9 +814,10 @@ public sealed unsafe partial class Mob : global::System.IDisposable
     public bool _hasComponent(nint name) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _hurtArmorSlots(nint source, int damage, nint hurtSlots) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _hurtArmorSlots(global::Hosihikari.Binding.Bedrock.Interop.ActorDamageSource source, int damage, byte hurtSlots)
+    {
+        NativeMethods.TablePtr->C2.hs_method_06bf739b((void*)__hosihikari_shim_handle, (void*)source.Handle, damage, hurtSlots);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void _hurtEffects(nint source, float damage, nint settings) =>
@@ -968,9 +969,10 @@ public sealed unsafe partial class Mob : global::System.IDisposable
         return NativeMethods.TablePtr->C2.hs_method_98881cde((void*)__hosihikari_shim_handle, (void*)vehicle.Handle, forceRiding) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _swing(nint swingSource, nint handSlot) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _swing(byte swingSource, byte handSlot)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_dbf3bc2c((void*)__hosihikari_shim_handle, swingSource, handSlot) != 0;
+    }
 
     public void _teleportTo(global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, bool shouldStopRiding, int cause, int sourceEntityType, bool keepVelocity)
     {
@@ -1401,9 +1403,10 @@ public sealed unsafe partial class Mob : global::System.IDisposable
         return NativeMethods.TablePtr->C2.hs_method_01744b4b((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int getModifiedSwingDuration(nint handSlot) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int getModifiedSwingDuration(byte handSlot)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_843f9091((void*)__hosihikari_shim_handle, handSlot);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public int getNoActionTime() =>

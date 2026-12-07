@@ -112,9 +112,24 @@ public sealed unsafe partial class FireworkChargeItem : global::System.IDisposab
         return new global::Hosihikari.Binding.Bedrock.Interop.mce.Color((nint)__hs_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static void getFormattedHoverText(nint explosion, nint hovertext, nint indent) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static void getFormattedHoverText(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag explosion, global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Safety.RedactableString hovertext, string indent)
+    {
+        var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(indent);
+        scoped global::System.Span<byte> __hs_stringBytes2;
+        if (__hs_stringByteCount2 <= 256)
+        {
+            __hs_stringBytes2 = stackalloc byte[__hs_stringByteCount2 == 0 ? 1 : __hs_stringByteCount2];
+        }
+        else
+        {
+            __hs_stringBytes2 = new byte[__hs_stringByteCount2];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(indent, __hs_stringBytes2);
+        fixed (byte* __hs_stringData2 = __hs_stringBytes2)
+        {
+            NativeMethods.TablePtr->C1.hs_method_87bb106a((void*)explosion.Handle, (void*)hovertext.Handle, __hs_stringData2, (nuint)__hs_stringByteCount2);
+        }
+    }
 
     public bool hasSameRelevantUserData(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase stack, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase other)
     {

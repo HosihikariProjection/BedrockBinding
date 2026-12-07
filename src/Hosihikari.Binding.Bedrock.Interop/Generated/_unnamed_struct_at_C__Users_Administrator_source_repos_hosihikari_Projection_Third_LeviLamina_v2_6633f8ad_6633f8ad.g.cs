@@ -5,20 +5,20 @@
 namespace Hosihikari.Binding.Bedrock.Interop.LegacyGoalDefinition_Nested;
 
 [global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_c71d0717
+public sealed partial class _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_6633f8ad
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
 
-    public _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_c71d0717(nint handle) : this(handle, true) { }
+    public _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_6633f8ad(nint handle) : this(handle, true) { }
 
-    internal _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_c71d0717(nint handle, bool ownsHandle)
+    internal _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_6633f8ad(nint handle, bool ownsHandle)
     {
         __hosihikari_shim_handle = handle;
         _ownsHandle = ownsHandle;
     }
 
-    public static _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_c71d0717 Borrow(nint handle) => new _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_c71d0717(handle, false);
+    public static _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_6633f8ad Borrow(nint handle) => new _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_6633f8ad(handle, false);
 
     public nint Handle => __hosihikari_shim_handle;
 
@@ -42,60 +42,74 @@ public sealed partial class _unnamed_struct_at_C__Users_Administrator_source_rep
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public static _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_c71d0717 Create(nint arg0) =>
+    public static _unnamed_struct_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v2_6633f8ad Create(nint arg0) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public bool mAllowLayingFromBelow
+    public float chanceToStart
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public nint mEggType
+    public nint onReachTriggers
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public nint mLayEggSound
+    public nint onStayCompletedTriggers
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public float mLaySeconds
+    public float speedModifier
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public nint mOnLayEvent
+    public float stayDuration
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public nint mTargetBlocks
+    public nint targetBlockFilter
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public nint mTargetMaterialsAboveBlock
+    public nint targetDescriptors
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public bool mUseDefaultAnimation
+    public nint targetPositionOffset
+    {
+        get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
+        set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
+    }
+
+    [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
+    public nint targetSelectionMethod
+    {
+        get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
+        set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
+    }
+
+    [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
+    public int tickInterval
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");

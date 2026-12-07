@@ -70,9 +70,10 @@ public sealed unsafe partial class ItemLockHelper : global::System.IDisposable
     public static bool shouldKeepOnDeath(nint actor, nint item) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static bool shouldKeepOnDeath(nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static bool shouldKeepOnDeath(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_98457167((void*)item.Handle) != 0;
+    }
 
     public void Dispose()
     {

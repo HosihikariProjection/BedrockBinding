@@ -145,9 +145,10 @@ public sealed unsafe partial class NetherGenerator : global::System.IDisposable
     public void _loadChunk(nint levelChunk, bool forceImmediateReplacementDataLoad) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _prepareHeights(nint box, nint chunkPos, nint ZXheights, bool factorInBeardsAndShavers) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _prepareHeights(global::Hosihikari.Binding.Bedrock.Interop.BlockVolume box, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos, nint ZXheights, bool factorInBeardsAndShavers)
+    {
+        NativeMethods.TablePtr->C2.hs_method_c8bea51e((void*)__hosihikari_shim_handle, (void*)box.Handle, (void*)chunkPos.Handle, (void*)ZXheights, factorInBeardsAndShavers);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _structurePostProcessChunk(nint neighborhoodIn) =>

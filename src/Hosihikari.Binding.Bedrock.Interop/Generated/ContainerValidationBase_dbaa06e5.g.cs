@@ -48,13 +48,15 @@ public sealed unsafe partial class ContainerValidationBase : global::System.IDis
     public bool _canItemMoveToContainer(nint item) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int _getAllowedAddCount(nint screenContext, nint itemInSlot) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int _getAllowedAddCount(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase itemInSlot)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_1191bce2((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)itemInSlot.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int _getAvailableSetCount(nint slot, nint item) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int _getAvailableSetCount(int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item)
+    {
+        return NativeMethods.TablePtr->C1.hs_method_e94ca832((void*)__hosihikari_shim_handle, slot, (void*)item.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public int _getContainerOffset(nint screenContext) =>

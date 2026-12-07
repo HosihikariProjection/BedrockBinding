@@ -325,9 +325,10 @@ public sealed unsafe partial class LodestoneCompassItem : global::System.IDispos
     public nint __useOn(nint item, nint entity, nint pos, byte face, nint handSlot, nint clickPos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public int _getAnimationFrameFor(nint holder, bool arg1, nint item, bool arg3) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int _getAnimationFrameFor(global::Hosihikari.Binding.Bedrock.Interop.Mob? holder, bool arg1, global::Hosihikari.Binding.Bedrock.Interop.ItemStack? item, bool arg3)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_96258c0b((void*)__hosihikari_shim_handle, (void*)(holder?.Handle ?? 0), arg1, (void*)(item?.Handle ?? 0), arg3);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint _vftable() =>
@@ -349,9 +350,10 @@ public sealed unsafe partial class LodestoneCompassItem : global::System.IDispos
         return NativeMethods.TablePtr->C2.hs_method_b78a99fc((void*)__hosihikari_shim_handle, (void*)(holder?.Handle ?? 0), arg1, (void*)(item?.Handle ?? 0), arg3);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static bool linkCompassToLodestone(nint item, nint region, nint pos) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static bool linkCompassToLodestone(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
+    {
+        return NativeMethods.TablePtr->C2.hs_method_bae52fb5((void*)item.Handle, (void*)region.Handle, (void*)pos.Handle) != 0;
+    }
 
 
     public void Dispose()

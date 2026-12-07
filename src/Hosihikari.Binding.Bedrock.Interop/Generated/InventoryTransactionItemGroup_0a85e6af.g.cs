@@ -40,9 +40,16 @@ public sealed unsafe partial class InventoryTransactionItemGroup : global::Syste
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getItemInstance() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.ItemStack? getItemInstance()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_923d173b((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.ItemStack((nint)__hs_handle);
+    }
 
     public int mCount
     {

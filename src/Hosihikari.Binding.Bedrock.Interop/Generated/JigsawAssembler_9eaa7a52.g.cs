@@ -40,9 +40,9 @@ public sealed unsafe partial class JigsawAssembler : global::System.IDisposable
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'br::worldgen::GenerationStub' is not supported.", false)]
     public static nint construct(nint context, nint worldGenContext, nint startPool, nint startJigsawName, int maxDepth, nint startPos, nint heightmapProjection, nint maxDistanceFromCenter, nint dimensionPadding, nint poolAliasLookup, nint expansion, nint liquidSettings) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'br::worldgen::GenerationStub' is not supported.");
 
     public void Dispose()
     {
