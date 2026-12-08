@@ -42,7 +42,7 @@ public sealed unsafe partial class StrongholdPiece : global::System.IDisposable
 
     public static StrongholdPiece? Create(global::Hosihikari.Binding.Bedrock.Interop.StrongholdPiece arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_59993c20((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_59993c20((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,8 +54,8 @@ public sealed unsafe partial class StrongholdPiece : global::System.IDisposable
 
     public int entryDoor
     {
-        get => NativeMethods.TablePtr->C3.hs_get_23547aa1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_23547aa1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_23547aa1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_23547aa1((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -82,25 +82,25 @@ public sealed unsafe partial class StrongholdPiece : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoundingBox_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6d2ba568((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6d2ba568((void*)__hosihikari_shim_handle);
     }
 
     public int mGenDepth
     {
-        get => NativeMethods.TablePtr->C3.hs_get_db58fd76((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_db58fd76((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_db58fd76((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_db58fd76((void*)__hosihikari_shim_handle, value);
     }
 
     public int mOrientation
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f16eadd1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f16eadd1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f16eadd1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f16eadd1((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTerrainAdjustmentToken_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_48c2bb58((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_48c2bb58((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -109,7 +109,7 @@ public sealed unsafe partial class StrongholdPiece : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c06d965f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c06d965f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

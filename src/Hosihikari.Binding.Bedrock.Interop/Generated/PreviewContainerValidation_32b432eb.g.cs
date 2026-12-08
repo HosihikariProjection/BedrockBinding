@@ -54,7 +54,7 @@ public sealed unsafe partial class PreviewContainerValidation : global::System.I
 
     public static PreviewContainerValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.PreviewContainerValidation arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_32126bec((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_32126bec((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,17 +66,17 @@ public sealed unsafe partial class PreviewContainerValidation : global::System.I
 
     public int getAllowedAddCount(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext arg0, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_cf244ec2((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
+        return NativeMethods.TablePtr->C3.hs_method_cf244ec2((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
     }
 
     public bool isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
     {
-        return NativeMethods.TablePtr->C2.hs_method_6da9444b((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_6da9444b((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
     }
 
     public bool isValidSlotForContainer(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, global::Hosihikari.Binding.Bedrock.Interop.Container container, int slot)
     {
-        return NativeMethods.TablePtr->C2.hs_method_8a2350a6((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)container.Handle, slot) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_8a2350a6((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)container.Handle, slot) != 0;
     }
 
 
@@ -86,7 +86,7 @@ public sealed unsafe partial class PreviewContainerValidation : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_32b432eb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_32b432eb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

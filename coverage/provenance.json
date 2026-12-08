@@ -1,18 +1,18 @@
 {
-    "generator":  "Hosihikari.Binding.Generator 0.3.0 (IR 1.8.0)",
-    "irVersion":  "1.8.0",
-    "irManifestSha256":  "sha256:92b7182913d6b42357b966a577170dabf67da01dd8eaa0dfa44799c7eb0f1851",
-    "coverageManifestSha256":  "sha256:97b5dc75377262ad1e350c1d1472f3861979a600d422263348d6fafa3d9edff1",
-    "carrier":  "LeviLamina 9a5a19c926acf78118e0bb93c5e02276d64f114b (BDS 1.26.60.6)",
-    "carrierCommit":  "9a5a19c926acf78118e0bb93c5e02276d64f114b",
-    "headers":  5590,
-    "surface":  "bedrock",
-    "configurations":  [
-                           "win-x64-server"
-                       ],
-    "mode":  "symbol-dispatch",
-    "resolution":  "pl_resolve_symbol",
-    "targetModule":  "bedrock_server",
-    "tableVersion":  1,
-    "functions":  141420
+  "generator": "Hosihikari.Binding.Generator 0.3.0 (IR 1.8.0)",
+  "irVersion": "1.8.0",
+  "irManifestSha256": "sha256:6f42bed45e09d4f88980b5ef0739e9d8308391e0fdba59d8d039275d02938ff1",
+  "coverageManifestSha256": "sha256:8d99106cfaf2645c1e84014cf5c02d03e3108616d68a8e45ee9fa2b94dee3182",
+  "carrier": "LeviLamina 9a5a19c926acf78118e0bb93c5e02276d64f114b (BDS 1.26.60.6)",
+  "carrierCommit": "9a5a19c926acf78118e0bb93c5e02276d64f114b",
+  "headers": 6832,
+  "surface": "bedrock",
+  "configurations": [
+    "win-x64-server"
+  ],
+  "mode": "symbol-dispatch",
+  "resolution": "pl_resolve_symbol",
+  "targetModule": "bedrock_server",
+  "tableVersion": 1,
+  "functions": 149445
 }

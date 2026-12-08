@@ -46,7 +46,7 @@ public sealed unsafe partial class SpawnClimateFinder : global::System.IDisposab
 
     public static SpawnClimateFinder? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2e7c4cb4();
+        var handle = NativeMethods.TablePtr->C4.hs_create_2e7c4cb4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class SpawnClimateFinder : global::System.IDisposab
 
     public static SpawnClimateFinder? Create(global::Hosihikari.Binding.Bedrock.Interop.SpawnClimateFinder arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3d887a4f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3d887a4f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,24 +83,24 @@ public sealed unsafe partial class SpawnClimateFinder : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionHeightRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_127db241((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_127db241((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoiseSampler_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f21023a3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f21023a3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetClimates_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bb6cd045((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bb6cd045((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SpawnClimateFinder? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SpawnClimateFinder arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9957c8f8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_9957c8f8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class SpawnClimateFinder : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b578705e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b578705e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

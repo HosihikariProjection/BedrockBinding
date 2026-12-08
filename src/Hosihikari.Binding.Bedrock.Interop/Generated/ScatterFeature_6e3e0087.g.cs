@@ -108,14 +108,14 @@ public sealed unsafe partial class ScatterFeature : global::System.IDisposable
     public void addCoordinateRangeDataZExpression(nint scatterParamsData, nint expressionNode) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void addIterations(nint scatterParamsData, global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Legacy.ExpressionNode iterations)
+    public void addIterations(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_10.ScatterParamsData scatterParamsData, global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Legacy.ExpressionNode iterations)
     {
-        NativeMethods.TablePtr->C3.hs_method_6367394e((void*)__hosihikari_shim_handle, (void*)scatterParamsData, (void*)iterations.Handle);
+        NativeMethods.TablePtr->C3.hs_method_6367394e((void*)__hosihikari_shim_handle, (void*)scatterParamsData.Handle, (void*)iterations.Handle);
     }
 
-    public void addScatterChance(nint scatterParamsData, nint scatterChance)
+    public void addScatterChance(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_10.ScatterParamsData scatterParamsData, global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_10.ScatterChanceData scatterChance)
     {
-        NativeMethods.TablePtr->C3.hs_method_13f0da90((void*)__hosihikari_shim_handle, (void*)scatterParamsData, (void*)scatterChance);
+        NativeMethods.TablePtr->C3.hs_method_13f0da90((void*)__hosihikari_shim_handle, (void*)scatterParamsData.Handle, (void*)scatterChance.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

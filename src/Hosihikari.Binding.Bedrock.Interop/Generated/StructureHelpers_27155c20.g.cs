@@ -55,7 +55,7 @@ public sealed unsafe partial class StructureHelpers : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(lootTable, __hs_stringBytes8);
         fixed (byte* __hs_stringData8 = __hs_stringBytes8)
         {
-            return NativeMethods.TablePtr->C3.hs_method_126aede2((void*)piece.Handle, (void*)region.Handle, (void*)chunkBB.Handle, (void*)random.Handle, x, y, z, direction, __hs_stringData8, (nuint)__hs_stringByteCount8) != 0;
+            return NativeMethods.TablePtr->C4.hs_method_126aede2((void*)piece.Handle, (void*)region.Handle, (void*)chunkBB.Handle, (void*)random.Handle, x, y, z, direction, __hs_stringData8, (nuint)__hs_stringByteCount8) != 0;
         }
     }
 
@@ -97,7 +97,7 @@ public sealed unsafe partial class StructureHelpers : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_27155c20((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_27155c20((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class SkinData : global::System.IDisposable
 
     public static SkinData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_990da051();
+        var handle = NativeMethods.TablePtr->C4.hs_create_990da051();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class SkinData : global::System.IDisposable
 
     public static SkinData? Create(global::Hosihikari.Binding.Bedrock.Interop.SkinData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_cff2023b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_cff2023b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,13 +79,13 @@ public sealed unsafe partial class SkinData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mMarkVariant_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_270b171e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_270b171e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVariant_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6be63aa4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6be63aa4((void*)__hosihikari_shim_handle);
     }
 
 
@@ -95,7 +95,7 @@ public sealed unsafe partial class SkinData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_40cd3d27((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_40cd3d27((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class SmithingTrimRecipePayload : global::System.ID
 
     public static SmithingTrimRecipePayload? Create(global::Hosihikari.Binding.Bedrock.Interop.SmithingTrimRecipePayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_de7cc0cf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_de7cc0cf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,37 +59,37 @@ public sealed unsafe partial class SmithingTrimRecipePayload : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mAdditionIngredient_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3066708a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3066708a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBaseIngredient_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8c7b5ca7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8c7b5ca7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNetId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_57de55d5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_57de55d5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRecipeId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1d02b2a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1d02b2a4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTag_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_72e50174((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_72e50174((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTemplateIngredient_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_def78e7b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_def78e7b((void*)__hosihikari_shim_handle);
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class SmithingTrimRecipePayload : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_aa52fc3a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_aa52fc3a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

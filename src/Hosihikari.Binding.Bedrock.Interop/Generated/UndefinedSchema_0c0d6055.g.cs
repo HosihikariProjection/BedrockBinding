@@ -78,9 +78,16 @@ public sealed unsafe partial class UndefinedSchema : global::System.IDisposable
         NativeMethods.TablePtr->C4.hs_method_07e9c8d5((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)any, (void*)state);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'cereal::DescriptionConfig' is not a known bindable declaration.", false)]
-    public nint makeDescription(nint arg0, nint arg1) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'cereal::DescriptionConfig' is not a known bindable declaration.");
+    public global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaDescription? makeDescription(global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ReflectionContext arg0, global::Hosihikari.Binding.Bedrock.Interop.cereal.DescriptionConfig arg1)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2c397e5f((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaDescription((nint)__hs_handle);
+    }
 
 
     public void Dispose()

@@ -79,7 +79,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0adcaafa((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, unknownBlockRegistry?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0adcaafa((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, unknownBlockRegistry?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C3.hs_method_43155410((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_43155410((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -100,7 +100,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BoundingBox? _getTransformedBounds(global::Hosihikari.Binding.Bedrock.Interop.BlockPos loadPosition, global::Hosihikari.Binding.Bedrock.Interop.StructureSettings structureSettings)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8c9f8322((void*)__hosihikari_shim_handle, (void*)loadPosition.Handle, (void*)structureSettings.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8c9f8322((void*)__hosihikari_shim_handle, (void*)loadPosition.Handle, (void*)structureSettings.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public bool _load(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
-        return NativeMethods.TablePtr->C3.hs_method_03c2c44e((void*)__hosihikari_shim_handle, (void*)tag.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_03c2c44e((void*)__hosihikari_shim_handle, (void*)tag.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -136,7 +136,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public static StructureTemplate? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_41c27014();
+        var handle = NativeMethods.TablePtr->C4.hs_create_41c27014();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -156,7 +156,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public static StructureTemplate? Create(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_0d31cfb2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_0d31cfb2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -185,7 +185,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var handle = NativeMethods.TablePtr->C3.hs_create_1e5f8282(__hs_stringData0, (nuint)__hs_stringByteCount0, unknownBlockRegistry?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+            var handle = NativeMethods.TablePtr->C4.hs_create_1e5f8282(__hs_stringData0, (nuint)__hs_stringByteCount0, unknownBlockRegistry?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
             if (handle == null)
             {
                 NativeMethods.GetLastError();
@@ -198,12 +198,12 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public bool _allowReadActor(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        return NativeMethods.TablePtr->C3.hs_method_8aacf328((void*)__hosihikari_shim_handle, (void*)actor.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_8aacf328((void*)__hosihikari_shim_handle, (void*)actor.Handle) != 0;
     }
 
     public bool _allowReadBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos position, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C3.hs_method_9742e4e3((void*)__hosihikari_shim_handle, (void*)position.Handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_9742e4e3((void*)__hosihikari_shim_handle, (void*)position.Handle, (void*)block.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -232,7 +232,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public void clear()
     {
-        NativeMethods.TablePtr->C3.hs_method_4adba0b4((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_4adba0b4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'StructureTemplate' has no accessible destructor.", false)]
@@ -245,12 +245,12 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public void fillEmpty(global::Hosihikari.Binding.Bedrock.Interop.BlockPos size)
     {
-        NativeMethods.TablePtr->C3.hs_method_23b4aecd((void*)__hosihikari_shim_handle, (void*)size.Handle);
+        NativeMethods.TablePtr->C4.hs_method_23b4aecd((void*)__hosihikari_shim_handle, (void*)size.Handle);
     }
 
     public void fillFromWorld(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos capturePosition, global::Hosihikari.Binding.Bedrock.Interop.StructureSettings structureSettings)
     {
-        NativeMethods.TablePtr->C3.hs_method_3ef5c43f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)capturePosition.Handle, (void*)structureSettings.Handle);
+        NativeMethods.TablePtr->C4.hs_method_3ef5c43f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)capturePosition.Handle, (void*)structureSettings.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: vector return type 'JigsawStructureBlockInfo' is not supported.", false)]
@@ -259,7 +259,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BoundingBox? getTransformedBounds(global::Hosihikari.Binding.Bedrock.Interop.BlockPos loadPosition, global::Hosihikari.Binding.Bedrock.Interop.StructureSettings structureSettings)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_525ae265((void*)__hosihikari_shim_handle, (void*)loadPosition.Handle, (void*)structureSettings.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_525ae265((void*)__hosihikari_shim_handle, (void*)loadPosition.Handle, (void*)structureSettings.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -270,54 +270,54 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public bool isWaterlogged(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        return NativeMethods.TablePtr->C3.hs_method_59c33a3b((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_59c33a3b((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
     }
 
     public bool load(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
-        return NativeMethods.TablePtr->C3.hs_method_67036c06((void*)__hosihikari_shim_handle, (void*)tag.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_67036c06((void*)__hosihikari_shim_handle, (void*)tag.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockToIndex_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a8c889a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a8c889a1((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsRemovable
     {
-        get => NativeMethods.TablePtr->C3.hs_get_21f29364((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_21f29364((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_21f29364((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_21f29364((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ef6e045c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ef6e045c((void*)__hosihikari_shim_handle);
     }
 
     public bool mNeedsOptimize
     {
-        get => NativeMethods.TablePtr->C3.hs_get_517c0a9c((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_517c0a9c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_517c0a9c((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_517c0a9c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureTemplateData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_33c3d783((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_33c3d783((void*)__hosihikari_shim_handle);
     }
 
     public byte mStructureVersion
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d993d42f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d993d42f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d993d42f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d993d42f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnknownBlockRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9b986f20((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9b986f20((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
@@ -326,7 +326,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_651a2e03((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_651a2e03((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -349,12 +349,12 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public void placeInWorld(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPalette globalBlockPalette, global::Hosihikari.Binding.Bedrock.Interop.BlockPos position, global::Hosihikari.Binding.Bedrock.Interop.StructureSettings structureSettings, global::Hosihikari.Binding.Bedrock.Interop.StructureTelemetryServerData? telemetryServerData, bool updateItemData)
     {
-        NativeMethods.TablePtr->C3.hs_method_f71f99fb((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)globalBlockPalette.Handle, (void*)position.Handle, (void*)structureSettings.Handle, (void*)(telemetryServerData?.Handle ?? 0), updateItemData);
+        NativeMethods.TablePtr->C4.hs_method_f71f99fb((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)globalBlockPalette.Handle, (void*)position.Handle, (void*)structureSettings.Handle, (void*)(telemetryServerData?.Handle ?? 0), updateItemData);
     }
 
     public void placeInWorld(global::Hosihikari.Binding.Bedrock.Interop.BlockSource blockSource, global::Hosihikari.Binding.Bedrock.Interop.BlockPos minCorner, byte mirror, byte rotation, bool ignoreBlocks, bool ignoreEntities)
     {
-        NativeMethods.TablePtr->C3.hs_method_491fe8ed((void*)__hosihikari_shim_handle, (void*)blockSource.Handle, (void*)minCorner.Handle, mirror, rotation, ignoreBlocks, ignoreEntities);
+        NativeMethods.TablePtr->C4.hs_method_491fe8ed((void*)__hosihikari_shim_handle, (void*)blockSource.Handle, (void*)minCorner.Handle, mirror, rotation, ignoreBlocks, ignoreEntities);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'br::worldgen::StructureTemplateBlockPalette' requires --link-carrier or --virtual-dispatch.", false)]
@@ -363,7 +363,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? rawSize()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_14d0b090((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_14d0b090((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -382,7 +382,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public int shouldHandleUpgradeForBlock(global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C3.hs_method_393733e7((void*)__hosihikari_shim_handle, (void*)block.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_393733e7((void*)__hosihikari_shim_handle, (void*)block.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -391,7 +391,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Block? tryGetBlockAtPos(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.StructureTemplateData structureTemplateData, global::Hosihikari.Binding.Abi.SharedHandle? blockRegistry)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_457c8114((void*)pos.Handle, (void*)structureTemplateData.Handle, blockRegistry?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_457c8114((void*)pos.Handle, (void*)structureTemplateData.Handle, blockRegistry?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -407,7 +407,7 @@ public sealed unsafe partial class StructureTemplate : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_31505369((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_31505369((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

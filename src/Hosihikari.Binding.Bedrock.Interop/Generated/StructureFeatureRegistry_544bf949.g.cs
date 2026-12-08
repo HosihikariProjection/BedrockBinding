@@ -46,7 +46,7 @@ public sealed unsafe partial class StructureFeatureRegistry : global::System.IDi
 
     public static StructureFeatureRegistry? Create(global::Hosihikari.Binding.Bedrock.Interop.StructureFeatureRegistry arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_674d562f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_674d562f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class StructureFeatureRegistry : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.StructureFeature? getStructureFeatureOfType(global::Hosihikari.Binding.Bedrock.Interop.HashedString type)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a6e51c99((void*)__hosihikari_shim_handle, (void*)type.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a6e51c99((void*)__hosihikari_shim_handle, (void*)type.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,19 +82,19 @@ public sealed unsafe partial class StructureFeatureRegistry : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mGeneratorState_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ba8fd01a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ba8fd01a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureCache_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_20643dd9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_20643dd9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureFeatures_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8a6ac91c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8a6ac91c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -108,7 +108,7 @@ public sealed unsafe partial class StructureFeatureRegistry : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_544bf949((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_544bf949((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

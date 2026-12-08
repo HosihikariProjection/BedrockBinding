@@ -46,7 +46,7 @@ public sealed unsafe partial class Pause : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5f97b9e5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5f97b9e5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

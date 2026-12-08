@@ -46,7 +46,7 @@ public sealed unsafe partial class StructureTemplateRegistrationContext : global
 
     public static StructureTemplateRegistrationContext? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_58039a92();
+        var handle = NativeMethods.TablePtr->C4.hs_create_58039a92();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class StructureTemplateRegistrationContext : global
 
     public static StructureTemplateRegistrationContext? Create(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplateRegistrationContext arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_cf3fb76f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_cf3fb76f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class StructureTemplateRegistrationContext : global
 
     public static StructureTemplateRegistrationContext? Create(global::Hosihikari.Binding.Abi.SharedHandle? manager, global::Hosihikari.Binding.Bedrock.Interop.JigsawStructureElementRegistry structureRegistry, global::Hosihikari.Binding.Bedrock.Interop.FeatureRegistry featureRegistry, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion baseGameVersion, global::Hosihikari.Binding.Bedrock.Interop.Experiments experiments)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a491ce0e(manager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)structureRegistry.Handle, (void*)featureRegistry.Handle, (void*)baseGameVersion.Handle, (void*)experiments.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a491ce0e(manager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)structureRegistry.Handle, (void*)featureRegistry.Handle, (void*)baseGameVersion.Handle, (void*)experiments.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,36 +83,36 @@ public sealed unsafe partial class StructureTemplateRegistrationContext : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mBaseGameVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_53500be3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_53500be3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mExperiments_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_367f9b5b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_367f9b5b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFeatureRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6a1b3298((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6a1b3298((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_55eda3c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_55eda3c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3627006c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3627006c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.StructureTemplateRegistrationContext? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplateRegistrationContext arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0bc39185((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0bc39185((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class StructureTemplateRegistrationContext : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_860e213b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_860e213b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

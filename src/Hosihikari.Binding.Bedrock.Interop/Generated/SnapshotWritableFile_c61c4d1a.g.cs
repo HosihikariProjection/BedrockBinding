@@ -62,7 +62,7 @@ public sealed unsafe partial class SnapshotWritableFile : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.leveldb.Status? Append(nint data)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e6770b9c((void*)__hosihikari_shim_handle, (void*)data);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e6770b9c((void*)__hosihikari_shim_handle, (void*)data);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,7 +73,7 @@ public sealed unsafe partial class SnapshotWritableFile : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.leveldb.Status? Close()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_48d2bf71((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_48d2bf71((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,7 +84,7 @@ public sealed unsafe partial class SnapshotWritableFile : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.leveldb.Status? Flush()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_16113c26((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_16113c26((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,7 +95,7 @@ public sealed unsafe partial class SnapshotWritableFile : global::System.IDispos
 
     public static SnapshotWritableFile? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bc083aa5();
+        var handle = NativeMethods.TablePtr->C4.hs_create_bc083aa5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,7 +107,7 @@ public sealed unsafe partial class SnapshotWritableFile : global::System.IDispos
 
     public static SnapshotWritableFile? Create(global::Hosihikari.Binding.Bedrock.Interop.SnapshotWritableFile arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_361b0fb0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_361b0fb0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -119,7 +119,7 @@ public sealed unsafe partial class SnapshotWritableFile : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.leveldb.Status? Sync()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7aff401b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7aff401b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,18 +131,18 @@ public sealed unsafe partial class SnapshotWritableFile : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk63f034_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ca709847((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ca709847((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd25792_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4634fa3e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4634fa3e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SnapshotWritableFile? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SnapshotWritableFile arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_603d5326((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_603d5326((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -158,7 +158,7 @@ public sealed unsafe partial class SnapshotWritableFile : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c61c4d1a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c61c4d1a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

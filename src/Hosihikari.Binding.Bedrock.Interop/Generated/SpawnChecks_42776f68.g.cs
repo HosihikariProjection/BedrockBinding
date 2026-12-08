@@ -46,7 +46,7 @@ public sealed unsafe partial class SpawnChecks : global::System.IDisposable
 
     public static bool canSpawnPigZombieFromPortal(global::Hosihikari.Binding.Bedrock.Interop.Dimension dimension, global::Hosihikari.Binding.Bedrock.Interop.IRandom random)
     {
-        return NativeMethods.TablePtr->C3.hs_method_96de9a8e((void*)dimension.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_96de9a8e((void*)dimension.Handle, (void*)random.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -63,7 +63,7 @@ public sealed unsafe partial class SpawnChecks : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_42776f68((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_42776f68((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

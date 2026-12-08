@@ -99,7 +99,7 @@ public sealed unsafe partial class SnapshotEnv : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(f, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f3494e5a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f3494e5a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -137,7 +137,7 @@ public sealed unsafe partial class SnapshotEnv : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1bccb894((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
+                var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1bccb894((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
                 if (__hs_handle == null)
                 {
                     NativeMethods.GetLastError();
@@ -150,7 +150,7 @@ public sealed unsafe partial class SnapshotEnv : global::System.IDisposable
 
     public static SnapshotEnv? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_359dd779();
+        var handle = NativeMethods.TablePtr->C4.hs_create_359dd779();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -162,7 +162,7 @@ public sealed unsafe partial class SnapshotEnv : global::System.IDisposable
 
     public static SnapshotEnv? Create(global::Hosihikari.Binding.Bedrock.Interop.SnapshotEnv arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_504f38b1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_504f38b1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -187,54 +187,54 @@ public sealed unsafe partial class SnapshotEnv : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk17f475_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d11c4172((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d11c4172((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4f336e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d5dca38b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d5dca38b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7b1f17_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cfd53935((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cfd53935((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7ef456_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8eece913((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8eece913((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7f224d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_83404166((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_83404166((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk953b73_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f7b3a222((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f7b3a222((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbc386b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_be3b90bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_be3b90bd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcecc5a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_da372d31((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_da372d31((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SnapshotEnv? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SnapshotEnv arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e06946d5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e06946d5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -254,7 +254,7 @@ public sealed unsafe partial class SnapshotEnv : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6f4038c5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6f4038c5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
