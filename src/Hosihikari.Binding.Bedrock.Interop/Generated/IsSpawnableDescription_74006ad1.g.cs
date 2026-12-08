@@ -50,7 +50,7 @@ public sealed unsafe partial class IsSpawnableDescription : global::System.IDisp
 
     public static IsSpawnableDescription? Create(global::Hosihikari.Binding.Bedrock.Interop.IsSpawnableDescription arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_68e99943((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_68e99943((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class IsSpawnableDescription : global::System.IDisp
 
     public nint? getJsonName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c60d1e7f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c60d1e7f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,8 +73,8 @@ public sealed unsafe partial class IsSpawnableDescription : global::System.IDisp
 
     public bool mIsSpawnable
     {
-        get => NativeMethods.TablePtr->C1.hs_get_d32866cc((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_d32866cc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_d32866cc((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_d32866cc((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -84,7 +84,7 @@ public sealed unsafe partial class IsSpawnableDescription : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_74006ad1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_74006ad1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

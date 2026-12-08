@@ -54,7 +54,7 @@ public sealed unsafe partial class IllagerBeastPostAIStepSystem : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_5fd1627f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_5fd1627f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

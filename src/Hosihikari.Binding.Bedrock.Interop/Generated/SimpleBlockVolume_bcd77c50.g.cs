@@ -90,7 +90,7 @@ public sealed unsafe partial class SimpleBlockVolume : global::System.IDisposabl
 
     public static SimpleBlockVolume? Create(global::Hosihikari.Binding.Bedrock.Interop.SimpleBlockVolume arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_33e34009((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_33e34009((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class SimpleBlockVolume : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BoundingBox? getBoundingBox()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_381a34fe((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_381a34fe((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,7 +125,7 @@ public sealed unsafe partial class SimpleBlockVolume : global::System.IDisposabl
 
     public int getCapacity()
     {
-        return NativeMethods.TablePtr->C3.hs_method_a7c5df19((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_a7c5df19((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'std::set<ChunkPos>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -134,7 +134,7 @@ public sealed unsafe partial class SimpleBlockVolume : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos[] getFlattenedBlockPositions()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_86a63310((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_86a63310((void*)__hosihikari_shim_handle);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.BlockPos>() : new global::Hosihikari.Binding.Bedrock.Interop.BlockPos[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -150,7 +150,7 @@ public sealed unsafe partial class SimpleBlockVolume : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getMax()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_010b4d4a((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_010b4d4a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -161,7 +161,7 @@ public sealed unsafe partial class SimpleBlockVolume : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getMin()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_51aa534b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_51aa534b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -180,24 +180,24 @@ public sealed unsafe partial class SimpleBlockVolume : global::System.IDisposabl
 
     public bool isInside(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        return NativeMethods.TablePtr->C3.hs_method_a6374cdc((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_a6374cdc((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFrom_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6d2ed373((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6d2ed373((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_12c3452b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_12c3452b((void*)__hosihikari_shim_handle);
     }
 
     public void translate(global::Hosihikari.Binding.Bedrock.Interop.BlockPos delta)
     {
-        NativeMethods.TablePtr->C3.hs_method_c8759c47((void*)__hosihikari_shim_handle, (void*)delta.Handle);
+        NativeMethods.TablePtr->C4.hs_method_c8759c47((void*)__hosihikari_shim_handle, (void*)delta.Handle);
     }
 
 
@@ -207,7 +207,7 @@ public sealed unsafe partial class SimpleBlockVolume : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_bcd77c50((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_bcd77c50((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

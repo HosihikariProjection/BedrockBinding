@@ -42,12 +42,12 @@ public sealed unsafe partial class InventoryTransaction : global::System.IDispos
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C1.hs_method_4f3bdfe2((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_4f3bdfe2((void*)__hosihikari_shim_handle);
     }
 
     public static InventoryTransaction? Create(global::Hosihikari.Binding.Bedrock.Interop.InventoryTransaction arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_0065207e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_0065207e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class InventoryTransaction : global::System.IDispos
 
     public void addAction(global::Hosihikari.Binding.Bedrock.Interop.InventoryAction action)
     {
-        NativeMethods.TablePtr->C1.hs_method_47d818cb((void*)__hosihikari_shim_handle, (void*)action.Handle);
+        NativeMethods.TablePtr->C2.hs_method_47d818cb((void*)__hosihikari_shim_handle, (void*)action.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,12 +72,12 @@ public sealed unsafe partial class InventoryTransaction : global::System.IDispos
 
     public void forceBalanceTransaction()
     {
-        NativeMethods.TablePtr->C1.hs_method_28b12211((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_28b12211((void*)__hosihikari_shim_handle);
     }
 
     public nint? getActions(global::Hosihikari.Binding.Bedrock.Interop.InventorySource source)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_113da8ae((void*)__hosihikari_shim_handle, (void*)source.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_113da8ae((void*)__hosihikari_shim_handle, (void*)source.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,13 +97,13 @@ public sealed unsafe partial class InventoryTransaction : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mActions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2016c71b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2016c71b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mContents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2db53fb8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2db53fb8((void*)__hosihikari_shim_handle);
     }
 
 
@@ -113,7 +113,7 @@ public sealed unsafe partial class InventoryTransaction : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_d7540fff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_d7540fff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -95,7 +95,7 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(f, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C1.hs_method_c599278d((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C2.hs_method_c599278d((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -114,7 +114,7 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(dir, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_830e3bf1((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)r);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_830e3bf1((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)r);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -139,7 +139,7 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(f, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d96721bf((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)size);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d96721bf((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)size);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -151,7 +151,7 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
 
     public static InMemoryEnv? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_53f5f531();
+        var handle = NativeMethods.TablePtr->C2.hs_create_53f5f531();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -163,7 +163,7 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
 
     public static InMemoryEnv? Create(global::Hosihikari.Binding.Bedrock.Interop.InMemoryEnv arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_1f5fd306((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_1f5fd306((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -204,7 +204,7 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(f, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_38462b11((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_38462b11((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -242,7 +242,7 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ea9687dc((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
+                var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ea9687dc((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
                 if (__hs_handle == null)
                 {
                     NativeMethods.GetLastError();
@@ -259,30 +259,30 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
 
     public void flushToPermanentStorage()
     {
-        NativeMethods.TablePtr->C1.hs_method_5aa1b9fc((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_5aa1b9fc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk787769_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9c9d170f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9c9d170f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka7132a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7905e090((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7905e090((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf2875a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_5ba26ab4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_5ba26ab4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.InMemoryEnv? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.InMemoryEnv arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b469c880((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b469c880((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -298,7 +298,7 @@ public sealed unsafe partial class InMemoryEnv : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_cd1fda9a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_cd1fda9a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

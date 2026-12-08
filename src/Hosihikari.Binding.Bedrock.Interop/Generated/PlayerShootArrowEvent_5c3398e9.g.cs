@@ -42,12 +42,12 @@ public sealed unsafe partial class PlayerShootArrowEvent : global::System.IDispo
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C2.hs_method_fefbff69((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_fefbff69((void*)__hosihikari_shim_handle);
     }
 
     public static PlayerShootArrowEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_da84f1ae();
+        var handle = NativeMethods.TablePtr->C3.hs_create_da84f1ae();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class PlayerShootArrowEvent : global::System.IDispo
 
     public static PlayerShootArrowEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerShootArrowEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_11fdd7fc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_11fdd7fc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class PlayerShootArrowEvent : global::System.IDispo
 
     public static PlayerShootArrowEvent? Create(global::Hosihikari.Binding.Abi.SharedHandle? player, global::Hosihikari.Binding.Abi.SharedHandle? arrow, global::Hosihikari.Binding.Bedrock.Interop.ItemStack weaponItem, global::Hosihikari.Binding.Bedrock.Interop.ItemStack arrowItem)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fe43131b(player?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), arrow?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)weaponItem.Handle, (void*)arrowItem.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_fe43131b(player?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), arrow?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)weaponItem.Handle, (void*)arrowItem.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,30 +84,30 @@ public sealed unsafe partial class PlayerShootArrowEvent : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mArrow_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_0633a56c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_0633a56c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mArrowItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5a686724((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5a686724((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_735066d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_735066d1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWeaponItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c68e1f7e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c68e1f7e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.PlayerShootArrowEvent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PlayerShootArrowEvent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1b89d0c4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1b89d0c4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,7 +123,7 @@ public sealed unsafe partial class PlayerShootArrowEvent : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_5c3398e9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_5c3398e9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

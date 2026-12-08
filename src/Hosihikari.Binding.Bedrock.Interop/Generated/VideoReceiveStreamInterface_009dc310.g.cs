@@ -42,17 +42,17 @@ public sealed unsafe partial class VideoReceiveStreamInterface : global::System.
 
     public void GenerateKeyFrame()
     {
-        NativeMethods.TablePtr->C4.hs_method_6c9ac18c((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_6c9ac18c((void*)__hosihikari_shim_handle);
     }
 
     public int GetBaseMinimumPlayoutDelayMs()
     {
-        return NativeMethods.TablePtr->C4.hs_method_06195dc0((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_06195dc0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoReceiveStreamInterface_Nested.Stats? GetStats()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2f0f1a59((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2f0f1a59((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class VideoReceiveStreamInterface : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoReceiveStreamInterface_Nested.RecordingState? SetAndGetRecordingState(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoReceiveStreamInterface_Nested.RecordingState arg0, bool arg1)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_95c3f0ef((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_95c3f0ef((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,42 +78,42 @@ public sealed unsafe partial class VideoReceiveStreamInterface : global::System.
 
     public bool SetBaseMinimumPlayoutDelayMs(int arg0)
     {
-        return NativeMethods.TablePtr->C4.hs_method_03d18c93((void*)__hosihikari_shim_handle, arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_03d18c93((void*)__hosihikari_shim_handle, arg0) != 0;
     }
 
     public void SetFlexFecProtection(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketSinkInterface? arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_7ff0728b((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C5.hs_method_7ff0728b((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public void SetLossNotificationEnabled(bool arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_377ed225((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C5.hs_method_377ed225((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void SetNackHistory(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TimeDelta arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_1196bc3e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_1196bc3e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void SetProtectionPayloadTypes(int arg0, int arg1)
     {
-        NativeMethods.TablePtr->C4.hs_method_7db20722((void*)__hosihikari_shim_handle, arg0, arg1);
+        NativeMethods.TablePtr->C5.hs_method_7db20722((void*)__hosihikari_shim_handle, arg0, arg1);
     }
 
     public void SetRtcpXr(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoReceiveStreamInterface_Nested.Config_Nested.Rtp_Nested.RtcpXr arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_ad758b07((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_ad758b07((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void UpdateRtxSsrc(uint arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_b5e56d55((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C5.hs_method_b5e56d55((void*)__hosihikari_shim_handle, arg0);
     }
 
     public static VideoReceiveStreamInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoReceiveStreamInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_dff3a5d7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_dff3a5d7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -130,7 +130,7 @@ public sealed unsafe partial class VideoReceiveStreamInterface : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_009dc310((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_009dc310((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

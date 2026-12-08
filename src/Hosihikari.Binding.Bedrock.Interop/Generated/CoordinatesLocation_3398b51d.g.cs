@@ -42,7 +42,7 @@ public sealed unsafe partial class CoordinatesLocation : global::System.IDisposa
 
     public static CoordinatesLocation? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerLocationPacketPayload_Nested.CoordinatesLocation arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ebdc8030((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_ebdc8030((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class CoordinatesLocation : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e64313cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e64313cb((void*)__hosihikari_shim_handle);
     }
 
     public int mType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_76912198((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_76912198((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_76912198((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_76912198((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class CoordinatesLocation : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_3398b51d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_3398b51d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

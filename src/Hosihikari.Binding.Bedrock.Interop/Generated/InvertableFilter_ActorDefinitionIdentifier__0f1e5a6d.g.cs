@@ -42,7 +42,7 @@ public sealed unsafe partial class InvertableFilter_ActorDefinitionIdentifier_ :
 
     public static InvertableFilter_ActorDefinitionIdentifier_? Create(global::Hosihikari.Binding.Bedrock.Interop.InvertableFilter_ActorDefinitionIdentifier_ arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_f7cb8bc3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_f7cb8bc3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class InvertableFilter_ActorDefinitionIdentifier_ :
 
     public bool inverted
     {
-        get => NativeMethods.TablePtr->C1.hs_get_dec6d616((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_dec6d616((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_dec6d616((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_dec6d616((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint value_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9d650567((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9d650567((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class InvertableFilter_ActorDefinitionIdentifier_ :
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0f1e5a6d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0f1e5a6d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

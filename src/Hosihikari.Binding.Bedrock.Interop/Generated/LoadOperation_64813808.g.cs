@@ -42,14 +42,14 @@ public sealed unsafe partial class LoadOperation : global::System.IDisposable
 
     public bool mErrored
     {
-        get => NativeMethods.TablePtr->C2.hs_get_5306df39((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_5306df39((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_5306df39((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_5306df39((void*)__hosihikari_shim_handle, value);
     }
 
     public int mInternalState
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9a200d22((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_9a200d22((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9a200d22((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_9a200d22((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class LoadOperation : global::System.IDisposable
 
     public static LoadOperation? Create(global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.LoadOperation arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_787072bd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_787072bd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,17 +78,17 @@ public sealed unsafe partial class LoadOperation : global::System.IDisposable
 
     public bool _init(global::Hosihikari.Binding.Abi.SharedHandle? databasePtr, global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.TrackingRecord record)
     {
-        return NativeMethods.TablePtr->C2.hs_method_69751f39((void*)__hosihikari_shim_handle, databasePtr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)record.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_69751f39((void*)__hosihikari_shim_handle, databasePtr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)record.Handle) != 0;
     }
 
     public bool _tick(global::Hosihikari.Binding.Abi.SharedHandle? arg0, global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.TrackingRecord arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_126ee3d3((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_126ee3d3((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)arg1.Handle) != 0;
     }
 
     public nint? getDescription()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_76bc69c7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_76bc69c7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class LoadOperation : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mTaskHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_50b5b15c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_50b5b15c((void*)__hosihikari_shim_handle);
     }
 
 
@@ -110,7 +110,7 @@ public sealed unsafe partial class LoadOperation : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_64813808((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_64813808((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

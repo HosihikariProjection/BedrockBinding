@@ -42,12 +42,12 @@ public sealed unsafe partial class PotionBrewing : global::System.IDisposable
 
     public static void addContainerRecipe(global::Hosihikari.Binding.Bedrock.Interop.Item from, global::Hosihikari.Binding.Bedrock.Interop.PotionBrewing_Nested.Ingredient ingredient, global::Hosihikari.Binding.Bedrock.Interop.Item to)
     {
-        NativeMethods.TablePtr->C2.hs_method_4f40b3d4((void*)from.Handle, (void*)ingredient.Handle, (void*)to.Handle);
+        NativeMethods.TablePtr->C3.hs_method_4f40b3d4((void*)from.Handle, (void*)ingredient.Handle, (void*)to.Handle);
     }
 
     public static void addPotionMix(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor from, global::Hosihikari.Binding.Bedrock.Interop.PotionBrewing_Nested.Ingredient ingredient, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor to)
     {
-        NativeMethods.TablePtr->C2.hs_method_06ca6c83((void*)from.Handle, (void*)ingredient.Handle, (void*)to.Handle);
+        NativeMethods.TablePtr->C3.hs_method_06ca6c83((void*)from.Handle, (void*)ingredient.Handle, (void*)to.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,12 +60,12 @@ public sealed unsafe partial class PotionBrewing : global::System.IDisposable
 
     public static bool hasMix(global::Hosihikari.Binding.Bedrock.Interop.ItemInstance source, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor ingredient)
     {
-        return NativeMethods.TablePtr->C2.hs_method_8dc3f22a((void*)source.Handle, (void*)ingredient.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_8dc3f22a((void*)source.Handle, (void*)ingredient.Handle) != 0;
     }
 
     public static void initPotionBrewing(global::Hosihikari.Binding.Bedrock.Interop.IEducationOptions educationOptions)
     {
-        NativeMethods.TablePtr->C2.hs_method_0550548e((void*)educationOptions.Handle);
+        NativeMethods.TablePtr->C3.hs_method_0550548e((void*)educationOptions.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -74,17 +74,17 @@ public sealed unsafe partial class PotionBrewing : global::System.IDisposable
 
     public static bool isIngredient(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor item)
     {
-        return NativeMethods.TablePtr->C2.hs_method_4d1a4545((void*)item.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_4d1a4545((void*)item.Handle) != 0;
     }
 
     public static bool isPotionIngredient(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor item)
     {
-        return NativeMethods.TablePtr->C2.hs_method_7a7dd55c((void*)item.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_7a7dd55c((void*)item.Handle) != 0;
     }
 
     public static bool isPotionRecipeInput(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor item)
     {
-        return NativeMethods.TablePtr->C2.hs_method_848c1092((void*)item.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_848c1092((void*)item.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -97,7 +97,7 @@ public sealed unsafe partial class PotionBrewing : global::System.IDisposable
 
     public static nint? mPotionMixes()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b9e660fc();
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b9e660fc();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class PotionBrewing : global::System.IDisposable
 
     public static nint? mValidContainers()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_067c881f();
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_067c881f();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -127,7 +127,7 @@ public sealed unsafe partial class PotionBrewing : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? mix(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor ingredient, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance source)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4fb20991((void*)ingredient.Handle, (void*)source.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4fb20991((void*)ingredient.Handle, (void*)source.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -146,7 +146,7 @@ public sealed unsafe partial class PotionBrewing : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e7952f70((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e7952f70((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

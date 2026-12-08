@@ -54,7 +54,7 @@ public sealed unsafe partial class InMemorySequentialFile : global::System.IDisp
 
     public static InMemorySequentialFile? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_eef75078();
+        var handle = NativeMethods.TablePtr->C2.hs_create_eef75078();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class InMemorySequentialFile : global::System.IDisp
 
     public static InMemorySequentialFile? Create(global::Hosihikari.Binding.Bedrock.Interop.InMemorySequentialFile arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_f2ff9ca0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_f2ff9ca0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class InMemorySequentialFile : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.leveldb.Status? Read(ulong n, nint result, nint scratch)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_6fa1f541((void*)__hosihikari_shim_handle, n, (void*)result, (void*)scratch);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_6fa1f541((void*)__hosihikari_shim_handle, n, (void*)result, (void*)scratch);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class InMemorySequentialFile : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.leveldb.Status? Skip(ulong n)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_7de68bd1((void*)__hosihikari_shim_handle, n);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_7de68bd1((void*)__hosihikari_shim_handle, n);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,18 +101,18 @@ public sealed unsafe partial class InMemorySequentialFile : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk686272_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_1c94823f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_1c94823f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka09c7f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a6859894((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a6859894((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.InMemorySequentialFile? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.InMemorySequentialFile arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_927883e7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_927883e7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class InMemorySequentialFile : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_06af7001((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_06af7001((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

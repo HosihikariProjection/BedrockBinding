@@ -46,7 +46,7 @@ public sealed unsafe partial class PositionTrackingDBClient : global::System.IDi
 
     public static PositionTrackingDBClient? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_e47cc23d();
+        var handle = NativeMethods.TablePtr->C3.hs_create_e47cc23d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class PositionTrackingDBClient : global::System.IDi
 
     public static PositionTrackingDBClient? Create(global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.PositionTrackingDBClient arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d5f4ae6b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_d5f4ae6b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,18 +79,18 @@ public sealed unsafe partial class PositionTrackingDBClient : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f49a7a7c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f49a7a7c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocalCache_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b340c2aa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b340c2aa((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.PositionTrackingDBClient? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.PositionTrackingDBClient arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_37148260((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_37148260((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class PositionTrackingDBClient : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_2b437dd6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_2b437dd6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

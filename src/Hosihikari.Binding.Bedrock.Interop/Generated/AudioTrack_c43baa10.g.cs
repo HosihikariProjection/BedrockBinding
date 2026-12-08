@@ -139,18 +139,18 @@ public sealed unsafe partial class AudioTrack : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd5a9b5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e6d4e2a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e6d4e2a0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd9ddaf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6c7c02d9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6c7c02d9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrack? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrack arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6295e0b0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6295e0b0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

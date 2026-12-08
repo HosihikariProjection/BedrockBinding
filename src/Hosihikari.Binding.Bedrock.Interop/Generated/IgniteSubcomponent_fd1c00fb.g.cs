@@ -58,7 +58,7 @@ public sealed unsafe partial class IgniteSubcomponent : global::System.IDisposab
 
     public static IgniteSubcomponent? Create(global::Hosihikari.Binding.Bedrock.Interop.IgniteSubcomponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_dfeba96f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_dfeba96f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,12 +70,12 @@ public sealed unsafe partial class IgniteSubcomponent : global::System.IDisposab
 
     public void doOnHitEffect(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ProjectileComponent arg1)
     {
-        NativeMethods.TablePtr->C1.hs_method_dccd4f34((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)arg1.Handle);
+        NativeMethods.TablePtr->C2.hs_method_dccd4f34((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)arg1.Handle);
     }
 
     public nint? getName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_efb28ff7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_efb28ff7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,12 +86,12 @@ public sealed unsafe partial class IgniteSubcomponent : global::System.IDisposab
 
     public void initFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.ProjectileOnHitSubcomponent arg0)
     {
-        NativeMethods.TablePtr->C1.hs_method_eae5fb1a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C2.hs_method_eae5fb1a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void writetoJSON(global::Hosihikari.Binding.Bedrock.Interop.Json.Value arg0)
     {
-        NativeMethods.TablePtr->C1.hs_method_47fd6abd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C2.hs_method_47fd6abd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class IgniteSubcomponent : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_fd1c00fb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_fd1c00fb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

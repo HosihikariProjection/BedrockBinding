@@ -42,7 +42,7 @@ public sealed unsafe partial class InventorySlotPacketPayload : global::System.I
 
     public nint? _ctor(sbyte id, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_9f857c45((void*)__hosihikari_shim_handle, id, slot, (void*)item.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9f857c45((void*)__hosihikari_shim_handle, id, slot, (void*)item.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class InventorySlotPacketPayload : global::System.I
 
     public nint? _ctor(sbyte id, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.FullContainerName fullContainerName, global::Hosihikari.Binding.Bedrock.Interop.ItemStack storageItem)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_6fffa2b3((void*)__hosihikari_shim_handle, id, slot, (void*)item.Handle, (void*)fullContainerName.Handle, (void*)storageItem.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_6fffa2b3((void*)__hosihikari_shim_handle, id, slot, (void*)item.Handle, (void*)fullContainerName.Handle, (void*)storageItem.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,12 +68,12 @@ public sealed unsafe partial class InventorySlotPacketPayload : global::System.I
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C1.hs_method_709459ed((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_709459ed((void*)__hosihikari_shim_handle);
     }
 
     public static InventorySlotPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_4ee28f0a();
+        var handle = NativeMethods.TablePtr->C2.hs_create_4ee28f0a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -85,7 +85,7 @@ public sealed unsafe partial class InventorySlotPacketPayload : global::System.I
 
     public static InventorySlotPacketPayload? Create(sbyte id, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e2b27470(id, slot, (void*)item.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e2b27470(id, slot, (void*)item.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class InventorySlotPacketPayload : global::System.I
 
     public static InventorySlotPacketPayload? Create(sbyte id, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.FullContainerName fullContainerName, global::Hosihikari.Binding.Bedrock.Interop.ItemStack storageItem)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d23ccb08(id, slot, (void*)item.Handle, (void*)fullContainerName.Handle, (void*)storageItem.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_d23ccb08(id, slot, (void*)item.Handle, (void*)fullContainerName.Handle, (void*)storageItem.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -113,7 +113,7 @@ public sealed unsafe partial class InventorySlotPacketPayload : global::System.I
 
     public static InventorySlotPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.InventorySlotPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2399265b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_2399265b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,36 +126,36 @@ public sealed unsafe partial class InventorySlotPacketPayload : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mFullContainerName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ab1e64e5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ab1e64e5((void*)__hosihikari_shim_handle);
     }
 
     public sbyte mInventoryId
     {
-        get => NativeMethods.TablePtr->C1.hs_get_acbb8d50((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_acbb8d50((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_acbb8d50((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_acbb8d50((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c9cd6c34((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c9cd6c34((void*)__hosihikari_shim_handle);
     }
 
     public uint mSlot
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a9d6162a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_a9d6162a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_a9d6162a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_a9d6162a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStorageItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_646b905d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_646b905d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.InventorySlotPacketPayload? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.InventorySlotPacketPayload arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_2e195742((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_2e195742((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -171,7 +171,7 @@ public sealed unsafe partial class InventorySlotPacketPayload : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_d8713254((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_d8713254((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

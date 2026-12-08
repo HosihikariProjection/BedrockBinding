@@ -46,8 +46,8 @@ public sealed unsafe partial class PositionTrackingId : global::System.IDisposab
 
     public uint mRawId
     {
-        get => NativeMethods.TablePtr->C2.hs_get_5098509f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_5098509f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_5098509f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_5098509f((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class PositionTrackingId : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e9a3162d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e9a3162d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

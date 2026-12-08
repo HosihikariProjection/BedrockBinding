@@ -46,7 +46,7 @@ public sealed unsafe partial class InventoryAction : global::System.IDisposable
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.InventorySource source, uint slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack fromItem, global::Hosihikari.Binding.Bedrock.Interop.ItemStack toItem)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_95be235d((void*)__hosihikari_shim_handle, (void*)source.Handle, slot, (void*)fromItem.Handle, (void*)toItem.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_95be235d((void*)__hosihikari_shim_handle, (void*)source.Handle, slot, (void*)fromItem.Handle, (void*)toItem.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -57,7 +57,7 @@ public sealed unsafe partial class InventoryAction : global::System.IDisposable
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C1.hs_method_64664bcf((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_64664bcf((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class InventoryAction : global::System.IDisposable
 
     public static InventoryAction? Create(global::Hosihikari.Binding.Bedrock.Interop.InventorySource source, uint slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack fromItem, global::Hosihikari.Binding.Bedrock.Interop.ItemStack toItem)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e8c9be5a((void*)source.Handle, slot, (void*)fromItem.Handle, (void*)toItem.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e8c9be5a((void*)source.Handle, slot, (void*)fromItem.Handle, (void*)toItem.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class InventoryAction : global::System.IDisposable
 
     public static InventoryAction? Create(global::Hosihikari.Binding.Bedrock.Interop.InventoryAction arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_83d1d2d5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_83d1d2d5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,37 +91,37 @@ public sealed unsafe partial class InventoryAction : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mFromItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_aa7f505e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_aa7f505e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFromItemDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_1d1165df((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_1d1165df((void*)__hosihikari_shim_handle);
     }
 
     public uint mSlot
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f3dc5a78((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f3dc5a78((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f3dc5a78((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f3dc5a78((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b3c3c9b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b3c3c9b4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ff13ee88((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ff13ee88((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToItemDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a7e22673((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a7e22673((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -139,7 +139,7 @@ public sealed unsafe partial class InventoryAction : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_3aad1c2d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_3aad1c2d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

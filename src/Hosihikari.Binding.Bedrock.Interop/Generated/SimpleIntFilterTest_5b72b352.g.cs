@@ -43,19 +43,19 @@ public sealed unsafe partial class SimpleIntFilterTest : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk20eb73_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e6995eef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e6995eef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4242cc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1c61f7b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1c61f7b8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk995088_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_98d5849e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_98d5849e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,7 +72,7 @@ public sealed unsafe partial class SimpleIntFilterTest : global::System.IDisposa
 
     public static SimpleIntFilterTest? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2966deaa();
+        var handle = NativeMethods.TablePtr->C4.hs_create_2966deaa();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,7 +84,7 @@ public sealed unsafe partial class SimpleIntFilterTest : global::System.IDisposa
 
     public static SimpleIntFilterTest? Create(global::Hosihikari.Binding.Bedrock.Interop.SimpleIntFilterTest arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_304743cb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_304743cb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class SimpleIntFilterTest : global::System.IDisposa
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? _serializeValue()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_54e470dd((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_54e470dd((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,12 +112,12 @@ public sealed unsafe partial class SimpleIntFilterTest : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8e0558_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_47242471((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_47242471((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SimpleIntFilterTest? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SimpleIntFilterTest arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d6e085b9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d6e085b9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class SimpleIntFilterTest : global::System.IDisposa
 
     public bool setup(global::Hosihikari.Binding.Bedrock.Interop.FilterTest_Nested.Definition definition, global::Hosihikari.Binding.Bedrock.Interop.FilterInputs inputs)
     {
-        return NativeMethods.TablePtr->C3.hs_method_31d4cb1e((void*)__hosihikari_shim_handle, (void*)definition.Handle, (void*)inputs.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_31d4cb1e((void*)__hosihikari_shim_handle, (void*)definition.Handle, (void*)inputs.Handle) != 0;
     }
 
 
@@ -138,7 +138,7 @@ public sealed unsafe partial class SimpleIntFilterTest : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5b72b352((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5b72b352((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

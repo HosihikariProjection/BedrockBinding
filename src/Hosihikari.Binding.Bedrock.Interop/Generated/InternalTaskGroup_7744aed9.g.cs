@@ -70,7 +70,7 @@ public sealed unsafe partial class InternalTaskGroup : global::System.IDisposabl
 
     public static InternalTaskGroup? Create(global::Hosihikari.Binding.Bedrock.Interop.InternalTaskGroup arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2b9ee290((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_2b9ee290((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,12 +82,12 @@ public sealed unsafe partial class InternalTaskGroup : global::System.IDisposabl
 
     public int getState()
     {
-        return NativeMethods.TablePtr->C1.hs_method_f462f084((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_f462f084((void*)__hosihikari_shim_handle);
     }
 
     public void processCoroutines()
     {
-        NativeMethods.TablePtr->C1.hs_method_d3fb5ce8((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_d3fb5ce8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: callback return type 'TaskResult' is not supported.", false)]
@@ -100,17 +100,17 @@ public sealed unsafe partial class InternalTaskGroup : global::System.IDisposabl
 
     public void requeueTask(global::Hosihikari.Binding.Abi.SharedHandle? arg0, bool arg1)
     {
-        NativeMethods.TablePtr->C1.hs_method_b544acb0((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), arg1);
+        NativeMethods.TablePtr->C2.hs_method_b544acb0((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), arg1);
     }
 
     public void taskComplete(global::Hosihikari.Binding.Bedrock.Interop.BackgroundTaskBase? arg0)
     {
-        NativeMethods.TablePtr->C1.hs_method_3b8836f3((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C2.hs_method_3b8836f3((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public void taskRegister(global::Hosihikari.Binding.Abi.SharedHandle? arg0)
     {
-        NativeMethods.TablePtr->C1.hs_method_2057464d((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C2.hs_method_2057464d((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
 
@@ -120,7 +120,7 @@ public sealed unsafe partial class InternalTaskGroup : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_7744aed9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_7744aed9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

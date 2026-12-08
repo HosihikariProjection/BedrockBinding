@@ -63,66 +63,66 @@ public sealed unsafe partial class PlayerListManager : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnAnyGameplayUsersRemovedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_dd9f826b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_dd9f826b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserAddedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d120ac10((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d120ac10((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserRemovedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fc5b2986((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fc5b2986((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnPlayerListEntryAdded_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_438f8d93((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_438f8d93((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnPlayerListEntryRemoved_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6a0471f4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6a0471f4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPacketSender_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_da2ed335((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_da2ed335((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPendingPlayerListRemovePacket_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9b3f60ef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9b3f60ef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerList_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c84dcc38((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c84dcc38((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerLocationReceiver_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_681e334b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_681e334b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerLocationSender_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_925fde63((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_925fde63((void*)__hosihikari_shim_handle);
     }
 
     public void removeByUUID(global::Hosihikari.Binding.Bedrock.Interop.mce.UUID uuid)
     {
-        NativeMethods.TablePtr->C2.hs_method_da031f65((void*)__hosihikari_shim_handle, (void*)uuid.Handle);
+        NativeMethods.TablePtr->C3.hs_method_da031f65((void*)__hosihikari_shim_handle, (void*)uuid.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

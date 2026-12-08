@@ -50,12 +50,12 @@ public sealed unsafe partial class InventoryPacketHandler : global::System.IDisp
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C1.hs_method_47ec30dc((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_47ec30dc((void*)__hosihikari_shim_handle);
     }
 
     public static InventoryPacketHandler? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_787d65b4();
+        var handle = NativeMethods.TablePtr->C2.hs_create_787d65b4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class InventoryPacketHandler : global::System.IDisp
 
     public static InventoryPacketHandler? Create(global::Hosihikari.Binding.Bedrock.Interop.InventoryPacketHandler arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_6e3d31f0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_6e3d31f0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class InventoryPacketHandler : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mPacket_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_65eb5569((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_65eb5569((void*)__hosihikari_shim_handle);
     }
 
 
@@ -106,7 +106,7 @@ public sealed unsafe partial class InventoryPacketHandler : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_33dbfc92((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_33dbfc92((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

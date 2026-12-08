@@ -50,7 +50,7 @@ public sealed unsafe partial class PositionTrackingDBServer : global::System.IDi
 
     public static PositionTrackingDBServer? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7e9f3f8d();
+        var handle = NativeMethods.TablePtr->C3.hs_create_7e9f3f8d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class PositionTrackingDBServer : global::System.IDi
 
     public static PositionTrackingDBServer? Create(global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.PositionTrackingDBServer arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d7ff99f3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_d7ff99f3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,37 +99,37 @@ public sealed unsafe partial class PositionTrackingDBServer : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mAsyncTaskGroup_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_93e0bfdf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_93e0bfdf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCallbackContext_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8b8e51a6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8b8e51a6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5fd02acf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5fd02acf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelStorage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9f3691f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9f3691f2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocalCache_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_16b21daf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_16b21daf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPendingUpdateQueue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f7285625((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f7285625((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -138,7 +138,7 @@ public sealed unsafe partial class PositionTrackingDBServer : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.PositionTrackingDBServer? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.PositionTrackingDBServer arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_7781374d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7781374d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -158,7 +158,7 @@ public sealed unsafe partial class PositionTrackingDBServer : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a6080821((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a6080821((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
 
     public static NetworkID? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerMessaging.NetworkID arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_e8412ec8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_e8412ec8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,12 +55,12 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d8dd95fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d8dd95fd((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? toJson()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0d9ec55e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0d9ec55e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_2aef02f1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_2aef02f1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

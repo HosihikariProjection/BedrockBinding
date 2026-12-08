@@ -42,7 +42,7 @@ public sealed unsafe partial class Registry : global::System.IDisposable
 
     public static Registry? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ccf3dd23();
+        var handle = NativeMethods.TablePtr->C3.hs_create_ccf3dd23();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class Registry : global::System.IDisposable
 
     public static Registry? Create(global::Hosihikari.Binding.Bedrock.Interop.Poi.Registry arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c5b5f3e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c5b5f3e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class Registry : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6f9e5d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8b7d76bc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8b7d76bc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk873d81_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8e667dab((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8e667dab((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd5eaad_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1d1fe5d0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1d1fe5d0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Poi.Registry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Poi.Registry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_e76121c4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e76121c4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class Registry : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_5fb04c10((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_5fb04c10((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
