@@ -238,7 +238,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         }
     }
 
-    public global::Hosihikari.Binding.Abi.SharedHandle? getLevelDataNonOwnerPointer(string levelId)
+    public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.NonOwnerPointer_LevelData_? getLevelDataNonOwnerPointer(string levelId)
     {
         var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(levelId);
         scoped global::System.Span<byte> __hs_stringBytes0;
@@ -253,8 +253,13 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_shared = NativeMethods.TablePtr->C1.hs_method_7930f7e7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
-            return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_7930f7e7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            if (__hs_handle == null)
+            {
+                NativeMethods.GetLastError();
+                return null;
+            }
+            return new global::Hosihikari.Binding.Bedrock.Interop.Bedrock.NonOwnerPointer_LevelData_((nint)__hs_handle);
         }
     }
 

@@ -74,9 +74,10 @@ public sealed unsafe partial class NetworkSessionOwner : global::System.IDisposa
         return new NetworkSessionOwner((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void createNetworkSession(nint transportLayer) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void createNetworkSession(int transportLayer)
+    {
+        NativeMethods.TablePtr->C2.hs_method_e15627ad((void*)__hosihikari_shim_handle, transportLayer);
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka4b08c_Address

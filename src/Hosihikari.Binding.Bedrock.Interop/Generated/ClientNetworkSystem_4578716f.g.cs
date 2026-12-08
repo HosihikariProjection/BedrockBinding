@@ -130,9 +130,17 @@ public sealed unsafe partial class ClientNetworkSystem : global::System.IDisposa
         get => (nint)NativeMethods.TablePtr->C0.hs_get_16a0403e((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint tryGetLocalNetworkId() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier? tryGetLocalNetworkId()
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_09e4418d((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier((nint)__hs_handle);
+    }
 
 
     // The native field type is not projected; this is the address of the field storage.

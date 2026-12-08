@@ -65,39 +65,39 @@ public sealed unsafe partial class HostMultiplayerArguments : global::System.IDi
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk198cfd_Address
+    public nint mConnectionDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_52daf3e7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2f81b24e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk4eb9ee_Address
+    public nint mLevelEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_48c9851e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c7bbfd2d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk655c0d_Address
+    public nint mPackIdToContentKey_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_463a1a7d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_728415cb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnka2bd24_Address
+    public nint mPackSettingsCache_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f0e6ea6b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_173bfd00((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkb0b241_Address
+    public nint mServerLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_99626fa8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_80a1b036((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkb9bcec_Address
+    public nint mTextFilteringProcessor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9add4113((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_901679ba((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.HostMultiplayerArguments? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.HostMultiplayerArguments arg0)
@@ -110,6 +110,7 @@ public sealed unsafe partial class HostMultiplayerArguments : global::System.IDi
         }
         return new global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.HostMultiplayerArguments((nint)__hs_handle, false);
     }
+
 
     public void Dispose()
     {

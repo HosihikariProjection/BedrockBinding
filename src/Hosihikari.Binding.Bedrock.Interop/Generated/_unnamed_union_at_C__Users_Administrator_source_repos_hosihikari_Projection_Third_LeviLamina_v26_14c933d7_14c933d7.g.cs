@@ -2,23 +2,23 @@
 #nullable enable
 #pragma warning disable CS0618
 
-namespace Hosihikari.Binding.Bedrock.Interop.RakNet.SystemAddress_Nested;
+namespace Hosihikari.Binding.Bedrock.Interop.AnimationComponentID_Nested;
 
 [global::System.Obsolete("BindingShim cannot project any member of this type; it is exported for type identity only.", false)]
-public sealed partial class _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_f0961fba
+public sealed partial class _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_14c933d7
 {
     private nint __hosihikari_shim_handle;
     private readonly bool _ownsHandle;
 
-    public _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_f0961fba(nint handle) : this(handle, true) { }
+    public _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_14c933d7(nint handle) : this(handle, true) { }
 
-    internal _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_f0961fba(nint handle, bool ownsHandle)
+    internal _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_14c933d7(nint handle, bool ownsHandle)
     {
         __hosihikari_shim_handle = handle;
         _ownsHandle = ownsHandle;
     }
 
-    public static _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_f0961fba Borrow(nint handle) => new _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_f0961fba(handle, false);
+    public static _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_14c933d7 Borrow(nint handle) => new _unnamed_union_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26_14c933d7(handle, false);
 
     public nint Handle => __hosihikari_shim_handle;
 
@@ -42,21 +42,28 @@ public sealed partial class _unnamed_union_at_C__Users_Administrator_source_repo
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public nint addr4
+    public ulong mActorUniqueId
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public nint addr6
+    public ulong mAllBits
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
-    public nint sa_stor
+    public ulong mAttachableIndex
+    {
+        get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
+        set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
+    }
+
+    [global::System.Obsolete("BindingShim cannot project this member: the native name is not a valid C++ qualified name.", false)]
+    public ulong mSubClientId
     {
         get => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");
         set => throw new global::System.NotSupportedException("BindingShim cannot project this member: the native name is not a valid C++ qualified name.");

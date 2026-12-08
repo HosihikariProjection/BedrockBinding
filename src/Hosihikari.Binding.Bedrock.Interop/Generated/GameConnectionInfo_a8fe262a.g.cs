@@ -40,42 +40,158 @@ public sealed unsafe partial class GameConnectionInfo : global::System.IDisposab
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_312c54bf((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint connectionType, nint transportType, nint ipAddress, int port) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(short connectionType, int transportType, string ipAddress, int port)
+    {
+        var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(ipAddress);
+        scoped global::System.Span<byte> __hs_stringBytes2;
+        if (__hs_stringByteCount2 <= 256)
+        {
+            __hs_stringBytes2 = stackalloc byte[__hs_stringByteCount2 == 0 ? 1 : __hs_stringByteCount2];
+        }
+        else
+        {
+            __hs_stringBytes2 = new byte[__hs_stringByteCount2];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(ipAddress, __hs_stringBytes2);
+        fixed (byte* __hs_stringData2 = __hs_stringBytes2)
+        {
+            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_121cbb91((void*)__hosihikari_shim_handle, connectionType, transportType, __hs_stringData2, (nuint)__hs_stringByteCount2, port);
+            if (__hs_handle == null)
+            {
+                NativeMethods.GetLastError();
+                return null;
+            }
+            return (nint)__hs_handle;
+        }
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint connectionType, nint transportType, nint ipAddress, int port, nint serverInfo) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(short connectionType, int transportType, string ipAddress, int port, global::Hosihikari.Binding.Bedrock.Interop.ThirdPartyInfo serverInfo)
+    {
+        var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(ipAddress);
+        scoped global::System.Span<byte> __hs_stringBytes2;
+        if (__hs_stringByteCount2 <= 256)
+        {
+            __hs_stringBytes2 = stackalloc byte[__hs_stringByteCount2 == 0 ? 1 : __hs_stringByteCount2];
+        }
+        else
+        {
+            __hs_stringBytes2 = new byte[__hs_stringByteCount2];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(ipAddress, __hs_stringBytes2);
+        fixed (byte* __hs_stringData2 = __hs_stringBytes2)
+        {
+            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9844f92f((void*)__hosihikari_shim_handle, connectionType, transportType, __hs_stringData2, (nuint)__hs_stringByteCount2, port, (void*)serverInfo.Handle);
+            if (__hs_handle == null)
+            {
+                NativeMethods.GetLastError();
+                return null;
+            }
+            return (nint)__hs_handle;
+        }
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint connectionType, nint netherNetId) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(short connectionType, global::Hosihikari.Binding.Bedrock.Interop.NetherNet.NetworkID netherNetId)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_82911986((void*)__hosihikari_shim_handle, connectionType, (void*)netherNetId.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
     public void _dtor()
     {
         NativeMethods.TablePtr->C3.hs_method_4f13367c((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static GameConnectionInfo Create() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static GameConnectionInfo? Create()
+    {
+        var handle = NativeMethods.TablePtr->C3.hs_create_5ed40bec();
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static GameConnectionInfo Create(nint connectionType, nint transportType, nint ipAddress, int port) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        return new GameConnectionInfo((nint)handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static GameConnectionInfo Create(nint connectionType, nint transportType, nint ipAddress, int port, nint serverInfo) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static GameConnectionInfo? Create(short connectionType, int transportType, string ipAddress, int port)
+    {
+        var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(ipAddress);
+        scoped global::System.Span<byte> __hs_stringBytes2;
+        if (__hs_stringByteCount2 <= 256)
+        {
+            __hs_stringBytes2 = stackalloc byte[__hs_stringByteCount2 == 0 ? 1 : __hs_stringByteCount2];
+        }
+        else
+        {
+            __hs_stringBytes2 = new byte[__hs_stringByteCount2];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(ipAddress, __hs_stringBytes2);
+        fixed (byte* __hs_stringData2 = __hs_stringBytes2)
+        {
+            var handle = NativeMethods.TablePtr->C3.hs_create_6bb863a2(connectionType, transportType, __hs_stringData2, (nuint)__hs_stringByteCount2, port);
+            if (handle == null)
+            {
+                NativeMethods.GetLastError();
+                return null;
+            }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static GameConnectionInfo Create(nint connectionType, nint netherNetId) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+            return new GameConnectionInfo((nint)handle);
+        }
+    }
+
+    public static GameConnectionInfo? Create(short connectionType, int transportType, string ipAddress, int port, global::Hosihikari.Binding.Bedrock.Interop.ThirdPartyInfo serverInfo)
+    {
+        var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(ipAddress);
+        scoped global::System.Span<byte> __hs_stringBytes2;
+        if (__hs_stringByteCount2 <= 256)
+        {
+            __hs_stringBytes2 = stackalloc byte[__hs_stringByteCount2 == 0 ? 1 : __hs_stringByteCount2];
+        }
+        else
+        {
+            __hs_stringBytes2 = new byte[__hs_stringByteCount2];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(ipAddress, __hs_stringBytes2);
+        fixed (byte* __hs_stringData2 = __hs_stringBytes2)
+        {
+            var handle = NativeMethods.TablePtr->C3.hs_create_9361f2f7(connectionType, transportType, __hs_stringData2, (nuint)__hs_stringByteCount2, port, (void*)serverInfo.Handle);
+            if (handle == null)
+            {
+                NativeMethods.GetLastError();
+                return null;
+            }
+
+            return new GameConnectionInfo((nint)handle);
+        }
+    }
+
+    public static GameConnectionInfo? Create(short connectionType, global::Hosihikari.Binding.Bedrock.Interop.NetherNet.NetworkID netherNetId)
+    {
+        var handle = NativeMethods.TablePtr->C3.hs_create_c67f9ccf(connectionType, (void*)netherNetId.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new GameConnectionInfo((nint)handle);
+    }
 
     public static GameConnectionInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.Social.GameConnectionInfo arg0)
     {

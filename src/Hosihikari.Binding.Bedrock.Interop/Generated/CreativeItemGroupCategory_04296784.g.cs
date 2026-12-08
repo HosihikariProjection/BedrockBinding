@@ -62,13 +62,27 @@ public sealed unsafe partial class CreativeItemGroupCategory : global::System.ID
     public nint addAnonymousGroup() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint addChildGroup(nint name, nint icon) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.CreativeGroupInfo? addChildGroup(global::Hosihikari.Binding.Bedrock.Interop.HashedString name, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance icon)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_17e4e405((void*)__hosihikari_shim_handle, (void*)name.Handle, (void*)icon.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.CreativeGroupInfo((nint)__hs_handle, false);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getChildGroup(nint name) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.CreativeGroupInfo? getChildGroup(global::Hosihikari.Binding.Bedrock.Interop.HashedString name)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3a5e7486((void*)__hosihikari_shim_handle, (void*)name.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.CreativeGroupInfo((nint)__hs_handle, false);
+    }
 
     public byte mCategory
     {

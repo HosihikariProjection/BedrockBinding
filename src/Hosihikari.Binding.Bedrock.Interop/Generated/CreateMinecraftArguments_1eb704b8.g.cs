@@ -65,21 +65,21 @@ public sealed unsafe partial class CreateMinecraftArguments : global::System.IDi
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk8a233a_Address
+    public nint mEducationOptions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b4f03201((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_650e26cc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk8c6b52_Address
+    public nint mRealTimer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a254f021((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a9b05afd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk9de261_Address
+    public nint mSimTimer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f5704083((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7768b243((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateMinecraftArguments? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateMinecraftArguments arg0)
@@ -92,6 +92,7 @@ public sealed unsafe partial class CreateMinecraftArguments : global::System.IDi
         }
         return new global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateMinecraftArguments((nint)__hs_handle, false);
     }
+
 
     public void Dispose()
     {

@@ -49,60 +49,60 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
     public int mChunkSide
     {
         get => NativeMethods.TablePtr->C3.hs_get_31c0dec9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_31c0dec9((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C4.hs_set_31c0dec9((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mDimension
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a1bd0b3e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a1bd0b3e((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a1bd0b3e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a1bd0b3e((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public nint mLevel
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5bb38604((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5bb38604((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5bb38604((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5bb38604((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public nint mLevelChunkBuilderData
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_94eba7d8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_94eba7d8((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_94eba7d8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_94eba7d8((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnLevelStorageAppSuspendSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a804f509((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a804f509((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSaveSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_00bc2a26((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_00bc2a26((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOwnedParent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b2688a70((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b2688a70((void*)__hosihikari_shim_handle);
     }
 
     public nint mParent
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_447163df((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_447163df((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_447163df((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_447163df((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mShuttingDown_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9431750c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9431750c((void*)__hosihikari_shim_handle);
     }
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.Dimension dimension, uint seed, global::Hosihikari.Binding.Bedrock.Interop.Biome? overrideBiome)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7c79bd43((void*)__hosihikari_shim_handle, (void*)dimension.Handle, seed, (void*)(overrideBiome?.Handle ?? 0));
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7c79bd43((void*)__hosihikari_shim_handle, (void*)dimension.Handle, seed, (void*)(overrideBiome?.Handle ?? 0));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -117,12 +117,12 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public void _decorateWorldGenPostProcess(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, global::Hosihikari.Binding.Bedrock.Interop.LevelChunk lc, global::Hosihikari.Binding.Bedrock.Interop.BlockSource source, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        NativeMethods.TablePtr->C3.hs_method_33d5602e((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)lc.Handle, (void*)source.Handle, (void*)random.Handle);
+        NativeMethods.TablePtr->C4.hs_method_33d5602e((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)lc.Handle, (void*)source.Handle, (void*)random.Handle);
     }
 
     public bool _decorationPostProcessChunk(global::Hosihikari.Binding.Bedrock.Interop.ChunkViewSource neighborhood)
     {
-        return NativeMethods.TablePtr->C3.hs_method_779b37c0((void*)__hosihikari_shim_handle, (void*)neighborhood.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_779b37c0((void*)__hosihikari_shim_handle, (void*)neighborhood.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -147,7 +147,7 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public void _loadChunk(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk, bool forceImmediateReplacementDataLoad)
     {
-        NativeMethods.TablePtr->C3.hs_method_241735a8((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle, forceImmediateReplacementDataLoad);
+        NativeMethods.TablePtr->C4.hs_method_241735a8((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle, forceImmediateReplacementDataLoad);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -156,7 +156,7 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public void _prepareHeights(global::Hosihikari.Binding.Bedrock.Interop.BlockVolume box, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos, nint ZXheights, bool factorInBeardsAndShavers)
     {
-        NativeMethods.TablePtr->C3.hs_method_e9204a96((void*)__hosihikari_shim_handle, (void*)box.Handle, (void*)chunkPos.Handle, (void*)ZXheights, factorInBeardsAndShavers);
+        NativeMethods.TablePtr->C4.hs_method_e9204a96((void*)__hosihikari_shim_handle, (void*)box.Handle, (void*)chunkPos.Handle, (void*)ZXheights, factorInBeardsAndShavers);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -165,7 +165,7 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public static TheEndGenerator? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b8b12074();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b8b12074();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -177,7 +177,7 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public static TheEndGenerator? Create(global::Hosihikari.Binding.Bedrock.Interop.Dimension dimension, uint seed, global::Hosihikari.Binding.Bedrock.Interop.Biome? overrideBiome)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_070d8b4b((void*)dimension.Handle, seed, (void*)(overrideBiome?.Handle ?? 0));
+        var handle = NativeMethods.TablePtr->C4.hs_create_070d8b4b((void*)dimension.Handle, seed, (void*)(overrideBiome?.Handle ?? 0));
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -189,22 +189,22 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public void decorateWorldGenLoadChunk(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, global::Hosihikari.Binding.Bedrock.Interop.LevelChunk lc, global::Hosihikari.Binding.Bedrock.Interop.BlockVolumeTarget target, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos pos)
     {
-        NativeMethods.TablePtr->C3.hs_method_c9363f18((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)lc.Handle, (void*)target.Handle, (void*)random.Handle, (void*)pos.Handle);
+        NativeMethods.TablePtr->C4.hs_method_c9363f18((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)lc.Handle, (void*)target.Handle, (void*)random.Handle, (void*)pos.Handle);
     }
 
     public void decorateWorldGenPostProcess(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, global::Hosihikari.Binding.Bedrock.Interop.LevelChunk lc, global::Hosihikari.Binding.Bedrock.Interop.BlockSource source, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        NativeMethods.TablePtr->C3.hs_method_186a9284((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)lc.Handle, (void*)source.Handle, (void*)random.Handle);
+        NativeMethods.TablePtr->C4.hs_method_186a9284((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)lc.Handle, (void*)source.Handle, (void*)random.Handle);
     }
 
     public bool decorationPostProcessChunk(global::Hosihikari.Binding.Bedrock.Interop.ChunkViewSource neighborhood)
     {
-        return NativeMethods.TablePtr->C3.hs_method_b29b01e6((void*)__hosihikari_shim_handle, (void*)neighborhood.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_b29b01e6((void*)__hosihikari_shim_handle, (void*)neighborhood.Handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? findSpawnPosition()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2e00d4b0((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2e00d4b0((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -216,12 +216,12 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint generatorHelpersPool_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_77b35c7c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_77b35c7c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeArea? getBiomeArea(global::Hosihikari.Binding.Bedrock.Interop.BoundingBox area, uint scale)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_97beb34a((void*)__hosihikari_shim_handle, (void*)area.Handle, scale);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_97beb34a((void*)__hosihikari_shim_handle, (void*)area.Handle, scale);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -232,7 +232,7 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeSource? getBiomeSource()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_65dbcd10((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_65dbcd10((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -243,7 +243,7 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldGenerator_Nested.BlockVolumeDimensions? getBlockVolumeDimensions()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_913d6066((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_913d6066((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -254,7 +254,7 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public float getIslandHeightValue(int chunkX, int chunkZ, int cellOffsetX, int cellOffsetZ)
     {
-        return NativeMethods.TablePtr->C3.hs_method_a323abf7((void*)__hosihikari_shim_handle, chunkX, chunkZ, cellOffsetX, cellOffsetZ);
+        return NativeMethods.TablePtr->C4.hs_method_a323abf7((void*)__hosihikari_shim_handle, chunkX, chunkZ, cellOffsetX, cellOffsetZ);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'DividedPos2d<4>' is not a known bindable declaration.", false)]
@@ -263,95 +263,95 @@ public sealed unsafe partial class TheEndGenerator : global::System.IDisposable
 
     public void loadChunk(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk, bool forceImmediateReplacementDataLoad)
     {
-        NativeMethods.TablePtr->C3.hs_method_7c1aee10((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle, forceImmediateReplacementDataLoad);
+        NativeMethods.TablePtr->C4.hs_method_7c1aee10((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle, forceImmediateReplacementDataLoad);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBiomeSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_48792db8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_48792db8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIslandNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c7eccb64((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c7eccb64((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLPerlinNoise1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c72624ea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c72624ea((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLPerlinNoise2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_86d96966((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_86d96966((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaterialAdjNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_85a60bf9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_85a60bf9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPerlinNoise1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5a318798((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5a318798((void*)__hosihikari_shim_handle);
     }
 
     public void postProcessMobsAt(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, int chunkWestBlock, int chunkNorthBlock, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        NativeMethods.TablePtr->C3.hs_method_44379d73((void*)__hosihikari_shim_handle, (void*)region.Handle, chunkWestBlock, chunkNorthBlock, (void*)random.Handle);
+        NativeMethods.TablePtr->C4.hs_method_44379d73((void*)__hosihikari_shim_handle, (void*)region.Handle, chunkWestBlock, chunkNorthBlock, (void*)random.Handle);
     }
 
     public void prepareHeights(global::Hosihikari.Binding.Bedrock.Interop.BlockVolume box, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos, nint ZXheights, bool factorInBeardsAndShavers)
     {
-        NativeMethods.TablePtr->C3.hs_method_b2dd868d((void*)__hosihikari_shim_handle, (void*)box.Handle, (void*)chunkPos.Handle, (void*)ZXheights, factorInBeardsAndShavers);
+        NativeMethods.TablePtr->C4.hs_method_b2dd868d((void*)__hosihikari_shim_handle, (void*)box.Handle, (void*)chunkPos.Handle, (void*)ZXheights, factorInBeardsAndShavers);
     }
 
     public bool structurePostProcessChunk(global::Hosihikari.Binding.Bedrock.Interop.ChunkViewSource neighborhoodIn)
     {
-        return NativeMethods.TablePtr->C3.hs_method_606fd899((void*)__hosihikari_shim_handle, (void*)neighborhoodIn.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_606fd899((void*)__hosihikari_shim_handle, (void*)neighborhoodIn.Handle) != 0;
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActiveStructureInstanceCreateCount_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e5fdb243((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e5fdb243((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCreateStructuresAndVisitedPositionsMutex_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_19d6fe2b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_19d6fe2b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureFeatureRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b04f2a7d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b04f2a7d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureInstanceWaitVar_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_163f23a6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_163f23a6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mThreadLocalHeightmapProvider_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_de2eb014((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_de2eb014((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVisitedPositions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8c4d1ca4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8c4d1ca4((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()

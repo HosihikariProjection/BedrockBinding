@@ -3,6 +3,7 @@ param(
     [string]$ServerRoot,
     [string]$Configuration = "win-x64-server",
     [string]$Output = "artifacts/runtime-smoke",
+    [string]$LeviLaminaRoot = "",
     [int]$TimeoutSeconds = 180
 )
 
@@ -11,6 +12,11 @@ $ErrorActionPreference = "Stop"
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $ServerRoot = (Resolve-Path $ServerRoot).Path
 $Output = if ([System.IO.Path]::IsPathRooted($Output)) { $Output } else { Join-Path $RepoRoot $Output }
+if ([string]::IsNullOrWhiteSpace($LeviLaminaRoot)) {
+    $LeviLaminaRoot = (Resolve-Path (Join-Path $RepoRoot "..\Third\LeviLamina")).Path
+} else {
+    $LeviLaminaRoot = (Resolve-Path $LeviLaminaRoot).Path
+}
 
 $ServerExecutable = Join-Path $ServerRoot "bedrock_server_mod.exe"
 if (-not (Test-Path $ServerExecutable)) {
@@ -21,7 +27,7 @@ dotnet build (Join-Path $RepoRoot "Hosihikari.Binding.Bedrock.slnx") -c Release 
 if ($LASTEXITCODE -ne 0) {
     throw "dotnet build failed with exit code $LASTEXITCODE."
 }
-& (Join-Path $RepoRoot "native\BindingShim\build.ps1") -Configuration $Configuration -Output (Join-Path $Output "Hosihikari.Binding.Bedrock.Shim.dll")
+& (Join-Path $RepoRoot "native\BindingShim\build.ps1") -Configuration $Configuration -Output (Join-Path $Output "Hosihikari.Binding.Bedrock.Shim.dll") -LeviLaminaRoot $LeviLaminaRoot
 if ($LASTEXITCODE -ne 0) {
     throw "the shim build failed with exit code $LASTEXITCODE."
 }

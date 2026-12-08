@@ -65,93 +65,93 @@ public sealed unsafe partial class CreateLevelArguments : global::System.IDispos
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk225d95_Address
+    public nint mCommandManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_846b6baa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a3cdc2e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk2a1330_Address
+    public nint mCreateAutomationTree_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ce4ce38f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ecaa8af3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk5af719_Address
+    public nint mCreateEntitySystemsManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4a1ca45a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_31dacf76((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk64300b_Address
+    public nint mCreateLevelCrashDumpManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1dabc69e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_81516cb7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk78eaf4_Address
+    public nint mCreateLevelSoundManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cd9ac6b9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6e73bf57((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnka900dc_Address
+    public nint mEntityAttackValidationSettings_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_17c33e8e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f894fd67((void*)__hosihikari_shim_handle);
+    }
+
+    public bool mInitLevelWithBlockNetworkIdsAreHashes
+    {
+        get => NativeMethods.TablePtr->C3.hs_get_8fea4916((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_8fea4916((void*)__hosihikari_shim_handle, value);
+    }
+
+    public bool mIsTrialMode
+    {
+        get => NativeMethods.TablePtr->C3.hs_get_834fa48d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_834fa48d((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkbc6165_Address
+    public nint mLevelData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0962270e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1e6edd37((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkbe853f_Address
+    public nint mLevelEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_963fb3e5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d1a99f56((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkbf27dc_Address
+    public nint mServerItemRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1803d5ea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fe43deef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkcb4a1a_Address
+    public nint mStorage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9c3a348((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_564630ca((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkd2d5e8_Address
+    public nint mTickingAreaLimitPolicy_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e6783160((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1bc65604((void*)__hosihikari_shim_handle);
+    }
+
+    public bool mUseClientSideGeneration
+    {
+        get => NativeMethods.TablePtr->C3.hs_get_fe0d5337((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_fe0d5337((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkf17664_Address
+    public nint mValidator_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_33065091((void*)__hosihikari_shim_handle);
-    }
-
-    // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkf7633a_Address
-    {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_61ba8a50((void*)__hosihikari_shim_handle);
-    }
-
-    // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkfaab22_Address
-    {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a180c711((void*)__hosihikari_shim_handle);
-    }
-
-    // The native field type is not projected; this is the address of the field storage.
-    public nint mUnkfba805_Address
-    {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7120ca40((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ca2fc1fb((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateLevelArguments? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateLevelArguments arg0)
@@ -164,6 +164,7 @@ public sealed unsafe partial class CreateLevelArguments : global::System.IDispos
         }
         return new global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateLevelArguments((nint)__hs_handle, false);
     }
+
 
     public void Dispose()
     {

@@ -48,9 +48,16 @@ public sealed unsafe partial class CreativeContentPacket : global::System.IDispo
     public nint __read(nint stream, nint reflectionCtx) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _ctor(nint payload) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.CreativeContentPacketPayload payload)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_83493ca8((void*)__hosihikari_shim_handle, (void*)payload.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return (nint)__hs_handle;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _disallowBatching() =>
@@ -116,9 +123,17 @@ public sealed unsafe partial class CreativeContentPacket : global::System.IDispo
         return new CreativeContentPacket((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public static CreativeContentPacket Create(nint payload) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public static CreativeContentPacket? Create(global::Hosihikari.Binding.Bedrock.Interop.CreativeContentPacketPayload payload)
+    {
+        var handle = NativeMethods.TablePtr->C1.hs_create_5e3876f0((void*)payload.Handle);
+        if (handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+
+        return new CreativeContentPacket((nint)handle);
+    }
 
     public static CreativeContentPacket? Create(global::Hosihikari.Binding.Bedrock.Interop.CreativeContentPacket arg0)
     {

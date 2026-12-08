@@ -26,7 +26,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: LiteLDev/LeviLamina
-          ref: b6b6bbf005203eea9eace18ce3e5967970a6795d
+          ref: 9a5a19c926acf78118e0bb93c5e02276d64f114b
           path: Third/LeviLamina
 
       - uses: xmake-io/github-action-setup-xmake@v1
