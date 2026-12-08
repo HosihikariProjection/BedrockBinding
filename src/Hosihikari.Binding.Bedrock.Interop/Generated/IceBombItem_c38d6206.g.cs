@@ -155,8 +155,8 @@ public sealed unsafe partial class IceBombItem : global::System.IDisposable
 
     public int mAtlasFrame
     {
-        get => NativeMethods.TablePtr->C1.hs_get_5a34809f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_5a34809f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_5a34809f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_5a34809f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.

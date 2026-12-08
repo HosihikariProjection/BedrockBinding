@@ -78,12 +78,12 @@ public sealed unsafe partial class AudioTrack : global::System.IDisposable
 
     public void AddSink(nint sink)
     {
-        NativeMethods.TablePtr->C4.hs_method_136db1be((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_136db1be((void*)__hosihikari_shim_handle, (void*)sink);
     }
 
     public static AudioTrack? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ee15b809();
+        var handle = NativeMethods.TablePtr->C5.hs_create_ee15b809();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,7 +95,7 @@ public sealed unsafe partial class AudioTrack : global::System.IDisposable
 
     public static AudioTrack? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrack arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_8f2624a1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_8f2624a1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class AudioTrack : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSourceInterface? GetSource()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_daa6d686((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_daa6d686((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,17 +122,17 @@ public sealed unsafe partial class AudioTrack : global::System.IDisposable
 
     public void OnChanged()
     {
-        NativeMethods.TablePtr->C4.hs_method_1224adbb((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_1224adbb((void*)__hosihikari_shim_handle);
     }
 
     public void RemoveSink(nint sink)
     {
-        NativeMethods.TablePtr->C4.hs_method_fe76bf0b((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_fe76bf0b((void*)__hosihikari_shim_handle, (void*)sink);
     }
 
     public string kind()
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_ffc2f666((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_ffc2f666((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -166,7 +166,7 @@ public sealed unsafe partial class AudioTrack : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_c43baa10((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_c43baa10((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

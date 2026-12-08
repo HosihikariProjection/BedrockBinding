@@ -50,7 +50,7 @@ public sealed unsafe partial class AudioObserver : global::System.IDisposable
 
     public static AudioObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSourceInterface_Nested.AudioObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ae2b721b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ae2b721b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class AudioObserver : global::System.IDisposable
 
     public void OnSetVolume(double volume)
     {
-        NativeMethods.TablePtr->C4.hs_method_83ec8839((void*)__hosihikari_shim_handle, volume);
+        NativeMethods.TablePtr->C5.hs_method_83ec8839((void*)__hosihikari_shim_handle, volume);
     }
 
 

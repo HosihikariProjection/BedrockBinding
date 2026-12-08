@@ -19855,6 +19855,7 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_8ba93a4b;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_114150b0;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_d4790ca4;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_ab9bdcae;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_27141ae1;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_c44fe16b;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_get_9cecd309;
@@ -30009,12 +30010,12 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, int, void*> hs_method_4d18058c;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_method_a34a0dc0;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_method_6495741f;
-        public delegate* unmanaged[Cdecl]<void*, void> hs_method_5ea0fa83;
     }
 
     [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
     internal struct TableChunk1
     {
+        public delegate* unmanaged[Cdecl]<void*, void> hs_method_5ea0fa83;
         public delegate* unmanaged[Cdecl]<void*, void*, void*, byte, void*> hs_method_33f1ec27;
         public delegate* unmanaged[Cdecl]<void*, void*, void*, void*, byte, void*> hs_method_7a30d28e;
         public delegate* unmanaged[Cdecl]<void*, void*, void*, void*, int> hs_method_b6d561e1;
@@ -56299,6 +56300,7 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_9a186ade;
         public delegate* unmanaged[Cdecl]<void*, void*, void*, void*> hs_method_65a81214;
         public delegate* unmanaged[Cdecl]<void*, void*, int> hs_method_3abd1ba5;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_72600f02;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_61a3ae54;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_119737c9;
         public delegate* unmanaged[Cdecl]<void*, void*, void*, byte, void*> hs_method_36b3f688;
@@ -60013,13 +60015,13 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, byte, void> hs_set_9a85a105;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_get_38b08b3c;
         public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_38b08b3c;
-        public delegate* unmanaged[Cdecl]<void*, int> hs_get_5a34809f;
-        public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_5a34809f;
     }
 
     [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
     internal struct TableChunk2
     {
+        public delegate* unmanaged[Cdecl]<void*, int> hs_get_5a34809f;
+        public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_5a34809f;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_6b224207;
         public delegate* unmanaged[Cdecl]<void*, int> hs_get_6367ffb3;
         public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_6367ffb3;
@@ -60713,6 +60715,7 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_a2f2e74c;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_5feac75d;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_a5ef4387;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_e38e8204;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_2c62a4f7;
         public delegate* unmanaged[Cdecl]<void*, int> hs_get_4a615e25;
         public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_4a615e25;
@@ -90017,14 +90020,14 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_a6e6575b;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_d3453e24;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_a6d1fd28;
-        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_6ce20cff;
-        public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_5bd005bc;
-        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_0fc58e79;
     }
 
     [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
     internal struct TableChunk3
     {
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_6ce20cff;
+        public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_5bd005bc;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_0fc58e79;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_dd9f826b;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_d120ac10;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_fc5b2986;
@@ -97330,6 +97333,7 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_3670beab;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_fcff4fe3;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_5909b708;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_7a07139a;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_37795803;
         public delegate* unmanaged[Cdecl]<void*, int> hs_get_e6de2eaf;
         public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_e6de2eaf;
@@ -106254,6 +106258,7 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_32590b74;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_20f8cfa7;
         public delegate* unmanaged[Cdecl]<void*, void*, bool*, void*> hs_method_8b6b7664;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_b986e9e2;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_6e4e6179;
         public delegate* unmanaged[Cdecl]<void*> hs_create_76cd4cc5;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_08eed61b;
@@ -120020,16 +120025,16 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, byte> hs_get_52a53b55;
         public delegate* unmanaged[Cdecl]<void*, byte, void> hs_set_52a53b55;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_get_086d1e9e;
-        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_086d1e9e;
-        public delegate* unmanaged[Cdecl]<void*, byte> hs_get_4bf24df5;
-        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_4bf24df5;
-        public delegate* unmanaged[Cdecl]<void*, int> hs_get_d63bb1c7;
-        public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_d63bb1c7;
     }
 
     [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
     internal struct TableChunk4
     {
+        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_086d1e9e;
+        public delegate* unmanaged[Cdecl]<void*, byte> hs_get_4bf24df5;
+        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_4bf24df5;
+        public delegate* unmanaged[Cdecl]<void*, int> hs_get_d63bb1c7;
+        public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_d63bb1c7;
         public delegate* unmanaged[Cdecl]<void*, short> hs_get_d4fd9491;
         public delegate* unmanaged[Cdecl]<void*, short, void> hs_set_d4fd9491;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_get_9553c52d;
@@ -128508,7 +128513,12 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_b88ac6f0;
         public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_aa139cc8;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_3a137881;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_cff907f8;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_92b8782f;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_c4ab27cc;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_f767b0c2;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_e2a4e188;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_ca9f28b2;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_c22303ea;
         public delegate* unmanaged[Cdecl]<void*> hs_create_f442b50b;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_fee92cf2;
@@ -150020,6 +150030,11 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, double, void> hs_method_03ecd644;
         public delegate* unmanaged[Cdecl]<void*, void*, void> hs_method_646554b4;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_2e8d8516;
+    }
+
+    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
+    internal struct TableChunk5
+    {
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_ae2b721b;
         public delegate* unmanaged[Cdecl]<void*, double, void> hs_method_83ec8839;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_c43baa10;
@@ -150030,11 +150045,6 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void> hs_method_1224adbb;
         public delegate* unmanaged[Cdecl]<void*, void*, void> hs_method_fe76bf0b;
         public delegate* unmanaged[Cdecl]<void*, global::Hosihikari.Binding.Abi.StringView> hs_method_ffc2f666;
-    }
-
-    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
-    internal struct TableChunk5
-    {
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_e6d4e2a0;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_6c7c02d9;
         public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_6295e0b0;

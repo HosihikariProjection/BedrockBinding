@@ -183,12 +183,12 @@ public sealed unsafe partial class PlayerListEntry : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mXUID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6ce20cff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ce20cff((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.PlayerListEntry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PlayerListEntry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5bd005bc((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5bd005bc((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
