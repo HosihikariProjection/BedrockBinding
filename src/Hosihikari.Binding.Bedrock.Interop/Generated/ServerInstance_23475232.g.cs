@@ -182,9 +182,9 @@ public sealed unsafe partial class ServerInstance : global::System.IDisposable
     public static bool _useClientSideChunkGeneration(nint levelData) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: return type 'brstd::move_only_function<bool (ServerInstanceInitArguments::HostMultiplayerArguments &&) const>' is not supported.", false)]
     public static nint createHostMultiplayerCallback(nint instance, nint networkServerConfig, nint hostPublicKey, int maxChunkRadius, bool shouldAnnounce, nint serverNetworkOptions) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: return type 'brstd::move_only_function<bool (ServerInstanceInitArguments::HostMultiplayerArguments &&) const>' is not supported.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint createServerLevelCallback(nint ops) =>

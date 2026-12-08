@@ -65,9 +65,9 @@ public sealed unsafe partial class CreateNetworkSystemArguments : global::System
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk5e8151_Address
+    public nint mScheduler_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cc8c005a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5744ae01((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateNetworkSystemArguments? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateNetworkSystemArguments arg0)

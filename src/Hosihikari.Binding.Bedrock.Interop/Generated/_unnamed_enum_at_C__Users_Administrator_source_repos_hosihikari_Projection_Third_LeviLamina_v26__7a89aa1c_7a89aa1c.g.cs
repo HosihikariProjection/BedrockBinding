@@ -4,7 +4,7 @@
 
 namespace Hosihikari.Binding.Bedrock.Interop.Json;
 
-public enum _unnamed_enum_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26__29bd798e : int
+public enum _unnamed_enum_at_C__Users_Administrator_source_repos_hosihikari_Projection_Third_LeviLamina_v26__7a89aa1c : int
 {
     UintToStringBufferSize = 25,
 }

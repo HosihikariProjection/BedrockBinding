@@ -40,18 +40,6 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
         return __hs_handle;
     }
 
-    public static NetworkID? Create()
-    {
-        var handle = NativeMethods.TablePtr->C2.hs_create_da3e4880();
-        if (handle == null)
-        {
-            NativeMethods.GetLastError();
-            return null;
-        }
-
-        return new NetworkID((nint)handle);
-    }
-
     public static NetworkID? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerMessaging.NetworkID arg0)
     {
         var handle = NativeMethods.TablePtr->C2.hs_create_e8412ec8((void*)arg0.Handle);
@@ -65,25 +53,22 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
     }
 
     // The native field type is not projected; this is the address of the field storage.
-    public nint mUnk16c1ef_Address
+    public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1199ea3d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d8dd95fd((void*)__hosihikari_shim_handle);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.PlayerMessaging.NetworkID? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PlayerMessaging.NetworkID arg0)
+    public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? toJson()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_2f2eab02((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0d9ec55e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
             return null;
         }
-        return new global::Hosihikari.Binding.Bedrock.Interop.PlayerMessaging.NetworkID((nint)__hs_handle, false);
+        return new global::Hosihikari.Binding.Bedrock.Interop.Json.Value((nint)__hs_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint toJson() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
     public void Dispose()
     {

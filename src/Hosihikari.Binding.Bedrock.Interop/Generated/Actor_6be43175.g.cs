@@ -448,9 +448,10 @@ public sealed unsafe partial class Actor : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_efb090e5((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _lerpMotion(nint delta) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _lerpMotion(global::Hosihikari.Binding.Bedrock.Interop.Vec3 delta)
+    {
+        NativeMethods.TablePtr->C0.hs_method_f227ccc2((void*)__hosihikari_shim_handle, (void*)delta.Handle);
+    }
 
     public bool _load(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag, global::Hosihikari.Binding.Bedrock.Interop.DataLoadHelper dataLoadHelper)
     {

@@ -76,25 +76,29 @@ public sealed unsafe partial class RakNetConnector : global::System.IDisposable
     public void _closeNetworkConnection(nint id) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _connect(nint primaryConnection, nint backupConnection, nint arg2) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _connect(global::Hosihikari.Binding.Bedrock.Interop.Social.GameConnectionInfo primaryConnection, global::Hosihikari.Binding.Bedrock.Interop.Social.GameConnectionInfo backupConnection, global::Hosihikari.Binding.Abi.SharedHandle? arg2)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_2cc13318((void*)__hosihikari_shim_handle, (void*)primaryConnection.Handle, (void*)backupConnection.Handle, arg2?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData)) != 0;
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public void _disconnect() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public void _disconnect()
+    {
+        NativeMethods.TablePtr->C3.hs_method_43c1c275((void*)__hosihikari_shim_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getConnectedGameInfo() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public ushort _getIPv4Port() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public ushort _getIPv4Port()
+    {
+        return NativeMethods.TablePtr->C3.hs_method_57931ca3((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public ushort _getIPv6Port() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public ushort _getIPv6Port()
+    {
+        return NativeMethods.TablePtr->C3.hs_method_232e4e28((void*)__hosihikari_shim_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getLocalIp() =>
@@ -104,9 +108,10 @@ public sealed unsafe partial class RakNetConnector : global::System.IDisposable
     public nint _getNetworkIdentifier() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint _getNetworkType() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public int _getNetworkType()
+    {
+        return NativeMethods.TablePtr->C3.hs_method_f7afd5fb((void*)__hosihikari_shim_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint _getPeer_195dccd0() =>
@@ -116,13 +121,15 @@ public sealed unsafe partial class RakNetConnector : global::System.IDisposable
     public nint _getPeer_26275a38() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public ushort _getPort() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public ushort _getPort()
+    {
+        return NativeMethods.TablePtr->C3.hs_method_b30d561f((void*)__hosihikari_shim_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool _host(nint definition, nint arg1) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool _host(global::Hosihikari.Binding.Bedrock.Interop.ConnectionDefinition definition, global::Hosihikari.Binding.Bedrock.Interop.PrivateKeyManager arg1)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_7c1cac4b((void*)__hosihikari_shim_handle, (void*)definition.Handle, (void*)arg1.Handle) != 0;
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool _isIPv4Supported() =>

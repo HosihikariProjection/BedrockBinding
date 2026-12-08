@@ -252,13 +252,21 @@ public sealed unsafe partial class ServerNetworkSystem : global::System.IDisposa
         return new ServerNetworkSystem((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public nint getLocalNetworkId() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier? getLocalNetworkId()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7fa27eec((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier((nint)__hs_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
-    public bool host(nint definition, nint keys) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
+    public bool host(global::Hosihikari.Binding.Bedrock.Interop.ConnectionDefinition definition, global::Hosihikari.Binding.Bedrock.Interop.PrivateKeyManager keys)
+    {
+        return NativeMethods.TablePtr->C3.hs_method_06ce9261((void*)__hosihikari_shim_handle, (void*)definition.Handle, (void*)keys.Handle) != 0;
+    }
 
 
     public void Dispose()
