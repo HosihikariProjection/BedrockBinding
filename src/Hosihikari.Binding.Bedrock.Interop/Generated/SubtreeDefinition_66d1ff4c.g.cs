@@ -43,13 +43,13 @@ public sealed unsafe partial class SubtreeDefinition : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3985382c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3985382c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e2b90ba2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e2b90ba2((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class SubtreeDefinition : global::System.IDisposabl
 
     public static SubtreeDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SubtreeDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9551be21((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9551be21((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,19 +70,19 @@ public sealed unsafe partial class SubtreeDefinition : global::System.IDisposabl
 
     public void load(global::Hosihikari.Binding.Bedrock.Interop.Json.Value node, global::Hosihikari.Binding.Bedrock.Interop.BehaviorFactory factory)
     {
-        NativeMethods.TablePtr->C3.hs_method_aa017cfa((void*)__hosihikari_shim_handle, (void*)node.Handle, (void*)factory.Handle);
+        NativeMethods.TablePtr->C4.hs_method_aa017cfa((void*)__hosihikari_shim_handle, (void*)node.Handle, (void*)factory.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBehaviorDataItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7930ac60((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7930ac60((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSubtreeId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_43e459a2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_43e459a2((void*)__hosihikari_shim_handle);
     }
 
 
@@ -92,7 +92,7 @@ public sealed unsafe partial class SubtreeDefinition : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_66d1ff4c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_66d1ff4c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

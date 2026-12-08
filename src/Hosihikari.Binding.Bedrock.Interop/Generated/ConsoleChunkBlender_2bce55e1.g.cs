@@ -59,19 +59,19 @@ public sealed unsafe partial class ConsoleChunkBlender : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mConversionBlendNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_a7927ec7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_a7927ec7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInterpCorners_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_9abfa009((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_9abfa009((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInterpTable_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_7ed92a6f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_7ed92a6f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -81,7 +81,7 @@ public sealed unsafe partial class ConsoleChunkBlender : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_2bce55e1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_2bce55e1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

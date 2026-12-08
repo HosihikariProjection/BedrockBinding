@@ -42,7 +42,7 @@ public sealed unsafe partial class ItemRegistryManager : global::System.IDisposa
 
     public static global::Hosihikari.Binding.Bedrock.Interop.ItemRegistryRef? getItemRegistry()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_eb6e2274();
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_eb6e2274();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -61,7 +61,7 @@ public sealed unsafe partial class ItemRegistryManager : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_86011ed8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_86011ed8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

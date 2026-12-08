@@ -46,7 +46,7 @@ public sealed unsafe partial class SynchedActorDataEntityWrapper : global::Syste
 
     public static SynchedActorDataEntityWrapper? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_05e4fcb4();
+        var handle = NativeMethods.TablePtr->C4.hs_create_05e4fcb4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class SynchedActorDataEntityWrapper : global::Syste
 
     public static SynchedActorDataEntityWrapper? Create(global::Hosihikari.Binding.Bedrock.Interop.SynchedActorDataEntityWrapper arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8168b069((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_8168b069((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,12 +78,12 @@ public sealed unsafe partial class SynchedActorDataEntityWrapper : global::Syste
 
     public int getInt(ushort id)
     {
-        return NativeMethods.TablePtr->C3.hs_method_0ebe2498((void*)__hosihikari_shim_handle, id);
+        return NativeMethods.TablePtr->C4.hs_method_0ebe2498((void*)__hosihikari_shim_handle, id);
     }
 
     public sbyte getInt8(ushort id)
     {
-        return NativeMethods.TablePtr->C3.hs_method_0b7b5989((void*)__hosihikari_shim_handle, id);
+        return NativeMethods.TablePtr->C4.hs_method_0b7b5989((void*)__hosihikari_shim_handle, id);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -104,31 +104,31 @@ public sealed unsafe partial class SynchedActorDataEntityWrapper : global::Syste
 
     public bool hasData(ushort id)
     {
-        return NativeMethods.TablePtr->C3.hs_method_909ef2e8((void*)__hosihikari_shim_handle, id) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_909ef2e8((void*)__hosihikari_shim_handle, id) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_02301131((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_02301131((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDirtyFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6c335e62((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6c335e62((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityContext_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0bd552f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0bd552f0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlagData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0b8ba7b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0b8ba7b5((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -142,7 +142,7 @@ public sealed unsafe partial class SynchedActorDataEntityWrapper : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1612c33c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1612c33c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

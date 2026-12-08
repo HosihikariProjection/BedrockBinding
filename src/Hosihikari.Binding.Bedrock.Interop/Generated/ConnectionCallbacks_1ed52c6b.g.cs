@@ -42,7 +42,7 @@ public sealed unsafe partial class ConnectionCallbacks : global::System.IDisposa
 
     public static ConnectionCallbacks? Create(global::Hosihikari.Binding.Bedrock.Interop.Connector_Nested.ConnectionCallbacks arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_d6398122((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_d6398122((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,7 +80,7 @@ public sealed unsafe partial class ConnectionCallbacks : global::System.IDisposa
         {
             fixed (byte* __hs_stringData3 = __hs_stringBytes3)
             {
-                NativeMethods.TablePtr->C0.hs_method_48b0054d((void*)__hosihikari_shim_handle, (void*)id.Handle, discoReason, __hs_stringData2, (nuint)__hs_stringByteCount2, __hs_stringData3, (nuint)__hs_stringByteCount3, skipDisconnectMessage, (void*)sessionSummary.Handle);
+                NativeMethods.TablePtr->C1.hs_method_48b0054d((void*)__hosihikari_shim_handle, (void*)id.Handle, discoReason, __hs_stringData2, (nuint)__hs_stringByteCount2, __hs_stringData3, (nuint)__hs_stringByteCount3, skipDisconnectMessage, (void*)sessionSummary.Handle);
             }
         }
     }
@@ -91,7 +91,7 @@ public sealed unsafe partial class ConnectionCallbacks : global::System.IDisposa
 
     public bool onNewOutgoingConnection(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier id, global::Hosihikari.Binding.Abi.SharedHandle? peer)
     {
-        return NativeMethods.TablePtr->C0.hs_method_3d1119c9((void*)__hosihikari_shim_handle, (void*)id.Handle, peer?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData)) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_3d1119c9((void*)__hosihikari_shim_handle, (void*)id.Handle, peer?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData)) != 0;
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class ConnectionCallbacks : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_1ed52c6b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_1ed52c6b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

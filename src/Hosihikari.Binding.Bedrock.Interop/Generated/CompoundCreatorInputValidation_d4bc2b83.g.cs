@@ -54,7 +54,7 @@ public sealed unsafe partial class CompoundCreatorInputValidation : global::Syst
 
     public static CompoundCreatorInputValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.CompoundCreatorInputValidation arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_7bb65f7a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_7bb65f7a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,17 +66,17 @@ public sealed unsafe partial class CompoundCreatorInputValidation : global::Syst
 
     public int getContainerOffset(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext)
     {
-        return NativeMethods.TablePtr->C0.hs_method_55fb588c((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
+        return NativeMethods.TablePtr->C1.hs_method_55fb588c((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
     }
 
     public int getContainerSize(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, global::Hosihikari.Binding.Bedrock.Interop.Container container)
     {
-        return NativeMethods.TablePtr->C0.hs_method_f488e299((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)container.Handle);
+        return NativeMethods.TablePtr->C1.hs_method_f488e299((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)container.Handle);
     }
 
     public bool isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
     {
-        return NativeMethods.TablePtr->C0.hs_method_3188e447((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_3188e447((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
     }
 
 
@@ -86,7 +86,7 @@ public sealed unsafe partial class CompoundCreatorInputValidation : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_d4bc2b83((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_d4bc2b83((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

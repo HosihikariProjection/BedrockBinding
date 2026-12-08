@@ -43,7 +43,7 @@ public sealed unsafe partial class ItemEventResponseFactory : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mSchema_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3e857cf9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3e857cf9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class ItemEventResponseFactory : global::System.IDi
 
     public static ItemEventResponseFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemEventResponseFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_c988458c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_c988458c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,12 +76,12 @@ public sealed unsafe partial class ItemEventResponseFactory : global::System.IDi
 
     public void initSchema()
     {
-        NativeMethods.TablePtr->C1.hs_method_64a5c4d9((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_64a5c4d9((void*)__hosihikari_shim_handle);
     }
 
     public void initializeFactory(global::Hosihikari.Binding.Bedrock.Interop.PackLoadInfo packLoadInfo)
     {
-        NativeMethods.TablePtr->C1.hs_method_4b01f5b3((void*)__hosihikari_shim_handle, (void*)packLoadInfo.Handle);
+        NativeMethods.TablePtr->C2.hs_method_4b01f5b3((void*)__hosihikari_shim_handle, (void*)packLoadInfo.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -95,7 +95,7 @@ public sealed unsafe partial class ItemEventResponseFactory : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_eb12cd47((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_eb12cd47((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class TamingEvent : global::System.IDisposable
 
     public static TamingEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.TamingEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4616ce87((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_4616ce87((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class TamingEvent : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mActor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_507c6b0e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_507c6b0e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTamingActor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_43e26582((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_43e26582((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class TamingEvent : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b8dbb541((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b8dbb541((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -58,7 +58,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftGrindstone
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_77f36665((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_77f36665((void*)__hosihikari_shim_handle, (void*)stream.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,12 +69,12 @@ public sealed unsafe partial class ItemStackRequestActionCraftGrindstone
 
     public void _write(global::Hosihikari.Binding.Bedrock.Interop.BinaryStream stream)
     {
-        NativeMethods.TablePtr->C1.hs_method_c6faf5b4((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        NativeMethods.TablePtr->C2.hs_method_c6faf5b4((void*)__hosihikari_shim_handle, (void*)stream.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemStackNetIdVariant? getRecipeNetId()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_351ae23f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_351ae23f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -85,7 +85,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftGrindstone
 
     public int mRepairCost
     {
-        get => NativeMethods.TablePtr->C1.hs_get_24138f4e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_24138f4e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_24138f4e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_24138f4e((void*)__hosihikari_shim_handle, value);
     }
 }

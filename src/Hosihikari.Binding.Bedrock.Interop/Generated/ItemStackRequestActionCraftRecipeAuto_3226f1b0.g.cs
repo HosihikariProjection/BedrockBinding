@@ -54,7 +54,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftRecipeAuto : globa
 
     public static ItemStackRequestActionCraftRecipeAuto? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2f61b4ba();
+        var handle = NativeMethods.TablePtr->C2.hs_create_2f61b4ba();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftRecipeAuto : globa
 
     public static ItemStackRequestActionCraftRecipeAuto? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestActionCraftRecipeAuto arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_bcec0357((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_bcec0357((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftRecipeAuto : globa
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_8f019314((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_8f019314((void*)__hosihikari_shim_handle, (void*)stream.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,19 +89,19 @@ public sealed unsafe partial class ItemStackRequestActionCraftRecipeAuto : globa
 
     public void _write(global::Hosihikari.Binding.Bedrock.Interop.BinaryStream stream)
     {
-        NativeMethods.TablePtr->C1.hs_method_9995061c((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        NativeMethods.TablePtr->C2.hs_method_9995061c((void*)__hosihikari_shim_handle, (void*)stream.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIngredients_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0037cb8f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0037cb8f((void*)__hosihikari_shim_handle);
     }
 
     public byte mNumIngredients
     {
-        get => NativeMethods.TablePtr->C1.hs_get_7df52aa7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_7df52aa7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_7df52aa7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_7df52aa7((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -111,7 +111,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftRecipeAuto : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_3226f1b0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_3226f1b0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

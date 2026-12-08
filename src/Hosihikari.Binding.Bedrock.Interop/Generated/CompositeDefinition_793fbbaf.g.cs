@@ -43,18 +43,18 @@ public sealed unsafe partial class CompositeDefinition : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_bacd1fb3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_bacd1fb3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_df4e471d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_df4e471d((void*)__hosihikari_shim_handle);
     }
 
     public static CompositeDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.CompositeDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_cf34422b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_cf34422b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class CompositeDefinition : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mChildren_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_bdb7e944((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_bdb7e944((void*)__hosihikari_shim_handle);
     }
 
 
@@ -81,7 +81,7 @@ public sealed unsafe partial class CompositeDefinition : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_793fbbaf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_793fbbaf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

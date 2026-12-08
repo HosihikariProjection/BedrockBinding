@@ -58,7 +58,7 @@ public sealed unsafe partial class TeleportToSubcomponent : global::System.IDisp
 
     public static TeleportToSubcomponent? Create(global::Hosihikari.Binding.Bedrock.Interop.TeleportToSubcomponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_82ff2001((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_82ff2001((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,12 +70,12 @@ public sealed unsafe partial class TeleportToSubcomponent : global::System.IDisp
 
     public void doOnHitEffect(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ProjectileComponent component)
     {
-        NativeMethods.TablePtr->C3.hs_method_3a4b33b1((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C4.hs_method_3a4b33b1((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)component.Handle);
     }
 
     public nint? getName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_676c46cf((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_676c46cf((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,12 +86,12 @@ public sealed unsafe partial class TeleportToSubcomponent : global::System.IDisp
 
     public void initFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.ProjectileOnHitSubcomponent arg0)
     {
-        NativeMethods.TablePtr->C3.hs_method_5bea6f5d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C4.hs_method_5bea6f5d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void writetoJSON(global::Hosihikari.Binding.Bedrock.Interop.Json.Value arg0)
     {
-        NativeMethods.TablePtr->C3.hs_method_a8de17ba((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C4.hs_method_a8de17ba((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class TeleportToSubcomponent : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_39104a8b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_39104a8b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

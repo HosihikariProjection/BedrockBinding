@@ -43,12 +43,12 @@ public sealed unsafe partial class Iterator_true_ : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint iter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_751e7e74((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_751e7e74((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Tag? operator_multiply()
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_06b54b29((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_06b54b29((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class Iterator_true_ : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTagVariant_Nested.Iterator_true_? operator_operator___7ba97c9b()
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_7ba97c9b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_7ba97c9b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class Iterator_true_ : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTagVariant_Nested.Iterator_true_? operator_operator___b035f811(int arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_b035f811((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b035f811((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -81,7 +81,7 @@ public sealed unsafe partial class Iterator_true_ : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTagVariant_Nested.Iterator_true_? operator_operator___ed3742c3()
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_ed3742c3((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ed3742c3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,7 +92,7 @@ public sealed unsafe partial class Iterator_true_ : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTagVariant_Nested.Iterator_true_? operator_operator___bbd9e3f4(int arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_bbd9e3f4((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_bbd9e3f4((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class Iterator_true_ : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Tag? operator_operator___e0e27f3c()
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e0e27f3c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e0e27f3c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class Iterator_true_ : global::System.IDisposable
 
     public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.CompoundTagVariant_Nested.Iterator_true_ r)
     {
-        return NativeMethods.TablePtr->C0.hs_method_b2786015((void*)__hosihikari_shim_handle, (void*)r.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_b2786015((void*)__hosihikari_shim_handle, (void*)r.Handle) != 0;
     }
 
     public void Dispose()
@@ -123,7 +123,7 @@ public sealed unsafe partial class Iterator_true_ : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_0222e5ef((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_0222e5ef((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

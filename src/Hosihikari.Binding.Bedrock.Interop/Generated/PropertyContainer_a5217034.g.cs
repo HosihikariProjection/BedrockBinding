@@ -42,7 +42,7 @@ public sealed unsafe partial class PropertyContainer : global::System.IDisposabl
 
     public static PropertyContainer? Create(global::Hosihikari.Binding.Bedrock.Interop.PropertyContainer arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5892f350((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_5892f350((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class PropertyContainer : global::System.IDisposabl
     public ulong? _getPropertyTypeArrayIndex(ulong propertyNameHash, sbyte propertyType)
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C2.hs_method_8f8963cd((void*)__hosihikari_shim_handle, propertyNameHash, propertyType, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C3.hs_method_8f8963cd((void*)__hosihikari_shim_handle, propertyNameHash, propertyType, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (ulong?)null;
     }
 
@@ -82,13 +82,13 @@ public sealed unsafe partial class PropertyContainer : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mPropertyGroup_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d683e4cc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d683e4cc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValues_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_0e395c0f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e395c0f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -106,7 +106,7 @@ public sealed unsafe partial class PropertyContainer : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a5217034((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a5217034((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

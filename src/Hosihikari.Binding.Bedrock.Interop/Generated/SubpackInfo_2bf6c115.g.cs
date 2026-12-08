@@ -79,12 +79,12 @@ public sealed unsafe partial class SubpackInfo : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk939ca8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7a6e4b00((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a6e4b00((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SubpackInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SubpackInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_31c23f5e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_31c23f5e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

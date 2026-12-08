@@ -42,20 +42,20 @@ public sealed unsafe partial class ConnectionRequest : global::System.IDisposabl
 
     public int mAuthenticationType
     {
-        get => NativeMethods.TablePtr->C0.hs_get_d4596870((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_d4596870((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_d4596870((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_d4596870((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRawToken_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_0361fcf3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_0361fcf3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnverifiedGameServerToken_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_f9ffbae6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_f9ffbae6((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -68,7 +68,7 @@ public sealed unsafe partial class ConnectionRequest : global::System.IDisposabl
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C0.hs_method_16a317ff((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C1.hs_method_16a317ff((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -77,7 +77,7 @@ public sealed unsafe partial class ConnectionRequest : global::System.IDisposabl
 
     public static ConnectionRequest? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_2628462c();
+        var handle = NativeMethods.TablePtr->C1.hs_create_2628462c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class ConnectionRequest : global::System.IDisposabl
 
     public static ConnectionRequest? Create(global::Hosihikari.Binding.Bedrock.Interop.ConnectionRequest arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_b25d6221((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_b25d6221((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class ConnectionRequest : global::System.IDisposabl
 
     public bool _isAuthTypeWellFormed()
     {
-        return NativeMethods.TablePtr->C0.hs_method_9207ca07((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_9207ca07((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -122,7 +122,7 @@ public sealed unsafe partial class ConnectionRequest : global::System.IDisposabl
 
     public string getDeviceModel()
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_ddd06306((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_ddd06306((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -157,7 +157,7 @@ public sealed unsafe partial class ConnectionRequest : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_2290d21b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_2290d21b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

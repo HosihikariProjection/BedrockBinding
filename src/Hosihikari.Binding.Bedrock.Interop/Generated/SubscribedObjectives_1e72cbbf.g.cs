@@ -42,7 +42,7 @@ public sealed unsafe partial class SubscribedObjectives : global::System.IDispos
 
     public static SubscribedObjectives? Create(global::Hosihikari.Binding.Bedrock.Interop.SubscribedObjectives arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9e1d8706((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9e1d8706((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class SubscribedObjectives : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mObjectives_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2a20b65a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2a20b65a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0ecae609((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0ecae609((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class SubscribedObjectives : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1e72cbbf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1e72cbbf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

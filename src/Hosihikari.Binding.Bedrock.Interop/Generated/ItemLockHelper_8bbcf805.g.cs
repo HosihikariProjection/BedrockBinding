@@ -50,7 +50,7 @@ public sealed unsafe partial class ItemLockHelper : global::System.IDisposable
 
     public static bool addKeepOnDeath(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, global::Hosihikari.Binding.Bedrock.Interop.Json.Value data)
     {
-        return NativeMethods.TablePtr->C1.hs_method_2524fae8((void*)item.Handle, (void*)data.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_2524fae8((void*)item.Handle, (void*)data.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -59,7 +59,7 @@ public sealed unsafe partial class ItemLockHelper : global::System.IDisposable
 
     public static bool isItemLocked(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5418c9bf((void*)item.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5418c9bf((void*)item.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,7 +72,7 @@ public sealed unsafe partial class ItemLockHelper : global::System.IDisposable
 
     public static bool shouldKeepOnDeath(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item)
     {
-        return NativeMethods.TablePtr->C1.hs_method_98457167((void*)item.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_98457167((void*)item.Handle) != 0;
     }
 
     public void Dispose()
@@ -81,7 +81,7 @@ public sealed unsafe partial class ItemLockHelper : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_8bbcf805((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_8bbcf805((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

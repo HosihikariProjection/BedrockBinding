@@ -42,13 +42,13 @@ public sealed unsafe partial class Data : global::System.IDisposable
 
     public byte mFormat
     {
-        get => NativeMethods.TablePtr->C2.hs_get_5df5bed3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_5df5bed3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_5df5bed3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_5df5bed3((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mPtr
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e818dff7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e818dff7((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -57,7 +57,7 @@ public sealed unsafe partial class Data : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_dc6ed129((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_dc6ed129((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
