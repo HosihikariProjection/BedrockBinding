@@ -1256,7 +1256,7 @@ public sealed unsafe partial class ComponentItem : global::System.IDisposable
 
     public void tearDown()
     {
-        NativeMethods.TablePtr->C0.hs_method_5ea0fa83((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C1.hs_method_5ea0fa83((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
