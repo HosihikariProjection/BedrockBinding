@@ -42,7 +42,7 @@ public sealed unsafe partial class PreferredPathComponent : global::System.IDisp
 
     public static PreferredPathComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.PreferredPathComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_6447b3ef((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_6447b3ef((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,26 +58,26 @@ public sealed unsafe partial class PreferredPathComponent : global::System.IDisp
 
     public float mDefaultBlockCost
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e5344ebe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_e5344ebe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_e5344ebe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_e5344ebe((void*)__hosihikari_shim_handle, value);
     }
 
     public float mJumpCost
     {
-        get => NativeMethods.TablePtr->C2.hs_get_89395058((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_89395058((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_89395058((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_89395058((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxFallBlocks
     {
-        get => NativeMethods.TablePtr->C2.hs_get_4a224ba6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_4a224ba6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_4a224ba6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_4a224ba6((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPreferredPathGroup_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_422c2eeb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_422c2eeb((void*)__hosihikari_shim_handle);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class PreferredPathComponent : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_343e0776((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_343e0776((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

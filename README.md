@@ -15,11 +15,11 @@ This branch targets **BDS 1.26.60.6** through the headers of LeviLamina `v26.60.
 
 ## Current state
 
-- Interop: 9,483 generated C# files under `src/Hosihikari.Binding.Bedrock.Interop/Generated/`.
-- Binding Shim: 141,420 functions in `native/BindingShim/generated/win-x64-server/bedrock/`.
-- Coverage: 12,480 declarations and 104,577 members bound for `win-x64-server`.
-- Members the carrier annotates `MCNAPI` (known but not exported) are reasoned stubs: against the pinned `bedrockdata v26.60.6-server.21`, 64 of 27,342 such names resolve (0.23%), while 5,165 of the 5,478 `MCAPI` names do (94.29%). `v26.60.8` rewrote annotations on a wide scale and the 26.60 line continues that, so both figures shift with each carrier.
-- `scripts/headers-26.60.txt` lists the 5,590 headers parsed for the surface. Every declaration reachable from them is emitted; layouts and field offsets come from the frontend's AST record layout, so a record keeps its fields as long as the headers prove them.
+- Interop: 10,619 generated C# files under `src/Hosihikari.Binding.Bedrock.Interop/Generated/`.
+- Binding Shim: 149,445 functions in `native/BindingShim/generated/win-x64-server/bedrock/`.
+- Coverage: 13,835 declarations and 111,831 members bound for `win-x64-server`.
+- Members the carrier annotates `MCNAPI` (known but not exported) are reasoned stubs: against the pinned `bedrockdata v26.60.6-server.21`, 64 of 29,800 such names resolve (0.21%), while 5,170 of the 5,483 `MCAPI` names do (94.29%). `v26.60.8` rewrote annotations on a wide scale and the 26.60 line continues that, so both figures shift with each carrier.
+- `scripts/headers-26.60.txt` lists the 6,832 headers parsed for the surface. Every declaration reachable from them is emitted; layouts and field offsets come from the frontend's AST record layout, so a record keeps its fields as long as the headers prove them.
 
 The shim is emitted in `--symbol-dispatch --resolve-by-name` mode. Supported ABI:
 
@@ -64,7 +64,7 @@ The generated shim directories contain `hosihikari_abi.h` from `BindingAbi`, so 
 
 ## Runtime smoke
 
-`scripts/measure-annotation-hits.py <header-ir-dir> <bedrock_runtime_data> [--macro MCNAPI]` reports how many annotated members the data snapshot can actually resolve: it compiles one clang-cl reference per decorated name and lets prelink resolve them, which is the same lookup the game performs at load time. On the pinned `bedrockdata v26.60.6-server.21` 64 of 27,342 `MCNAPI` names resolve (0.23%) against 5,165 of 5,478 `MCAPI` names (94.29%), so the annotation is a reliable availability signal and the few `MCNAPI` hits are the exceptions worth checking by hand.
+`scripts/measure-annotation-hits.py <header-ir-dir> <bedrock_runtime_data> [--macro MCNAPI]` reports how many annotated members the data snapshot can actually resolve: it compiles one clang-cl reference per decorated name and lets prelink resolve them, which is the same lookup the game performs at load time. On the pinned `bedrockdata v26.60.6-server.21` 64 of 29,800 `MCNAPI` names resolve (0.21%) against 5,170 of 5,483 `MCAPI` names (94.29%), so the annotation is a reliable availability signal and the few `MCNAPI` hits are the exceptions worth checking by hand.
 
 `tests/runtime-smoke/` is a plugin script that loads the shim inside a real server, checks two static accessors, constructs a `TextPacket` and calls an instance method, and creates a system-message packet through a factory that takes a string and returns `TextPacket` by value. `scripts/run-runtime-smoke.ps1 -ServerRoot <dir>` builds everything, deploys the plugin, starts the server, and requires `result=OK`. The server itself needs PreLoader 1.16.6, `bedrock_runtime_data` copied from the carrier's pinned `bedrockdata` package, and a LeviLamina built from the same `v26.60.14` carrier. The snapshot matters: `v26.60.9` promoted several members to `MCAPI` that the earlier `server.8` data does not carry, so a server running the older file fails on them.
 

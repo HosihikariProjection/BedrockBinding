@@ -50,7 +50,7 @@ public sealed unsafe partial class SmithingTableInputContainerValidation : globa
 
     public static SmithingTableInputContainerValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.SmithingTableInputContainerValidation arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_cca49b85((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_cca49b85((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,12 +62,12 @@ public sealed unsafe partial class SmithingTableInputContainerValidation : globa
 
     public int getContainerOffset(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext)
     {
-        return NativeMethods.TablePtr->C3.hs_method_f2136432((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_f2136432((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
     }
 
     public bool isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, int arg1, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int arg3, bool arg4)
     {
-        return NativeMethods.TablePtr->C3.hs_method_32bcea69((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, arg1, (void*)item.Handle, arg3, arg4) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_32bcea69((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, arg1, (void*)item.Handle, arg3, arg4) != 0;
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class SmithingTableInputContainerValidation : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b20680ea((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b20680ea((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

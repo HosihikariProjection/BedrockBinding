@@ -168,24 +168,24 @@ public sealed unsafe partial class MotionHistoryItem : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd62109_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d6ea8862((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d6ea8862((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkeba6ba_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_bcc03905((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_bcc03905((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkeea86e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_4f3f3d8f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_4f3f3d8f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.PredictedMovementComponent_Nested.MotionHistoryItem? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PredictedMovementComponent_Nested.MotionHistoryItem arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5d6bf809((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5d6bf809((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

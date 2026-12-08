@@ -43,7 +43,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ec90c414((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ec90c414((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -65,7 +65,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(structureName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7b598279((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7b598279((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
 
     public static StructureManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_08e844f3();
+        var handle = NativeMethods.TablePtr->C4.hs_create_08e844f3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,7 +138,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(structureName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C3.hs_method_971855f7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)levelStorage.Handle);
+            return NativeMethods.TablePtr->C4.hs_method_971855f7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)levelStorage.Handle);
         }
     }
 
@@ -157,7 +157,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(structureName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e4588134((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e4588134((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -169,7 +169,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getOrCreateJigsawStructureMetadata(global::Hosihikari.Binding.Bedrock.Interop.StructurePoolElement structurePoolElement)
     {
-        var __hs_shared = NativeMethods.TablePtr->C3.hs_method_1a67363f((void*)__hosihikari_shim_handle, (void*)structurePoolElement.Handle);
+        var __hs_shared = NativeMethods.TablePtr->C4.hs_method_1a67363f((void*)__hosihikari_shim_handle, (void*)structurePoolElement.Handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
@@ -188,7 +188,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(structureName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7177b378((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7177b378((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -217,7 +217,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(structureName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9c7f4d14((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_9c7f4d14((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -229,7 +229,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
 
     public string[] getStructureNames(global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage, bool includeUnremovable)
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_362c87cd((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle, includeUnremovable);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_362c87cd((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle, includeUnremovable);
         var __hs_items = (global::Hosihikari.Binding.Abi.StringView*)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<string>() : new string[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -262,13 +262,13 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C3.hs_method_4631dd5c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)temp.Handle);
+            NativeMethods.TablePtr->C4.hs_method_4631dd5c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)temp.Handle);
         }
     }
 
     public bool load(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate structureTemplate, global::Hosihikari.Binding.Bedrock.Interop.ResourcePackManager? packManager, global::Hosihikari.Binding.Bedrock.Interop.LevelStorage? levelStorage)
     {
-        return NativeMethods.TablePtr->C3.hs_method_a6691bcb((void*)__hosihikari_shim_handle, (void*)structureTemplate.Handle, (void*)(packManager?.Handle ?? 0), (void*)(levelStorage?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_a6691bcb((void*)__hosihikari_shim_handle, (void*)structureTemplate.Handle, (void*)(packManager?.Handle ?? 0), (void*)(levelStorage?.Handle ?? 0)) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -282,66 +282,66 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mCerealContext_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_df33c878((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_df33c878((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLegacyStructureRepository_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_10094122((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_10094122((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMetadataRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_802a9308((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_802a9308((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMetadataRegistryMutex_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eb40f566((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eb40f566((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_923db166((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_923db166((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRepositoryMutex_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ea639b17((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ea639b17((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructurePlacementQueue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ef0307ac((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ef0307ac((void*)__hosihikari_shim_handle);
     }
 
     public uint mStructurePlacementSaveCounter
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b53f62ff((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b53f62ff((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b53f62ff((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b53f62ff((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureRepository_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dea6fc0f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dea6fc0f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnknownBlockRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4e77ae3a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4e77ae3a((void*)__hosihikari_shim_handle);
     }
 
     public bool readStructure(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate structureTemplate)
     {
-        return NativeMethods.TablePtr->C3.hs_method_e96c553d((void*)__hosihikari_shim_handle, (void*)structureTemplate.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_e96c553d((void*)__hosihikari_shim_handle, (void*)structureTemplate.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -350,7 +350,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
 
     public void saveToLevel(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate structureTemplate, global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
     {
-        NativeMethods.TablePtr->C3.hs_method_d9988114((void*)__hosihikari_shim_handle, (void*)structureTemplate.Handle, (void*)levelStorage.Handle);
+        NativeMethods.TablePtr->C4.hs_method_d9988114((void*)__hosihikari_shim_handle, (void*)structureTemplate.Handle, (void*)levelStorage.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -372,7 +372,7 @@ public sealed unsafe partial class StructureManager : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_bc40d5b1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_bc40d5b1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,25 +43,25 @@ public sealed unsafe partial class SpringFeature : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlacerID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f1e7d0d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f1e7d0d2((void*)__hosihikari_shim_handle);
     }
 
     public nint mTransaction
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c28b7777((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c28b7777((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c28b7777((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c28b7777((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e34b304f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_e34b304f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e34b304f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_e34b304f((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C3.hs_get_777ccda8((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_777ccda8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_777ccda8((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_777ccda8((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class SpringFeature : global::System.IDisposable
 
     public static SpringFeature? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_53220b11();
+        var handle = NativeMethods.TablePtr->C4.hs_create_53220b11();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class SpringFeature : global::System.IDisposable
 
     public static SpringFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.SpringFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_57a39b36((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_57a39b36((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,12 +99,12 @@ public sealed unsafe partial class SpringFeature : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5fa54b17((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5fa54b17((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SpringFeature? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SpringFeature arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3134e879((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3134e879((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class SpringFeature : global::System.IDisposable
 
     public bool place(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        return NativeMethods.TablePtr->C3.hs_method_8fb9e2d6((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_8fb9e2d6((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
     }
 
 
@@ -125,7 +125,7 @@ public sealed unsafe partial class SpringFeature : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_45876df5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_45876df5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -58,7 +58,7 @@ public sealed unsafe partial class StructurePoolBlockTagPredicateBlockTagStringM
 
     public static StructurePoolBlockTagPredicateBlockTagStringMatches? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8354139e();
+        var handle = NativeMethods.TablePtr->C4.hs_create_8354139e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class StructurePoolBlockTagPredicateBlockTagStringM
 
     public static StructurePoolBlockTagPredicateBlockTagStringMatches? Create(global::Hosihikari.Binding.Bedrock.Interop.StructurePoolBlockTagPredicateBlockTagStringMatches arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2d57bc20((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2d57bc20((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,30 +86,30 @@ public sealed unsafe partial class StructurePoolBlockTagPredicateBlockTagStringM
 
     public void appendMetadataKey(global::Hosihikari.Binding.Bedrock.Interop.Util.XXHash hash)
     {
-        NativeMethods.TablePtr->C3.hs_method_40879e81((void*)__hosihikari_shim_handle, (void*)hash.Handle);
+        NativeMethods.TablePtr->C4.hs_method_40879e81((void*)__hosihikari_shim_handle, (void*)hash.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7a9f4840((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a9f4840((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTagKey_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f81d76db((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f81d76db((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTagValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bd10fb8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bd10fb8b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.StructurePoolBlockTagPredicateBlockTagStringMatches? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.StructurePoolBlockTagPredicateBlockTagStringMatches arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_66191344((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_66191344((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class StructurePoolBlockTagPredicateBlockTagStringM
 
     public bool test(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
-        return NativeMethods.TablePtr->C3.hs_method_ab9609b5((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)tag.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_ab9609b5((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)tag.Handle) != 0;
     }
 
 
@@ -130,7 +130,7 @@ public sealed unsafe partial class StructurePoolBlockTagPredicateBlockTagStringM
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d1a46119((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d1a46119((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

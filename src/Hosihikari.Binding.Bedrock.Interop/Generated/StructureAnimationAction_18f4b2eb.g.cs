@@ -42,8 +42,8 @@ public sealed unsafe partial class StructureAnimationAction : global::System.IDi
 
     public byte mActionType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_27ccd414((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_27ccd414((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_27ccd414((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_27ccd414((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class StructureAnimationAction : global::System.IDi
 
     public static StructureAnimationAction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c3861904();
+        var handle = NativeMethods.TablePtr->C4.hs_create_c3861904();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,47 +80,47 @@ public sealed unsafe partial class StructureAnimationAction : global::System.IDi
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.ServerLevel level, global::Hosihikari.Binding.Bedrock.Interop.Dimension dimension)
     {
-        NativeMethods.TablePtr->C3.hs_method_125c134e((void*)__hosihikari_shim_handle, (void*)level.Handle, (void*)dimension.Handle);
+        NativeMethods.TablePtr->C4.hs_method_125c134e((void*)__hosihikari_shim_handle, (void*)level.Handle, (void*)dimension.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8642213b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8642213b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFullName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d3d19a9d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d3d19a9d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLoadPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_22950136((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_22950136((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureAnimationData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9158b4a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9158b4a1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureSettings_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ef30ffe6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ef30ffe6((void*)__hosihikari_shim_handle);
     }
 
     public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.IRequestAction action)
     {
-        return NativeMethods.TablePtr->C3.hs_method_582fd428((void*)__hosihikari_shim_handle, (void*)action.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_582fd428((void*)__hosihikari_shim_handle, (void*)action.Handle) != 0;
     }
 
     public void serialize(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
-        NativeMethods.TablePtr->C3.hs_method_4cb2bd8f((void*)__hosihikari_shim_handle, (void*)tag.Handle);
+        NativeMethods.TablePtr->C4.hs_method_4cb2bd8f((void*)__hosihikari_shim_handle, (void*)tag.Handle);
     }
 
 
@@ -130,7 +130,7 @@ public sealed unsafe partial class StructureAnimationAction : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_18f4b2eb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_18f4b2eb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -326,9 +326,9 @@ public sealed unsafe partial class PlayerEventListener : global::System.IDisposa
         return NativeMethods.TablePtr->C2.hs_method_aa358ff2((void*)__hosihikari_shim_handle, (void*)arg0, arg1);
     }
 
-    public int onEvent(nint @event)
+    public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerNotificationEvent @event)
     {
-        return NativeMethods.TablePtr->C2.hs_method_b2288cde((void*)__hosihikari_shim_handle, (void*)@event);
+        return NativeMethods.TablePtr->C2.hs_method_b2288cde((void*)__hosihikari_shim_handle, (void*)@event.Handle);
     }
 
     public int onLocalPlayerDeath(nint client, nint player)

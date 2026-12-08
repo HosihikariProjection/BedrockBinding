@@ -58,7 +58,7 @@ public sealed unsafe partial class StickInGroundSubcomponent : global::System.ID
 
     public static StickInGroundSubcomponent? Create(global::Hosihikari.Binding.Bedrock.Interop.StickInGroundSubcomponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c50cd68b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c50cd68b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,12 +70,12 @@ public sealed unsafe partial class StickInGroundSubcomponent : global::System.ID
 
     public void doOnHitEffect(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ProjectileComponent component)
     {
-        NativeMethods.TablePtr->C3.hs_method_b5a4d986((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C4.hs_method_b5a4d986((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)component.Handle);
     }
 
     public nint? getName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_df78c1d2((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_df78c1d2((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,18 +86,18 @@ public sealed unsafe partial class StickInGroundSubcomponent : global::System.ID
 
     public void initFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.ProjectileOnHitSubcomponent component)
     {
-        NativeMethods.TablePtr->C3.hs_method_b3a99f76((void*)__hosihikari_shim_handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C4.hs_method_b3a99f76((void*)__hosihikari_shim_handle, (void*)component.Handle);
     }
 
     public int mShakeTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_301e69e1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_301e69e1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_301e69e1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_301e69e1((void*)__hosihikari_shim_handle, value);
     }
 
     public void writetoJSON(global::Hosihikari.Binding.Bedrock.Interop.Json.Value component)
     {
-        NativeMethods.TablePtr->C3.hs_method_cf96728e((void*)__hosihikari_shim_handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C4.hs_method_cf96728e((void*)__hosihikari_shim_handle, (void*)component.Handle);
     }
 
 
@@ -107,7 +107,7 @@ public sealed unsafe partial class StickInGroundSubcomponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_539d964f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_539d964f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

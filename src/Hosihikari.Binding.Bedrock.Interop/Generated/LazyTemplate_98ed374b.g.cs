@@ -58,7 +58,7 @@ public sealed unsafe partial class LazyTemplate : global::System.IDisposable
 
     public static LazyTemplate? Create(global::Hosihikari.Binding.Bedrock.Interop.StructurePoolElement_Nested.LazyTemplate arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_03bc9756((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_03bc9756((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class LazyTemplate : global::System.IDisposable
 
     public nint? getJigsawMarkers()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_53d20e90((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_53d20e90((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -85,7 +85,7 @@ public sealed unsafe partial class LazyTemplate : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getSize(byte rotation)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7c722fe3((void*)__hosihikari_shim_handle, rotation);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7c722fe3((void*)__hosihikari_shim_handle, rotation);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,19 +96,19 @@ public sealed unsafe partial class LazyTemplate : global::System.IDisposable
 
     public bool isLegacyStructure()
     {
-        return NativeMethods.TablePtr->C3.hs_method_8642bcee((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_8642bcee((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mJigsawMarkers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8851fb92((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8851fb92((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureVariant_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_45ea4cc1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_45ea4cc1((void*)__hosihikari_shim_handle);
     }
 
 
@@ -118,7 +118,7 @@ public sealed unsafe partial class LazyTemplate : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_98ed374b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_98ed374b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

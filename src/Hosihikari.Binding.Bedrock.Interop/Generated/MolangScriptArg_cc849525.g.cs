@@ -201,19 +201,12 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
-    public nint operator_assign(nint other) =>
+    public nint operator_assign_99e0ab68(nint other) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.");
 
-    public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg other)
-    {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f043fa97((void*)__hosihikari_shim_handle, (void*)other.Handle);
-        if (__hs_handle == null)
-        {
-            NativeMethods.GetLastError();
-            return null;
-        }
-        return new global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg((nint)__hs_handle, false);
-    }
+    [global::System.Obsolete("BindingShim cannot project this member: the class's own copy assignment body does not compile.", false)]
+    public nint operator_assign_f043fa97(nint other) =>
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the class's own copy assignment body does not compile.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void reportGetFailure() =>

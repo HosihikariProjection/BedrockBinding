@@ -43,7 +43,7 @@ public sealed unsafe partial class StoneCutterContainerScreenValidator : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mValidContainerEnumNames_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c168a093((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c168a093((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class StoneCutterContainerScreenValidator : global:
 
     public static StoneCutterContainerScreenValidator? Create(global::Hosihikari.Binding.Bedrock.Interop.StoneCutterContainerScreenValidator arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_236ac89d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_236ac89d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class StoneCutterContainerScreenValidator : global:
 
     public bool isCraftingImplemented()
     {
-        return NativeMethods.TablePtr->C3.hs_method_02253267((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_02253267((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -86,7 +86,7 @@ public sealed unsafe partial class StoneCutterContainerScreenValidator : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_02486d6c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_02486d6c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

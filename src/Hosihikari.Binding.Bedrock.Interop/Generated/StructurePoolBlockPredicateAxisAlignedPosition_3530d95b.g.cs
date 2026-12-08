@@ -62,7 +62,7 @@ public sealed unsafe partial class StructurePoolBlockPredicateAxisAlignedPositio
 
     public static StructurePoolBlockPredicateAxisAlignedPosition? Create(global::Hosihikari.Binding.Bedrock.Interop.StructurePoolBlockPredicateAxisAlignedPosition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8e1d9213((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_8e1d9213((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,47 +74,47 @@ public sealed unsafe partial class StructurePoolBlockPredicateAxisAlignedPositio
 
     public void appendMetadataKey(global::Hosihikari.Binding.Bedrock.Interop.Util.XXHash hash)
     {
-        NativeMethods.TablePtr->C3.hs_method_57bcdb73((void*)__hosihikari_shim_handle, (void*)hash.Handle);
+        NativeMethods.TablePtr->C4.hs_method_57bcdb73((void*)__hosihikari_shim_handle, (void*)hash.Handle);
     }
 
     public int getType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_6d6558e8((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_6d6558e8((void*)__hosihikari_shim_handle);
     }
 
     public byte mAxis
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6a979b84((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_6a979b84((void*)__hosihikari_shim_handle);
     }
 
     public float mMaxChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d94f30bb((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_d94f30bb((void*)__hosihikari_shim_handle);
     }
 
     public int mMaxDist
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8880198a((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_8880198a((void*)__hosihikari_shim_handle);
     }
 
     public float mMinChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_de26fcdc((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_de26fcdc((void*)__hosihikari_shim_handle);
     }
 
     public int mMinDist
     {
-        get => NativeMethods.TablePtr->C3.hs_get_411d1937((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_411d1937((void*)__hosihikari_shim_handle);
     }
 
     public bool test(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.IRandom random)
     {
-        return NativeMethods.TablePtr->C3.hs_method_93389f64((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_93389f64((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)random.Handle) != 0;
     }
 
     public bool test(global::Hosihikari.Binding.Bedrock.Interop.BlockPos worldPos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos refPos, global::Hosihikari.Binding.Bedrock.Interop.IRandom random)
     {
-        return NativeMethods.TablePtr->C3.hs_method_8a7472bf((void*)__hosihikari_shim_handle, (void*)worldPos.Handle, (void*)refPos.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_8a7472bf((void*)__hosihikari_shim_handle, (void*)worldPos.Handle, (void*)refPos.Handle, (void*)random.Handle) != 0;
     }
 
 
@@ -124,7 +124,7 @@ public sealed unsafe partial class StructurePoolBlockPredicateAxisAlignedPositio
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3530d95b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3530d95b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

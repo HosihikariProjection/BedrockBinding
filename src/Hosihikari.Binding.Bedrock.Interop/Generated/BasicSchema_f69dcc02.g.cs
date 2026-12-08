@@ -99,9 +99,16 @@ public sealed unsafe partial class BasicSchema : global::System.IDisposable
         return NativeMethods.TablePtr->C4.hs_method_4be79c13((void*)__hosihikari_shim_handle, (void*)ctx) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'cereal::DescriptionConfig' is not a known bindable declaration.", false)]
-    public nint makeDescription(nint ctx, nint config) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'cereal::DescriptionConfig' is not a known bindable declaration.");
+    public global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaDescription? makeDescription(global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ReflectionContext ctx, global::Hosihikari.Binding.Bedrock.Interop.cereal.DescriptionConfig config)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a8b244b1((void*)__hosihikari_shim_handle, (void*)ctx.Handle, (void*)config.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaDescription((nint)__hs_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public bool map(nint schema, nint src, nint dst, nint visitor) =>

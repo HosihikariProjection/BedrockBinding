@@ -42,7 +42,7 @@ public sealed unsafe partial class StructureInstance : global::System.IDisposabl
 
     public static StructureInstance? Create(global::Hosihikari.Binding.Bedrock.Interop.StructureMetadata.StructureInstance arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a2364a00((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a2364a00((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,31 +59,31 @@ public sealed unsafe partial class StructureInstance : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaxBounds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8fe5edae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8fe5edae((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMinBounds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6c971737((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6c971737((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9d49b91e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9d49b91e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSections_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4be3bc39((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4be3bc39((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructure_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e559bb48((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e559bb48((void*)__hosihikari_shim_handle);
     }
 
 
@@ -93,7 +93,7 @@ public sealed unsafe partial class StructureInstance : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1c1d2397((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1c1d2397((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
