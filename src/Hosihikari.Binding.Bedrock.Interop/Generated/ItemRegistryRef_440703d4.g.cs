@@ -42,7 +42,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public static ItemRegistryRef? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemRegistryRef arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9b7fb82f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_9b7fb82f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public void addItemToTagMap(global::Hosihikari.Binding.Bedrock.Interop.Item item)
     {
-        NativeMethods.TablePtr->C1.hs_method_d40265f2((void*)__hosihikari_shim_handle, (void*)item.Handle);
+        NativeMethods.TablePtr->C2.hs_method_d40265f2((void*)__hosihikari_shim_handle, (void*)item.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TagUpdateToken? allowTagUpdate()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b55122dc((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b55122dc((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,13 +86,13 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getCreativeItemRegistry()
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_6c3f06a6((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C2.hs_method_6c3f06a6((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WeakPtr_Item_? getItem(global::Hosihikari.Binding.Bedrock.Interop.HashedString id)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c39fb69b((void*)__hosihikari_shim_handle, (void*)id.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c39fb69b((void*)__hosihikari_shim_handle, (void*)id.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.WeakPtr_Item_? getItem(short itemId)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c24b0f19((void*)__hosihikari_shim_handle, itemId);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c24b0f19((void*)__hosihikari_shim_handle, itemId);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getNameFromLegacyID(short id)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_606dc30a((void*)__hosihikari_shim_handle, id);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_606dc30a((void*)__hosihikari_shim_handle, id);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,7 +125,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public nint? getNameToItemMap()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_07e87880((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_07e87880((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -156,7 +156,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.WeakPtr_Item_? lookupByName(global::Hosihikari.Binding.Bedrock.Interop.HashedString inString)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_6a91836f((void*)__hosihikari_shim_handle, (void*)inString.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_6a91836f((void*)__hosihikari_shim_handle, (void*)inString.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -180,7 +180,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(inString, __hs_stringBytes2);
         fixed (byte* __hs_stringData2 = __hs_stringBytes2)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_dc283dbc((void*)__hosihikari_shim_handle, (void*)outItemId, (void*)outItemAux, __hs_stringData2, (nuint)__hs_stringByteCount2);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_dc283dbc((void*)__hosihikari_shim_handle, (void*)outItemId, (void*)outItemAux, __hs_stringData2, (nuint)__hs_stringByteCount2);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -205,7 +205,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(inString, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_203305fe((void*)__hosihikari_shim_handle, (void*)outItemAux, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_203305fe((void*)__hosihikari_shim_handle, (void*)outItemAux, __hs_stringData1, (nuint)__hs_stringByteCount1);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -217,7 +217,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.WeakPtr_Item_? lookupByNameNoAlias(global::Hosihikari.Binding.Bedrock.Interop.HashedString inString)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d1e51450((void*)__hosihikari_shim_handle, (void*)inString.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d1e51450((void*)__hosihikari_shim_handle, (void*)inString.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -241,7 +241,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(inString, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e917b227((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_e917b227((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -257,7 +257,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public nint[] lookupByTag(global::Hosihikari.Binding.Bedrock.Interop.ItemTag tag)
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_ed54362e((void*)__hosihikari_shim_handle, (void*)tag.Handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_ed54362e((void*)__hosihikari_shim_handle, (void*)tag.Handle);
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<nint>() : new nint[checked((int)__hs_view.Size)];
         if (__hs_view.Size > 0)
         {
@@ -268,7 +268,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.WeakPtr_Item_? lookupByVanillaName(global::Hosihikari.Binding.Bedrock.Interop.HashedString inString)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_df0c6723((void*)__hosihikari_shim_handle, (void*)inString.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_df0c6723((void*)__hosihikari_shim_handle, (void*)inString.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -280,7 +280,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mWeakRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0e360b18((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0e360b18((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -289,7 +289,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public void registerAlias(global::Hosihikari.Binding.Bedrock.Interop.HashedString alias, global::Hosihikari.Binding.Bedrock.Interop.HashedString name, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion fromVersion)
     {
-        NativeMethods.TablePtr->C1.hs_method_d8f0b632((void*)__hosihikari_shim_handle, (void*)alias.Handle, (void*)name.Handle, (void*)fromVersion.Handle);
+        NativeMethods.TablePtr->C2.hs_method_d8f0b632((void*)__hosihikari_shim_handle, (void*)alias.Handle, (void*)name.Handle, (void*)fromVersion.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -318,7 +318,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
 
     public void unregisterItem(global::Hosihikari.Binding.Bedrock.Interop.HashedString itemName)
     {
-        NativeMethods.TablePtr->C1.hs_method_4d13d0ed((void*)__hosihikari_shim_handle, (void*)itemName.Handle);
+        NativeMethods.TablePtr->C2.hs_method_4d13d0ed((void*)__hosihikari_shim_handle, (void*)itemName.Handle);
     }
 
 
@@ -328,7 +328,7 @@ public sealed unsafe partial class ItemRegistryRef : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_440703d4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_440703d4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

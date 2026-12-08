@@ -46,7 +46,7 @@ public sealed unsafe partial class SwampBiomeSurfaceFlag : global::System.IDispo
 
     public static SwampBiomeSurfaceFlag? Create(global::Hosihikari.Binding.Bedrock.Interop.SwampBiomeSurfaceFlag arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_35ae341e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_35ae341e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,8 +58,8 @@ public sealed unsafe partial class SwampBiomeSurfaceFlag : global::System.IDispo
 
     public int mMaxPuddleDepthBelowSeaLevel
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e46746ef((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e46746ef((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e46746ef((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e46746ef((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class SwampBiomeSurfaceFlag : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8cf21be5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8cf21be5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

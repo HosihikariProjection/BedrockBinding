@@ -58,7 +58,7 @@ public sealed unsafe partial class TextObjectSelector : global::System.IDisposab
 
     public static TextObjectSelector? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_620e437e();
+        var handle = NativeMethods.TablePtr->C4.hs_create_620e437e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class TextObjectSelector : global::System.IDisposab
 
     public static TextObjectSelector? Create(global::Hosihikari.Binding.Bedrock.Interop.TextObjectSelector arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fb85de1f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_fb85de1f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class TextObjectSelector : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? asJsonValue()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_df8cb4e0((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_df8cb4e0((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,19 +93,19 @@ public sealed unsafe partial class TextObjectSelector : global::System.IDisposab
 
     public string asString()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_2084727b((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_2084727b((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1bac3d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_55024f84((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_55024f84((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TextObjectSelector? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TextObjectSelector arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_37688043((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_37688043((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class TextObjectSelector : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? resolve(nint resolveData)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_349bdf20((void*)__hosihikari_shim_handle, (void*)resolveData);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_349bdf20((void*)__hosihikari_shim_handle, (void*)resolveData);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -132,7 +132,7 @@ public sealed unsafe partial class TextObjectSelector : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_113e27ff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_113e27ff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

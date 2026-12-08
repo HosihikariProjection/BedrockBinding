@@ -46,7 +46,7 @@ public sealed unsafe partial class ParseLogEntry : global::System.IDisposable
 
     public static ParseLogEntry? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_aa635585();
+        var handle = NativeMethods.TablePtr->C3.hs_create_aa635585();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,24 +63,24 @@ public sealed unsafe partial class ParseLogEntry : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mContext_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d7d5a78f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d7d5a78f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_709fcb37((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_709fcb37((void*)__hosihikari_shim_handle);
     }
 
     public ushort mResultCode
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ca839402((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_ca839402((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ca839402((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_ca839402((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Puv.Logger_Nested.ParseLogEntry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Puv.Logger_Nested.ParseLogEntry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f06961dd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f06961dd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class ParseLogEntry : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_36f239c6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_36f239c6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

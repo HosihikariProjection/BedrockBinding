@@ -62,7 +62,7 @@ public sealed unsafe partial class TextObjectLocalizedTextWithParams : global::S
 
     public static TextObjectLocalizedTextWithParams? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_77bbf7e3();
+        var handle = NativeMethods.TablePtr->C4.hs_create_77bbf7e3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class TextObjectLocalizedTextWithParams : global::S
 
     public static TextObjectLocalizedTextWithParams? Create(global::Hosihikari.Binding.Bedrock.Interop.TextObjectLocalizedTextWithParams arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5c73e541((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5c73e541((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class TextObjectLocalizedTextWithParams : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? asJsonValue()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d9bb7c6e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d9bb7c6e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,25 +101,25 @@ public sealed unsafe partial class TextObjectLocalizedTextWithParams : global::S
 
     public string asString()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_19e5e9fc((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_19e5e9fc((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc4d1c3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c89017de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c89017de((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkff954d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b3815da8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b3815da8((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TextObjectLocalizedTextWithParams? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TextObjectLocalizedTextWithParams arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_eb7d2442((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_eb7d2442((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -130,7 +130,7 @@ public sealed unsafe partial class TextObjectLocalizedTextWithParams : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? resolve(nint resolveData)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_fe13e4db((void*)__hosihikari_shim_handle, (void*)resolveData);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fe13e4db((void*)__hosihikari_shim_handle, (void*)resolveData);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -146,7 +146,7 @@ public sealed unsafe partial class TextObjectLocalizedTextWithParams : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d59d0b57((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d59d0b57((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

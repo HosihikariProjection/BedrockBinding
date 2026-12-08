@@ -46,7 +46,7 @@ public sealed unsafe partial class TagCacheManager : global::System.IDisposable
 
     public static TagCacheManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e7209800();
+        var handle = NativeMethods.TablePtr->C4.hs_create_e7209800();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class TagCacheManager : global::System.IDisposable
 
     public static TagCacheManager? Create(global::Hosihikari.Binding.Bedrock.Interop.TagCacheManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c929e814((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c929e814((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,25 +91,25 @@ public sealed unsafe partial class TagCacheManager : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mCommandManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7d85e478((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7d85e478((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDeregisterTagsFromActorProxy_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_63f3e74e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_63f3e74e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRemoveActorEntityReferences_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6450629b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6450629b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTagCache_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a97072e5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a97072e5((void*)__hosihikari_shim_handle);
     }
 
 
@@ -119,7 +119,7 @@ public sealed unsafe partial class TagCacheManager : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_24b93164((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_24b93164((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

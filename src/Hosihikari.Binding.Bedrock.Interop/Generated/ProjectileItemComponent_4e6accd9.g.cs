@@ -42,8 +42,8 @@ public sealed unsafe partial class ProjectileItemComponent : global::System.IDis
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c512be62((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_c512be62((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c512be62((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_c512be62((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class ProjectileItemComponent : global::System.IDis
 
     public static ProjectileItemComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_4e7c8f7b();
+        var handle = NativeMethods.TablePtr->C3.hs_create_4e7c8f7b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,7 +80,7 @@ public sealed unsafe partial class ProjectileItemComponent : global::System.IDis
 
     public static ProjectileItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ProjectileItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fac933f4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_fac933f4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,18 +101,18 @@ public sealed unsafe partial class ProjectileItemComponent : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorIdentifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_08649770((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_08649770((void*)__hosihikari_shim_handle);
     }
 
     public float mMinCriticalPower
     {
-        get => NativeMethods.TablePtr->C2.hs_get_12b02798((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_12b02798((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_12b02798((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_12b02798((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? shootProjectile(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Vec3 aimPos, global::Hosihikari.Binding.Bedrock.Interop.Vec3 aimDir, float power, global::Hosihikari.Binding.Bedrock.Interop.Player? player)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3709ac04((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)aimPos.Handle, (void*)aimDir.Handle, power, (void*)(player?.Handle ?? 0));
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3709ac04((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)aimPos.Handle, (void*)aimDir.Handle, power, (void*)(player?.Handle ?? 0));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class ProjectileItemComponent : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_4e6accd9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_4e6accd9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

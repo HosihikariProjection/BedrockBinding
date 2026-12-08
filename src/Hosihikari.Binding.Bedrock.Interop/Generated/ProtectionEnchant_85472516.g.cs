@@ -42,56 +42,56 @@ public sealed unsafe partial class ProtectionEnchant : global::System.IDisposabl
 
     public int mCompatibility
     {
-        get => NativeMethods.TablePtr->C2.hs_get_218315fe((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_218315fe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8718b968((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8718b968((void*)__hosihikari_shim_handle);
     }
 
     public byte mEnchantType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_7b549467((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_7b549467((void*)__hosihikari_shim_handle);
     }
 
     public int mFrequency
     {
-        get => NativeMethods.TablePtr->C2.hs_get_240f7948((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_240f7948((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsAvailableInVillagerTrading
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c4d3fc5d((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C3.hs_get_c4d3fc5d((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool mIsDisabled
     {
-        get => NativeMethods.TablePtr->C2.hs_get_33aab758((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_33aab758((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_33aab758((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_33aab758((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPrimarySlots
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e1c47253((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_e1c47253((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScriptStringId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_122acb8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_122acb8b((void*)__hosihikari_shim_handle);
     }
 
     public int mSecondarySlots
     {
-        get => NativeMethods.TablePtr->C2.hs_get_095c15c1((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_095c15c1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStringId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3dc5359e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3dc5359e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -112,7 +112,7 @@ public sealed unsafe partial class ProtectionEnchant : global::System.IDisposabl
 
     public int _getMaxLevel()
     {
-        return NativeMethods.TablePtr->C2.hs_method_3758553a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_3758553a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -125,7 +125,7 @@ public sealed unsafe partial class ProtectionEnchant : global::System.IDisposabl
 
     public static ProtectionEnchant? Create(global::Hosihikari.Binding.Bedrock.Interop.ProtectionEnchant arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d2434277((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_d2434277((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -141,37 +141,37 @@ public sealed unsafe partial class ProtectionEnchant : global::System.IDisposabl
 
     public bool _isValidEnchantmentTypeForCategory(byte type)
     {
-        return NativeMethods.TablePtr->C2.hs_method_d34f8825((void*)__hosihikari_shim_handle, type) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_d34f8825((void*)__hosihikari_shim_handle, type) != 0;
     }
 
     public void doPostHurt(global::Hosihikari.Binding.Bedrock.Interop.ItemInstance item, global::Hosihikari.Binding.Bedrock.Interop.Actor victim, global::Hosihikari.Binding.Bedrock.Interop.Actor attacker, int level)
     {
-        NativeMethods.TablePtr->C2.hs_method_9be137d7((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)victim.Handle, (void*)attacker.Handle, level);
+        NativeMethods.TablePtr->C3.hs_method_9be137d7((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)victim.Handle, (void*)attacker.Handle, level);
     }
 
     public int getDamageProtection(int level, global::Hosihikari.Binding.Bedrock.Interop.ActorDamageSource source)
     {
-        return NativeMethods.TablePtr->C2.hs_method_b3888458((void*)__hosihikari_shim_handle, level, (void*)source.Handle);
+        return NativeMethods.TablePtr->C3.hs_method_b3888458((void*)__hosihikari_shim_handle, level, (void*)source.Handle);
     }
 
     public int getMaxCost(int level)
     {
-        return NativeMethods.TablePtr->C2.hs_method_d5ac0306((void*)__hosihikari_shim_handle, level);
+        return NativeMethods.TablePtr->C3.hs_method_d5ac0306((void*)__hosihikari_shim_handle, level);
     }
 
     public int getMaxLevel()
     {
-        return NativeMethods.TablePtr->C2.hs_method_5cfb87e9((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_5cfb87e9((void*)__hosihikari_shim_handle);
     }
 
     public int getMinCost(int level)
     {
-        return NativeMethods.TablePtr->C2.hs_method_12cc613d((void*)__hosihikari_shim_handle, level);
+        return NativeMethods.TablePtr->C3.hs_method_12cc613d((void*)__hosihikari_shim_handle, level);
     }
 
     public bool isProtectionEnchant()
     {
-        return NativeMethods.TablePtr->C2.hs_method_e3e906b6((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_e3e906b6((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -181,7 +181,7 @@ public sealed unsafe partial class ProtectionEnchant : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_85472516((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_85472516((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

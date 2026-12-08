@@ -54,7 +54,7 @@ public sealed unsafe partial class ComponentItemData_v1_26_0 : global::System.ID
 
     public static ComponentItemData_v1_26_0? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_c7b62ad4();
+        var handle = NativeMethods.TablePtr->C1.hs_create_c7b62ad4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,19 +83,19 @@ public sealed unsafe partial class ComponentItemData_v1_26_0 : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mDeprecatedItemComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_bdd9951c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_bdd9951c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_16480159((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_16480159((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_162d7787((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_162d7787((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -104,7 +104,7 @@ public sealed unsafe partial class ComponentItemData_v1_26_0 : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.ComponentItemData_v1_26_0? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ComponentItemData_v1_26_0 arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_b67a09ff((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b67a09ff((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class ComponentItemData_v1_26_0 : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_38d6e0b8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_38d6e0b8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

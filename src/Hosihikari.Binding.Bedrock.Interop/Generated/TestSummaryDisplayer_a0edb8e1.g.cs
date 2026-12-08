@@ -50,7 +50,7 @@ public sealed unsafe partial class TestSummaryDisplayer : global::System.IDispos
 
     public static TestSummaryDisplayer? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a7cde9dd();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a7cde9dd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class TestSummaryDisplayer : global::System.IDispos
 
     public static TestSummaryDisplayer? Create(global::Hosihikari.Binding.Bedrock.Interop.TestSummaryDisplayer arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_65cd3494((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_65cd3494((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,28 +83,28 @@ public sealed unsafe partial class TestSummaryDisplayer : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk36b5e9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_377d8c30((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_377d8c30((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf27c23_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bc315ba5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bc315ba5((void*)__hosihikari_shim_handle);
     }
 
     public void onTestFailed(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance arg0)
     {
-        NativeMethods.TablePtr->C3.hs_method_be6122e0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C4.hs_method_be6122e0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void onTestPassed(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance arg0)
     {
-        NativeMethods.TablePtr->C3.hs_method_8233183d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C4.hs_method_8233183d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TestSummaryDisplayer? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TestSummaryDisplayer arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_33411a28((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_33411a28((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class TestSummaryDisplayer : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a0edb8e1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a0edb8e1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

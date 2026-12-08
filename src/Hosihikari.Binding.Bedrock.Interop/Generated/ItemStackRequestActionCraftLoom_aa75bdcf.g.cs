@@ -42,14 +42,14 @@ public sealed unsafe partial class ItemStackRequestActionCraftLoom : global::Sys
 
     public byte mActionType
     {
-        get => NativeMethods.TablePtr->C1.hs_get_2aa7c96f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_2aa7c96f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_2aa7c96f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_2aa7c96f((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mNumCrafts
     {
-        get => NativeMethods.TablePtr->C1.hs_get_521120c9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_521120c9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_521120c9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_521120c9((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftLoom : global::Sys
 
     public static ItemStackRequestActionCraftLoom? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b9747816();
+        var handle = NativeMethods.TablePtr->C2.hs_create_b9747816();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftLoom : global::Sys
 
     public static ItemStackRequestActionCraftLoom? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestActionCraftLoom arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b891daba((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b891daba((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftLoom : global::Sys
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_1d6f19f3((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1d6f19f3((void*)__hosihikari_shim_handle, (void*)stream.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,13 +109,13 @@ public sealed unsafe partial class ItemStackRequestActionCraftLoom : global::Sys
 
     public void _write(global::Hosihikari.Binding.Bedrock.Interop.BinaryStream stream)
     {
-        NativeMethods.TablePtr->C1.hs_method_f2fb3fd0((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        NativeMethods.TablePtr->C2.hs_method_f2fb3fd0((void*)__hosihikari_shim_handle, (void*)stream.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPatternNameId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ab70fa6f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ab70fa6f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -125,7 +125,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftLoom : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_aa75bdcf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_aa75bdcf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

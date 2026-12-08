@@ -58,22 +58,22 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public bool _equals(global::Hosihikari.Binding.Bedrock.Interop.Tag obj)
     {
-        return NativeMethods.TablePtr->C0.hs_method_f157ff03((void*)__hosihikari_shim_handle, (void*)obj.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_f157ff03((void*)__hosihikari_shim_handle, (void*)obj.Handle) != 0;
     }
 
     public byte _getId()
     {
-        return NativeMethods.TablePtr->C0.hs_method_b135a007((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_b135a007((void*)__hosihikari_shim_handle);
     }
 
     public ulong _hash()
     {
-        return NativeMethods.TablePtr->C0.hs_method_41f6a9a7((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_41f6a9a7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _load(global::Hosihikari.Binding.Bedrock.Interop.IDataInput dis)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_8afb8d7f((void*)__hosihikari_shim_handle, (void*)dis.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_8afb8d7f((void*)__hosihikari_shim_handle, (void*)dis.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,13 +97,13 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(prefix_, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C0.hs_method_c6c7331b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)@out.Handle);
+            NativeMethods.TablePtr->C1.hs_method_c6c7331b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)@out.Handle);
         }
     }
 
     public string _toString()
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_1f8492b5((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_1f8492b5((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -113,12 +113,12 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public void _write(global::Hosihikari.Binding.Bedrock.Interop.IDataOutput dos)
     {
-        NativeMethods.TablePtr->C0.hs_method_14576819((void*)__hosihikari_shim_handle, (void*)dos.Handle);
+        NativeMethods.TablePtr->C1.hs_method_14576819((void*)__hosihikari_shim_handle, (void*)dos.Handle);
     }
 
     public static CompoundTag? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_7b78bada();
+        var handle = NativeMethods.TablePtr->C1.hs_create_7b78bada();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -134,7 +134,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public static CompoundTag? Create(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_fa795b4c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_fa795b4c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -154,7 +154,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public void append(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
-        NativeMethods.TablePtr->C0.hs_method_77cc5dfd((void*)__hosihikari_shim_handle, (void*)tag.Handle);
+        NativeMethods.TablePtr->C1.hs_method_77cc5dfd((void*)__hosihikari_shim_handle, (void*)tag.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTagVariant? at_955dd2d3(string index)
@@ -172,7 +172,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(index, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_955dd2d3((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_955dd2d3((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -197,7 +197,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(index, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_a343c2f8((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a343c2f8((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -242,7 +242,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C0.hs_method_9ad0d1bd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C1.hs_method_9ad0d1bd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -261,7 +261,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C0.hs_method_91669b7a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, type) != 0;
+            return NativeMethods.TablePtr->C1.hs_method_91669b7a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, type) != 0;
         }
     }
 
@@ -279,12 +279,12 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public void deepCopy(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag other)
     {
-        NativeMethods.TablePtr->C0.hs_method_1044db6c((void*)__hosihikari_shim_handle, (void*)other.Handle);
+        NativeMethods.TablePtr->C1.hs_method_1044db6c((void*)__hosihikari_shim_handle, (void*)other.Handle);
     }
 
     public bool empty()
     {
-        return NativeMethods.TablePtr->C0.hs_method_24fbd810((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_24fbd810((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<const std::basic_string<char>, CompoundTagVariant>>>>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -297,7 +297,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public bool equals(global::Hosihikari.Binding.Bedrock.Interop.Tag obj)
     {
-        return NativeMethods.TablePtr->C0.hs_method_59daf2da((void*)__hosihikari_shim_handle, (void*)obj.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_59daf2da((void*)__hosihikari_shim_handle, (void*)obj.Handle) != 0;
     }
 
     public bool erase(string name)
@@ -315,7 +315,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C0.hs_method_c64643d3((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C1.hs_method_c64643d3((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -346,7 +346,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_d38cae63((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d38cae63((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -371,7 +371,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_d30fd6fd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d30fd6fd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -396,7 +396,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_59630b3a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_59630b3a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -408,17 +408,17 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public byte getId()
     {
-        return NativeMethods.TablePtr->C0.hs_method_3f4d0a6c((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_3f4d0a6c((void*)__hosihikari_shim_handle);
     }
 
     public ulong hash()
     {
-        return NativeMethods.TablePtr->C0.hs_method_c8e2d2c7((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_c8e2d2c7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? load(global::Hosihikari.Binding.Bedrock.Interop.IDataInput dis)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e6fc6bc1((void*)__hosihikari_shim_handle, (void*)dis.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e6fc6bc1((void*)__hosihikari_shim_handle, (void*)dis.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -434,7 +434,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mTags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_c2bd4a1d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_c2bd4a1d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
@@ -443,7 +443,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTag? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_3d74e2df((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3d74e2df((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -467,7 +467,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(index, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_b696ac4c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b696ac4c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -492,7 +492,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(index, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_4e7a6a47((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_4e7a6a47((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -517,7 +517,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(prefix_, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C0.hs_method_dbcf2afd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)@out.Handle);
+            NativeMethods.TablePtr->C1.hs_method_dbcf2afd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)@out.Handle);
         }
     }
 
@@ -544,7 +544,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C0.hs_method_40eef06e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, val);
+            NativeMethods.TablePtr->C1.hs_method_40eef06e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, val);
         }
     }
 
@@ -563,7 +563,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e27c7aba((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e27c7aba((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -592,7 +592,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_6bdda699((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)value.Handle);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_6bdda699((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)value.Handle);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -621,7 +621,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_fcd5bb2f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_fcd5bb2f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -646,7 +646,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_58dfb0d6((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_58dfb0d6((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -671,7 +671,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_cb0b0b05((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_cb0b0b05((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -696,7 +696,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_7c70b436((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_7c70b436((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, value);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -734,7 +734,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                var __hs_view = NativeMethods.TablePtr->C0.hs_method_ddfb96b5((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
+                var __hs_view = NativeMethods.TablePtr->C1.hs_method_ddfb96b5((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
                 return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
             }
         }
@@ -763,7 +763,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C0.hs_method_c9cce048((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C1.hs_method_c9cce048((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -795,7 +795,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                NativeMethods.TablePtr->C0.hs_method_6ffef9c8((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
+                NativeMethods.TablePtr->C1.hs_method_6ffef9c8((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
             }
         }
     }
@@ -828,7 +828,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                NativeMethods.TablePtr->C0.hs_method_35218a7b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
+                NativeMethods.TablePtr->C1.hs_method_35218a7b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
             }
         }
     }
@@ -843,30 +843,30 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
 
     public ulong size()
     {
-        return NativeMethods.TablePtr->C0.hs_method_490f61ee((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_490f61ee((void*)__hosihikari_shim_handle);
     }
 
     public string toBinaryNbt(bool isLittleEndian)
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_0c8c9722((void*)__hosihikari_shim_handle, isLittleEndian);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_0c8c9722((void*)__hosihikari_shim_handle, isLittleEndian);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string toNetworkNbt()
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_387b6484((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_387b6484((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string toString()
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_ade403b7((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_ade403b7((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public void write(global::Hosihikari.Binding.Bedrock.Interop.IDataOutput dos)
     {
-        NativeMethods.TablePtr->C0.hs_method_a6597851((void*)__hosihikari_shim_handle, (void*)dos.Handle);
+        NativeMethods.TablePtr->C1.hs_method_a6597851((void*)__hosihikari_shim_handle, (void*)dos.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -880,7 +880,7 @@ public sealed unsafe partial class CompoundTag : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_baeb7246((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_baeb7246((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
 
     public static TcpProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.TcpProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1b7011b5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_1b7011b5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
 
     public void close(global::Hosihikari.Binding.Bedrock.Interop.RakNet.SystemAddress address)
     {
-        NativeMethods.TablePtr->C3.hs_method_400c2283((void*)__hosihikari_shim_handle, (void*)address.Handle);
+        NativeMethods.TablePtr->C4.hs_method_400c2283((void*)__hosihikari_shim_handle, (void*)address.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.RakNet.SystemAddress? connect(string host, ushort port)
@@ -72,7 +72,7 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(host, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3ce8fdad((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, port);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3ce8fdad((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, port);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -84,12 +84,12 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
 
     public void deallocatePacket(nint packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_0325b3aa((void*)__hosihikari_shim_handle, (void*)packet);
+        NativeMethods.TablePtr->C4.hs_method_0325b3aa((void*)__hosihikari_shim_handle, (void*)packet);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.RakNet.SystemAddress? nextCompletedConnectionAttempt()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3379b145((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3379b145((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.RakNet.SystemAddress? nextFailedConnectionAttempt()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_94cf9996((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_94cf9996((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.RakNet.SystemAddress? nextLostConnection()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0de06ef9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0de06ef9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
 
     public nint? nextPacket()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ae686327((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ae686327((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -133,17 +133,17 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
 
     public bool packetsAvailable()
     {
-        return NativeMethods.TablePtr->C3.hs_method_4cfac0a6((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_4cfac0a6((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void send(nint data, uint length, global::Hosihikari.Binding.Bedrock.Interop.RakNet.SystemAddress address)
     {
-        NativeMethods.TablePtr->C3.hs_method_560b0abb((void*)__hosihikari_shim_handle, (void*)data, length, (void*)address.Handle);
+        NativeMethods.TablePtr->C4.hs_method_560b0abb((void*)__hosihikari_shim_handle, (void*)data, length, (void*)address.Handle);
     }
 
     public bool start(ushort port, ushort maxIncomming, ushort maxOutgoing)
     {
-        return NativeMethods.TablePtr->C3.hs_method_406a3059((void*)__hosihikari_shim_handle, port, maxIncomming, maxOutgoing) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_406a3059((void*)__hosihikari_shim_handle, port, maxIncomming, maxOutgoing) != 0;
     }
 
 
@@ -153,7 +153,7 @@ public sealed unsafe partial class TcpProxy : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3464c613((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3464c613((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

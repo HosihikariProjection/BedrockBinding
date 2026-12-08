@@ -42,12 +42,12 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C3.hs_method_b5632014((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_b5632014((void*)__hosihikari_shim_handle);
     }
 
     public static TextPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_924a291b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_924a291b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
 
     public static TextPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.TextPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6cd56757((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6cd56757((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -140,7 +140,7 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
                     {
                         fixed (byte* __hs_stringData4 = __hs_stringBytes4)
                         {
-                            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f158d954(__hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2, __hs_stringData3, (nuint)__hs_stringByteCount3, __hs_stringData4, (nuint)__hs_stringByteCount4, filteredMessage is not null);
+                            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f158d954(__hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2, __hs_stringData3, (nuint)__hs_stringByteCount3, __hs_stringData4, (nuint)__hs_stringByteCount4, filteredMessage is not null);
                             if (__hs_handle == null)
                             {
                                 NativeMethods.GetLastError();
@@ -189,7 +189,7 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
             }
             fixed (byte* __hs_stringData0 = __hs_stringBytes0)
             {
-                var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5da3f26f(__hs_stringData0, (nuint)__hs_stringByteCount0, __hs_vectorData1, (nuint)(@params?.Length ?? 0));
+                var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5da3f26f(__hs_stringData0, (nuint)__hs_stringByteCount0, __hs_vectorData1, (nuint)(@params?.Length ?? 0));
                 if (__hs_handle == null)
                 {
                     NativeMethods.GetLastError();
@@ -215,7 +215,7 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(rawJson, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3f180402(__hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3f180402(__hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -240,7 +240,7 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(message, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_190555d8(__hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_190555d8(__hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -281,31 +281,31 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mBody_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c23f402d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c23f402d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilteredMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d2d69703((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d2d69703((void*)__hosihikari_shim_handle);
     }
 
     public bool mLocalize
     {
-        get => NativeMethods.TablePtr->C3.hs_get_38400462((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_38400462((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_38400462((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_38400462((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlatformId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4f0528fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4f0528fd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mXuid_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_806ef7e1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_806ef7e1((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -314,7 +314,7 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.TextPacketPayload? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TextPacketPayload arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e058dd89((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e058dd89((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -330,7 +330,7 @@ public sealed unsafe partial class TextPacketPayload : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e0313bae((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e0313bae((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

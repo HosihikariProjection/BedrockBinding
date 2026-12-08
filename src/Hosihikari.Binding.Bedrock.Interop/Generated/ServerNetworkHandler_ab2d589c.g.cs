@@ -189,14 +189,14 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_e7405a69((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_ae5fa25b(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ClientCameraAimAssistPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_ae5fa25b((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_ae5fa25b((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_856d334d(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ClientMovementPredictionSyncPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_856d334d((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_856d334d((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ClientToServerHandshakePacket packet)
@@ -319,14 +319,14 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_0117b524((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_b83811e2(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.PartyChangedPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_b83811e2((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_b83811e2((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_12e43ad4(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.PartyDestinationCookieResponsePacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_12e43ad4((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_12e43ad4((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.PhotoTransferPacket packet)
@@ -394,9 +394,9 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_f2c5b69a((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_36072dbd(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier arg0, nint arg1)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier arg0, global::Hosihikari.Binding.Bedrock.Interop.ResourcePacksReadyForValidationPacket arg1)
     {
-        NativeMethods.TablePtr->C3.hs_method_36072dbd((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1);
+        NativeMethods.TablePtr->C3.hs_method_36072dbd((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
     }
 
     public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.RespawnPacket packet)
@@ -413,33 +413,33 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
     public void _handle_df9dfae2(nint source, nint packet) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _handle_e35afc9b(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundDataDrivenScreenClosedPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_e35afc9b((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_e35afc9b((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_0b7e42ea(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundDataStorePacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_0b7e42ea((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_0b7e42ea((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_feeb57ab(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundDiagnosticsPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_feeb57ab((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_feeb57ab((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_1e29c19a(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundLoadingScreenPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_1e29c19a((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_1e29c19a((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public void _handle_5b134a1d(nint source, nint packet) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _handle_59dcb719(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundPackSettingChangePacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_59dcb719((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_59dcb719((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -461,9 +461,9 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_149eb988((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_b53cb0c2(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.SetPlayerFurnaceOptionsPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_b53cb0c2((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_b53cb0c2((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.SetPlayerGameTypePacket packet)
@@ -516,9 +516,9 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_a2cde1a5((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void _handle_0ea6426f(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.UpdateClientOptionsPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_0ea6426f((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_0ea6426f((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void _handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.UpdatePlayerGameTypePacket packet)
@@ -1150,14 +1150,14 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_eb8464f7((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_936186f1(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ClientCameraAimAssistPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_936186f1((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_936186f1((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_f4cb8b50(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ClientMovementPredictionSyncPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_f4cb8b50((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_f4cb8b50((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ClientToServerHandshakePacket packet)
@@ -1280,14 +1280,14 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_7f5c2607((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_9b70b15a(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.PartyChangedPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_9b70b15a((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_9b70b15a((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_1167d4f5(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.PartyDestinationCookieResponsePacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_1167d4f5((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_1167d4f5((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.PhotoTransferPacket packet)
@@ -1355,9 +1355,9 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_b9736942((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_f7b1c903(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier arg0, nint arg1)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier arg0, global::Hosihikari.Binding.Bedrock.Interop.ResourcePacksReadyForValidationPacket arg1)
     {
-        NativeMethods.TablePtr->C3.hs_method_f7b1c903((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1);
+        NativeMethods.TablePtr->C3.hs_method_f7b1c903((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
     }
 
     public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.RespawnPacket packet)
@@ -1370,44 +1370,44 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_1316aa75((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_a236e77e(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundCursorItemDragPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_a236e77e((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_a236e77e((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_6b2632ef(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundDataDrivenScreenClosedPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_6b2632ef((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_6b2632ef((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_05acad89(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundDataStorePacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_05acad89((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_05acad89((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_4afee972(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundDiagnosticsPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_4afee972((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_4afee972((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_65308fcb(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundLoadingScreenPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_65308fcb((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_65308fcb((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_424a2f8f(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundMatchmakingCancelPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_424a2f8f((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_424a2f8f((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_3e641dd5(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundPackSettingChangePacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_3e641dd5((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_3e641dd5((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_29ad977a(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ServerboundStonecutterSetRecipePacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_29ad977a((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_29ad977a((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.SetDefaultGameTypePacket packet)
@@ -1425,9 +1425,9 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_80fb77db((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_dc84036c(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.SetPlayerFurnaceOptionsPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_dc84036c((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_dc84036c((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.SetPlayerGameTypePacket packet)
@@ -1480,9 +1480,9 @@ public sealed unsafe partial class ServerNetworkHandler : global::System.IDispos
         NativeMethods.TablePtr->C3.hs_method_babc37b8((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
-    public void handle_4417dc76(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, nint packet)
+    public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.UpdateClientOptionsPacket packet)
     {
-        NativeMethods.TablePtr->C3.hs_method_4417dc76((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet);
+        NativeMethods.TablePtr->C3.hs_method_4417dc76((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
     public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.UpdatePlayerGameTypePacket packet)

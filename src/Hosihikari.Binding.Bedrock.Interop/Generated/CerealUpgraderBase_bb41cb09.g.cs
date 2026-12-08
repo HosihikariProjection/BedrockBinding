@@ -50,7 +50,7 @@ public sealed unsafe partial class CerealUpgraderBase : global::System.IDisposab
 
     public static CerealUpgraderBase? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_3d26c394();
+        var handle = NativeMethods.TablePtr->C3.hs_create_3d26c394();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class CerealUpgraderBase : global::System.IDisposab
 
     public static CerealUpgraderBase? Create(global::Hosihikari.Binding.Bedrock.Interop.Puv.@internal.CerealUpgraderBase arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9e327e42((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_9e327e42((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,13 +83,13 @@ public sealed unsafe partial class CerealUpgraderBase : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk52983c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_dbd07ae7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_dbd07ae7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcce99d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3fdc5dd7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3fdc5dd7((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -98,7 +98,7 @@ public sealed unsafe partial class CerealUpgraderBase : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.Puv.@internal.CerealUpgraderBase? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Puv.@internal.CerealUpgraderBase arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9462a0cd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9462a0cd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class CerealUpgraderBase : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_bb41cb09((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_bb41cb09((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class TeleportComponent : global::System.IDisposabl
 
     public static TeleportComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.TeleportComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e9ef9b59((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e9ef9b59((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,68 +62,68 @@ public sealed unsafe partial class TeleportComponent : global::System.IDisposabl
 
     public float mDarkTeleportChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b66b2c5f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b66b2c5f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b66b2c5f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b66b2c5f((void*)__hosihikari_shim_handle, value);
     }
 
     public float mLightTeleportChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4fbfad4c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4fbfad4c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4fbfad4c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4fbfad4c((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxTeleportTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_78fb3874((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_78fb3874((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_78fb3874((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_78fb3874((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinTeleportTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b4f77d9e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b4f77d9e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b4f77d9e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b4f77d9e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProjectileFilter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_20baeeee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_20baeeee((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandomTeleportCube_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8a52ba78((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8a52ba78((void*)__hosihikari_shim_handle);
     }
 
     public bool mRandomTeleports
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6a4275d9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_6a4275d9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6a4275d9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_6a4275d9((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTargetDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_eb5b06fe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_eb5b06fe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_eb5b06fe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_eb5b06fe((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTargetTeleportChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8419e3c0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8419e3c0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8419e3c0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8419e3c0((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTeleportTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2e274a36((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2e274a36((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2e274a36((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2e274a36((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mTeleportsOnProjectileHit
     {
-        get => NativeMethods.TablePtr->C3.hs_get_dd287f7f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_dd287f7f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_dd287f7f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_dd287f7f((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -149,7 +149,7 @@ public sealed unsafe partial class TeleportComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5a2570b6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5a2570b6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

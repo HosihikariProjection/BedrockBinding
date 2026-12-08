@@ -46,7 +46,7 @@ public sealed unsafe partial class CopyableDataList : global::System.IDisposable
 
     public static CopyableDataList? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_55a0b53b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_55a0b53b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class CopyableDataList : global::System.IDisposable
 
     public static CopyableDataList? Create(global::Hosihikari.Binding.Bedrock.Interop.SynchedActorData_Nested.CopyableDataList arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_82d44b49((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_82d44b49((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class CopyableDataList : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_12a0137f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_12a0137f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -85,7 +85,7 @@ public sealed unsafe partial class CopyableDataList : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_43d77408((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_43d77408((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

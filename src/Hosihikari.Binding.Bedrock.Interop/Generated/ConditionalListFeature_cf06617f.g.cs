@@ -46,7 +46,7 @@ public sealed unsafe partial class ConditionalListFeature : global::System.IDisp
 
     public static ConditionalListFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.ConditionalListFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_988c35bf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_988c35bf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,20 +58,20 @@ public sealed unsafe partial class ConditionalListFeature : global::System.IDisp
 
     public int mEarlyOutScheme
     {
-        get => NativeMethods.TablePtr->C0.hs_get_7d755260((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_7d755260((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_7d755260((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_7d755260((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFeatureCollection_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_86e0671b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_86e0671b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_b6031e1c((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b6031e1c((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,14 +83,14 @@ public sealed unsafe partial class ConditionalListFeature : global::System.IDisp
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C0.hs_get_4533ab68((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_4533ab68((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_4533ab68((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_4533ab68((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C0.hs_get_70ed30ab((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_70ed30ab((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_70ed30ab((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_70ed30ab((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -99,7 +99,7 @@ public sealed unsafe partial class ConditionalListFeature : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_cf06617f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_cf06617f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

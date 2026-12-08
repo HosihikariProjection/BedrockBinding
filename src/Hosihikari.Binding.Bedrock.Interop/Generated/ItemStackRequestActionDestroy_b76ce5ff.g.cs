@@ -42,8 +42,8 @@ public sealed unsafe partial class ItemStackRequestActionDestroy : global::Syste
 
     public byte mActionType
     {
-        get => NativeMethods.TablePtr->C1.hs_get_b3713030((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_b3713030((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_b3713030((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_b3713030((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class ItemStackRequestActionDestroy : global::Syste
 
     public static ItemStackRequestActionDestroy? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d6d024f1();
+        var handle = NativeMethods.TablePtr->C2.hs_create_d6d024f1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class ItemStackRequestActionDestroy : global::Syste
 
     public static ItemStackRequestActionDestroy? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestActionDestroy arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_33318b2b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_33318b2b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,32 +77,32 @@ public sealed unsafe partial class ItemStackRequestActionDestroy : global::Syste
 
     public byte mAmount
     {
-        get => NativeMethods.TablePtr->C1.hs_get_32a26746((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_32a26746((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_32a26746((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_32a26746((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDst_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7e25a533((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7e25a533((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsAmountSerialized
     {
-        get => NativeMethods.TablePtr->C1.hs_get_bde35716((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_bde35716((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_bde35716((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_bde35716((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsDstSerialized
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c5718910((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_c5718910((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c5718910((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_c5718910((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSrc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_5e8021eb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_5e8021eb((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -111,7 +111,7 @@ public sealed unsafe partial class ItemStackRequestActionDestroy : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b76ce5ff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b76ce5ff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

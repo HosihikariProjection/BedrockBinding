@@ -220,8 +220,8 @@ public sealed unsafe partial class ItemContext : global::System.IDisposable
 
     public int mSlot
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a86362bb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_a86362bb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_a86362bb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_a86362bb((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

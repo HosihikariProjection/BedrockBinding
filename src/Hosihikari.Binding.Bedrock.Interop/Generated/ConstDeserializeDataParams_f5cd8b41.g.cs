@@ -46,12 +46,12 @@ public sealed unsafe partial class ConstDeserializeDataParams : global::System.I
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C0.hs_method_04f12982((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C1.hs_method_04f12982((void*)__hosihikari_shim_handle);
     }
 
     public static ConstDeserializeDataParams? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_a7fc3a24();
+        var handle = NativeMethods.TablePtr->C1.hs_create_a7fc3a24();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ConstDeserializeDataParams : global::System.I
 
     public static ConstDeserializeDataParams? Create(global::Hosihikari.Binding.Bedrock.Interop.ConstDeserializeDataParams arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_f3cd041a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_f3cd041a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,24 +80,24 @@ public sealed unsafe partial class ConstDeserializeDataParams : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mFormatVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_82d00ea2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_82d00ea2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMinEngineVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_b88aca40((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_b88aca40((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_24de129a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_24de129a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ConstDeserializeDataParams? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ConstDeserializeDataParams arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_08d2a02d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_08d2a02d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -113,7 +113,7 @@ public sealed unsafe partial class ConstDeserializeDataParams : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_f5cd8b41((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_f5cd8b41((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

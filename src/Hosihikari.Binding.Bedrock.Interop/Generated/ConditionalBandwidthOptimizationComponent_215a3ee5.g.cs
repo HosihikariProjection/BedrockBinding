@@ -54,7 +54,7 @@ public sealed unsafe partial class ConditionalBandwidthOptimizationComponent : g
 
     public static ConditionalBandwidthOptimizationComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_e96c4f1d();
+        var handle = NativeMethods.TablePtr->C1.hs_create_e96c4f1d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,25 +79,25 @@ public sealed unsafe partial class ConditionalBandwidthOptimizationComponent : g
     // The native field type is not projected; this is the address of the field storage.
     public nint mCachedOptimizationValues_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_e2175332((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_e2175332((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditionalValues_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_0a7d79ad((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_0a7d79ad((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefaultValues_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_5ed15760((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_5ed15760((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastRequestedValuesTick_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_85faf5eb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_85faf5eb((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -106,7 +106,7 @@ public sealed unsafe partial class ConditionalBandwidthOptimizationComponent : g
 
     public global::Hosihikari.Binding.Bedrock.Interop.ConditionalBandwidthOptimizationComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ConditionalBandwidthOptimizationComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_113e77b6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_113e77b6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class ConditionalBandwidthOptimizationComponent : g
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_215a3ee5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_215a3ee5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

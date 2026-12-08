@@ -42,14 +42,14 @@ public sealed unsafe partial class ItemStackRequestActionCraftNonImplemented_DEP
 
     public byte mActionType
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f1c0db31((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f1c0db31((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f1c0db31((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f1c0db31((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mNumCrafts
     {
-        get => NativeMethods.TablePtr->C1.hs_get_957b885b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_957b885b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_957b885b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_957b885b((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftNonImplemented_DEP
 
     public static ItemStackRequestActionCraftNonImplemented_DEPRECATEDASKTYLAING? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestActionCraftNonImplemented_DEPRECATEDASKTYLAING arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_dd0f529a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_dd0f529a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftNonImplemented_DEP
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_16956410((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_16956410((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftNonImplemented_DEP
 
     public void _write(global::Hosihikari.Binding.Bedrock.Interop.BinaryStream stream)
     {
-        NativeMethods.TablePtr->C1.hs_method_19fc6ee9((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        NativeMethods.TablePtr->C2.hs_method_19fc6ee9((void*)__hosihikari_shim_handle, (void*)stream.Handle);
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class ItemStackRequestActionCraftNonImplemented_DEP
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0ca712e8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0ca712e8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

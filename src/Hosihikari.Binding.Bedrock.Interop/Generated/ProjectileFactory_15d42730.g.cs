@@ -42,7 +42,7 @@ public sealed unsafe partial class ProjectileFactory : global::System.IDisposabl
 
     public static ProjectileFactory? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7d260567();
+        var handle = NativeMethods.TablePtr->C3.hs_create_7d260567();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ProjectileFactory : global::System.IDisposabl
 
     public static ProjectileFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.ProjectileFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_76b815e2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_76b815e2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,7 +83,7 @@ public sealed unsafe partial class ProjectileFactory : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b6b0ad9d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b6b0ad9d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -96,7 +96,7 @@ public sealed unsafe partial class ProjectileFactory : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.ProjectileFactory? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ProjectileFactory arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_26b83ca4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_26b83ca4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -119,7 +119,7 @@ public sealed unsafe partial class ProjectileFactory : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_15d42730((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_15d42730((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

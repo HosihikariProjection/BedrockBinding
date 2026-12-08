@@ -46,7 +46,7 @@ public sealed unsafe partial class ValidationLogEntry : global::System.IDisposab
 
     public static ValidationLogEntry? Create(global::Hosihikari.Binding.Bedrock.Interop.Puv.Logger_Nested.ValidationLogEntry arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_8fb95ee7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_8fb95ee7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class ValidationLogEntry : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8000fbb0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8000fbb0((void*)__hosihikari_shim_handle);
     }
 
     public byte mResultCode
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9586481b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_9586481b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9586481b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_9586481b((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class ValidationLogEntry : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_edde086f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_edde086f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

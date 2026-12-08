@@ -46,7 +46,7 @@ public sealed unsafe partial class UpgradeLogEntry : global::System.IDisposable
 
     public static UpgradeLogEntry? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_60917a8b();
+        var handle = NativeMethods.TablePtr->C3.hs_create_60917a8b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,30 +63,30 @@ public sealed unsafe partial class UpgradeLogEntry : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mContextDst_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6d49c4ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6d49c4ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mContextSrc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6ced4e0e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ced4e0e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_adf15232((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_adf15232((void*)__hosihikari_shim_handle);
     }
 
     public byte mResultCode
     {
-        get => NativeMethods.TablePtr->C2.hs_get_7aa01001((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_7aa01001((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_7aa01001((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_7aa01001((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Puv.Logger_Nested.UpgradeLogEntry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Puv.Logger_Nested.UpgradeLogEntry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_bbf02a6f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bbf02a6f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class UpgradeLogEntry : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a60c9265((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a60c9265((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

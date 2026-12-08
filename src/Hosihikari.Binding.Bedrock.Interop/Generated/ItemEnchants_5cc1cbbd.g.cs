@@ -42,7 +42,7 @@ public sealed unsafe partial class ItemEnchants : global::System.IDisposable
 
     public static ItemEnchants? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemEnchants arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_474744f4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_474744f4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ItemEnchants : global::System.IDisposable
 
     public int addEnchants(global::Hosihikari.Binding.Bedrock.Interop.ItemEnchants enchants, bool allowNonVanilla)
     {
-        return NativeMethods.TablePtr->C1.hs_method_c20f36ed((void*)__hosihikari_shim_handle, (void*)enchants.Handle, allowNonVanilla);
+        return NativeMethods.TablePtr->C2.hs_method_c20f36ed((void*)__hosihikari_shim_handle, (void*)enchants.Handle, allowNonVanilla);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'EnchantResult' requires --link-carrier or --virtual-dispatch.", false)]
@@ -71,7 +71,7 @@ public sealed unsafe partial class ItemEnchants : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.EnchantmentInstance[] getAllEnchants()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_6aaa494f((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_6aaa494f((void*)__hosihikari_shim_handle);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.EnchantmentInstance>() : new global::Hosihikari.Binding.Bedrock.Interop.EnchantmentInstance[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -87,7 +87,7 @@ public sealed unsafe partial class ItemEnchants : global::System.IDisposable
 
     public string[] getEnchantNames()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_d785dbd3((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_d785dbd3((void*)__hosihikari_shim_handle);
         var __hs_items = (global::Hosihikari.Binding.Abi.StringView*)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<string>() : new string[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -104,13 +104,13 @@ public sealed unsafe partial class ItemEnchants : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemEnchants_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8b87b3e1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8b87b3e1((void*)__hosihikari_shim_handle);
     }
 
     public int mSlot
     {
-        get => NativeMethods.TablePtr->C1.hs_get_eaae2f3c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_eaae2f3c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_eaae2f3c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_eaae2f3c((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -128,7 +128,7 @@ public sealed unsafe partial class ItemEnchants : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_5cc1cbbd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_5cc1cbbd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

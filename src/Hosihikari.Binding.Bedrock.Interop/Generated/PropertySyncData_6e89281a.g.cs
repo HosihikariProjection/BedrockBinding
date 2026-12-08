@@ -46,12 +46,12 @@ public sealed unsafe partial class PropertySyncData : global::System.IDisposable
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C2.hs_method_b24ede6d((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_b24ede6d((void*)__hosihikari_shim_handle);
     }
 
     public static PropertySyncData? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_656f4594();
+        var handle = NativeMethods.TablePtr->C3.hs_create_656f4594();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,13 +68,13 @@ public sealed unsafe partial class PropertySyncData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mFloatEntries_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c36c9c0a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c36c9c0a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIntEntries_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_df841dfd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_df841dfd((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -83,7 +83,7 @@ public sealed unsafe partial class PropertySyncData : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.PropertySyncData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PropertySyncData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ee0267f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ee0267f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class PropertySyncData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_6e89281a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_6e89281a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

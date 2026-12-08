@@ -46,7 +46,7 @@ public sealed unsafe partial class CompoundTagUpdaterNodeBuilder : global::Syste
 
     public static CompoundTagUpdaterNodeBuilder? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_e6bcfbfc();
+        var handle = NativeMethods.TablePtr->C1.hs_create_e6bcfbfc();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class CompoundTagUpdaterNodeBuilder : global::Syste
 
     public static CompoundTagUpdaterNodeBuilder? Create(global::Hosihikari.Binding.Bedrock.Interop.CompoundTagUpdaterNodeBuilder arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_2cff0744((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_2cff0744((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,38 +78,38 @@ public sealed unsafe partial class CompoundTagUpdaterNodeBuilder : global::Syste
 
     public bool mEditsName
     {
-        get => NativeMethods.TablePtr->C0.hs_get_b797c4f8((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_b797c4f8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_b797c4f8((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_b797c4f8((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInsert_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_f00dcd33((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_f00dcd33((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsNameLiteral
     {
-        get => NativeMethods.TablePtr->C0.hs_get_26ad65b1((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_26ad65b1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_26ad65b1((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_26ad65b1((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_dd673305((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_dd673305((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUpdater_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_7fc20099((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_7fc20099((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUpdaterNode_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_d56447e5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_d56447e5((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -126,7 +126,7 @@ public sealed unsafe partial class CompoundTagUpdaterNodeBuilder : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTagUpdaterNodeBuilder? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CompoundTagUpdaterNodeBuilder arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_4da091a2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_4da091a2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -162,7 +162,7 @@ public sealed unsafe partial class CompoundTagUpdaterNodeBuilder : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_58e64890((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_58e64890((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
