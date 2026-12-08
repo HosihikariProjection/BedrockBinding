@@ -70,7 +70,7 @@ public sealed unsafe partial class Potion : global::System.IDisposable
 
     public static Potion? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_a6714c77();
+        var handle = NativeMethods.TablePtr->C3.hs_create_a6714c77();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class Potion : global::System.IDisposable
 
     public static Potion? Create(global::Hosihikari.Binding.Bedrock.Interop.Potion arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c3755163((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c3755163((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,7 +138,7 @@ public sealed unsafe partial class Potion : global::System.IDisposable
 
     public static string effectDurationToString(int potionType, float timeMod, global::Hosihikari.Binding.Bedrock.Interop.MobEffectInstance effect)
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_b9da7440(potionType, timeMod, (void*)effect.Handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_b9da7440(potionType, timeMod, (void*)effect.Handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -156,7 +156,7 @@ public sealed unsafe partial class Potion : global::System.IDisposable
 
     public string getDescriptionId(int potionType)
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_a278b43d((void*)__hosihikari_shim_handle, potionType);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_a278b43d((void*)__hosihikari_shim_handle, potionType);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -187,19 +187,19 @@ public sealed unsafe partial class Potion : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescriptionIds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_759ab3d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_759ab3d4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEffects_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_68deaacb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_68deaacb((void*)__hosihikari_shim_handle);
     }
 
     public int mId
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ed65d090((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_ed65d090((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ed65d090((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_ed65d090((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -209,12 +209,12 @@ public sealed unsafe partial class Potion : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mNameId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ecb4cf33((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ecb4cf33((void*)__hosihikari_shim_handle);
     }
 
     public static nint? mPotionsById()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_cfe935c9();
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_cfe935c9();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -230,13 +230,13 @@ public sealed unsafe partial class Potion : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mPrefix_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ddbfdf62((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ddbfdf62((void*)__hosihikari_shim_handle);
     }
 
     public int mVar
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c5f95e0f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_c5f95e0f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_c5f95e0f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_c5f95e0f((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -246,7 +246,7 @@ public sealed unsafe partial class Potion : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_17bfbbff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_17bfbbff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

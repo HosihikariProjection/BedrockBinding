@@ -54,7 +54,7 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
 
     public static IconItemComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_4032f9fe();
+        var handle = NativeMethods.TablePtr->C2.hs_create_4032f9fe();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
 
     public static IconItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.IconItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9b9cd4fb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_9b9cd4fb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
 
     public void _initializeComponent(global::Hosihikari.Binding.Bedrock.Interop.ComponentItem owner)
     {
-        NativeMethods.TablePtr->C1.hs_method_63cb0765((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C2.hs_method_63cb0765((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -92,7 +92,7 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextures_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0f22c8bb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0f22c8bb((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -102,8 +102,8 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b05f63ac((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_b05f63ac((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b05f63ac((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_b05f63ac((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -112,7 +112,7 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_26b05738((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_26b05738((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

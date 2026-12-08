@@ -50,12 +50,12 @@ public sealed unsafe partial class DtmfProviderInterface : global::System.IDispo
 
     public bool CanInsertDtmf()
     {
-        return NativeMethods.TablePtr->C4.hs_method_1d0dd8c2((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_1d0dd8c2((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static DtmfProviderInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DtmfProviderInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_1110fb3d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_1110fb3d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class DtmfProviderInterface : global::System.IDispo
 
     public bool InsertDtmf(int code, int duration)
     {
-        return NativeMethods.TablePtr->C4.hs_method_a972b186((void*)__hosihikari_shim_handle, code, duration) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_a972b186((void*)__hosihikari_shim_handle, code, duration) != 0;
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class DtmfProviderInterface : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_557f8bdb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_557f8bdb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class ShulkerPostAiStepSystem : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_566e1c25((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_566e1c25((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,12 +42,12 @@ public sealed unsafe partial class PlayerViewPerspectiveChangedEvent : global::S
 
     public int mFrom
     {
-        get => NativeMethods.TablePtr->C2.hs_get_93a5f18c((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_93a5f18c((void*)__hosihikari_shim_handle);
     }
 
     public int mTo
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9bf8ae7f((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_9bf8ae7f((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -56,7 +56,7 @@ public sealed unsafe partial class PlayerViewPerspectiveChangedEvent : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a43e9dc3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a43e9dc3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

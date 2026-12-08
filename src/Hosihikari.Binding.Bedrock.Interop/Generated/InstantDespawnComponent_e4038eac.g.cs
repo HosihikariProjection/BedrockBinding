@@ -50,7 +50,7 @@ public sealed unsafe partial class InstantDespawnComponent : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_e4038eac((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_e4038eac((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

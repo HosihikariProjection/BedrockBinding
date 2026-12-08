@@ -43,7 +43,7 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUUID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_37b66d3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_37b66d3c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -132,7 +132,7 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public static PrecompiledCommandOrigin? Create(global::Hosihikari.Binding.Bedrock.Interop.PrecompiledCommandOrigin arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f9894146((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_f9894146((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -144,12 +144,12 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public bool canUseAbility(sbyte abilityIndex)
     {
-        return NativeMethods.TablePtr->C2.hs_method_8af64e85((void*)__hosihikari_shim_handle, abilityIndex) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_8af64e85((void*)__hosihikari_shim_handle, abilityIndex) != 0;
     }
 
     public bool canUseCommandsWithoutCheatsEnabled()
     {
-        return NativeMethods.TablePtr->C2.hs_method_2c277217((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_2c277217((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'CommandOrigin' has no accessible destructor.", false)]
@@ -158,7 +158,7 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getBlockPosition()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0245487e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0245487e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -169,7 +169,7 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.Dimension? getDimension()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_615bcfff((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_615bcfff((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -180,7 +180,7 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? getEntity()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_276def87((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_276def87((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -191,7 +191,7 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.Level? getLevel()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_71e1e9ac((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_71e1e9ac((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -202,30 +202,30 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_024841f0((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_024841f0((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public byte getOriginType()
     {
-        return NativeMethods.TablePtr->C2.hs_method_b8bfe067((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_b8bfe067((void*)__hosihikari_shim_handle);
     }
 
     public byte getPermissionsLevel()
     {
-        return NativeMethods.TablePtr->C2.hs_method_486dba76((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_486dba76((void*)__hosihikari_shim_handle);
     }
 
     public string getRequestId()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_dfaaf078((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_dfaaf078((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? getRotation()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3ff0738b((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3ff0738b((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -236,7 +236,7 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec3? getWorldPosition()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9330d351((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9330d351((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -247,37 +247,37 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
 
     public bool hasChatPerms()
     {
-        return NativeMethods.TablePtr->C2.hs_method_5f2a88b4((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_5f2a88b4((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool hasMessagePerms()
     {
-        return NativeMethods.TablePtr->C2.hs_method_d0f02ba7((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_d0f02ba7((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool hasTellPerms()
     {
-        return NativeMethods.TablePtr->C2.hs_method_339e7654((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_339e7654((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isSelectorExpansionAllowed()
     {
-        return NativeMethods.TablePtr->C2.hs_method_5247b35b((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_5247b35b((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C2.hs_method_595225d1((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_595225d1((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWorldBuilder()
     {
-        return NativeMethods.TablePtr->C2.hs_method_d7ced885((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_d7ced885((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTag? serialize()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_84109043((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_84109043((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -293,7 +293,7 @@ public sealed unsafe partial class PrecompiledCommandOrigin : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a6acc6b9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a6acc6b9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

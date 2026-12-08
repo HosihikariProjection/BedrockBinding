@@ -50,7 +50,7 @@ public sealed unsafe partial class IdentifierDescription : global::System.IDispo
 
     public static IdentifierDescription? Create(global::Hosihikari.Binding.Bedrock.Interop.IdentifierDescription arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b0b43647((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b0b43647((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class IdentifierDescription : global::System.IDispo
 
     public nint? getJsonName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_95955653((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_95955653((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class IdentifierDescription : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_47a81a79((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_47a81a79((void*)__hosihikari_shim_handle);
     }
 
 
@@ -84,7 +84,7 @@ public sealed unsafe partial class IdentifierDescription : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_676639e4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_676639e4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

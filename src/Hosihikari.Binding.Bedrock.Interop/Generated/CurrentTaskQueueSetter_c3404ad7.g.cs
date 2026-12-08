@@ -50,7 +50,7 @@ public sealed unsafe partial class CurrentTaskQueueSetter : global::System.IDisp
 
     public static CurrentTaskQueueSetter? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4b93fed3();
+        var handle = NativeMethods.TablePtr->C5.hs_create_4b93fed3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class CurrentTaskQueueSetter : global::System.IDisp
 
     public static CurrentTaskQueueSetter? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TaskQueueBase_Nested.CurrentTaskQueueSetter arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_b5dd139d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_b5dd139d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,12 +79,12 @@ public sealed unsafe partial class CurrentTaskQueueSetter : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk543d91_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c51d2db7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c51d2db7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TaskQueueBase_Nested.CurrentTaskQueueSetter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TaskQueueBase_Nested.CurrentTaskQueueSetter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e3a7696c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e3a7696c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class CurrentTaskQueueSetter : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_c3404ad7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_c3404ad7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

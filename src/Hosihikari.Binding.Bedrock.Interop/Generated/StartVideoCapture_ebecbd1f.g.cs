@@ -42,7 +42,7 @@ public sealed unsafe partial class StartVideoCapture : global::System.IDisposabl
 
     public static StartVideoCapture? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerVideoCapturePacketPayload_Nested.StartVideoCapture arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7c9e378f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_7c9e378f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class StartVideoCapture : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilePrefix_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_723142ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_723142ae((void*)__hosihikari_shim_handle);
     }
 
     public uint mFrameRate
     {
-        get => NativeMethods.TablePtr->C2.hs_get_fb08f746((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_fb08f746((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_fb08f746((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_fb08f746((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class StartVideoCapture : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_ebecbd1f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_ebecbd1f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class LocalPlayerFilterAutoJumpInternal : global::S
 
     public static LocalPlayerFilterAutoJumpInternal? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerMoveSystemsImpl.LocalPlayerFilterAutoJumpInternal arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_0d9bc28d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_0d9bc28d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,17 +75,17 @@ public sealed unsafe partial class LocalPlayerFilterAutoJumpInternal : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6ced8681((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ced8681((void*)__hosihikari_shim_handle);
     }
 
     public void singleTick(nint context, global::Hosihikari.Binding.Bedrock.Interop.StrictEntityContext entity)
     {
-        NativeMethods.TablePtr->C2.hs_method_f95bc174((void*)__hosihikari_shim_handle, (void*)context, (void*)entity.Handle);
+        NativeMethods.TablePtr->C3.hs_method_f95bc174((void*)__hosihikari_shim_handle, (void*)context, (void*)entity.Handle);
     }
 
     public void tick(nint context)
     {
-        NativeMethods.TablePtr->C2.hs_method_e95d14ca((void*)__hosihikari_shim_handle, (void*)context);
+        NativeMethods.TablePtr->C3.hs_method_e95d14ca((void*)__hosihikari_shim_handle, (void*)context);
     }
 
 
@@ -95,7 +95,7 @@ public sealed unsafe partial class LocalPlayerFilterAutoJumpInternal : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_3b51598f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_3b51598f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

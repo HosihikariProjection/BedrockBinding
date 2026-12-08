@@ -50,7 +50,7 @@ public sealed unsafe partial class InternalComponentRegistry : global::System.ID
 
     public static InternalComponentRegistry? Create(global::Hosihikari.Binding.Bedrock.Interop.InternalComponentRegistry arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_31bafc7d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_31bafc7d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,12 +75,12 @@ public sealed unsafe partial class InternalComponentRegistry : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_772ae66d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_772ae66d((void*)__hosihikari_shim_handle);
     }
 
     public void registerComponents()
     {
-        NativeMethods.TablePtr->C1.hs_method_aad01f79((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_aad01f79((void*)__hosihikari_shim_handle);
     }
 
 
@@ -90,7 +90,7 @@ public sealed unsafe partial class InternalComponentRegistry : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0d8a730d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0d8a730d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

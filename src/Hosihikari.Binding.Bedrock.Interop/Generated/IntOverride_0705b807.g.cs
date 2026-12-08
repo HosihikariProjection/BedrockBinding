@@ -42,8 +42,8 @@ public sealed unsafe partial class IntOverride : global::System.IDisposable
 
     public int mValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ae5a44d6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_ae5a44d6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ae5a44d6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_ae5a44d6((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class IntOverride : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_0705b807((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_0705b807((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

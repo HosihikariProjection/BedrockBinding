@@ -42,50 +42,50 @@ public sealed unsafe partial class InventoryMenu : global::System.IDisposable
 
     public sbyte mContainerId
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c73dbfee((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_c73dbfee((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c73dbfee((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_c73dbfee((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mContainerRefresher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7076928f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7076928f((void*)__hosihikari_shim_handle);
     }
 
     public sbyte mContainerType
     {
-        get => NativeMethods.TablePtr->C1.hs_get_d796cf90((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_d796cf90((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_d796cf90((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_d796cf90((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mContainerTypeSubscribers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_526f2b24((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_526f2b24((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDynamicContainerTracker_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7e245973((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7e245973((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastSlots_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_921eb2a8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_921eb2a8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ae5d1cad((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ae5d1cad((void*)__hosihikari_shim_handle);
     }
 
     public int mTicksSinceLastCleanup
     {
-        get => NativeMethods.TablePtr->C1.hs_get_973f7e1b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_973f7e1b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_973f7e1b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_973f7e1b((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -138,7 +138,7 @@ public sealed unsafe partial class InventoryMenu : global::System.IDisposable
 
     public static InventoryMenu? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9c7fed90();
+        var handle = NativeMethods.TablePtr->C2.hs_create_9c7fed90();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -154,7 +154,7 @@ public sealed unsafe partial class InventoryMenu : global::System.IDisposable
 
     public static InventoryMenu? Create(global::Hosihikari.Binding.Bedrock.Interop.InventoryMenu arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_26526bda((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_26526bda((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -166,7 +166,7 @@ public sealed unsafe partial class InventoryMenu : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Container? _getContainer()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_53422e0b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_53422e0b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -177,7 +177,7 @@ public sealed unsafe partial class InventoryMenu : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemStack? getFullContainerSlot(int slot, global::Hosihikari.Binding.Bedrock.Interop.FullContainerName name)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_5d504f91((void*)__hosihikari_shim_handle, slot, (void*)name.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5d504f91((void*)__hosihikari_shim_handle, slot, (void*)name.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -192,7 +192,7 @@ public sealed unsafe partial class InventoryMenu : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemStack? getSlot(int slot)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0f64c92a((void*)__hosihikari_shim_handle, slot);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0f64c92a((void*)__hosihikari_shim_handle, slot);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -203,34 +203,34 @@ public sealed unsafe partial class InventoryMenu : global::System.IDisposable
 
     public nint mContainer
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9dc403cd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_9dc403cd((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9dc403cd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_9dc403cd((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mContainerRegistryAccess_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_60f1aa28((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_60f1aa28((void*)__hosihikari_shim_handle);
     }
 
     public void removeSlot(int slot, int count)
     {
-        NativeMethods.TablePtr->C1.hs_method_9cd65e15((void*)__hosihikari_shim_handle, slot, count);
+        NativeMethods.TablePtr->C2.hs_method_9cd65e15((void*)__hosihikari_shim_handle, slot, count);
     }
 
     public void serverInitItemStackIds()
     {
-        NativeMethods.TablePtr->C1.hs_method_b7c473a9((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_b7c473a9((void*)__hosihikari_shim_handle);
     }
 
     public void setFullContainerSlot(int slot, global::Hosihikari.Binding.Bedrock.Interop.FullContainerName name, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, bool arg3)
     {
-        NativeMethods.TablePtr->C1.hs_method_6c5b9380((void*)__hosihikari_shim_handle, slot, (void*)name.Handle, (void*)item.Handle, arg3);
+        NativeMethods.TablePtr->C2.hs_method_6c5b9380((void*)__hosihikari_shim_handle, slot, (void*)name.Handle, (void*)item.Handle, arg3);
     }
 
     public void setSlot(int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, bool arg2)
     {
-        NativeMethods.TablePtr->C1.hs_method_7f67de45((void*)__hosihikari_shim_handle, slot, (void*)item.Handle, arg2);
+        NativeMethods.TablePtr->C2.hs_method_7f67de45((void*)__hosihikari_shim_handle, slot, (void*)item.Handle, arg2);
     }
 
 
@@ -240,7 +240,7 @@ public sealed unsafe partial class InventoryMenu : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_82ce35c4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_82ce35c4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class InMemoryRandomAccessFile : global::System.IDi
 
     public static InMemoryRandomAccessFile? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_5fd03480();
+        var handle = NativeMethods.TablePtr->C2.hs_create_5fd03480();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class InMemoryRandomAccessFile : global::System.IDi
 
     public static InMemoryRandomAccessFile? Create(global::Hosihikari.Binding.Bedrock.Interop.InMemoryRandomAccessFile arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_dae8c97b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_dae8c97b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class InMemoryRandomAccessFile : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.leveldb.Status? Read(ulong offset, ulong n, nint result, nint scratch)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d5b43e46((void*)__hosihikari_shim_handle, offset, n, (void*)result, (void*)scratch);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d5b43e46((void*)__hosihikari_shim_handle, offset, n, (void*)result, (void*)scratch);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,12 +82,12 @@ public sealed unsafe partial class InMemoryRandomAccessFile : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk59aba8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_d87e1bf4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d87e1bf4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.InMemoryRandomAccessFile? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.InMemoryRandomAccessFile arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_f297abbc((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f297abbc((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class InMemoryRandomAccessFile : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_39ec818b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_39ec818b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

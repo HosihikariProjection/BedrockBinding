@@ -62,7 +62,7 @@ public sealed unsafe partial class Event : global::System.IDisposable
 
     public static Event? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Event arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3de9aa72((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_3de9aa72((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,12 +91,12 @@ public sealed unsafe partial class Event : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfc174d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f1eb1e9d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f1eb1e9d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Event? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Event arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f59e1bb9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f59e1bb9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class Event : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_467ab56d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_467ab56d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

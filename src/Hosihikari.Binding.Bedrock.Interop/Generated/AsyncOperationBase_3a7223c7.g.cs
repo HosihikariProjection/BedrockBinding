@@ -58,7 +58,7 @@ public sealed unsafe partial class AsyncOperationBase : global::System.IDisposab
 
     public static AsyncOperationBase? Create(global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.AsyncOperationBase arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_1512ac58((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_1512ac58((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,44 +70,44 @@ public sealed unsafe partial class AsyncOperationBase : global::System.IDisposab
 
     public bool _init(global::Hosihikari.Binding.Abi.SharedHandle? databasePtr, global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.TrackingRecord record)
     {
-        return NativeMethods.TablePtr->C2.hs_method_271a0cfb((void*)__hosihikari_shim_handle, databasePtr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)record.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_271a0cfb((void*)__hosihikari_shim_handle, databasePtr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)record.Handle) != 0;
     }
 
     public bool _quit(global::Hosihikari.Binding.Abi.SharedHandle? arg0, global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.TrackingRecord arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_2d27bb70((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_2d27bb70((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)arg1.Handle) != 0;
     }
 
     public bool _tick(global::Hosihikari.Binding.Abi.SharedHandle? arg0, global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.TrackingRecord arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_2202acb5((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_2202acb5((void*)__hosihikari_shim_handle, arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)arg1.Handle) != 0;
     }
 
     public bool isAsync()
     {
-        return NativeMethods.TablePtr->C2.hs_method_a1860639((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_a1860639((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isComplete()
     {
-        return NativeMethods.TablePtr->C2.hs_method_cf3c39bb((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_cf3c39bb((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool mErrored
     {
-        get => NativeMethods.TablePtr->C2.hs_get_4a5bc357((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_4a5bc357((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_4a5bc357((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_4a5bc357((void*)__hosihikari_shim_handle, value);
     }
 
     public int mInternalState
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ed2d08a6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_ed2d08a6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ed2d08a6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_ed2d08a6((void*)__hosihikari_shim_handle, value);
     }
 
     public bool tick(global::Hosihikari.Binding.Abi.SharedHandle? databasePtr, global::Hosihikari.Binding.Bedrock.Interop.PositionTrackingDB.TrackingRecord record)
     {
-        return NativeMethods.TablePtr->C2.hs_method_373ad30f((void*)__hosihikari_shim_handle, databasePtr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)record.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_373ad30f((void*)__hosihikari_shim_handle, databasePtr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)record.Handle) != 0;
     }
 
 
@@ -117,7 +117,7 @@ public sealed unsafe partial class AsyncOperationBase : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_3a7223c7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_3a7223c7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

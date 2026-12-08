@@ -43,19 +43,19 @@ public sealed unsafe partial class SimpleFloatFilterTest : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk20eb73_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f2fbeed0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f2fbeed0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4242cc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1a30ba5d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1a30ba5d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk995088_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6c512466((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6c512466((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,7 +72,7 @@ public sealed unsafe partial class SimpleFloatFilterTest : global::System.IDispo
 
     public static SimpleFloatFilterTest? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1c976a47();
+        var handle = NativeMethods.TablePtr->C4.hs_create_1c976a47();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,7 +84,7 @@ public sealed unsafe partial class SimpleFloatFilterTest : global::System.IDispo
 
     public static SimpleFloatFilterTest? Create(global::Hosihikari.Binding.Bedrock.Interop.SimpleFloatFilterTest arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_794fdade((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_794fdade((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class SimpleFloatFilterTest : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? _serializeValue()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b7bb2f30((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b7bb2f30((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,12 +112,12 @@ public sealed unsafe partial class SimpleFloatFilterTest : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk835451_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bf8b6cf4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bf8b6cf4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SimpleFloatFilterTest? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SimpleFloatFilterTest arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a4f424e9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a4f424e9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class SimpleFloatFilterTest : global::System.IDispo
 
     public bool setup(global::Hosihikari.Binding.Bedrock.Interop.FilterTest_Nested.Definition definition, global::Hosihikari.Binding.Bedrock.Interop.FilterInputs inputs)
     {
-        return NativeMethods.TablePtr->C3.hs_method_34762aaf((void*)__hosihikari_shim_handle, (void*)definition.Handle, (void*)inputs.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_34762aaf((void*)__hosihikari_shim_handle, (void*)definition.Handle, (void*)inputs.Handle) != 0;
     }
 
 
@@ -138,7 +138,7 @@ public sealed unsafe partial class SimpleFloatFilterTest : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8302bdf2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8302bdf2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

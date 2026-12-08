@@ -54,7 +54,7 @@ public sealed unsafe partial class PlayerSleepManager : global::System.IDisposab
 
     public static PlayerSleepManager? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerSleepManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_efe654c1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_efe654c1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class PlayerSleepManager : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnAnyGameplayUsersRemovedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_917e5fa3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_917e5fa3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerSleepStatus_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_eae17333((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_eae17333((void*)__hosihikari_shim_handle);
     }
 
     public void updateSleepingPlayerList()
     {
-        NativeMethods.TablePtr->C2.hs_method_45fd8bcb((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_45fd8bcb((void*)__hosihikari_shim_handle);
     }
 
 
@@ -88,7 +88,7 @@ public sealed unsafe partial class PlayerSleepManager : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_007f2ac8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_007f2ac8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

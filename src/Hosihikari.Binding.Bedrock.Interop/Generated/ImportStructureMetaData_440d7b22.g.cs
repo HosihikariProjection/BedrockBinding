@@ -43,12 +43,12 @@ public sealed unsafe partial class ImportStructureMetaData : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bf6f285f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bf6f285f((void*)__hosihikari_shim_handle);
     }
 
     public static ImportStructureMetaData? Create(global::Hosihikari.Binding.Bedrock.Interop.ImportStructureMetaData arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_97037a13((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_97037a13((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,7 +73,7 @@ public sealed unsafe partial class ImportStructureMetaData : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_440d7b22((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_440d7b22((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,12 +50,12 @@ public sealed unsafe partial class PlayerSkinPacketPayload : global::System.IDis
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C2.hs_method_df402df9((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_df402df9((void*)__hosihikari_shim_handle);
     }
 
     public static PlayerSkinPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_69f01af8();
+        var handle = NativeMethods.TablePtr->C3.hs_create_69f01af8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,30 +76,30 @@ public sealed unsafe partial class PlayerSkinPacketPayload : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocalizedNewSkinName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3306ea1c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3306ea1c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocalizedOldSkinName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8bae8f5d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8bae8f5d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSkin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_56b8f9ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_56b8f9ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUUID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_de05adec((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_de05adec((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.PlayerSkinPacketPayload? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PlayerSkinPacketPayload arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b012fd4d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b012fd4d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class PlayerSkinPacketPayload : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_837ad401((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_837ad401((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

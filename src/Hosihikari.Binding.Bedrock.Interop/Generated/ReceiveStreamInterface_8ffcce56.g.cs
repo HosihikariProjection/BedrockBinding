@@ -42,7 +42,7 @@ public sealed unsafe partial class ReceiveStreamInterface : global::System.IDisp
 
     public static ReceiveStreamInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ReceiveStreamInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_0253241f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_0253241f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class ReceiveStreamInterface : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_8ffcce56((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_8ffcce56((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

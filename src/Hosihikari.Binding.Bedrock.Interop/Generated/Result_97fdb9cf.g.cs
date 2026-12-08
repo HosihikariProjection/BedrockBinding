@@ -42,7 +42,7 @@ public sealed unsafe partial class Result : global::System.IDisposable
 
     public static Result? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ee3fa289();
+        var handle = NativeMethods.TablePtr->C5.hs_create_ee3fa289();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class Result : global::System.IDisposable
 
     public static Result? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImageCallback_Nested.Result arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_9a462333((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_9a462333((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class Result : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk45aa4b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_58b98b4b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_58b98b4b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk484c7c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_90026db8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_90026db8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6b5245_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ae60e741((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ae60e741((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImageCallback_Nested.Result? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImageCallback_Nested.Result arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2544c990((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2544c990((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class Result : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_97fdb9cf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_97fdb9cf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

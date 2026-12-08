@@ -42,7 +42,7 @@ public sealed unsafe partial class InvertableFilter_HashedString_ : global::Syst
 
     public static InvertableFilter_HashedString_? Create(global::Hosihikari.Binding.Bedrock.Interop.InvertableFilter_HashedString_ arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9de8ec62((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_9de8ec62((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class InvertableFilter_HashedString_ : global::Syst
 
     public bool inverted
     {
-        get => NativeMethods.TablePtr->C1.hs_get_e2abcc34((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_e2abcc34((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_e2abcc34((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_e2abcc34((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint value_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_95351955((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_95351955((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class InvertableFilter_HashedString_ : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_430a51bc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_430a51bc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

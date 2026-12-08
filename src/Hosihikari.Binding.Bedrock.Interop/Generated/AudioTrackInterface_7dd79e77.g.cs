@@ -54,12 +54,12 @@ public sealed unsafe partial class AudioTrackInterface : global::System.IDisposa
 
     public void AddSink(nint a1)
     {
-        NativeMethods.TablePtr->C4.hs_method_e30de8a7((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C5.hs_method_e30de8a7((void*)__hosihikari_shim_handle, (void*)a1);
     }
 
     public static AudioTrackInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_04b6c4fd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_04b6c4fd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,12 +75,12 @@ public sealed unsafe partial class AudioTrackInterface : global::System.IDisposa
 
     public bool GetSignalLevel(nint a1)
     {
-        return NativeMethods.TablePtr->C4.hs_method_bd3a7f0b((void*)__hosihikari_shim_handle, (void*)a1) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_bd3a7f0b((void*)__hosihikari_shim_handle, (void*)a1) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSourceInterface? GetSource()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_20dff959((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_20dff959((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class AudioTrackInterface : global::System.IDisposa
 
     public void RemoveSink(nint a1)
     {
-        NativeMethods.TablePtr->C4.hs_method_1d8c5d46((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C5.hs_method_1d8c5d46((void*)__hosihikari_shim_handle, (void*)a1);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class AudioTrackInterface : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7dd79e77((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7dd79e77((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

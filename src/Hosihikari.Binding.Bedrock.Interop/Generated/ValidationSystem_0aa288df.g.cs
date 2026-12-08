@@ -51,18 +51,18 @@ public sealed unsafe partial class ValidationSystem : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_93067c9c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_93067c9c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_119f98f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_119f98f5((void*)__hosihikari_shim_handle);
     }
 
     public void tick(nint context)
     {
-        NativeMethods.TablePtr->C2.hs_method_7388c20e((void*)__hosihikari_shim_handle, (void*)context);
+        NativeMethods.TablePtr->C3.hs_method_7388c20e((void*)__hosihikari_shim_handle, (void*)context);
     }
 
 
@@ -72,7 +72,7 @@ public sealed unsafe partial class ValidationSystem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_0aa288df((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_0aa288df((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

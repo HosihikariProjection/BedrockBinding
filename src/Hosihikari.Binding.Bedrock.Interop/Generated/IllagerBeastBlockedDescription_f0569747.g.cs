@@ -54,7 +54,7 @@ public sealed unsafe partial class IllagerBeastBlockedDescription : global::Syst
 
     public static IllagerBeastBlockedDescription? Create(global::Hosihikari.Binding.Bedrock.Interop.IllagerBeastBlockedDescription arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d84605cd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_d84605cd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,12 +66,12 @@ public sealed unsafe partial class IllagerBeastBlockedDescription : global::Syst
 
     public void deserializeData(global::Hosihikari.Binding.Bedrock.Interop.DeserializeDataParams deserializeDataParams)
     {
-        NativeMethods.TablePtr->C1.hs_method_0bd8876d((void*)__hosihikari_shim_handle, (void*)deserializeDataParams.Handle);
+        NativeMethods.TablePtr->C2.hs_method_0bd8876d((void*)__hosihikari_shim_handle, (void*)deserializeDataParams.Handle);
     }
 
     public nint? getJsonName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c875bbdc((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c875bbdc((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,14 +82,14 @@ public sealed unsafe partial class IllagerBeastBlockedDescription : global::Syst
 
     public float mKnockbackStrength
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c070f232((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_c070f232((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c070f232((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_c070f232((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mReactionChoices_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_09da7773((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_09da7773((void*)__hosihikari_shim_handle);
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class IllagerBeastBlockedDescription : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_f0569747((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_f0569747((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

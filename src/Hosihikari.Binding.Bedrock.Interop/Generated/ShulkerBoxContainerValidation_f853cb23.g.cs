@@ -46,12 +46,12 @@ public sealed unsafe partial class ShulkerBoxContainerValidation : global::Syste
 
     public bool _isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext arg0, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
     {
-        return NativeMethods.TablePtr->C3.hs_method_f7b808b7((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_f7b808b7((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
     }
 
     public static ShulkerBoxContainerValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.ShulkerBoxContainerValidation arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_26473501((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_26473501((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,12 +63,12 @@ public sealed unsafe partial class ShulkerBoxContainerValidation : global::Syste
 
     public int getContainerSize(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, global::Hosihikari.Binding.Bedrock.Interop.Container container)
     {
-        return NativeMethods.TablePtr->C3.hs_method_ab9b6a78((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)container.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_ab9b6a78((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)container.Handle);
     }
 
     public bool isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext arg0, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
     {
-        return NativeMethods.TablePtr->C3.hs_method_98884214((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_98884214((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
     }
 
 
@@ -78,7 +78,7 @@ public sealed unsafe partial class ShulkerBoxContainerValidation : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f853cb23((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f853cb23((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
