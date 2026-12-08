@@ -15,11 +15,11 @@ This branch targets **BDS 1.26.60.6** through the headers of LeviLamina `v26.60.
 
 ## Current state
 
-- Interop: 10,939 generated C# files under `src/Hosihikari.Binding.Bedrock.Interop/Generated/`.
-- Binding Shim: 151,572 functions in `native/BindingShim/generated/win-x64-server/bedrock/`.
-- Coverage: 14,181 declarations and 114,356 members bound for `win-x64-server`.
+- Interop: 11,160 generated C# files under `src/Hosihikari.Binding.Bedrock.Interop/Generated/`.
+- Binding Shim: 151,785 functions in `native/BindingShim/generated/win-x64-server/bedrock/`.
+- Coverage: 14,402 declarations and 114,356 members bound for `win-x64-server`.
 - Members the carrier annotates `MCNAPI` (known but not exported) are reasoned stubs: against the pinned `bedrockdata v26.60.6-server.21`, 64 of 30,525 such names resolve (0.21%), while 5,170 of the 5,483 `MCAPI` names do (94.29%). `v26.60.8` rewrote annotations on a wide scale and the 26.60 line continues that, so both figures shift with each carrier.
-- `scripts/headers-26.60.txt` lists the 7,407 headers parsed for the surface. Every declaration reachable from them is emitted; layouts and field offsets come from the frontend's AST record layout, so a record keeps its fields as long as the headers prove them.
+- `scripts/headers-26.60.txt` lists the 7,798 headers parsed for the surface. Every declaration reachable from them is emitted; layouts and field offsets come from the frontend's AST record layout, so a record keeps its fields as long as the headers prove them.
 
 The shim is emitted in `--symbol-dispatch --resolve-by-name` mode. Supported ABI:
 

@@ -203,7 +203,7 @@ public sealed unsafe partial class ShieldItem : global::System.IDisposable
 
     public bool mIsMirroredArt
     {
-        get => NativeMethods.TablePtr->C3.hs_get_086d1e9e((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C4.hs_get_086d1e9e((void*)__hosihikari_shim_handle) != 0;
         set => NativeMethods.TablePtr->C4.hs_set_086d1e9e((void*)__hosihikari_shim_handle, value);
     }
 
