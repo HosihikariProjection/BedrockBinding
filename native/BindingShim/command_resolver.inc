@@ -1,0 +1,22 @@
+// Delay-import name to RVA for the 1.21.3.01 bedrock_server image.
+// Generated from the shipped bedrock_server.pdb public symbol records (offset + 0x1000).
+// Access-specifier spellings follow the compiled imports, not the PDB (see the mapper notes).
+    {"??1Command@@UEAA@XZ", 0xCBD0B0},
+    {"?collectOptionalArguments@Command@@UEAA_NXZ", 0xCBD10},
+    {"??$parse@H@CommandRegistry@@QEBA_NPEAXAEBUParseToken@0@AEBVCommandOrigin@@HAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@4@@Z", 0xD2FA30},
+    {"??$parse@M@CommandRegistry@@QEBA_NPEAXAEBUParseToken@0@AEBVCommandOrigin@@HAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@4@@Z", 0xD2FC20},
+    {"??$parse@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@CommandRegistry@@QEBA_NPEAXAEBUParseToken@0@AEBVCommandOrigin@@HAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@4@@Z", 0xD2FE60},
+    {"??$type_id@VCommandRegistry@@H@Bedrock@@YA?AV?$typeid_t@VCommandRegistry@@@0@XZ", 0xCE8ED0},
+    {"??$type_id@VCommandRegistry@@M@Bedrock@@YA?AV?$typeid_t@VCommandRegistry@@@0@XZ", 0xCE8F60},
+    {"??$type_id@VCommandRegistry@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Bedrock@@YA?AV?$typeid_t@VCommandRegistry@@@0@XZ", 0xCE9110},
+    {"??0Command@@QEAA@XZ", 0xCBA240},
+    {"??0CommandParameterData@@QEAA@AEBV0@@Z", 0xD337F0},
+    {"??0CommandParameterData@@QEAA@V?$typeid_t@VCommandRegistry@@@Bedrock@@P8CommandRegistry@@EBA_NPEAXAEBUParseToken@3@AEBVCommandOrigin@@HAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@7@@ZPEBDW4CommandParameterDataType@@77H_NH@Z", 0xD33870},
+    {"??0Overload@CommandRegistry@@QEAA@VCommandVersion@@P6A?AV?$unique_ptr@VCommand@@U?$default_delete@VCommand@@@std@@@std@@XZ@Z", 0xD3D2E0},
+    {"??1CommandOutputParameter@@QEAA@XZ", 0xB7ED0},
+    {"??1CommandParameterData@@QEAA@XZ", 0xFBCB0},
+    {"?error@CommandOutput@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$vector@VCommandOutputParameter@@V?$allocator@VCommandOutputParameter@@@std@@@3@@Z", 0xCC4D50},
+    {"?findCommand@CommandRegistry@@QEAAPEAUSignature@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z", 0xD49E00},
+    {"?registerCommand@CommandRegistry@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDW4CommandPermissionLevel@@UCommandFlag@@3@Z", 0xD50970},
+    {"?registerOverloadInternal@CommandRegistry@@QEAAXAEAUSignature@1@AEAUOverload@1@@Z", 0xD511D0},
+    {"?success@CommandOutput@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$vector@VCommandOutputParameter@@V?$allocator@VCommandOutputParameter@@@std@@@3@@Z", 0xCD8270},

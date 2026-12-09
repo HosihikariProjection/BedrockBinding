@@ -10,8 +10,13 @@ Options:
   --surface <name>       Generated surface directory. Default: bedrock
   --shim-source <file>   Generated binding_table.cpp to compile.
   --output <file>        Output shared library.
-                         Default: artifacts/native/libHosihikari.Bindings.Bedrock.Shim.so
+                         Default: artifacts/native/libHosihikari.Binding.Bedrock.Shim.so
+  --levilamina-root <dir> Carrier header supplement root; also compiles the command director.
   --cxx <compiler>       C++ compiler. Default: g++, or the CXX environment variable.
+
+The command director includes carrier headers and leaves its game calls unresolved: an ELF
+shared object binds them lazily from the process at run time. Without a header root only the
+generated table is built.
 EOF
 }
 
@@ -20,7 +25,8 @@ repo_root="$(cd "$script_root/../.." && pwd)"
 configuration="linux-x64-server"
 surface="bedrock"
 shim_source=""
-output="$repo_root/artifacts/native/libHosihikari.Bindings.Bedrock.Shim.so"
+output="$repo_root/artifacts/native/libHosihikari.Binding.Bedrock.Shim.so"
+levilamina_root=""
 cxx="${CXX:-g++}"
 
 while [ "$#" -gt 0 ]; do
@@ -39,6 +45,10 @@ while [ "$#" -gt 0 ]; do
             ;;
         --output)
             output="${2:-}"
+            shift 2
+            ;;
+        --levilamina-root)
+            levilamina_root="${2:-}"
             shift 2
             ;;
         --cxx)
@@ -71,21 +81,54 @@ if [ ! -f "$shim_dir/hosihikari_abi.h" ]; then
     exit 1
 fi
 
+sources=("$source_file")
+includes=(-I "$shim_dir")
+defines=()
+if [ -n "$levilamina_root" ]; then
+    root="$(cd "$levilamina_root" && pwd)"
+    if [ ! -d "$root/src" ]; then
+        echo "$root carries no carrier headers; omit --levilamina-root to build the table alone." >&2
+        exit 1
+    fi
+    for candidate in "$root/src/common/common" "$root/src"; do
+        if [ -d "$candidate" ]; then
+            includes+=(-I "$candidate" -I "$candidate/mc")
+        fi
+    done
+    # The carrier's xmake.lua pins the header packages the director needs; xmake drops
+    # every installed package under ~/.xmake/packages.
+    if [ -d "$HOME/.xmake/packages" ]; then
+        while IFS= read -r include_dir; do
+            includes+=(-I "$include_dir")
+        done < <(find "$HOME/.xmake/packages" -type d -name include)
+    fi
+    # There is no fmt library to import on this platform; compile it into the object.
+    defines+=(-DFMT_HEADER_ONLY)
+    sources+=("$script_root/command_director.cpp")
+fi
+
 mkdir -p "$(dirname "$output")"
 "$cxx" \
     -std=c++20 \
     -shared \
     -fPIC \
     -O2 \
-    -I "$shim_dir" \
-    "$source_file" \
+    "${includes[@]}" \
+    "${defines[@]}" \
+    "${sources[@]}" \
     -o "$output" \
     -ldl
 
 if command -v nm >/dev/null 2>&1; then
     exports="$(nm -D --defined-only "$output")"
-    if ! printf '%s\n' "$exports" | grep -q 'hosihikari_get_binding_table_v1'; then
-        echo "The built shim does not export hosihikari_get_binding_table_v1." >&2
+    for symbol in hosihikari_get_binding_table_v1; do
+        if ! printf '%s\n' "$exports" | grep -q "$symbol"; then
+            echo "The built shim does not export $symbol." >&2
+            exit 1
+        fi
+    done
+    if [ -n "$levilamina_root" ] && ! printf '%s\n' "$exports" | grep -q 'hosihikari_bedrock_command_register'; then
+        echo "The built shim does not export hosihikari_bedrock_command_register." >&2
         exit 1
     fi
 fi

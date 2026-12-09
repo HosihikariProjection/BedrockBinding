@@ -3,7 +3,7 @@ using System.IO;
 using System.Text;
 using Microsoft.Extensions.Logging;
 using Hosihikari;
-using Hosihikari.Bindings.Bedrock.Interop;
+using Hosihikari.Binding.Bedrock.Interop;
 
 // Loads the generated BindingShim inside a real BDS 1.21.3.01 process and reads the two
 // static accessors that resolve through the carrier's symbols. The 1.21.3 surface projects
@@ -24,7 +24,7 @@ public sealed class BedrockSmokePlugin : IPlugin
         {
             NativeMethods.Load(System.IO.Path.Combine(
                 _context.PackageDirectory,
-                "Hosihikari.Bindings.Bedrock.Shim.dll"));
+                "Hosihikari.Binding.Bedrock.Shim.dll"));
             log.AppendLine("load=ok");
 
             var prefix = Block.BLOCK_DESCRIPTION_PREFIX;

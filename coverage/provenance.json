@@ -1,5 +1,5 @@
 {
-    "generator":  "Hosihikari.Bindings.Generator 0.3.0 (IR 1.6.0)",
+    "generator":  "Hosihikari.Binding.Generator 0.3.0 (IR 1.6.0)",
     "irVersion":  "1.6.0",
     "irManifestSha256":  "sha256:537d67507ed749b5ed4961c02b4a8f15af5c1294aa5c375da4f876bc975f7f20",
     "coverageManifestSha256":  "sha256:4677200f01272fdb1f162ef33ca5ddc832558de454089d9f80a6807a6fa7660a",
