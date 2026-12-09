@@ -46,7 +46,7 @@ public sealed unsafe partial class PerCascadeRenderingParameters : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_b87e377d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_b87e377d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

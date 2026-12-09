@@ -46,7 +46,7 @@ public sealed unsafe partial class VibrantVisualsFrameRendererResources : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_d0e0ca7a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_d0e0ca7a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

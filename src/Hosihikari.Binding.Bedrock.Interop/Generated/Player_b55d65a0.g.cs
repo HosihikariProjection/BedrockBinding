@@ -2010,9 +2010,9 @@ public sealed unsafe partial class Player : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_5499f6eb((void*)__hosihikari_shim_handle, (void*)fromDimension.Handle, (void*)toDimension.Handle);
     }
 
-    public void frameUpdate(nint frameUpdateContextBase)
+    public void frameUpdate(global::Hosihikari.Binding.Bedrock.Interop.FrameUpdateContextBase frameUpdateContextBase)
     {
-        NativeMethods.TablePtr->C2.hs_method_82c0d73e((void*)__hosihikari_shim_handle, (void*)frameUpdateContextBase);
+        NativeMethods.TablePtr->C2.hs_method_82c0d73e((void*)__hosihikari_shim_handle, (void*)frameUpdateContextBase.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.LayeredAbilities? getAbilities_f8073330()

@@ -42,7 +42,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public static IWorldRegistriesProvider? Create(global::Hosihikari.Binding.Bedrock.Interop.IWorldRegistriesProvider arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_8b9fa0fe((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_8b9fa0fe((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeComponentFactory? getBiomeComponentFactory_60d36699()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_60d36699((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_60d36699((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeComponentFactory? getBiomeComponentFactory_07f12c88()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_07f12c88((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_07f12c88((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry? getBiomeRegistry_a5f3b79c()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a5f3b79c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a5f3b79c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,7 +87,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry? getBiomeRegistry_e31d258f()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e31d258f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_e31d258f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPalette? getBlockPalette_a520dae9()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a520dae9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a520dae9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPalette? getBlockPalette_12de72a9()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_12de72a9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_12de72a9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.OwnerPtrFactory_Dimension__DerivedDimensionArguments____? getDimensionFactory_b728133a()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b728133a((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b728133a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.OwnerPtrFactory_Dimension__DerivedDimensionArguments____? getDimensionFactory_bbc9999e()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_bbc9999e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_bbc9999e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,7 +142,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.ActorDefinitionGroup? getEntityDefinitions()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_fcc29c24((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_fcc29c24((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,7 +153,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.FeatureRegistry? getFeatureRegistry_99098a7f()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_99098a7f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_99098a7f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -164,7 +164,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.FeatureRegistry? getFeatureRegistry_5e4c28ca()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_5e4c28ca((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5e4c28ca((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -175,7 +175,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.FeatureTypeFactory? getFeatureTypeFactory_3238bf3e()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3238bf3e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3238bf3e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -186,7 +186,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.FeatureTypeFactory? getFeatureTypeFactory_1b39687a()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_1b39687a((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1b39687a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -197,7 +197,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.JigsawStructureRegistry? getJigsawStructureRegistry_f6be5c59()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_f6be5c59((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f6be5c59((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -280,7 +280,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_32f5d1dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_32f5d1dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

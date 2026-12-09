@@ -269,12 +269,12 @@ public sealed unsafe partial class IVanillaMainBlockActorComponent
                 __hs_vectorData1[__hs_i1] = new global::Hosihikari.Binding.Abi.StringView { Data = __hs_vectorArenaPtr1 + __hs_vectorOffset1, Size = (nuint)__hs_length1 };
                 __hs_vectorOffset1 += __hs_length1;
             }
-            NativeMethods.TablePtr->C1.hs_method_6cbf5377((void*)__hosihikari_shim_handle, (void*)tag.Handle, __hs_vectorData1, (nuint)(list?.Length ?? 0));
+            NativeMethods.TablePtr->C2.hs_method_6cbf5377((void*)__hosihikari_shim_handle, (void*)tag.Handle, __hs_vectorData1, (nuint)(list?.Length ?? 0));
         }
     }
 
     public bool validateData(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5f49ead0((void*)__hosihikari_shim_handle, (void*)tag.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5f49ead0((void*)__hosihikari_shim_handle, (void*)tag.Handle) != 0;
     }
 }
