@@ -191,14 +191,14 @@ public sealed unsafe partial class ShieldItem : global::System.IDisposable
 
     public bool mIsGlint
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b05673ee((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_b05673ee((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b05673ee((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_b05673ee((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mIsHiddenInCommands
     {
-        get => NativeMethods.TablePtr->C3.hs_get_52a53b55((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_52a53b55((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_52a53b55((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_52a53b55((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsMirroredArt
