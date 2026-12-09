@@ -50,7 +50,7 @@ public sealed unsafe partial class PlayerLimboActorManager : global::System.IDis
 
     public static PlayerLimboActorManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_43c373c3();
+        var handle = NativeMethods.TablePtr->C3.hs_create_43c373c3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class PlayerLimboActorManager : global::System.IDis
 
     public static PlayerLimboActorManager? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerLimboActorManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9d3dae7e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_9d3dae7e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,25 +91,25 @@ public sealed unsafe partial class PlayerLimboActorManager : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorFactory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3eea7d94((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3eea7d94((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3f8e58e3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3f8e58e3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelStorage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_63422553((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_63422553((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOwnedActorsDimensionTransferLimbo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b028202f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b028202f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
