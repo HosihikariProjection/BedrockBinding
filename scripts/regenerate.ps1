@@ -138,7 +138,7 @@ if ($SkipMerge) {
     if ($LASTEXITCODE -ne 0) { throw "merge-symbol-ir.py exited with $LASTEXITCODE" }
 }
 
-dotnet run --project (Join-Path $GeneratorRoot "src\Hosihikari.Bindings.Generator\Hosihikari.Bindings.Generator.csproj") -c Release -- `
+dotnet run --project (Join-Path $GeneratorRoot "src\Hosihikari.Binding.Generator\Hosihikari.Binding.Generator.csproj") -c Release -- `
     emit (Join-Path $MergedIr "ir-manifest.json") $MergedIr $Emitted `
     --abi-header $AbiHeader `
     --symbol-dispatch --target-module $TargetModule
@@ -146,7 +146,7 @@ dotnet run --project (Join-Path $GeneratorRoot "src\Hosihikari.Bindings.Generato
 # and a rejected IR shows up as "regenerated" with last run's numbers.
 if ($LASTEXITCODE -ne 0) { throw "emit exited with $LASTEXITCODE; the merged IR was not accepted" }
 
-$InteropTarget = Join-Path $RepoRoot "src\Hosihikari.Bindings.Bedrock.Interop\Generated"
+$InteropTarget = Join-Path $RepoRoot "src\Hosihikari.Binding.Bedrock.Interop\Generated"
 $CoverageTarget = Join-Path $RepoRoot "coverage"
 $Configurations = @("win-x64-server", "linux-x64-server")
 
@@ -188,7 +188,7 @@ function Get-Sha256([string]$Path) {
     return (Get-FileHash $Path -Algorithm SHA256).Hash.ToLowerInvariant()
 }
 
-$GeneratorVersion = (& dotnet run --project (Join-Path $GeneratorRoot "src\Hosihikari.Bindings.Generator\Hosihikari.Bindings.Generator.csproj") -c Release -- version).Trim()
+$GeneratorVersion = (& dotnet run --project (Join-Path $GeneratorRoot "src\Hosihikari.Binding.Generator\Hosihikari.Binding.Generator.csproj") -c Release -- version).Trim()
 $Provenance = [ordered]@{
     generator = $GeneratorVersion
     irVersion = $Summary.irVersion

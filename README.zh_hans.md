@@ -1,4 +1,4 @@
-# Hosihikari.Bindings.Bedrock
+# Hosihikari.Binding.Bedrock
 
 [English](README.md) | [简体中文](README.zh_hans.md)
 
@@ -6,13 +6,13 @@ Hosihikari 绑定项目的 **Bedrock / MCAPI** 互操作面：生成的、贴近
 
 ## 边界
 
-- `Hosihikari.Bindings.Bedrock.Interop` 由 `HosihikariProjection/BindingGenerator` 从 Bedrock Dedicated Server **1.21.3.01** 的符号级 IR 生成，并合并 LeviLamina **v0.13.5** 头文件补充。它映照 MCAPI 声明：record 保留生成的包装类型，枚举声明投影为携带头文件补充所还原枚举值的 C# 枚举，单层指针与引用返回变为类型化借用包装，`optional_ref<T>` 复用该路径，不受支持的成员保留带原因的 `NotSupportedException` stub；没有可用成员的类型保留类型身份并标记 `[Obsolete]`。ABI 值类型与 shim 加载器来自 `HosihikariProjection/BindingAbi`。
+- `Hosihikari.Binding.Bedrock.Interop` 由 `HosihikariProjection/BindingGenerator` 从 Bedrock Dedicated Server **1.21.3.01** 的符号级 IR 生成，并合并 LeviLamina **v0.13.5** 头文件补充。它映照 MCAPI 声明：record 保留生成的包装类型，枚举声明投影为携带头文件补充所还原枚举值的 C# 枚举，单层指针与引用返回变为类型化借用包装，`optional_ref<T>` 复用该路径，不受支持的成员保留带原因的 `NotSupportedException` stub；没有可用成员的类型保留类型身份并标记 `[Obsolete]`。ABI 值类型与 shim 加载器来自 `HosihikariProjection/BindingAbi`。
 - `native/BindingShim/` 是 C ABI 投影，自包含：不包含游戏头文件，也不链接 import library。直接成员在 Windows 上解析 `模块基址 + rva`，在 Linux 上解析 `模块基址 + address`；虚成员按每配置 vtable 槽索引。缺少地址时回退到 `GetProcAddress`/`dlsym` 与记录的符号。命名模块不存在时，Windows 与 Linux 会回退到进程主模块，因此 `bedrock_server.exe` 与 `bedrock_server_mod.exe` 都能工作。
 - 手写 Idiomatic 层延后；生成的 Interop 是当前公开的互操作面。
 
 ## 当前状态
 
-- Interop：`src/Hosihikari.Bindings.Bedrock.Interop/Generated/` 下 7,138 个生成的 C# 文件。
+- Interop：`src/Hosihikari.Binding.Bedrock.Interop/Generated/` 下 7,138 个生成的 C# 文件。
 - 绑定垫片：`native/BindingShim/generated/win-x64-server/bedrock/` 与 `native/BindingShim/generated/linux-x64-server/bedrock/` 各 31,605 个函数。
 - 覆盖：两个配置合计绑定 14,274 个声明与 139,889 个成员。
 - `scripts/classes-1.21.3.txt` 选出当前公开类集。LeviLamina 头补充之外的类贡献符号与 vtable 方法。布局尺寸取自载体的删除析构函数：它把编译器自己的 `sizeof(T)` 交给有尺寸的 `operator delete`；v0.13.5 头文件只在能证明同样大小的布局时提供字段偏移，所以生成器没还原成员的类，字段保持 stub，构造函数仍按正确大小分配。
@@ -49,7 +49,7 @@ powershell -File scripts/regenerate.ps1 `
 ## 构建
 
 ```shell
-dotnet build Hosihikari.Bindings.Bedrock.slnx -c Release
+dotnet build Hosihikari.Binding.Bedrock.slnx -c Release
 powershell -File native/BindingShim/build.ps1
 ./native/BindingShim/build.sh
 ```
