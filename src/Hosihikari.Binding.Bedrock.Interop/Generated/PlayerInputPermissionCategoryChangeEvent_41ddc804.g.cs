@@ -54,20 +54,20 @@ public sealed unsafe partial class PlayerInputPermissionCategoryChangeEvent : gl
 
     public byte mCategory
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a443f9a4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_a443f9a4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a443f9a4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_a443f9a4((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8db105d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8db105d1((void*)__hosihikari_shim_handle);
     }
 
     public bool mState
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c7d97589((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_c7d97589((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_c7d97589((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_c7d97589((void*)__hosihikari_shim_handle, value);
     }
 
 

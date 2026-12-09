@@ -208,7 +208,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.JigsawStructureRegistry? getJigsawStructureRegistry_3588136e()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3588136e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3588136e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -219,19 +219,19 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getStructureManager_279549d8()
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_279549d8((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C2.hs_method_279549d8((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getStructureManager_7e423733()
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_7e423733((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C2.hs_method_7e423733((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
     public nint? getStructureSpawnRegistry_78ef780b()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_78ef780b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_78ef780b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -242,7 +242,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public nint? getStructureSpawnRegistry_3900b27c()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3900b27c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3900b27c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -253,7 +253,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderRegistry? getSurfaceBuilderRegistry_413ada20()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_413ada20((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_413ada20((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -264,7 +264,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderRegistry? getSurfaceBuilderRegistry_9fa9332f()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_9fa9332f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9fa9332f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

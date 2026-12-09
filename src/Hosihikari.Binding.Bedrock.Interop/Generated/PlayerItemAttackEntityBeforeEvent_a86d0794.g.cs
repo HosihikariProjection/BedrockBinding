@@ -42,7 +42,7 @@ public sealed unsafe partial class PlayerItemAttackEntityBeforeEvent : global::S
 
     public static PlayerItemAttackEntityBeforeEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerItemAttackEntityBeforeEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c55fa0c8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c55fa0c8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,19 +55,19 @@ public sealed unsafe partial class PlayerItemAttackEntityBeforeEvent : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mAimDirection_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e8b86c67((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e8b86c67((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_28035ea5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_28035ea5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_4c46a7d9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_4c46a7d9((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class PlayerItemAttackEntityBeforeEvent : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a86d0794((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a86d0794((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class InteractionMappingBase : global::System.IDisp
 
     public static InteractionMappingBase? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerInteractionSystem_Nested.InteractionMappingBase arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_10ceefac((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_10ceefac((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class InteractionMappingBase : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.Interaction? getInteraction(global::Hosihikari.Binding.Bedrock.Interop.Actor arg0, global::Hosihikari.Binding.Bedrock.Interop.Player arg1, byte arg2)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_67b50953((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, arg2);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_67b50953((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, arg2);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class InteractionMappingBase : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_0a70589a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_0a70589a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

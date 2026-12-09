@@ -42,7 +42,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? as_ptr()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5b5c0104((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5b5c0104((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? get()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8ffccce7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8ffccce7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -88,17 +88,17 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public bool has_value()
     {
-        return NativeMethods.TablePtr->C4.hs_method_472206c7((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_472206c7((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool operator_bool()
     {
-        return NativeMethods.TablePtr->C4.hs_method_23bd3754((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_23bd3754((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? operator_const_Block___56d65a97()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_56d65a97((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_56d65a97((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? operator_const_Block___6163a266()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6163a266((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6163a266((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? operator_multiply()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_81ca56fb((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_81ca56fb((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? operator_operator__()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_cb3ec5f9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_cb3ec5f9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,7 +142,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.optional_ref_const_Block_? operator_assign_c91ecad9(global::Hosihikari.Binding.Bedrock.Interop.Block? arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c91ecad9((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), arg0 is not null);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c91ecad9((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), arg0 is not null);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,7 +153,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.optional_ref_const_Block_? operator_assign_15a182fc(global::Hosihikari.Binding.Bedrock.Interop.Block? arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_15a182fc((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), arg0 is not null);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_15a182fc((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), arg0 is not null);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -164,7 +164,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public static optional_ref_const_Block_? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_d14967c2();
+        var handle = NativeMethods.TablePtr->C5.hs_create_d14967c2();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -176,7 +176,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public static optional_ref_const_Block_? Create_444eeaf7(global::Hosihikari.Binding.Bedrock.Interop.Block? arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_444eeaf7((void*)(arg0?.Handle ?? 0), arg0 is not null);
+        var handle = NativeMethods.TablePtr->C5.hs_create_444eeaf7((void*)(arg0?.Handle ?? 0), arg0 is not null);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -188,7 +188,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public static optional_ref_const_Block_? Create_273451b0(global::Hosihikari.Binding.Bedrock.Interop.Block? arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_273451b0((void*)(arg0?.Handle ?? 0), arg0 is not null);
+        var handle = NativeMethods.TablePtr->C5.hs_create_273451b0((void*)(arg0?.Handle ?? 0), arg0 is not null);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -200,7 +200,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public static optional_ref_const_Block_? Create_0a229e6e()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_0a229e6e();
+        var handle = NativeMethods.TablePtr->C5.hs_create_0a229e6e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -212,7 +212,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public static optional_ref_const_Block_? Create_c21bce62()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_c21bce62();
+        var handle = NativeMethods.TablePtr->C5.hs_create_c21bce62();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -232,7 +232,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? value()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e822af9e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e822af9e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -247,7 +247,7 @@ public sealed unsafe partial class optional_ref_const_Block_ : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7fed4aa5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7fed4aa5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
