@@ -234,9 +234,9 @@ public sealed unsafe partial class AudioDeviceModule : global::System.IDisposabl
         return NativeMethods.TablePtr->C5.hs_method_2c0db243((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public int RegisterAudioCallback(nint arg0)
+    public int RegisterAudioCallback(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTransport? arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_1775a12d((void*)__hosihikari_shim_handle, (void*)arg0);
+        return NativeMethods.TablePtr->C5.hs_method_1775a12d((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public int SetMicrophoneMute(bool arg0)

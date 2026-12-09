@@ -40,9 +40,9 @@ public sealed unsafe partial class MediaReceiveChannelInterface : global::System
         return __hs_handle;
     }
 
-    public bool AddRecvStream(nint arg0)
+    public bool AddRecvStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamParams arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_85ee2e8f((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_85ee2e8f((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveChannelInterface? AsVideoReceiveChannel()
@@ -108,9 +108,9 @@ public sealed unsafe partial class MediaReceiveChannelInterface : global::System
         NativeMethods.TablePtr->C5.hs_method_c2e2a999((void*)__hosihikari_shim_handle);
     }
 
-    public void OnPacketReceived(nint arg0)
+    public void OnPacketReceived(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketReceived arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_2a31a88d((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_2a31a88d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public bool RemoveRecvStream(uint arg0)

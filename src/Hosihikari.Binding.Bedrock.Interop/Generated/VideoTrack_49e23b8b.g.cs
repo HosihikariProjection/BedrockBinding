@@ -120,16 +120,16 @@ public sealed unsafe partial class VideoTrack : global::System.IDisposable
     public static nint _vftableForVideoSourceBaseGuarded() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void AddOrUpdateSink(nint sink, nint wants)
+    public void AddOrUpdateSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? sink, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkWants wants)
     {
-        NativeMethods.TablePtr->C5.hs_method_aff3591e((void*)__hosihikari_shim_handle, (void*)sink, (void*)wants);
+        NativeMethods.TablePtr->C5.hs_method_aff3591e((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0), (void*)wants.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint Create(nint id, nint source, nint worker_thread) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public nint? GetSource()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceInterface? GetSource()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b24e1b0b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -137,7 +137,7 @@ public sealed unsafe partial class VideoTrack : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceInterface((nint)__hs_handle, false);
     }
 
     public void OnChanged()
@@ -145,9 +145,9 @@ public sealed unsafe partial class VideoTrack : global::System.IDisposable
         NativeMethods.TablePtr->C5.hs_method_a3f38b63((void*)__hosihikari_shim_handle);
     }
 
-    public void RemoveSink(nint sink)
+    public void RemoveSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_e02b761f((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_e02b761f((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     public void RequestRefreshFrame()

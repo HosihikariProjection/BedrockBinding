@@ -103,9 +103,9 @@ public sealed unsafe partial class NetworkManagerBase : global::System.IDisposab
         return __hs_result;
     }
 
-    public bool GetDefaultLocalAddress(int family, nint ipaddr)
+    public bool GetDefaultLocalAddress(int family, global::Hosihikari.Binding.Bedrock.Interop.webrtc.IPAddress? ipaddr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_cc918cf9((void*)__hosihikari_shim_handle, family, (void*)ipaddr) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_cc918cf9((void*)__hosihikari_shim_handle, family, (void*)(ipaddr?.Handle ?? 0)) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

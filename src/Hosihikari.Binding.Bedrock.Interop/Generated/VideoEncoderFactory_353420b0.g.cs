@@ -40,9 +40,9 @@ public sealed unsafe partial class VideoEncoderFactory : global::System.IDisposa
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::VideoEncoder' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::VideoEncoder' has no accessible destructor.", false)]
     public nint Create(nint arg0, nint arg1) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'webrtc::VideoEncoder' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'webrtc::VideoEncoder' has no accessible destructor.");
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::VideoEncoderFactory::EncoderSelectorInterface' has no accessible destructor.", false)]
     public nint GetEncoderSelector() =>
@@ -56,7 +56,7 @@ public sealed unsafe partial class VideoEncoderFactory : global::System.IDisposa
     public nint GetSupportedFormats() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'webrtc::SdpVideoFormat' is not supported.");
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderFactory_Nested.CodecSupport? QueryCodecSupport(nint arg0, string? arg1)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderFactory_Nested.CodecSupport? QueryCodecSupport(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpVideoFormat arg0, string? arg1)
     {
         var __hs_stringByteCount1 = global::System.Text.Encoding.UTF8.GetByteCount(arg1 ?? string.Empty);
         scoped global::System.Span<byte> __hs_stringBytes1;
@@ -71,7 +71,7 @@ public sealed unsafe partial class VideoEncoderFactory : global::System.IDisposa
         global::System.Text.Encoding.UTF8.GetBytes(arg1 ?? string.Empty, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_daf4b134((void*)__hosihikari_shim_handle, (void*)arg0, __hs_stringData1, (nuint)__hs_stringByteCount1, arg1 is not null);
+            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_daf4b134((void*)__hosihikari_shim_handle, (void*)arg0.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, arg1 is not null);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();

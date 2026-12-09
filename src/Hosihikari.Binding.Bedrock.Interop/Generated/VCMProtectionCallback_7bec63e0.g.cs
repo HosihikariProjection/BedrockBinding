@@ -48,9 +48,9 @@ public sealed unsafe partial class VCMProtectionCallback : global::System.IDispo
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public int ProtectionRequest(nint delta_params, nint key_params, nint sent_video_rate_bps, nint sent_nack_rate_bps, nint sent_fec_rate_bps)
+    public int ProtectionRequest(global::Hosihikari.Binding.Bedrock.Interop.webrtc.FecProtectionParams? delta_params, global::Hosihikari.Binding.Bedrock.Interop.webrtc.FecProtectionParams? key_params, nint sent_video_rate_bps, nint sent_nack_rate_bps, nint sent_fec_rate_bps)
     {
-        return NativeMethods.TablePtr->C5.hs_method_aa58c6b4((void*)__hosihikari_shim_handle, (void*)delta_params, (void*)key_params, (void*)sent_video_rate_bps, (void*)sent_nack_rate_bps, (void*)sent_fec_rate_bps);
+        return NativeMethods.TablePtr->C5.hs_method_aa58c6b4((void*)__hosihikari_shim_handle, (void*)(delta_params?.Handle ?? 0), (void*)(key_params?.Handle ?? 0), (void*)sent_video_rate_bps, (void*)sent_nack_rate_bps, (void*)sent_fec_rate_bps);
     }
 
     public void SetRetransmissionMode(int retransmission_mode)

@@ -75,14 +75,15 @@ public sealed unsafe partial class RtpVideoSenderInterface : global::System.IDis
         return NativeMethods.TablePtr->C5.hs_method_4d4b9b57((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public void OnBitrateAllocationUpdated(nint bitrate)
+    public void OnBitrateAllocationUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocation bitrate)
     {
-        NativeMethods.TablePtr->C5.hs_method_30978d4e((void*)__hosihikari_shim_handle, (void*)bitrate);
+        NativeMethods.TablePtr->C5.hs_method_30978d4e((void*)__hosihikari_shim_handle, (void*)bitrate.Handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::BitrateAllocationUpdate' is not a known bindable declaration.", false)]
-    public void OnBitrateUpdated(nint update, int framerate) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::BitrateAllocationUpdate' is not a known bindable declaration.");
+    public void OnBitrateUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.BitrateAllocationUpdate update, int framerate)
+    {
+        NativeMethods.TablePtr->C5.hs_method_3bfc5560((void*)__hosihikari_shim_handle, (void*)update.Handle, framerate);
+    }
 
     public void OnNetworkAvailability(bool network_available)
     {
@@ -94,9 +95,9 @@ public sealed unsafe partial class RtpVideoSenderInterface : global::System.IDis
         NativeMethods.TablePtr->C5.hs_method_b845d68e((void*)__hosihikari_shim_handle, transport_overhead_bytes_per_packet);
     }
 
-    public void OnVideoLayersAllocationUpdated(nint allocation)
+    public void OnVideoLayersAllocationUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoLayersAllocation allocation)
     {
-        NativeMethods.TablePtr->C5.hs_method_6677f54f((void*)__hosihikari_shim_handle, (void*)allocation);
+        NativeMethods.TablePtr->C5.hs_method_6677f54f((void*)__hosihikari_shim_handle, (void*)allocation.Handle);
     }
 
     public static RtpVideoSenderInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpVideoSenderInterface arg0)

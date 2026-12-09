@@ -57,9 +57,9 @@ public sealed unsafe partial class AudioMixer : global::System.IDisposable
         return new AudioMixer((nint)handle);
     }
 
-    public void Mix(ulong arg0, nint arg1)
+    public void Mix(ulong arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioFrame? arg1)
     {
-        NativeMethods.TablePtr->C5.hs_method_5c8364c9((void*)__hosihikari_shim_handle, arg0, (void*)arg1);
+        NativeMethods.TablePtr->C5.hs_method_5c8364c9((void*)__hosihikari_shim_handle, arg0, (void*)(arg1?.Handle ?? 0));
     }
 
     public void RemoveSource(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioMixer_Nested.Source? arg0)

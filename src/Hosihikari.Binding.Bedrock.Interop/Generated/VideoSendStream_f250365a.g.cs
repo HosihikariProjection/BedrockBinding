@@ -85,13 +85,14 @@ public sealed unsafe partial class VideoSendStream : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSendStream_Nested.Stats((nint)__hs_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::VideoEncoderConfig' is not a known bindable declaration.", false)]
-    public void ReconfigureVideoEncoder(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::VideoEncoderConfig' is not a known bindable declaration.");
+    public void ReconfigureVideoEncoder(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig arg0)
+    {
+        NativeMethods.TablePtr->C5.hs_method_12e95f27((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::VideoEncoderConfig' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: parameter type 'absl::AnyInvocable<void (webrtc::RTCError) &&>' is not supported.", false)]
     public void ReconfigureVideoEncoder(nint arg0, nint arg1) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::VideoEncoderConfig' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: parameter type 'absl::AnyInvocable<void (webrtc::RTCError) &&>' is not supported.");
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::ArrayView<const unsigned int>' is not a known bindable declaration.", false)]
     public void SetCsrcs(nint arg0) =>

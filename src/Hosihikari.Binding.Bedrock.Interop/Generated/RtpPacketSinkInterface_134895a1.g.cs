@@ -40,9 +40,9 @@ public sealed unsafe partial class RtpPacketSinkInterface : global::System.IDisp
         return __hs_handle;
     }
 
-    public void OnRtpPacket(nint parsed_packet)
+    public void OnRtpPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketReceived parsed_packet)
     {
-        NativeMethods.TablePtr->C5.hs_method_d768e22d((void*)__hosihikari_shim_handle, (void*)parsed_packet);
+        NativeMethods.TablePtr->C5.hs_method_d768e22d((void*)__hosihikari_shim_handle, (void*)parsed_packet.Handle);
     }
 
     public static RtpPacketSinkInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketSinkInterface arg0)

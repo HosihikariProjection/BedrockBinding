@@ -179,18 +179,19 @@ public sealed unsafe partial class RtpVideoSender : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_9db3cf43((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public void OnBitrateAllocationUpdated(nint bitrate)
+    public void OnBitrateAllocationUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocation bitrate)
     {
-        NativeMethods.TablePtr->C5.hs_method_9052caec((void*)__hosihikari_shim_handle, (void*)bitrate);
+        NativeMethods.TablePtr->C5.hs_method_9052caec((void*)__hosihikari_shim_handle, (void*)bitrate.Handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::BitrateAllocationUpdate' is not a known bindable declaration.", false)]
-    public void OnBitrateUpdated(nint update, int framerate) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::BitrateAllocationUpdate' is not a known bindable declaration.");
-
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImageCallback_Nested.Result? OnEncodedImage(nint encoded_image, nint codec_specific_info)
+    public void OnBitrateUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.BitrateAllocationUpdate update, int framerate)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c774c73d((void*)__hosihikari_shim_handle, (void*)encoded_image, (void*)codec_specific_info);
+        NativeMethods.TablePtr->C5.hs_method_853e1051((void*)__hosihikari_shim_handle, (void*)update.Handle, framerate);
+    }
+
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImageCallback_Nested.Result? OnEncodedImage(global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImage encoded_image, global::Hosihikari.Binding.Bedrock.Interop.webrtc.CodecSpecificInfo? codec_specific_info)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c774c73d((void*)__hosihikari_shim_handle, (void*)encoded_image.Handle, (void*)(codec_specific_info?.Handle ?? 0));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -213,14 +214,14 @@ public sealed unsafe partial class RtpVideoSender : global::System.IDisposable
         NativeMethods.TablePtr->C5.hs_method_452cd38a((void*)__hosihikari_shim_handle, transport_overhead_bytes_per_packet);
     }
 
-    public void OnVideoLayersAllocationUpdated(nint allocation)
+    public void OnVideoLayersAllocationUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoLayersAllocation allocation)
     {
-        NativeMethods.TablePtr->C5.hs_method_5d2f954e((void*)__hosihikari_shim_handle, (void*)allocation);
+        NativeMethods.TablePtr->C5.hs_method_5d2f954e((void*)__hosihikari_shim_handle, (void*)allocation.Handle);
     }
 
-    public int ProtectionRequest(nint delta_params, nint key_params, nint sent_video_rate_bps, nint sent_nack_rate_bps, nint sent_fec_rate_bps)
+    public int ProtectionRequest(global::Hosihikari.Binding.Bedrock.Interop.webrtc.FecProtectionParams? delta_params, global::Hosihikari.Binding.Bedrock.Interop.webrtc.FecProtectionParams? key_params, nint sent_video_rate_bps, nint sent_nack_rate_bps, nint sent_fec_rate_bps)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a6b19ba8((void*)__hosihikari_shim_handle, (void*)delta_params, (void*)key_params, (void*)sent_video_rate_bps, (void*)sent_nack_rate_bps, (void*)sent_fec_rate_bps);
+        return NativeMethods.TablePtr->C5.hs_method_a6b19ba8((void*)__hosihikari_shim_handle, (void*)(delta_params?.Handle ?? 0), (void*)(key_params?.Handle ?? 0), (void*)sent_video_rate_bps, (void*)sent_nack_rate_bps, (void*)sent_fec_rate_bps);
     }
 
     public static RtpVideoSender? Create()

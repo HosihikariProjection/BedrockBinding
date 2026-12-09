@@ -49,9 +49,9 @@ public sealed unsafe partial class RtpSenderInternal : global::System.IDisposabl
         return NativeMethods.TablePtr->C5.hs_method_d5a178b7((void*)__hosihikari_shim_handle);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? CheckCodecParameters(nint parameters)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? CheckCodecParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters parameters)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f8b3e8aa((void*)__hosihikari_shim_handle, (void*)parameters);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f8b3e8aa((void*)__hosihikari_shim_handle, (void*)parameters.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,13 +92,27 @@ public sealed unsafe partial class RtpSenderInternal : global::System.IDisposabl
         }
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetParametersInternal() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetParametersInternal()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c117ad58((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters((nint)__hs_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetParametersInternalWithAllLayers() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetParametersInternalWithAllLayers()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6bf37888((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters((nint)__hs_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: vector return type 'webrtc::Codec' is not supported.", false)]
     public nint GetSendCodecs() =>
@@ -130,9 +144,9 @@ public sealed unsafe partial class RtpSenderInternal : global::System.IDisposabl
     public void SetParametersInternal(nint parameters, nint callback, bool blocking) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: parameter type 'absl::AnyInvocable<void (webrtc::RTCError) &&>' is not supported.");
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SetParametersInternalWithAllLayers(nint parameters)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SetParametersInternalWithAllLayers(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters parameters)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a942f0de((void*)__hosihikari_shim_handle, (void*)parameters);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a942f0de((void*)__hosihikari_shim_handle, (void*)parameters.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -141,9 +155,9 @@ public sealed unsafe partial class RtpSenderInternal : global::System.IDisposabl
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError((nint)__hs_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector parameter type 'webrtc::Codec' is not supported.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value vector parameters are not supported by symbol dispatch.", false)]
     public void SetSendCodecs(nint send_codecs) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector parameter type 'webrtc::Codec' is not supported.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value vector parameters are not supported by symbol dispatch.");
 
     public void SetSsrc(uint ssrc)
     {
@@ -160,9 +174,9 @@ public sealed unsafe partial class RtpSenderInternal : global::System.IDisposabl
         NativeMethods.TablePtr->C5.hs_method_519fe115((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector parameter type 'webrtc::RtpEncodingParameters' is not supported.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.", false)]
     public void set_init_send_encodings(nint init_send_encodings) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector parameter type 'webrtc::RtpEncodingParameters' is not supported.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.");
 
     public void set_stream_ids(string[] stream_ids)
     {

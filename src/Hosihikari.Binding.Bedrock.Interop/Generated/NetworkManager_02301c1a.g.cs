@@ -96,12 +96,12 @@ public sealed unsafe partial class NetworkManager : global::System.IDisposable
         return __hs_result;
     }
 
-    public bool GetDefaultLocalAddress(int family, nint ipaddr)
+    public bool GetDefaultLocalAddress(int family, global::Hosihikari.Binding.Bedrock.Interop.webrtc.IPAddress? ipaddr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_0e2f9936((void*)__hosihikari_shim_handle, family, (void*)ipaddr) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_0e2f9936((void*)__hosihikari_shim_handle, family, (void*)(ipaddr?.Handle ?? 0)) != 0;
     }
 
-    public nint? GetMdnsResponder()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.MdnsResponderInterface? GetMdnsResponder()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d7a45b4c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -109,7 +109,7 @@ public sealed unsafe partial class NetworkManager : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.MdnsResponderInterface((nint)__hs_handle, false);
     }
 
     public nint[] GetNetworks()
@@ -194,9 +194,20 @@ public sealed unsafe partial class NetworkManager : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkManager((nint)__hs_handle, false);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector parameter type 'webrtc::NetworkMask' is not supported.", false)]
-    public void set_vpn_list(nint vpn) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector parameter type 'webrtc::NetworkMask' is not supported.");
+    public void set_vpn_list(global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkMask[] vpn)
+    {
+        var __hs_vectorItems0 = vpn;
+        var __hs_vectorHandles0 = new nint[__hs_vectorItems0?.Length ?? 0];
+        for (var __hs_i0 = 0; __hs_i0 < __hs_vectorHandles0.Length; __hs_i0++)
+        {
+            __hs_vectorHandles0[__hs_i0] = __hs_vectorItems0![__hs_i0]?.Handle ?? 0;
+        }
+        fixed (nint* __hs_vectorHandleData0 = __hs_vectorHandles0)
+        {
+            var __hs_vectorData0 = (void**)__hs_vectorHandleData0;
+            NativeMethods.TablePtr->C5.hs_method_f0d3a9fd((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(vpn?.Length ?? 0));
+        }
+    }
 
 
     public void Dispose()

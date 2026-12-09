@@ -94,9 +94,9 @@ public sealed unsafe partial class PeerConnectionInternal : global::System.IDisp
     public nint GetPooledCandidateStats() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'webrtc::CandidateStats' is not supported.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertChain' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertChain' has no accessible destructor.", false)]
     public nint GetRemoteSSLCertChain(nint transport_name) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertChain' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertChain' has no accessible destructor.");
 
     public bool GetSslRole(string content_name, nint role)
     {
@@ -171,7 +171,7 @@ public sealed unsafe partial class PeerConnectionInternal : global::System.IDisp
         return NativeMethods.TablePtr->C5.hs_method_8c671585((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public nint? network_thread()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread? network_thread()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c35ed65d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -179,7 +179,7 @@ public sealed unsafe partial class PeerConnectionInternal : global::System.IDisp
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread((nint)__hs_handle, false);
     }
 
     public string? sctp_transport_name()
@@ -189,7 +189,7 @@ public sealed unsafe partial class PeerConnectionInternal : global::System.IDisp
         return __hs_hasValue ? global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size)) : null;
     }
 
-    public nint? worker_thread()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread? worker_thread()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6b73d39a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -197,7 +197,7 @@ public sealed unsafe partial class PeerConnectionInternal : global::System.IDisp
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread((nint)__hs_handle, false);
     }
 
 

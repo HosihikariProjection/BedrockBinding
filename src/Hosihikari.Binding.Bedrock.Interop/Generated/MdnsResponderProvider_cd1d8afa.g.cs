@@ -40,7 +40,7 @@ public sealed unsafe partial class MdnsResponderProvider : global::System.IDispo
         return __hs_handle;
     }
 
-    public nint? GetMdnsResponder()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.MdnsResponderInterface? GetMdnsResponder()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e7b5ee4f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -48,7 +48,7 @@ public sealed unsafe partial class MdnsResponderProvider : global::System.IDispo
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.MdnsResponderInterface((nint)__hs_handle, false);
     }
 
     public static MdnsResponderProvider? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.MdnsResponderProvider arg0)

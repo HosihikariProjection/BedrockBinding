@@ -193,9 +193,9 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
     public bool MaybeUpdateDemuxerAndRtpExtensions_w(bool update_demuxer, nint extensions, nint error_desc) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void OnRtpPacket(nint parsed_packet)
+    public void OnRtpPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketReceived parsed_packet)
     {
-        NativeMethods.TablePtr->C5.hs_method_85473899((void*)__hosihikari_shim_handle, (void*)parsed_packet);
+        NativeMethods.TablePtr->C5.hs_method_85473899((void*)__hosihikari_shim_handle, (void*)parsed_packet.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -206,14 +206,14 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
     public bool SendPacket(bool rtcp, nint packet, nint options) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public bool SendPacket(nint packet, nint options)
+    public bool SendPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.CopyOnWriteBuffer? packet, global::Hosihikari.Binding.Bedrock.Interop.webrtc.AsyncSocketPacketOptions options)
     {
-        return NativeMethods.TablePtr->C5.hs_method_24f425c1((void*)__hosihikari_shim_handle, (void*)packet, (void*)options) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_24f425c1((void*)__hosihikari_shim_handle, (void*)(packet?.Handle ?? 0), (void*)options.Handle) != 0;
     }
 
-    public bool SendRtcp(nint packet, nint options)
+    public bool SendRtcp(global::Hosihikari.Binding.Bedrock.Interop.webrtc.CopyOnWriteBuffer? packet, global::Hosihikari.Binding.Bedrock.Interop.webrtc.AsyncSocketPacketOptions options)
     {
-        return NativeMethods.TablePtr->C5.hs_method_c8114d0a((void*)__hosihikari_shim_handle, (void*)packet, (void*)options) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_c8114d0a((void*)__hosihikari_shim_handle, (void*)(packet?.Handle ?? 0), (void*)options.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -224,7 +224,7 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
     public void SetFirstPacketSentCallback(nint callback) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    public bool SetLocalContent(nint content, int type, ref string error_desc)
+    public bool SetLocalContent(global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaContentDescription? content, int type, ref string error_desc)
     {
         var __hs_strOut0 = default(global::Hosihikari.Binding.Abi.StringView);
         var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(error_desc);
@@ -242,7 +242,7 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
         {
             try
             {
-                return NativeMethods.TablePtr->C5.hs_method_29852aeb((void*)__hosihikari_shim_handle, (void*)content, type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C5.hs_method_29852aeb((void*)__hosihikari_shim_handle, (void*)(content?.Handle ?? 0), type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -251,7 +251,7 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
         }
     }
 
-    public bool SetLocalContent_w(nint content, int type, ref string error_desc)
+    public bool SetLocalContent_w(global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaContentDescription? content, int type, ref string error_desc)
     {
         var __hs_strOut0 = default(global::Hosihikari.Binding.Abi.StringView);
         var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(error_desc);
@@ -269,7 +269,7 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
         {
             try
             {
-                return NativeMethods.TablePtr->C5.hs_method_0884223d((void*)__hosihikari_shim_handle, (void*)content, type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C5.hs_method_0884223d((void*)__hosihikari_shim_handle, (void*)(content?.Handle ?? 0), type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -288,7 +288,7 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_7c72dd24((void*)__hosihikari_shim_handle, enabled) != 0;
     }
 
-    public bool SetRemoteContent(nint content, int type, ref string error_desc)
+    public bool SetRemoteContent(global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaContentDescription? content, int type, ref string error_desc)
     {
         var __hs_strOut0 = default(global::Hosihikari.Binding.Abi.StringView);
         var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(error_desc);
@@ -306,7 +306,7 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
         {
             try
             {
-                return NativeMethods.TablePtr->C5.hs_method_19119d4c((void*)__hosihikari_shim_handle, (void*)content, type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C5.hs_method_19119d4c((void*)__hosihikari_shim_handle, (void*)(content?.Handle ?? 0), type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -315,7 +315,7 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
         }
     }
 
-    public bool SetRemoteContent_w(nint content, int type, ref string error_desc)
+    public bool SetRemoteContent_w(global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaContentDescription? content, int type, ref string error_desc)
     {
         var __hs_strOut0 = default(global::Hosihikari.Binding.Abi.StringView);
         var __hs_stringByteCount2 = global::System.Text.Encoding.UTF8.GetByteCount(error_desc);
@@ -333,7 +333,7 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
         {
             try
             {
-                return NativeMethods.TablePtr->C5.hs_method_2b81318d((void*)__hosihikari_shim_handle, (void*)content, type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C5.hs_method_2b81318d((void*)__hosihikari_shim_handle, (void*)(content?.Handle ?? 0), type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -342,9 +342,9 @@ public sealed unsafe partial class BaseChannel : global::System.IDisposable
         }
     }
 
-    public bool SetRtpTransport(nint rtp_transport)
+    public bool SetRtpTransport(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransportInternal? rtp_transport)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a4826c59((void*)__hosihikari_shim_handle, (void*)rtp_transport) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_a4826c59((void*)__hosihikari_shim_handle, (void*)(rtp_transport?.Handle ?? 0)) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

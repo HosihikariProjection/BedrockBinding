@@ -52,7 +52,7 @@ public sealed unsafe partial class FlexfecReceiveStream : global::System.IDispos
         return new FlexfecReceiveStream((nint)handle);
     }
 
-    public nint? GetStats()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.ReceiveStatistics? GetStats()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f9930ecd((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -60,7 +60,7 @@ public sealed unsafe partial class FlexfecReceiveStream : global::System.IDispos
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.ReceiveStatistics((nint)__hs_handle, false);
     }
 
     public void SetPayloadType(int arg0)

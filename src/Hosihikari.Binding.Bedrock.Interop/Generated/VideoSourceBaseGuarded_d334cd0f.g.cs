@@ -60,14 +60,14 @@ public sealed unsafe partial class VideoSourceBaseGuarded : global::System.IDisp
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void AddOrUpdateSink(nint sink, nint wants)
+    public void AddOrUpdateSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? sink, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkWants wants)
     {
-        NativeMethods.TablePtr->C5.hs_method_37917168((void*)__hosihikari_shim_handle, (void*)sink, (void*)wants);
+        NativeMethods.TablePtr->C5.hs_method_37917168((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0), (void*)wants.Handle);
     }
 
-    public void RemoveSink(nint sink)
+    public void RemoveSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_237bb77f((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_237bb77f((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

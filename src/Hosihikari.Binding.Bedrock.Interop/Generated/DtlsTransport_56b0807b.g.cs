@@ -100,13 +100,20 @@ public sealed unsafe partial class DtlsTransport : global::System.IDisposable
     public static DtlsTransport Create(nint @internal) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::DtlsTransportInformation' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint Information() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::DtlsTransportInformation' requires --link-carrier or --virtual-dispatch.");
-
-    public void RegisterObserver(nint observer)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.DtlsTransportInformation? Information()
     {
-        NativeMethods.TablePtr->C5.hs_method_c00b1bf7((void*)__hosihikari_shim_handle, (void*)observer);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d2312f6a((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.DtlsTransportInformation((nint)__hs_handle);
+    }
+
+    public void RegisterObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DtlsTransportObserverInterface? observer)
+    {
+        NativeMethods.TablePtr->C5.hs_method_c00b1bf7((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
     public void UnregisterObserver()

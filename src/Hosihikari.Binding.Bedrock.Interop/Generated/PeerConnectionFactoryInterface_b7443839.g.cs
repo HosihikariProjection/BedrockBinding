@@ -64,13 +64,27 @@ public sealed unsafe partial class PeerConnectionFactoryInterface : global::Syst
     public nint CreateVideoTrack(nint source, nint id) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::VideoTrackInterface>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpCapabilities' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetRtpReceiverCapabilities(nint kind) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpCapabilities' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpCapabilities? GetRtpReceiverCapabilities(int kind)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3ae42814((void*)__hosihikari_shim_handle, kind);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpCapabilities((nint)__hs_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpCapabilities' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetRtpSenderCapabilities(nint kind) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpCapabilities' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpCapabilities? GetRtpSenderCapabilities(int kind)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_570f4c96((void*)__hosihikari_shim_handle, kind);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpCapabilities((nint)__hs_handle);
+    }
 
     public static PeerConnectionFactoryInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionFactoryInterface arg0)
     {

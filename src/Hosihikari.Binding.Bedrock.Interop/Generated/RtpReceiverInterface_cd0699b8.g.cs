@@ -52,13 +52,28 @@ public sealed unsafe partial class RtpReceiverInterface : global::System.IDispos
     public nint GetFrameDecryptor() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::FrameDecryptorInterface>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetParameters() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetParameters()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_97941902((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters((nint)__hs_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector return type 'webrtc::RtpSource' is not supported.", false)]
-    public nint GetSources() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'webrtc::RtpSource' is not supported.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[] GetSources()
+    {
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_b2060860((void*)__hosihikari_shim_handle);
+        var __hs_items = (void**)__hs_view.Data;
+        var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[checked((int)__hs_view.Size)];
+        for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
+        {
+            __hs_result[__hs_i] = new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource((nint)__hs_items[__hs_i]);
+        }
+        return __hs_result;
+    }
 
     public static RtpReceiverInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpReceiverInterface arg0)
     {
@@ -89,14 +104,14 @@ public sealed unsafe partial class RtpReceiverInterface : global::System.IDispos
         NativeMethods.TablePtr->C5.hs_method_824c9dfd((void*)__hosihikari_shim_handle, a1 ?? default(double), a1.HasValue);
     }
 
-    public void SetObserver(nint a1)
+    public void SetObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpReceiverObserverInterface? a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_f75ba38c((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C5.hs_method_f75ba38c((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0));
     }
 
-    public bool SetParameters(nint arg0)
+    public bool SetParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_b166c42a((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_b166c42a((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::DtlsTransportInterface>' requires --link-carrier or --virtual-dispatch.", false)]

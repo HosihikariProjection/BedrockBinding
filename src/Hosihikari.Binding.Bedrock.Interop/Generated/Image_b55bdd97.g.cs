@@ -176,7 +176,7 @@ public sealed unsafe partial class Image : global::System.IDisposable
 
     public void resizeImageBytesToFitImageDescription()
     {
-        NativeMethods.TablePtr->C4.hs_method_f510ac75((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_f510ac75((void*)__hosihikari_shim_handle);
     }
 
     public void setImageDescription(uint w, uint h, uint format, byte usage)

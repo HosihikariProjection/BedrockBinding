@@ -100,13 +100,20 @@ public sealed unsafe partial class Call : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoReceiveStreamInterface((nint)__hs_handle, false);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::VideoEncoderConfig' is not a known bindable declaration.", false)]
-    public nint CreateVideoSendStream(nint arg0, nint arg1) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::VideoEncoderConfig' is not a known bindable declaration.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSendStream? CreateVideoSendStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSendStream_Nested.Config arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig arg1)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4e5c630b((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSendStream((nint)__hs_handle, false);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::VideoEncoderConfig' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public nint CreateVideoSendStream(nint arg0, nint arg1, nint arg2) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::VideoEncoderConfig' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
     public void DestroyAudioReceiveStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioReceiveStreamInterface? arg0)
     {
@@ -169,7 +176,7 @@ public sealed unsafe partial class Call : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Call_Nested.Stats((nint)__hs_handle);
     }
 
-    public nint? GetTransportControllerSend()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransportControllerSendInterface? GetTransportControllerSend()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2c7741b8((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -177,7 +184,7 @@ public sealed unsafe partial class Call : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransportControllerSendInterface((nint)__hs_handle, false);
     }
 
     public void OnAudioTransportOverheadChanged(int arg0)
@@ -200,9 +207,9 @@ public sealed unsafe partial class Call : global::System.IDisposable
         NativeMethods.TablePtr->C5.hs_method_e234a0a9((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
     }
 
-    public void OnSentPacket(nint arg0)
+    public void OnSentPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SentPacketInfo arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_597131aa((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_597131aa((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void OnUpdateSyncGroup(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioReceiveStreamInterface arg0, string arg1)
@@ -224,7 +231,7 @@ public sealed unsafe partial class Call : global::System.IDisposable
         }
     }
 
-    public nint? Receiver()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PacketReceiver? Receiver()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1c4204a4((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -232,12 +239,12 @@ public sealed unsafe partial class Call : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PacketReceiver((nint)__hs_handle, false);
     }
 
-    public void SetClientBitratePreferences(nint arg0)
+    public void SetClientBitratePreferences(global::Hosihikari.Binding.Bedrock.Interop.webrtc.BitrateSettings arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_348bdf2b((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_348bdf2b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void SetPayloadTypeSuggester(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PayloadTypeSuggester? arg0)

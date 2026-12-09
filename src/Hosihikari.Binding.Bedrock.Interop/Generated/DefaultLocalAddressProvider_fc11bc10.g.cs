@@ -52,9 +52,9 @@ public sealed unsafe partial class DefaultLocalAddressProvider : global::System.
         return new DefaultLocalAddressProvider((nint)handle);
     }
 
-    public bool GetDefaultLocalAddress(int family, nint ipaddr)
+    public bool GetDefaultLocalAddress(int family, global::Hosihikari.Binding.Bedrock.Interop.webrtc.IPAddress? ipaddr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_d230ff96((void*)__hosihikari_shim_handle, family, (void*)ipaddr) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_d230ff96((void*)__hosihikari_shim_handle, family, (void*)(ipaddr?.Handle ?? 0)) != 0;
     }
 
 

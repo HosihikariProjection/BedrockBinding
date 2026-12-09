@@ -60,12 +60,12 @@ public sealed unsafe partial class VideoTrackInterface : global::System.IDisposa
     public void _set_content_hint(nint a1) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void AddOrUpdateSink(nint a1, nint a2)
+    public void AddOrUpdateSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? a1, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkWants a2)
     {
-        NativeMethods.TablePtr->C5.hs_method_8301a8f5((void*)__hosihikari_shim_handle, (void*)a1, (void*)a2);
+        NativeMethods.TablePtr->C5.hs_method_8301a8f5((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0), (void*)a2.Handle);
     }
 
-    public nint? GetSource()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceInterface? GetSource()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_621485da((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -73,12 +73,12 @@ public sealed unsafe partial class VideoTrackInterface : global::System.IDisposa
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceInterface((nint)__hs_handle, false);
     }
 
-    public void RemoveSink(nint a1)
+    public void RemoveSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_724fc27f((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C5.hs_method_724fc27f((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0));
     }
 
     public static VideoTrackInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackInterface arg0)

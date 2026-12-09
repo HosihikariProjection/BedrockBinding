@@ -52,9 +52,9 @@ public sealed unsafe partial class AudioTrackInterface : global::System.IDisposa
     public void _dtor() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void AddSink(nint a1)
+    public void AddSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackSinkInterface? a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_e30de8a7((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C5.hs_method_e30de8a7((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0));
     }
 
     public static AudioTrackInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackInterface arg0)
@@ -89,9 +89,9 @@ public sealed unsafe partial class AudioTrackInterface : global::System.IDisposa
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSourceInterface((nint)__hs_handle, false);
     }
 
-    public void RemoveSink(nint a1)
+    public void RemoveSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackSinkInterface? a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_1d8c5d46((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C5.hs_method_1d8c5d46((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0));
     }
 
 

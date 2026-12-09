@@ -65,9 +65,9 @@ public sealed unsafe partial class EncodedImageCallback : global::System.IDispos
         NativeMethods.TablePtr->C5.hs_method_bbe00f5d((void*)__hosihikari_shim_handle, arg0);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImageCallback_Nested.Result? OnEncodedImage(nint encoded_image, nint codec_specific_info)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImageCallback_Nested.Result? OnEncodedImage(global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImage encoded_image, global::Hosihikari.Binding.Bedrock.Interop.webrtc.CodecSpecificInfo? codec_specific_info)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4fdf4696((void*)__hosihikari_shim_handle, (void*)encoded_image, (void*)codec_specific_info);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4fdf4696((void*)__hosihikari_shim_handle, (void*)encoded_image.Handle, (void*)(codec_specific_info?.Handle ?? 0));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
