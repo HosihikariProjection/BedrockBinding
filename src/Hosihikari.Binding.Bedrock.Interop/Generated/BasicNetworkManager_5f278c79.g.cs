@@ -108,9 +108,9 @@ public sealed unsafe partial class BasicNetworkManager : global::System.IDisposa
     public static BasicNetworkManager Create(nint env, nint socket_factory, nint network_monitor_factory) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public int BindSocketToNetwork(int socket_fd, nint address)
+    public int BindSocketToNetwork(int socket_fd, global::Hosihikari.Binding.Bedrock.Interop.webrtc.IPAddress address)
     {
-        return NativeMethods.TablePtr->C5.hs_method_94a8641b((void*)__hosihikari_shim_handle, socket_fd, (void*)address);
+        return NativeMethods.TablePtr->C5.hs_method_94a8641b((void*)__hosihikari_shim_handle, socket_fd, (void*)address.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -231,9 +231,20 @@ public sealed unsafe partial class BasicNetworkManager : global::System.IDisposa
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.BasicNetworkManager((nint)__hs_handle, false);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector parameter type 'webrtc::NetworkMask' is not supported.", false)]
-    public void set_vpn_list(nint vpn) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector parameter type 'webrtc::NetworkMask' is not supported.");
+    public void set_vpn_list(global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkMask[] vpn)
+    {
+        var __hs_vectorItems0 = vpn;
+        var __hs_vectorHandles0 = new nint[__hs_vectorItems0?.Length ?? 0];
+        for (var __hs_i0 = 0; __hs_i0 < __hs_vectorHandles0.Length; __hs_i0++)
+        {
+            __hs_vectorHandles0[__hs_i0] = __hs_vectorItems0![__hs_i0]?.Handle ?? 0;
+        }
+        fixed (nint* __hs_vectorHandleData0 = __hs_vectorHandles0)
+        {
+            var __hs_vectorData0 = (void**)__hs_vectorHandleData0;
+            NativeMethods.TablePtr->C5.hs_method_b6bc6c6b((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(vpn?.Length ?? 0));
+        }
+    }
 
 
     // The native field type is not projected; this is the address of the field storage.

@@ -60,14 +60,14 @@ public sealed unsafe partial class MediaChannelNetworkInterface : global::System
         return new MediaChannelNetworkInterface((nint)handle);
     }
 
-    public bool SendPacket(nint packet, nint options)
+    public bool SendPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.CopyOnWriteBuffer? packet, global::Hosihikari.Binding.Bedrock.Interop.webrtc.AsyncSocketPacketOptions options)
     {
-        return NativeMethods.TablePtr->C5.hs_method_aa7c6935((void*)__hosihikari_shim_handle, (void*)packet, (void*)options) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_aa7c6935((void*)__hosihikari_shim_handle, (void*)(packet?.Handle ?? 0), (void*)options.Handle) != 0;
     }
 
-    public bool SendRtcp(nint packet, nint options)
+    public bool SendRtcp(global::Hosihikari.Binding.Bedrock.Interop.webrtc.CopyOnWriteBuffer? packet, global::Hosihikari.Binding.Bedrock.Interop.webrtc.AsyncSocketPacketOptions options)
     {
-        return NativeMethods.TablePtr->C5.hs_method_5ff14c79((void*)__hosihikari_shim_handle, (void*)packet, (void*)options) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_5ff14c79((void*)__hosihikari_shim_handle, (void*)(packet?.Handle ?? 0), (void*)options.Handle) != 0;
     }
 
     public int SetOption(int type, int opt, int value)

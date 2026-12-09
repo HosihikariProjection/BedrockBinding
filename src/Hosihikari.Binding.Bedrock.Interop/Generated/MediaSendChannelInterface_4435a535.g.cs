@@ -40,9 +40,9 @@ public sealed unsafe partial class MediaSendChannelInterface : global::System.ID
         return __hs_handle;
     }
 
-    public bool AddSendStream(nint arg0)
+    public bool AddSendStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamParams arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_067b1f3a((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_067b1f3a((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaSendChannelInterface? AsVideoSendChannel()
@@ -72,13 +72,28 @@ public sealed unsafe partial class MediaSendChannelInterface : global::System.ID
         return NativeMethods.TablePtr->C5.hs_method_e3c824d5((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetRtpSendParameters(uint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetRtpSendParameters(uint arg0)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4b46ba0f((void*)__hosihikari_shim_handle, arg0);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters((nint)__hs_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'webrtc::Codec' is not supported.", false)]
-    public nint GetSendCodec() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'webrtc::Codec' is not supported.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Codec? GetSendCodec()
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5d656bfa((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Codec((nint)__hs_handle);
+    }
 
     public bool HasNetworkInterface()
     {
@@ -97,7 +112,7 @@ public sealed unsafe partial class MediaSendChannelInterface : global::System.ID
         return new MediaSendChannelInterface((nint)handle);
     }
 
-    public void OnNetworkRouteChanged(string arg0, nint arg1)
+    public void OnNetworkRouteChanged(string arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkRoute arg1)
     {
         var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(arg0);
         scoped global::System.Span<byte> __hs_stringBytes0;
@@ -112,13 +127,13 @@ public sealed unsafe partial class MediaSendChannelInterface : global::System.ID
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C5.hs_method_45b17fd6((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)arg1);
+            NativeMethods.TablePtr->C5.hs_method_45b17fd6((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)arg1.Handle);
         }
     }
 
-    public void OnPacketSent(nint arg0)
+    public void OnPacketSent(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SentPacketInfo arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_92f60ceb((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_92f60ceb((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void OnReadyToSend(bool arg0)

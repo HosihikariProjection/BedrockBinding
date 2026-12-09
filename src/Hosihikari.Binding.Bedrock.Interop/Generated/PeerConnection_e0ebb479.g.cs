@@ -516,16 +516,16 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
     public void AddAdaptationResource(nint resource) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::Resource>' is not a known bindable declaration.");
 
-    public bool AddIceCandidate(nint ice_candidate)
+    public bool AddIceCandidate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.IceCandidate? ice_candidate)
     {
-        return NativeMethods.TablePtr->C5.hs_method_52dbaf4e((void*)__hosihikari_shim_handle, (void*)ice_candidate) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_52dbaf4e((void*)__hosihikari_shim_handle, (void*)(ice_candidate?.Handle ?? 0)) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::IceCandidate' has no generated wrapper.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void AddIceCandidate(nint candidate, nint callback) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::IceCandidate' has no generated wrapper.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    public void AddRemoteCandidate(string mid, nint candidate)
+    public void AddRemoteCandidate(string mid, global::Hosihikari.Binding.Bedrock.Interop.webrtc.Candidate candidate)
     {
         var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(mid);
         scoped global::System.Span<byte> __hs_stringBytes0;
@@ -540,13 +540,13 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(mid, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C5.hs_method_7fcd524f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)candidate);
+            NativeMethods.TablePtr->C5.hs_method_7fcd524f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)candidate.Handle);
         }
     }
 
-    public bool AddStream(nint local_stream)
+    public bool AddStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaStreamInterface? local_stream)
     {
-        return NativeMethods.TablePtr->C5.hs_method_e33d375a((void*)__hosihikari_shim_handle, (void*)local_stream) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_e33d375a((void*)__hosihikari_shim_handle, (void*)(local_stream?.Handle ?? 0)) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RTCErrorOr<webrtc::scoped_refptr<webrtc::RtpSenderInterface>>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -599,9 +599,9 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
     public static nint Create(nint env, nint context, nint options, nint call, nint configuration, nint dependencies, nint stun_servers, nint turn_servers) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void CreateAnswer(nint observer, global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionInterface_Nested.RTCOfferAnswerOptions options)
+    public void CreateAnswer(global::Hosihikari.Binding.Bedrock.Interop.webrtc.CreateSessionDescriptionObserver? observer, global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionInterface_Nested.RTCOfferAnswerOptions options)
     {
-        NativeMethods.TablePtr->C5.hs_method_e26ab68e((void*)__hosihikari_shim_handle, (void*)observer, (void*)options.Handle);
+        NativeMethods.TablePtr->C5.hs_method_e26ab68e((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0), (void*)options.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RTCErrorOr<webrtc::scoped_refptr<webrtc::DataChannelInterface>>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -627,9 +627,9 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         }
     }
 
-    public void CreateOffer(nint observer, global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionInterface_Nested.RTCOfferAnswerOptions options)
+    public void CreateOffer(global::Hosihikari.Binding.Bedrock.Interop.webrtc.CreateSessionDescriptionObserver? observer, global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionInterface_Nested.RTCOfferAnswerOptions options)
     {
-        NativeMethods.TablePtr->C5.hs_method_6da1039d((void*)__hosihikari_shim_handle, (void*)observer, (void*)options.Handle);
+        NativeMethods.TablePtr->C5.hs_method_6da1039d((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0), (void*)options.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::RtpSenderInterface>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -713,7 +713,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         }
     }
 
-    public nint? GetNetworkController()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkControllerInterface? GetNetworkController()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5934ba15((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -721,7 +721,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkControllerInterface((nint)__hs_handle, false);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: vector return type 'webrtc::CandidateStats' is not supported.", false)]
@@ -732,9 +732,9 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
     public nint GetReceivers() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'webrtc::scoped_refptr<webrtc::RtpReceiverInterface>' is not supported.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertChain' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertChain' has no accessible destructor.", false)]
     public nint GetRemoteSSLCertChain(nint transport_name) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertChain' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertChain' has no accessible destructor.");
 
     public int? GetSctpSslRole_n()
     {
@@ -770,14 +770,14 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         }
     }
 
-    public bool GetStats(nint observer, global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaStreamTrackInterface? track, int level)
+    public bool GetStats(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StatsObserver? observer, global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaStreamTrackInterface? track, int level)
     {
-        return NativeMethods.TablePtr->C5.hs_method_6887e330((void*)__hosihikari_shim_handle, (void*)observer, (void*)(track?.Handle ?? 0), level) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_6887e330((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0), (void*)(track?.Handle ?? 0), level) != 0;
     }
 
-    public void GetStats(nint callback)
+    public void GetStats(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCStatsCollectorCallback? callback)
     {
-        NativeMethods.TablePtr->C5.hs_method_c877e710((void*)__hosihikari_shim_handle, (void*)callback);
+        NativeMethods.TablePtr->C5.hs_method_c877e710((void*)__hosihikari_shim_handle, (void*)(callback?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::RtpReceiverInterface>' is not a known bindable declaration.", false)]
@@ -919,23 +919,23 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
     public static PeerConnection Create(nint configuration, nint env, nint context, nint options, bool is_unified_plan, nint call, nint dependencies, nint stun_servers, nint turn_servers, bool dtls_enabled) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void ReconfigureBandwidthEstimation(nint settings)
+    public void ReconfigureBandwidthEstimation(global::Hosihikari.Binding.Bedrock.Interop.webrtc.BandwidthEstimationSettings settings)
     {
-        NativeMethods.TablePtr->C5.hs_method_b23e3d2e((void*)__hosihikari_shim_handle, (void*)settings);
+        NativeMethods.TablePtr->C5.hs_method_b23e3d2e((void*)__hosihikari_shim_handle, (void*)settings.Handle);
     }
 
-    public bool RemoveIceCandidate(nint candidate)
+    public bool RemoveIceCandidate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.IceCandidate? candidate)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a83a0d1b((void*)__hosihikari_shim_handle, (void*)candidate) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_a83a0d1b((void*)__hosihikari_shim_handle, (void*)(candidate?.Handle ?? 0)) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector parameter type 'webrtc::Candidate' is not supported.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.", false)]
     public bool RemoveIceCandidates(nint candidates) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector parameter type 'webrtc::Candidate' is not supported.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.");
 
-    public void RemoveStream(nint local_stream)
+    public void RemoveStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaStreamInterface? local_stream)
     {
-        NativeMethods.TablePtr->C5.hs_method_4af9ca36((void*)__hosihikari_shim_handle, (void*)local_stream);
+        NativeMethods.TablePtr->C5.hs_method_4af9ca36((void*)__hosihikari_shim_handle, (void*)(local_stream?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::RtpSenderInterface>' is not a known bindable declaration.", false)]
@@ -950,9 +950,9 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
     public static void ReportNegotiatedCiphers(bool dtls_enabled, nint stats, nint media_types) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void ReportSdpBundleUsage(nint remote_description)
+    public void ReportSdpBundleUsage(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface remote_description)
     {
-        NativeMethods.TablePtr->C5.hs_method_454c6760((void*)__hosihikari_shim_handle, (void*)remote_description);
+        NativeMethods.TablePtr->C5.hs_method_454c6760((void*)__hosihikari_shim_handle, (void*)remote_description.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -978,9 +978,9 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         NativeMethods.TablePtr->C5.hs_method_41d741e0((void*)__hosihikari_shim_handle, recording);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SetBitrate(nint bitrate)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SetBitrate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.BitrateSettings bitrate)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_251051c3((void*)__hosihikari_shim_handle, (void*)bitrate);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_251051c3((void*)__hosihikari_shim_handle, (void*)bitrate.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -1000,40 +1000,40 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError((nint)__hs_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::DataChannelEventObserverInterface' has no generated wrapper.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void SetDataChannelEventObserver(nint observer) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::DataChannelEventObserverInterface' has no generated wrapper.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
     public void SetIceConnectionState(int new_state)
     {
         NativeMethods.TablePtr->C5.hs_method_524c7097((void*)__hosihikari_shim_handle, new_state);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::SessionDescriptionInterface' has no generated wrapper.", false)]
-    public void SetLocalDescription_3e3606ca(nint desc, nint observer) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::SessionDescriptionInterface' has no generated wrapper.");
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::SetLocalDescriptionObserverInterface>' is not a known bindable declaration.", false)]
+    public void SetLocalDescription(nint desc, nint observer) =>
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::SetLocalDescriptionObserverInterface>' is not a known bindable declaration.");
 
-    public void SetLocalDescription_375c163e(nint observer)
+    public void SetLocalDescription(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SetSessionDescriptionObserver? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_375c163e((void*)__hosihikari_shim_handle, (void*)observer);
+        NativeMethods.TablePtr->C5.hs_method_375c163e((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
-    public void SetLocalDescription_3af3b4db(nint observer, nint desc_ptr)
+    public void SetLocalDescription(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SetSessionDescriptionObserver? observer, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? desc_ptr)
     {
-        NativeMethods.TablePtr->C5.hs_method_3af3b4db((void*)__hosihikari_shim_handle, (void*)observer, (void*)desc_ptr);
+        NativeMethods.TablePtr->C5.hs_method_3af3b4db((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0), (void*)(desc_ptr?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::SetLocalDescriptionObserverInterface>' is not a known bindable declaration.", false)]
-    public void SetLocalDescription_4748f4fd(nint observer) =>
+    public void SetLocalDescription(nint observer) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::SetLocalDescriptionObserverInterface>' is not a known bindable declaration.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::SessionDescriptionInterface' has no generated wrapper.", false)]
-    public void SetRemoteDescription_37a04dec(nint desc, nint observer) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::SessionDescriptionInterface' has no generated wrapper.");
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::SetRemoteDescriptionObserverInterface>' is not a known bindable declaration.", false)]
+    public void SetRemoteDescription(nint desc, nint observer) =>
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::SetRemoteDescriptionObserverInterface>' is not a known bindable declaration.");
 
-    public void SetRemoteDescription_669452be(nint observer, nint desc_ptr)
+    public void SetRemoteDescription(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SetSessionDescriptionObserver? observer, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? desc_ptr)
     {
-        NativeMethods.TablePtr->C5.hs_method_669452be((void*)__hosihikari_shim_handle, (void*)observer, (void*)desc_ptr);
+        NativeMethods.TablePtr->C5.hs_method_669452be((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0), (void*)(desc_ptr?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -1054,17 +1054,17 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_c9851526((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::RtcEventLogOutput' has no generated wrapper.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public bool StartRtcEventLog(nint output) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::RtcEventLogOutput' has no generated wrapper.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::RtcEventLogOutput' has no generated wrapper.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public bool StartRtcEventLog(nint output, long output_period_ms) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'webrtc::RtcEventLogOutput' has no generated wrapper.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? StartSctpTransport(nint options)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? StartSctpTransport(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpOptions options)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_28f0e6ff((void*)__hosihikari_shim_handle, (void*)options);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_28f0e6ff((void*)__hosihikari_shim_handle, (void*)options.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -1082,9 +1082,9 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
     public void TeardownDataChannelTransport_n(nint error) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public bool ValidateBundleSettings(nint desc, nint bundle_groups_by_mid)
+    public bool ValidateBundleSettings(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescription? desc, nint bundle_groups_by_mid)
     {
-        return NativeMethods.TablePtr->C5.hs_method_fc8971cc((void*)__hosihikari_shim_handle, (void*)desc, (void*)bundle_groups_by_mid) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_fc8971cc((void*)__hosihikari_shim_handle, (void*)(desc?.Handle ?? 0), (void*)bundle_groups_by_mid) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Call? call_ptr()
@@ -1116,7 +1116,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionInterface_Nested.RTCConfiguration((nint)__hs_handle, false);
     }
 
-    public nint? current_local_description()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? current_local_description()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_956cc215((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1124,10 +1124,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface((nint)__hs_handle, false);
     }
 
-    public nint? current_remote_description()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? current_remote_description()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c7dfc578((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1135,10 +1135,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface((nint)__hs_handle, false);
     }
 
-    public nint? data_channel_controller()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataChannelController? data_channel_controller()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_dccae967((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1146,7 +1146,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataChannelController((nint)__hs_handle, false);
     }
 
     public bool dtls_enabled()
@@ -1174,7 +1174,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_8ff82f22((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public nint? legacy_stats()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.LegacyStatsCollector? legacy_stats()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_cb3474ce((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1182,10 +1182,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.LegacyStatsCollector((nint)__hs_handle, false);
     }
 
-    public nint? local_description()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? local_description()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2fc71933((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1193,7 +1193,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface((nint)__hs_handle, false);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::StreamCollectionInterface>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -1434,7 +1434,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         get => (nint)NativeMethods.TablePtr->C5.hs_get_ceca9569((void*)__hosihikari_shim_handle);
     }
 
-    public nint? message_handler()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionMessageHandler? message_handler()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8f2f588e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1442,10 +1442,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionMessageHandler((nint)__hs_handle, false);
     }
 
-    public nint? network_thread()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread? network_thread()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3957f3eb((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1453,7 +1453,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnection? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnection arg0)
@@ -1478,7 +1478,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionFactoryInterface_Nested.Options((nint)__hs_handle, false);
     }
 
-    public nint? payload_type_picker()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PayloadTypePicker? payload_type_picker()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d590ad9f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1486,7 +1486,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PayloadTypePicker((nint)__hs_handle, false);
     }
 
     public int peer_connection_state()
@@ -1494,7 +1494,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_f62b6520((void*)__hosihikari_shim_handle);
     }
 
-    public nint? pending_local_description()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? pending_local_description()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_267d159a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1502,10 +1502,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface((nint)__hs_handle, false);
     }
 
-    public nint? pending_remote_description()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? pending_remote_description()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ab85a7a6((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1513,10 +1513,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface((nint)__hs_handle, false);
     }
 
-    public nint? port_allocator()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PortAllocator? port_allocator()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7a9a987c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1524,10 +1524,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PortAllocator((nint)__hs_handle, false);
     }
 
-    public nint? remote_description()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? remote_description()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1582e424((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1535,14 +1535,14 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface((nint)__hs_handle, false);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::StreamCollectionInterface>' requires --link-carrier or --virtual-dispatch.", false)]
     public nint remote_streams() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::StreamCollectionInterface>' requires --link-carrier or --virtual-dispatch.");
 
-    public nint? rtp_manager_03561fda()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransmissionManager? rtp_manager_03561fda()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_03561fda((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1550,10 +1550,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransmissionManager((nint)__hs_handle, false);
     }
 
-    public nint? rtp_manager_7a59f60d()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransmissionManager? rtp_manager_7a59f60d()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7a59f60d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1561,7 +1561,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransmissionManager((nint)__hs_handle, false);
     }
 
     public string? sctp_mid()
@@ -1589,7 +1589,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_20123cb2((void*)__hosihikari_shim_handle);
     }
 
-    public nint? signaling_thread()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread? signaling_thread()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9fbb5122((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1597,7 +1597,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread((nint)__hs_handle, false);
     }
 
     public int standardized_ice_connection_state()
@@ -1627,7 +1627,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.JsepTransportController((nint)__hs_handle, false);
     }
 
-    public nint? trials()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.FieldTrialsView? trials()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3a980475((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1635,10 +1635,10 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.FieldTrialsView((nint)__hs_handle, false);
     }
 
-    public nint? worker_thread()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread? worker_thread()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bbc9a822((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -1646,7 +1646,7 @@ public sealed unsafe partial class PeerConnection : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread((nint)__hs_handle, false);
     }
 
 

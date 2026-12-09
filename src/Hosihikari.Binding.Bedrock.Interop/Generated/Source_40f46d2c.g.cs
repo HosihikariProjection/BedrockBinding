@@ -40,9 +40,9 @@ public sealed unsafe partial class Source : global::System.IDisposable
         return __hs_handle;
     }
 
-    public int GetAudioFrameWithInfo(int arg0, nint arg1)
+    public int GetAudioFrameWithInfo(int arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioFrame? arg1)
     {
-        return NativeMethods.TablePtr->C5.hs_method_c1ed41ab((void*)__hosihikari_shim_handle, arg0, (void*)arg1);
+        return NativeMethods.TablePtr->C5.hs_method_c1ed41ab((void*)__hosihikari_shim_handle, arg0, (void*)(arg1?.Handle ?? 0));
     }
 
     public int PreferredSampleRate()

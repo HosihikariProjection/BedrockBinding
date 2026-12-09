@@ -209,13 +209,28 @@ public sealed unsafe partial class AudioRtpReceiver : global::System.IDisposable
     public nint GetFrameDecryptor() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::FrameDecryptorInterface>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetParameters() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetParameters()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_479ebe4e((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters((nint)__hs_handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector return type 'webrtc::RtpSource' is not supported.", false)]
-    public nint GetSources() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'webrtc::RtpSource' is not supported.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[] GetSources()
+    {
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_5317c844((void*)__hosihikari_shim_handle);
+        var __hs_items = (void**)__hs_view.Data;
+        var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[checked((int)__hs_view.Size)];
+        for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
+        {
+            __hs_result[__hs_i] = new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource((nint)__hs_items[__hs_i]);
+        }
+        return __hs_result;
+    }
 
     public void NotifyFirstPacketReceived()
     {
@@ -258,9 +273,9 @@ public sealed unsafe partial class AudioRtpReceiver : global::System.IDisposable
         NativeMethods.TablePtr->C5.hs_method_dcaef5a1((void*)__hosihikari_shim_handle, (void*)(media_channel?.Handle ?? 0));
     }
 
-    public void SetObserver(nint observer)
+    public void SetObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpReceiverObserverInterface? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_7919626d((void*)__hosihikari_shim_handle, (void*)observer);
+        NativeMethods.TablePtr->C5.hs_method_7919626d((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

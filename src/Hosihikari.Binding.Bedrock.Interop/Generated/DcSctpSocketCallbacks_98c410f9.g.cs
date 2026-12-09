@@ -130,9 +130,16 @@ public sealed unsafe partial class DcSctpSocketCallbacks : global::System.IDispo
         NativeMethods.TablePtr->C4.hs_method_3391adfa((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::Timestamp' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint Now() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::Timestamp' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? Now()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_19e7e538((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp((nint)__hs_handle);
+    }
 
     public void OnAborted(int error, string message)
     {

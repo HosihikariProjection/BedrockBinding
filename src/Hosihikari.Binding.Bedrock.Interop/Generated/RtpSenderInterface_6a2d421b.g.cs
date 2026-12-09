@@ -52,9 +52,16 @@ public sealed unsafe partial class RtpSenderInterface : global::System.IDisposab
     public nint GetFrameEncryptor() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::FrameEncryptorInterface>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetParameters() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetParameters()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_890fc76b((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters((nint)__hs_handle);
+    }
 
     public static RtpSenderInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSenderInterface arg0)
     {
@@ -84,14 +91,14 @@ public sealed unsafe partial class RtpSenderInterface : global::System.IDisposab
     public void SetFrameTransformer(nint a1) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::FrameTransformerInterface>' is not a known bindable declaration.");
 
-    public void SetObserver(nint a1)
+    public void SetObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSenderObserverInterface? a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_6839eb00((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C5.hs_method_6839eb00((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0));
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SetParameters(nint a1)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SetParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters a1)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_735effdd((void*)__hosihikari_shim_handle, (void*)a1);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_735effdd((void*)__hosihikari_shim_handle, (void*)a1.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

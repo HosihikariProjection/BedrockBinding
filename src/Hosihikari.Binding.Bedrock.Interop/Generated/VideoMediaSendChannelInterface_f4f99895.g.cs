@@ -40,9 +40,9 @@ public sealed unsafe partial class VideoMediaSendChannelInterface : global::Syst
         return __hs_handle;
     }
 
-    public void FillBitrateInfo(nint arg0)
+    public void FillBitrateInfo(global::Hosihikari.Binding.Bedrock.Interop.webrtc.BandwidthEstimationInfo? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_8add5430((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_8add5430((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public void GenerateSendKeyFrame(uint arg0, string[] arg1)
@@ -71,9 +71,9 @@ public sealed unsafe partial class VideoMediaSendChannelInterface : global::Syst
         }
     }
 
-    public bool GetStats(nint arg0)
+    public bool GetStats(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaSendInfo? arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_f7aee539((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_f7aee539((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0)) != 0;
     }
 
     public bool SendCodecHasLntf()
@@ -98,14 +98,14 @@ public sealed unsafe partial class VideoMediaSendChannelInterface : global::Syst
         return NativeMethods.TablePtr->C5.hs_method_d9da7e53((void*)__hosihikari_shim_handle, arg0) != 0;
     }
 
-    public bool SetSenderParameters(nint arg0)
+    public bool SetSenderParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSenderParameters arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_6b893151((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_6b893151((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
-    public bool SetVideoSend(uint arg0, nint arg1, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSourceInterface_webrtc__VideoFrame_? arg2)
+    public bool SetVideoSend(uint arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoOptions? arg1, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSourceInterface_webrtc__VideoFrame_? arg2)
     {
-        return NativeMethods.TablePtr->C5.hs_method_58bd721f((void*)__hosihikari_shim_handle, arg0, (void*)arg1, (void*)(arg2?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_58bd721f((void*)__hosihikari_shim_handle, arg0, (void*)(arg1?.Handle ?? 0), (void*)(arg2?.Handle ?? 0)) != 0;
     }
 
     public static VideoMediaSendChannelInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaSendChannelInterface arg0)

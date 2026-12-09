@@ -45,9 +45,9 @@ public sealed unsafe partial class VoiceMediaSendChannelInterface : global::Syst
         return NativeMethods.TablePtr->C5.hs_method_f74988f8((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public bool GetStats(nint arg0)
+    public bool GetStats(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VoiceMediaSendInfo? arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_b90fe7f3((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_b90fe7f3((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0)) != 0;
     }
 
     public bool InsertDtmf(uint arg0, int arg1, int arg2)
@@ -65,9 +65,9 @@ public sealed unsafe partial class VoiceMediaSendChannelInterface : global::Syst
         return NativeMethods.TablePtr->C5.hs_method_b4bd8722((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public bool SetAudioSend(uint arg0, bool arg1, nint arg2, nint arg3)
+    public bool SetAudioSend(uint arg0, bool arg1, global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioOptions? arg2, global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSource? arg3)
     {
-        return NativeMethods.TablePtr->C5.hs_method_e18300d1((void*)__hosihikari_shim_handle, arg0, arg1, (void*)arg2, (void*)arg3) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_e18300d1((void*)__hosihikari_shim_handle, arg0, arg1, (void*)(arg2?.Handle ?? 0), (void*)(arg3?.Handle ?? 0)) != 0;
     }
 
     public void SetSend(bool arg0)
@@ -75,9 +75,9 @@ public sealed unsafe partial class VoiceMediaSendChannelInterface : global::Syst
         NativeMethods.TablePtr->C5.hs_method_b16d95fc((void*)__hosihikari_shim_handle, arg0);
     }
 
-    public bool SetSenderParameters(nint arg0)
+    public bool SetSenderParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSenderParameter arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_75b0ca7a((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_75b0ca7a((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public static VoiceMediaSendChannelInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VoiceMediaSendChannelInterface arg0)

@@ -65,19 +65,19 @@ public sealed unsafe partial class DataChannelInterface : global::System.IDispos
     public static ulong MaxSendQueueSize() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void RegisterObserver(nint observer)
+    public void RegisterObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataChannelObserver? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_86024e3c((void*)__hosihikari_shim_handle, (void*)observer);
+        NativeMethods.TablePtr->C5.hs_method_86024e3c((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
-    public bool Send(nint buffer)
+    public bool Send(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataBuffer buffer)
     {
-        return NativeMethods.TablePtr->C5.hs_method_ef7c68bf((void*)__hosihikari_shim_handle, (void*)buffer) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_ef7c68bf((void*)__hosihikari_shim_handle, (void*)buffer.Handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::DataBuffer' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: parameter type 'absl::AnyInvocable<void (webrtc::RTCError) &&>' is not supported.", false)]
     public void SendAsync(nint buffer, nint on_complete) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::DataBuffer' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: parameter type 'absl::AnyInvocable<void (webrtc::RTCError) &&>' is not supported.");
 
     public void UnregisterObserver()
     {
@@ -160,9 +160,16 @@ public sealed unsafe partial class DataChannelInterface : global::System.IDispos
         return NativeMethods.TablePtr->C5.hs_method_5f47922d((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::PriorityValue' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint priority() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::PriorityValue' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PriorityValue? priority()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bc2d0401((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PriorityValue((nint)__hs_handle);
+    }
 
     public string protocol()
     {

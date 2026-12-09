@@ -48,9 +48,9 @@ public sealed unsafe partial class NetworkBinderInterface : global::System.IDisp
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public int BindSocketToNetwork(int socket_fd, nint address)
+    public int BindSocketToNetwork(int socket_fd, global::Hosihikari.Binding.Bedrock.Interop.webrtc.IPAddress address)
     {
-        return NativeMethods.TablePtr->C5.hs_method_06497f10((void*)__hosihikari_shim_handle, socket_fd, (void*)address);
+        return NativeMethods.TablePtr->C5.hs_method_06497f10((void*)__hosihikari_shim_handle, socket_fd, (void*)address.Handle);
     }
 
     public static NetworkBinderInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkBinderInterface arg0)

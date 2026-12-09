@@ -52,9 +52,10 @@ public sealed unsafe partial class SctpTransportInternal : global::System.IDispo
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::PriorityValue' is not a known bindable declaration.", false)]
-    public bool OpenStream(int sid, nint priority) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::PriorityValue' is not a known bindable declaration.");
+    public bool OpenStream(int sid, global::Hosihikari.Binding.Bedrock.Interop.webrtc.PriorityValue priority)
+    {
+        return NativeMethods.TablePtr->C5.hs_method_4da06f03((void*)__hosihikari_shim_handle, sid, (void*)priority.Handle) != 0;
+    }
 
     public bool ReadyToSendData()
     {
@@ -78,9 +79,9 @@ public sealed unsafe partial class SctpTransportInternal : global::System.IDispo
         return new SctpTransportInternal((nint)handle);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SendData(int sid, nint @params, nint payload)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SendData(int sid, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SendDataParams @params, global::Hosihikari.Binding.Bedrock.Interop.webrtc.CopyOnWriteBuffer payload)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_195e2a18((void*)__hosihikari_shim_handle, sid, (void*)@params, (void*)payload);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_195e2a18((void*)__hosihikari_shim_handle, sid, (void*)@params.Handle, (void*)payload.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,23 +95,23 @@ public sealed unsafe partial class SctpTransportInternal : global::System.IDispo
         NativeMethods.TablePtr->C5.hs_method_0b42b909((void*)__hosihikari_shim_handle, sid, bytes);
     }
 
-    public void SetDataChannelSink(nint sink)
+    public void SetDataChannelSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataChannelSink? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_be4734e9((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_be4734e9((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
-    public void SetDtlsTransport(nint transport)
+    public void SetDtlsTransport(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DtlsTransportInternal? transport)
     {
-        NativeMethods.TablePtr->C5.hs_method_f1de196a((void*)__hosihikari_shim_handle, (void*)transport);
+        NativeMethods.TablePtr->C5.hs_method_f1de196a((void*)__hosihikari_shim_handle, (void*)(transport?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void SetOnConnectedCallback(nint callback) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    public bool Start(nint options)
+    public bool Start(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpOptions options)
     {
-        return NativeMethods.TablePtr->C5.hs_method_8ab3ed9e((void*)__hosihikari_shim_handle, (void*)options) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_8ab3ed9e((void*)__hosihikari_shim_handle, (void*)options.Handle) != 0;
     }
 
     public bool Start(int local_sctp_port, int remote_sctp_port, int max_message_size)

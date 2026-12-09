@@ -68,9 +68,9 @@ public sealed unsafe partial class AudioSourceInterface : global::System.IDispos
     public nint _options() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void AddSink(nint sink)
+    public void AddSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackSinkInterface? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_e43d8f35((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_e43d8f35((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     public static AudioSourceInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSourceInterface arg0)
@@ -90,9 +90,9 @@ public sealed unsafe partial class AudioSourceInterface : global::System.IDispos
         NativeMethods.TablePtr->C5.hs_method_a144fb71((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
-    public void RemoveSink(nint sink)
+    public void RemoveSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackSinkInterface? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_ad2e4d8a((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_ad2e4d8a((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     public void SetVolume(double volume)
@@ -105,9 +105,16 @@ public sealed unsafe partial class AudioSourceInterface : global::System.IDispos
         NativeMethods.TablePtr->C5.hs_method_646554b4((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'const webrtc::AudioOptions' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint options() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'const webrtc::AudioOptions' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioOptions? options()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d19b2dab((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioOptions((nint)__hs_handle);
+    }
 
 
     public void Dispose()

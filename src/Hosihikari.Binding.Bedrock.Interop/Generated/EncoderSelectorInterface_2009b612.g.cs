@@ -52,22 +52,46 @@ public sealed unsafe partial class EncoderSelectorInterface : global::System.IDi
         return new EncoderSelectorInterface((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'webrtc::SdpVideoFormat' is not supported.", false)]
-    public nint OnAvailableBitrate(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'webrtc::SdpVideoFormat' is not supported.");
-
-    public void OnCurrentEncoder(nint arg0)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpVideoFormat? OnAvailableBitrate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataRate arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_a8d118ac((void*)__hosihikari_shim_handle, (void*)arg0);
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e0b0c2af((void*)__hosihikari_shim_handle, (void*)arg0.Handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpVideoFormat((nint)__hs_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'webrtc::SdpVideoFormat' is not supported.", false)]
-    public nint OnEncoderBroken() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'webrtc::SdpVideoFormat' is not supported.");
+    public void OnCurrentEncoder(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpVideoFormat arg0)
+    {
+        NativeMethods.TablePtr->C5.hs_method_a8d118ac((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'webrtc::SdpVideoFormat' is not supported.", false)]
-    public nint OnResolutionChange(nint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'webrtc::SdpVideoFormat' is not supported.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpVideoFormat? OnEncoderBroken()
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_48404d2e((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpVideoFormat((nint)__hs_handle);
+    }
+
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpVideoFormat? OnResolutionChange(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RenderResolution arg0)
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7241c150((void*)__hosihikari_shim_handle, (void*)arg0.Handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpVideoFormat((nint)__hs_handle);
+    }
 
 
     public void Dispose()

@@ -152,9 +152,9 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
     public static nint _vftableForSocket() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket? Accept(nint out_addr)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket? Accept(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress? out_addr)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_85123a67((void*)__hosihikari_shim_handle, (void*)out_addr);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_85123a67((void*)__hosihikari_shim_handle, (void*)(out_addr?.Handle ?? 0));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -163,9 +163,9 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket((nint)__hs_handle, false);
     }
 
-    public int Bind(nint bind_addr)
+    public int Bind(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress bind_addr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_9ff601f6((void*)__hosihikari_shim_handle, (void*)bind_addr);
+        return NativeMethods.TablePtr->C5.hs_method_9ff601f6((void*)__hosihikari_shim_handle, (void*)bind_addr.Handle);
     }
 
     public int Close()
@@ -173,9 +173,9 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_a7af387c((void*)__hosihikari_shim_handle);
     }
 
-    public int Connect(nint addr)
+    public int Connect(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress addr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_ed66a2ed((void*)__hosihikari_shim_handle, (void*)addr);
+        return NativeMethods.TablePtr->C5.hs_method_ed66a2ed((void*)__hosihikari_shim_handle, (void*)addr.Handle);
     }
 
     public bool Create(int family, int type)
@@ -217,18 +217,32 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_6a9a2017((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::SocketAddress' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetLocalAddress() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::SocketAddress' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress? GetLocalAddress()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bf3816ad((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress((nint)__hs_handle);
+    }
 
     public int GetOption(int opt, nint value)
     {
         return NativeMethods.TablePtr->C5.hs_method_90f1ff29((void*)__hosihikari_shim_handle, opt, (void*)value);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::SocketAddress' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetRemoteAddress() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::SocketAddress' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress? GetRemoteAddress()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c2df7896((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress((nint)__hs_handle);
+    }
 
     public int GetState()
     {
@@ -273,9 +287,9 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_dce00b4c((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)timestamp);
     }
 
-    public int RecvFrom(nint buffer, ulong length, nint out_addr, nint timestamp)
+    public int RecvFrom(nint buffer, ulong length, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress? out_addr, nint timestamp)
     {
-        return NativeMethods.TablePtr->C5.hs_method_f668f221((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)out_addr, (void*)timestamp);
+        return NativeMethods.TablePtr->C5.hs_method_f668f221((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)(out_addr?.Handle ?? 0), (void*)timestamp);
     }
 
     public int RecvFrom(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket_Nested.ReceiveBuffer buffer)
@@ -288,9 +302,9 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
         return NativeMethods.TablePtr->C5.hs_method_26aea2ac((void*)__hosihikari_shim_handle, (void*)pv, cb);
     }
 
-    public int SendTo(nint buffer, ulong length, nint addr)
+    public int SendTo(nint buffer, ulong length, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress addr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a4409daf((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)addr);
+        return NativeMethods.TablePtr->C5.hs_method_a4409daf((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)addr.Handle);
     }
 
     public void SetEnabledEvents(byte events)

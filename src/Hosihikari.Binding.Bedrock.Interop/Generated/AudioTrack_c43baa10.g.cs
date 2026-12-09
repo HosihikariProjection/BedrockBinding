@@ -76,9 +76,9 @@ public sealed unsafe partial class AudioTrack : global::System.IDisposable
     public static nint _vftableForRefCountInterface() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void AddSink(nint sink)
+    public void AddSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackSinkInterface? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_136db1be((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_136db1be((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     public static AudioTrack? Create()
@@ -125,9 +125,9 @@ public sealed unsafe partial class AudioTrack : global::System.IDisposable
         NativeMethods.TablePtr->C5.hs_method_1224adbb((void*)__hosihikari_shim_handle);
     }
 
-    public void RemoveSink(nint sink)
+    public void RemoveSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackSinkInterface? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_fe76bf0b((void*)__hosihikari_shim_handle, (void*)sink);
+        NativeMethods.TablePtr->C5.hs_method_fe76bf0b((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     public string kind()

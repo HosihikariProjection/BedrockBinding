@@ -44,7 +44,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
     public void _StartSctpTransport(int local_port, int remote_port, int max_message_size) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void AddRemoteCandidate(string mid, nint candidate)
+    public void AddRemoteCandidate(string mid, global::Hosihikari.Binding.Bedrock.Interop.webrtc.Candidate candidate)
     {
         var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(mid);
         scoped global::System.Span<byte> __hs_stringBytes0;
@@ -59,7 +59,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
         global::System.Text.Encoding.UTF8.GetBytes(mid, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C5.hs_method_00151178((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)candidate);
+            NativeMethods.TablePtr->C5.hs_method_00151178((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)candidate.Handle);
         }
     }
 
@@ -160,9 +160,9 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
         return new PeerConnectionSdpMethods((nint)handle);
     }
 
-    public void ReportSdpBundleUsage(nint remote_description)
+    public void ReportSdpBundleUsage(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface remote_description)
     {
-        NativeMethods.TablePtr->C5.hs_method_d9b360a3((void*)__hosihikari_shim_handle, (void*)remote_description);
+        NativeMethods.TablePtr->C5.hs_method_d9b360a3((void*)__hosihikari_shim_handle, (void*)remote_description.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: parameter type 'absl::AnyInvocable<void (webrtc::PeerConnectionObserver *) &&>' is not supported.", false)]
@@ -184,9 +184,9 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
         NativeMethods.TablePtr->C5.hs_method_a2f32049((void*)__hosihikari_shim_handle, local_port, remote_port, max_message_size);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? StartSctpTransport(nint options)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? StartSctpTransport(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpOptions options)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_dab5797f((void*)__hosihikari_shim_handle, (void*)options);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_dab5797f((void*)__hosihikari_shim_handle, (void*)options.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -195,9 +195,9 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError((nint)__hs_handle);
     }
 
-    public bool ValidateBundleSettings(nint desc, nint bundle_groups_by_mid)
+    public bool ValidateBundleSettings(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescription? desc, nint bundle_groups_by_mid)
     {
-        return NativeMethods.TablePtr->C5.hs_method_43400171((void*)__hosihikari_shim_handle, (void*)desc, (void*)bundle_groups_by_mid) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_43400171((void*)__hosihikari_shim_handle, (void*)(desc?.Handle ?? 0), (void*)bundle_groups_by_mid) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Call? call_ptr()
@@ -222,7 +222,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionInterface_Nested.RTCConfiguration((nint)__hs_handle, false);
     }
 
-    public nint? data_channel_controller()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataChannelController? data_channel_controller()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bd4d4a77((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -230,7 +230,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataChannelController((nint)__hs_handle, false);
     }
 
     public bool dtls_enabled()
@@ -243,7 +243,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
         return NativeMethods.TablePtr->C5.hs_method_4cd273d1((void*)__hosihikari_shim_handle);
     }
 
-    public nint? legacy_stats()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.LegacyStatsCollector? legacy_stats()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5891ca96((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -251,10 +251,10 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.LegacyStatsCollector((nint)__hs_handle, false);
     }
 
-    public nint? message_handler()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionMessageHandler? message_handler()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e65309ee((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -262,7 +262,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionMessageHandler((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionFactoryInterface_Nested.Options? options()
@@ -276,7 +276,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PeerConnectionFactoryInterface_Nested.Options((nint)__hs_handle, false);
     }
 
-    public nint? payload_type_picker()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PayloadTypePicker? payload_type_picker()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2aa97cf3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -284,10 +284,10 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PayloadTypePicker((nint)__hs_handle, false);
     }
 
-    public nint? port_allocator()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PortAllocator? port_allocator()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_07b1b335((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -295,10 +295,10 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.PortAllocator((nint)__hs_handle, false);
     }
 
-    public nint? rtp_manager_49bef7a3()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransmissionManager? rtp_manager_49bef7a3()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_49bef7a3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -306,10 +306,10 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransmissionManager((nint)__hs_handle, false);
     }
 
-    public nint? rtp_manager_77750ca4()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransmissionManager? rtp_manager_77750ca4()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_77750ca4((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -317,7 +317,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransmissionManager((nint)__hs_handle, false);
     }
 
     public string? sctp_mid()
@@ -355,7 +355,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
         return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.JsepTransportController((nint)__hs_handle, false);
     }
 
-    public nint? trials()
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.FieldTrialsView? trials()
     {
         var __hs_handle = NativeMethods.TablePtr->C5.hs_method_cb3d1431((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -363,7 +363,7 @@ public sealed unsafe partial class PeerConnectionSdpMethods : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.FieldTrialsView((nint)__hs_handle, false);
     }
 
 

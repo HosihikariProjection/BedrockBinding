@@ -40,9 +40,9 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
         return __hs_handle;
     }
 
-    public bool AddDefaultRecvStreamForTesting(nint arg0)
+    public bool AddDefaultRecvStreamForTesting(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamParams arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_6cc6f06a((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_6cc6f06a((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public void ClearRecordableEncodedFrameCallback(uint arg0)
@@ -50,21 +50,43 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
         NativeMethods.TablePtr->C5.hs_method_0985a073((void*)__hosihikari_shim_handle, arg0);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetDefaultRtpReceiveParameters() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.");
-
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint GetRtpReceiverParameters(uint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'webrtc::RtpParameters' requires --link-carrier or --virtual-dispatch.");
-
-    [global::System.Obsolete("BindingShim cannot project this member: vector return type 'webrtc::RtpSource' is not supported.", false)]
-    public nint GetSources(uint arg0) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'webrtc::RtpSource' is not supported.");
-
-    public bool GetStats(nint arg0)
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetDefaultRtpReceiveParameters()
     {
-        return NativeMethods.TablePtr->C5.hs_method_ff58e13d((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4555fae2((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters((nint)__hs_handle);
+    }
+
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetRtpReceiverParameters(uint arg0)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0ccb235b((void*)__hosihikari_shim_handle, arg0);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters((nint)__hs_handle);
+    }
+
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[] GetSources(uint arg0)
+    {
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_97a277cd((void*)__hosihikari_shim_handle, arg0);
+        var __hs_items = (void**)__hs_view.Data;
+        var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[checked((int)__hs_view.Size)];
+        for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
+        {
+            __hs_result[__hs_i] = new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource((nint)__hs_items[__hs_i]);
+        }
+        return __hs_result;
+    }
+
+    public bool GetStats(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveInfo? arg0)
+    {
+        return NativeMethods.TablePtr->C5.hs_method_ff58e13d((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0)) != 0;
     }
 
     public void RequestRecvKeyFrame(uint arg0)
@@ -72,9 +94,9 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
         NativeMethods.TablePtr->C5.hs_method_a05ad396((void*)__hosihikari_shim_handle, arg0);
     }
 
-    public void SetDefaultSink(nint arg0)
+    public void SetDefaultSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_92d1df08((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_92d1df08((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public void SetReceive(bool arg0)
@@ -87,18 +109,18 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
         NativeMethods.TablePtr->C5.hs_method_5c2e8248((void*)__hosihikari_shim_handle, arg0, arg1, arg2, arg3 ?? default(int), arg3.HasValue);
     }
 
-    public bool SetReceiverParameters(nint arg0)
+    public bool SetReceiverParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoReceiverParameters arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_25854922((void*)__hosihikari_shim_handle, (void*)arg0) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_25854922((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public void SetRecordableEncodedFrameCallback(uint arg0, nint arg1) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    public bool SetSink(uint arg0, nint arg1)
+    public bool SetSink(uint arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? arg1)
     {
-        return NativeMethods.TablePtr->C5.hs_method_b99c36e7((void*)__hosihikari_shim_handle, arg0, (void*)arg1) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_b99c36e7((void*)__hosihikari_shim_handle, arg0, (void*)(arg1?.Handle ?? 0)) != 0;
     }
 
     public static VideoMediaReceiveChannelInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveChannelInterface arg0)

@@ -97,9 +97,9 @@ public sealed unsafe partial class AudioReceiveStreamInterface : global::System.
         NativeMethods.TablePtr->C5.hs_method_e36484d8((void*)__hosihikari_shim_handle, arg0);
     }
 
-    public void SetSink(nint arg0)
+    public void SetSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSinkInterface? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_924ca24a((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_924ca24a((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public uint remote_ssrc()

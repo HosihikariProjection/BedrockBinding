@@ -44,9 +44,30 @@ public sealed unsafe partial class PayloadTypeSuggester : global::System.IDispos
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::PayloadType' is not a known bindable declaration.", false)]
-    public nint AddLocalMapping(nint mid, nint payload_type, nint codec) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::PayloadType' is not a known bindable declaration.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? AddLocalMapping(string mid, global::Hosihikari.Binding.Bedrock.Interop.webrtc.PayloadType payload_type, global::Hosihikari.Binding.Bedrock.Interop.webrtc.Codec codec)
+    {
+        var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(mid);
+        scoped global::System.Span<byte> __hs_stringBytes0;
+        if (__hs_stringByteCount0 <= 256)
+        {
+            __hs_stringBytes0 = stackalloc byte[__hs_stringByteCount0 == 0 ? 1 : __hs_stringByteCount0];
+        }
+        else
+        {
+            __hs_stringBytes0 = new byte[__hs_stringByteCount0];
+        }
+        global::System.Text.Encoding.UTF8.GetBytes(mid, __hs_stringBytes0);
+        fixed (byte* __hs_stringData0 = __hs_stringBytes0)
+        {
+            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b2449d20((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)payload_type.Handle, (void*)codec.Handle);
+            if (__hs_handle == null)
+            {
+                NativeMethods.GetLastError();
+                return null;
+            }
+            return new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError((nint)__hs_handle);
+        }
+    }
 
     public static PayloadTypeSuggester? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PayloadTypeSuggester arg0)
     {

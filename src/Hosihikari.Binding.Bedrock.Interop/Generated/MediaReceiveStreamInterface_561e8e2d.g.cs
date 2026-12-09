@@ -40,9 +40,17 @@ public sealed unsafe partial class MediaReceiveStreamInterface : global::System.
         return __hs_handle;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector return type 'webrtc::RtpSource' is not supported.", false)]
-    public nint GetSources() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'webrtc::RtpSource' is not supported.");
+    public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[] GetSources()
+    {
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_10f8bb99((void*)__hosihikari_shim_handle);
+        var __hs_items = (void**)__hs_view.Data;
+        var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[checked((int)__hs_view.Size)];
+        for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
+        {
+            __hs_result[__hs_i] = new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource((nint)__hs_items[__hs_i]);
+        }
+        return __hs_result;
+    }
 
     public static MediaReceiveStreamInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaReceiveStreamInterface arg0)
     {
