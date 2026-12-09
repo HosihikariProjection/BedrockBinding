@@ -34,30 +34,104 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Build
-        run: dotnet build Hosihikari.Bindings.Bedrock.slnx -c Release -p:AbiProjectPath=${{ github.workspace }}/Binding.Abi/src/Hosihikari.Bindings.Abi/Hosihikari.Bindings.Abi.csproj
+        run: dotnet build Hosihikari.Binding.Bedrock.slnx -c Release -p:AbiProjectPath=${{ github.workspace }}/Binding.Abi/src/Hosihikari.Binding.Abi/Hosihikari.Binding.Abi.csproj
 
       - name: Verify generated sources
         run: python3 scripts/verify_generated.py
 
       - name: Validate coverage contract
-        run: dotnet run --project Binding.Generator/src/Hosihikari.Bindings.Generator/Hosihikari.Bindings.Generator.csproj -c Release -- validate-coverage coverage/summary.json coverage/manifest.jsonl
+        run: dotnet run --project Binding.Generator/src/Hosihikari.Binding.Generator/Hosihikari.Binding.Generator.csproj -c Release -- validate-coverage coverage/summary.json coverage/manifest.jsonl
 
   native-linux:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
+      # The command director compiles against the carrier headers: the v0.13.5 header
+      # supplement commit, the same one the Windows job uses.
+      - name: Carrier
+        uses: actions/checkout@v4
+        with:
+          repository: LiteLDev/LeviLamina
+          ref: f4a97549169e66763ed42afd4b3ac8cfb09ca4cb
+          path: Third/LeviLamina-v0.13.5
+
+      - uses: xmake-io/github-action-setup-xmake@v1
+        with:
+          xmake-version: latest
+
+      # The carrier's xmake.lua pins every header package the director instantiates from.
+      - name: Carrier packages
+        working-directory: Third/LeviLamina-v0.13.5
+        run: xmake f -y -m release --build-platform=DedicatedLinux
+
       - name: Build Linux shim
         run: |
           chmod +x native/BindingShim/build.sh
           ./native/BindingShim/build.sh \
             --configuration linux-x64-server \
-            --output artifacts/native/libHosihikari.Bindings.Bedrock.Shim.so
+            --levilamina-root Third/LeviLamina-v0.13.5 \
+            --output artifacts/native/libHosihikari.Binding.Bedrock.Shim.so
 
   native-windows:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
 
+      # The shim compiles inline template bodies, so it needs the v0.13.5 header
+      # supplement commit and the packages the carrier builds with.
+      - name: Carrier
+        uses: actions/checkout@v4
+        with:
+          repository: LiteLDev/LeviLamina
+          ref: f4a97549169e66763ed42afd4b3ac8cfb09ca4cb
+          path: Third/LeviLamina-v0.13.5
+
+      - uses: xmake-io/github-action-setup-xmake@v1
+        with:
+          xmake-version: latest
+
+      # The runner's preinstalled LLVM changes without notice, and the MSVC STL now rejects
+      # any clang older than 22 — xmake compiles package probes with whatever clang is first
+      # on PATH, so the pinned tree has to be there before the carrier configures. The shim
+      # also wants this exact clang: it decides by itself whether an implicit destructor is
+      # instantiated where a class holds an incomplete type.
+      - name: Cache LLVM
+        id: llvm-cache
+        uses: actions/cache@v4
+        with:
+          path: llvm.tar.xz
+          key: llvm-23.1.0-windows-x64
+
+      - name: Download LLVM
+        if: steps.llvm-cache.outputs.cache-hit != 'true'
+        run: |
+          curl.exe -fsSL -o llvm.tar.xz https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.0/clang+llvm-23.1.0-x86_64-pc-windows-msvc.tar.xz
+
+      - name: Extract LLVM
+        run: |
+          New-Item -ItemType Directory -Force llvm | Out-Null
+          tar -xf llvm.tar.xz -C llvm --strip-components=1
+
+      - name: Carrier packages
+        working-directory: Third/LeviLamina-v0.13.5
+        run: |
+          $env:PATH = "${{ github.workspace }}/llvm/bin;$env:PATH"
+          xmake f -y -m release
+
+      # The game calls are imports: prelink resolves them against the runtime data into an
+      # import library, so the shim links no BDS library and needs no SDK.
+      - name: Prelink
+        run: |
+          curl.exe -fsSL -o prelink.zip https://github.com/LiteLDev/prelink-release/releases/download/v0.3.0/prelink-v0.3.0-windows-x64.zip
+          Expand-Archive prelink.zip -DestinationPath tools/prelink
+
+      - name: Runtime data
+        run: |
+          curl.exe -fsSL -o bedrock_runtime_data.zip https://github.com/LiteLDev/bedrock-runtime-data/releases/download/1.21.3.1-server/bedrock-runtime-data-windows-x64.zip
+          Expand-Archive bedrock_runtime_data.zip -DestinationPath tools/bedrockdata
+
       - name: Build Windows shim
-        run: powershell -NoProfile -ExecutionPolicy Bypass -File native/BindingShim/build.ps1 -Configuration win-x64-server -Output artifacts/native/Hosihikari.Bindings.Bedrock.Shim.dll
+        run: |
+          $env:HOSIHIKARI_CLANG_CL = "${{ github.workspace }}/llvm/bin/clang-cl.exe"
+          powershell -NoProfile -ExecutionPolicy Bypass -File native/BindingShim/build.ps1 -Configuration win-x64-server -LeviLaminaRoot Third/LeviLamina-v0.13.5 -PrelinkExe tools/prelink/bin/prelink.exe -BedrockRuntimeData tools/bedrockdata/bedrock_runtime_data -Output artifacts/native/Hosihikari.Binding.Bedrock.Shim.dll
