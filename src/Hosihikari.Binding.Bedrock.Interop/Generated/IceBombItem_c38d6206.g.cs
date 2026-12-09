@@ -150,7 +150,7 @@ public sealed unsafe partial class IceBombItem : global::System.IDisposable
     public bool mAnimatesInToolbar
     {
         get => NativeMethods.TablePtr->C1.hs_get_38b08b3c((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_38b08b3c((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C2.hs_set_38b08b3c((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAtlasFrame

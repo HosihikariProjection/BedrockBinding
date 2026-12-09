@@ -1251,7 +1251,7 @@ public sealed unsafe partial class ComponentItem : global::System.IDisposable
 
     public bool shouldUseJsonForRenderMatrix()
     {
-        return NativeMethods.TablePtr->C0.hs_method_6495741f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_6495741f((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void tearDown()
