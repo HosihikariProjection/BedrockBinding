@@ -181,12 +181,12 @@ public sealed unsafe partial class Image : global::System.IDisposable
 
     public void setImageDescription(uint w, uint h, uint format, byte usage)
     {
-        NativeMethods.TablePtr->C4.hs_method_1b878d36((void*)__hosihikari_shim_handle, w, h, format, usage);
+        NativeMethods.TablePtr->C5.hs_method_1b878d36((void*)__hosihikari_shim_handle, w, h, format, usage);
     }
 
     public void setImageDescription(uint w, uint h, uint d, uint format, byte usage)
     {
-        NativeMethods.TablePtr->C4.hs_method_db4c37e8((void*)__hosihikari_shim_handle, w, h, d, format, usage);
+        NativeMethods.TablePtr->C5.hs_method_db4c37e8((void*)__hosihikari_shim_handle, w, h, d, format, usage);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]

@@ -1988,9 +1988,9 @@ public sealed unsafe partial class ServerPlayer : global::System.IDisposable
         NativeMethods.TablePtr->C3.hs_method_7ca7fe48((void*)__hosihikari_shim_handle);
     }
 
-    public void frameUpdate(nint arg0)
+    public void frameUpdate(global::Hosihikari.Binding.Bedrock.Interop.FrameUpdateContextBase arg0)
     {
-        NativeMethods.TablePtr->C3.hs_method_82f2ee4b((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C3.hs_method_82f2ee4b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID? getControllingPlayer()

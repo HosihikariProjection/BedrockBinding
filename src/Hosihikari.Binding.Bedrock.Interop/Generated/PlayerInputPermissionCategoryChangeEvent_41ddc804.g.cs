@@ -42,7 +42,7 @@ public sealed unsafe partial class PlayerInputPermissionCategoryChangeEvent : gl
 
     public static PlayerInputPermissionCategoryChangeEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerInputPermissionCategoryChangeEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_94cb9d4c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_94cb9d4c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class PlayerInputPermissionCategoryChangeEvent : gl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_41ddc804((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_41ddc804((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

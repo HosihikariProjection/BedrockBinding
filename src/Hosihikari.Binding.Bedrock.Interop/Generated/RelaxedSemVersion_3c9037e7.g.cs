@@ -42,49 +42,49 @@ public sealed unsafe partial class RelaxedSemVersion : global::System.IDisposabl
 
     public bool mAnyVersion
     {
-        get => NativeMethods.TablePtr->C3.hs_get_df150e5d((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_df150e5d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_df150e5d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_df150e5d((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBuildMeta_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8923f2a5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8923f2a5((void*)__hosihikari_shim_handle);
     }
 
     public ushort mMajor
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8e7dd969((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8e7dd969((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8e7dd969((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8e7dd969((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mMinor
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b071ae65((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b071ae65((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b071ae65((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b071ae65((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mPatch
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a157fafa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a157fafa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a157fafa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a157fafa((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPreRelease_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dfb10ffe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dfb10ffe((void*)__hosihikari_shim_handle);
     }
 
     public bool mValidVersion
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a4a7d114((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_a4a7d114((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a4a7d114((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_a4a7d114((void*)__hosihikari_shim_handle, value);
     }
 
     public static RelaxedSemVersion? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v3_0_0.PackManifestDefinition.RelaxedSemVersion arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bc632edc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_bc632edc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class RelaxedSemVersion : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3c9037e7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3c9037e7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

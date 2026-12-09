@@ -46,7 +46,7 @@ public sealed unsafe partial class ItemShadow : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_853e78b8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_853e78b8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

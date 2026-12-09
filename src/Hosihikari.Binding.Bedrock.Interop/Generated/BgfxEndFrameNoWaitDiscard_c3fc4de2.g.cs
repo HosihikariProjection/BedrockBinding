@@ -46,7 +46,7 @@ public sealed unsafe partial class BgfxEndFrameNoWaitDiscard : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_c3fc4de2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_c3fc4de2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

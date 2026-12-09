@@ -42,8 +42,8 @@ public sealed unsafe partial class IWebviewTelemetry : global::System.IDisposabl
 
     public nint mpSubject
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bbbec253((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_bbbec253((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bbbec253((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_bbbec253((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -76,7 +76,7 @@ public sealed unsafe partial class IWebviewTelemetry : global::System.IDisposabl
 
     public static IWebviewTelemetry? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_8b1d5737();
+        var handle = NativeMethods.TablePtr->C2.hs_create_8b1d5737();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -88,7 +88,7 @@ public sealed unsafe partial class IWebviewTelemetry : global::System.IDisposabl
 
     public static IWebviewTelemetry? Create(global::Hosihikari.Binding.Bedrock.Interop.IWebviewTelemetry arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_7f79fae5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_7f79fae5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,22 +109,22 @@ public sealed unsafe partial class IWebviewTelemetry : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3b1452_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_aa5d98d0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_aa5d98d0((void*)__hosihikari_shim_handle);
     }
 
     public void onDownloadBegin(nint downloadInfo)
     {
-        NativeMethods.TablePtr->C1.hs_method_a104807f((void*)__hosihikari_shim_handle, (void*)downloadInfo);
+        NativeMethods.TablePtr->C2.hs_method_a104807f((void*)__hosihikari_shim_handle, (void*)downloadInfo);
     }
 
     public void onDownloadCanceled(nint downloadInfo)
     {
-        NativeMethods.TablePtr->C1.hs_method_08b4a16d((void*)__hosihikari_shim_handle, (void*)downloadInfo);
+        NativeMethods.TablePtr->C2.hs_method_08b4a16d((void*)__hosihikari_shim_handle, (void*)downloadInfo);
     }
 
     public void onDownloadComplete(nint downloadInfo)
     {
-        NativeMethods.TablePtr->C1.hs_method_8506c95c((void*)__hosihikari_shim_handle, (void*)downloadInfo);
+        NativeMethods.TablePtr->C2.hs_method_8506c95c((void*)__hosihikari_shim_handle, (void*)downloadInfo);
     }
 
     public void onMessageRecieved(string arg0)
@@ -142,13 +142,13 @@ public sealed unsafe partial class IWebviewTelemetry : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_4ba7664e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C2.hs_method_4ba7664e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.IWebviewTelemetry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.IWebviewTelemetry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_220991c5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_220991c5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -164,7 +164,7 @@ public sealed unsafe partial class IWebviewTelemetry : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_48aee1db((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_48aee1db((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

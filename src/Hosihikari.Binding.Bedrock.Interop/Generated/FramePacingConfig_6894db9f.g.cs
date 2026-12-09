@@ -46,7 +46,7 @@ public sealed unsafe partial class FramePacingConfig : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_6894db9f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_6894db9f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
