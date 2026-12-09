@@ -42,7 +42,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public nint? as_ptr()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a013b53a((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a013b53a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public nint? get()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_af486a12((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_af486a12((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -88,17 +88,17 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public bool has_value()
     {
-        return NativeMethods.TablePtr->C4.hs_method_e0aa3b39((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_e0aa3b39((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool operator_bool()
     {
-        return NativeMethods.TablePtr->C4.hs_method_c7d65bce((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_c7d65bce((void*)__hosihikari_shim_handle) != 0;
     }
 
     public nint? operator_unsigned_long_long___ebf3a57d()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ebf3a57d((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ebf3a57d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public nint? operator_unsigned_long_long___5284b1c1()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5284b1c1((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5284b1c1((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public nint? operator_multiply()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_af1ee785((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_af1ee785((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public nint? operator_operator__()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4fb59797((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4fb59797((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,7 +142,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public global::Hosihikari.Binding.Bedrock.Interop.optional_ref_unsigned_long_long_? operator_assign_99d2c22e(nint? arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_99d2c22e((void*)__hosihikari_shim_handle, (void*)(arg0 ?? 0), arg0 is not null);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_99d2c22e((void*)__hosihikari_shim_handle, (void*)(arg0 ?? 0), arg0 is not null);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,7 +153,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public global::Hosihikari.Binding.Bedrock.Interop.optional_ref_unsigned_long_long_? operator_assign_c34bc040(nint? arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c34bc040((void*)__hosihikari_shim_handle, (void*)(arg0 ?? 0), arg0 is not null);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c34bc040((void*)__hosihikari_shim_handle, (void*)(arg0 ?? 0), arg0 is not null);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -164,7 +164,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public static optional_ref_unsigned_long_long_? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ec1a9bf2();
+        var handle = NativeMethods.TablePtr->C5.hs_create_ec1a9bf2();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -176,7 +176,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public static optional_ref_unsigned_long_long_? Create_ae82d274(nint? arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ae82d274((void*)(arg0 ?? 0), arg0 is not null);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ae82d274((void*)(arg0 ?? 0), arg0 is not null);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -188,7 +188,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public static optional_ref_unsigned_long_long_? Create_13f980b9(nint? arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_13f980b9((void*)(arg0 ?? 0), arg0 is not null);
+        var handle = NativeMethods.TablePtr->C5.hs_create_13f980b9((void*)(arg0 ?? 0), arg0 is not null);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -200,7 +200,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public static optional_ref_unsigned_long_long_? Create_45267f06()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_45267f06();
+        var handle = NativeMethods.TablePtr->C5.hs_create_45267f06();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -212,7 +212,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public static optional_ref_unsigned_long_long_? Create_9ccea44a()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_9ccea44a();
+        var handle = NativeMethods.TablePtr->C5.hs_create_9ccea44a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -232,7 +232,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
 
     public nint? value()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fc636d29((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_fc636d29((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -247,7 +247,7 @@ public sealed unsafe partial class optional_ref_unsigned_long_long_ : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_595c0a29((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_595c0a29((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
