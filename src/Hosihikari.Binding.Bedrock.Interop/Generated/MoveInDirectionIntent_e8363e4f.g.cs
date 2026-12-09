@@ -61,7 +61,7 @@ public sealed unsafe partial class MoveInDirectionIntent : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mTarget_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b67e17bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b67e17bd((void*)__hosihikari_shim_handle);
     }
 
 

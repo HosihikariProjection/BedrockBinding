@@ -1650,9 +1650,9 @@ public sealed unsafe partial class AppPlatform : global::System.IDisposable
     public nint getOptionsSaveInterval() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the return type needs a generated C++ type.");
 
-    public global::Hosihikari.Binding.Abi.SharedHandle? getOrCreateStorageAreaForUser(nint arg0)
+    public global::Hosihikari.Binding.Abi.SharedHandle? getOrCreateStorageAreaForUser(global::Hosihikari.Binding.Bedrock.Interop.Social.UserCreationData arg0)
     {
-        var __hs_shared = NativeMethods.TablePtr->C0.hs_method_b2043d0c((void*)__hosihikari_shim_handle, (void*)arg0);
+        var __hs_shared = NativeMethods.TablePtr->C0.hs_method_b2043d0c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
@@ -2497,9 +2497,10 @@ public sealed unsafe partial class AppPlatform : global::System.IDisposable
         }
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'TextBoxSelection' is not a known bindable declaration.", false)]
-    public void setTextBoxSelection(nint selection) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'TextBoxSelection' is not a known bindable declaration.");
+    public void setTextBoxSelection(global::Hosihikari.Binding.Bedrock.Interop.TextBoxSelection selection)
+    {
+        NativeMethods.TablePtr->C0.hs_method_42c23a3a((void*)__hosihikari_shim_handle, (void*)selection.Handle);
+    }
 
     public void setThreadsFrozen(bool frozen)
     {

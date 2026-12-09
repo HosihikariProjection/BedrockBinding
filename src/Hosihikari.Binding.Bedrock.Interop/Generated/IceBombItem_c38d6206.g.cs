@@ -42,12 +42,12 @@ public sealed unsafe partial class IceBombItem : global::System.IDisposable
 
     public bool mIsChemistryEnabled
     {
-        get => NativeMethods.TablePtr->C1.hs_get_843fddb9((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C2.hs_get_843fddb9((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? _createProjectileActor(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.ItemStack arg1, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, global::Hosihikari.Binding.Bedrock.Interop.Vec3 direction)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_28fd9178((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)pos.Handle, (void*)direction.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_28fd9178((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)pos.Handle, (void*)direction.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,12 +58,12 @@ public sealed unsafe partial class IceBombItem : global::System.IDisposable
 
     public bool _dispense(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Container container, int slot, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, byte face)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5f260177((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)container.Handle, slot, (void*)pos.Handle, face) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5f260177((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)container.Handle, slot, (void*)pos.Handle, face) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? _getCooldownCategory()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_59614ea2((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_59614ea2((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,7 +94,7 @@ public sealed unsafe partial class IceBombItem : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? createProjectileActor(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.ItemStack arg1, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, global::Hosihikari.Binding.Bedrock.Interop.Vec3 direction)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ccbb4bd1((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)pos.Handle, (void*)direction.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ccbb4bd1((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)pos.Handle, (void*)direction.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,12 +105,12 @@ public sealed unsafe partial class IceBombItem : global::System.IDisposable
 
     public bool dispense(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Container container, int slot, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, byte face)
     {
-        return NativeMethods.TablePtr->C1.hs_method_221d3c17((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)container.Handle, slot, (void*)pos.Handle, face) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_221d3c17((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)container.Handle, slot, (void*)pos.Handle, face) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getCooldownCategory()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_4e8355cf((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4e8355cf((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -121,17 +121,17 @@ public sealed unsafe partial class IceBombItem : global::System.IDisposable
 
     public int getCooldownDuration()
     {
-        return NativeMethods.TablePtr->C1.hs_method_c8f76e98((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_c8f76e98((void*)__hosihikari_shim_handle);
     }
 
     public bool isThrowable()
     {
-        return NativeMethods.TablePtr->C1.hs_method_7c4b37d3((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_7c4b37d3((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemStack? use(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.Player player, byte handSlot)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3cf4feed((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)player.Handle, handSlot);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3cf4feed((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)player.Handle, handSlot);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -410,7 +410,7 @@ public sealed unsafe partial class IceBombItem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_c38d6206((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_c38d6206((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

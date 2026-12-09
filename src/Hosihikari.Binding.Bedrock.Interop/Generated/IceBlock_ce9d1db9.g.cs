@@ -371,14 +371,14 @@ public sealed unsafe partial class IceBlock : global::System.IDisposable
 
     public float mTranslucency
     {
-        get => NativeMethods.TablePtr->C1.hs_get_007d3d2e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_007d3d2e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_007d3d2e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_007d3d2e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVisualShape_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_d2af3be5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d2af3be5((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -403,7 +403,7 @@ public sealed unsafe partial class IceBlock : global::System.IDisposable
 
     public void _addHardCodedBlockComponents(global::Hosihikari.Binding.Bedrock.Interop.Experiments experiments)
     {
-        NativeMethods.TablePtr->C1.hs_method_78985192((void*)__hosihikari_shim_handle, (void*)experiments.Handle);
+        NativeMethods.TablePtr->C2.hs_method_78985192((void*)__hosihikari_shim_handle, (void*)experiments.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -412,23 +412,23 @@ public sealed unsafe partial class IceBlock : global::System.IDisposable
 
     public bool breaksFallingBlocks(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion version)
     {
-        return NativeMethods.TablePtr->C1.hs_method_cd1c6892((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)version.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_cd1c6892((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)version.Handle) != 0;
     }
 
     public bool canBeOriginalSurface(bool aboveSeaLevel)
     {
-        return NativeMethods.TablePtr->C1.hs_method_011c57e1((void*)__hosihikari_shim_handle, aboveSeaLevel) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_011c57e1((void*)__hosihikari_shim_handle, aboveSeaLevel) != 0;
     }
 
     public bool mPacked
     {
-        get => NativeMethods.TablePtr->C1.hs_get_96b6c7a5((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_96b6c7a5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_96b6c7a5((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_96b6c7a5((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? playerWillDestroy(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_fb4d8c18((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)pos.Handle, (void*)block.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_fb4d8c18((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)pos.Handle, (void*)block.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

@@ -1170,17 +1170,17 @@ public sealed unsafe partial class ComponentItem : global::System.IDisposable
 
     public void releaseUsing(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.Player? player, int durationLeft)
     {
-        NativeMethods.TablePtr->C0.hs_method_ee841f6b((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)(player?.Handle ?? 0), durationLeft);
+        NativeMethods.TablePtr->C1.hs_method_ee841f6b((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)(player?.Handle ?? 0), durationLeft);
     }
 
     public bool requiresInteract()
     {
-        return NativeMethods.TablePtr->C0.hs_method_f8dc9135((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_f8dc9135((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void setColor(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase instance, global::Hosihikari.Binding.Bedrock.Interop.mce.Color color)
     {
-        NativeMethods.TablePtr->C0.hs_method_eb39853f((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)color.Handle);
+        NativeMethods.TablePtr->C1.hs_method_eb39853f((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)color.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ComponentItem? setDescriptionId(string descriptionId)
@@ -1198,7 +1198,7 @@ public sealed unsafe partial class ComponentItem : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(descriptionId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C0.hs_method_625d200b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_625d200b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
