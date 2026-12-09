@@ -61,9 +61,15 @@ jobs:
           xmake-version: latest
 
       # The carrier's xmake.lua pins every header package the director instantiates from.
+      # rapidjson is overridden: v1.1.0 declares GenericStringRef's members const and its own
+      # copy-assignment assigns them, which modern clang and gcc reject — both this probe and
+      # the director instantiate it. The package is header-only, so the version does not
+      # touch the ABI.
       - name: Carrier packages
         working-directory: Third/LeviLamina-v0.13.5
-        run: xmake f -y -m release --build-platform=DedicatedLinux
+        run: |
+          sed -i 's/add_requires("rapidjson v1.1.0")/add_requires("rapidjson 2025.02.05")/' xmake.lua
+          xmake f -y -m release --build-platform=DedicatedLinux
 
       - name: Build Linux shim
         run: |
@@ -116,6 +122,9 @@ jobs:
       - name: Carrier packages
         working-directory: Third/LeviLamina-v0.13.5
         run: |
+          # See the Linux job: rapidjson v1.1.0 does not compile under the pinned clang.
+          (Get-Content xmake.lua -Raw) -replace 'rapidjson v1\.1\.0', 'rapidjson 2025.02.05' |
+            Set-Content xmake.lua -NoNewline
           $env:PATH = "${{ github.workspace }}/llvm/bin;$env:PATH"
           xmake f -y -m release
 
