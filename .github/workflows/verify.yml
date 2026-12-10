@@ -27,7 +27,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: HosihikariProjection/BindingAbi
-          ref: 2ee2a0d989f8cd1690077c1426ccf4beb1ec92c3
+          ref: a8777c568e8ce3fa8b81d0dee34356041e05bba4
           path: Binding.Abi
 
       - uses: actions/setup-dotnet@v4
