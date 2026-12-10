@@ -42,7 +42,7 @@ public sealed unsafe partial class FeedItem : global::System.IDisposable
 
     public static FeedItem? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.MountTamingComponentDefinition_Nested.FeedItem arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a4dcd1d1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a4dcd1d1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class FeedItem : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e59adc9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e59adc9((void*)__hosihikari_shim_handle);
     }
 
     public int mTemperMod
     {
-        get => NativeMethods.TablePtr->C3.hs_get_68fd4092((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_68fd4092((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_68fd4092((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_68fd4092((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class FeedItem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c4817f0c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c4817f0c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

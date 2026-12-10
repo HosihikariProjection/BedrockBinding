@@ -58,7 +58,7 @@ public sealed unsafe partial class PlayerDeathManagerProxy : global::System.IDis
 
     public static PlayerDeathManagerProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerDeathManagerProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_17d9865f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_17d9865f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class PlayerDeathManagerProxy : global::System.IDis
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? fetchActor(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID actorUniqueID)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b598b32e((void*)__hosihikari_shim_handle, (void*)actorUniqueID.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b598b32e((void*)__hosihikari_shim_handle, (void*)actorUniqueID.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,17 +82,17 @@ public sealed unsafe partial class PlayerDeathManagerProxy : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mServerLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6ac4dbb3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ac4dbb3((void*)__hosihikari_shim_handle);
     }
 
     public void onWorldOwnerHasDied()
     {
-        NativeMethods.TablePtr->C2.hs_method_ce8a49e5((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_ce8a49e5((void*)__hosihikari_shim_handle);
     }
 
     public bool shouldShowDeathMessages()
     {
-        return NativeMethods.TablePtr->C2.hs_method_83f8ec9f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_83f8ec9f((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -102,7 +102,7 @@ public sealed unsafe partial class PlayerDeathManagerProxy : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e1d795c3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e1d795c3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

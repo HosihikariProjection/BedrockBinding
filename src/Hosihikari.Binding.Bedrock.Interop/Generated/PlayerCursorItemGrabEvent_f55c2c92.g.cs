@@ -42,7 +42,7 @@ public sealed unsafe partial class PlayerCursorItemGrabEvent : global::System.ID
 
     public static PlayerCursorItemGrabEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerCursorItemGrabEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fb6be420((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_fb6be420((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class PlayerCursorItemGrabEvent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2e5f2f15((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2e5f2f15((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b24c6770((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b24c6770((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class PlayerCursorItemGrabEvent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f55c2c92((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f55c2c92((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

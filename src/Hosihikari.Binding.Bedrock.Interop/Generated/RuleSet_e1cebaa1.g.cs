@@ -50,7 +50,7 @@ public sealed unsafe partial class RuleSet : global::System.IDisposable
 
     public static RuleSet? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2813b75e();
+        var handle = NativeMethods.TablePtr->C5.hs_create_2813b75e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,35 +67,35 @@ public sealed unsafe partial class RuleSet : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockEntityModifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a12cc19((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0a12cc19((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInputPredicate_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b111c23e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b111c23e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocPredicate_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_bf6560f3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_bf6560f3((void*)__hosihikari_shim_handle);
     }
 
     public nint mOutputState
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9dd80d45((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9dd80d45((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosPredicate_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_bdc2c447((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_bdc2c447((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.processors.RuleSet? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.processors.RuleSet arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b5a0e3cb((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b5a0e3cb((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -119,7 +119,7 @@ public sealed unsafe partial class RuleSet : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_e1cebaa1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_e1cebaa1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

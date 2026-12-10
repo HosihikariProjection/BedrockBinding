@@ -50,7 +50,7 @@ public sealed unsafe partial class WorldChangeTransaction : global::System.IDisp
 
     public static WorldChangeTransaction? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_dab9da73();
+        var handle = NativeMethods.TablePtr->C5.hs_create_dab9da73();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class WorldChangeTransaction : global::System.IDisp
 
     public static WorldChangeTransaction? Create(global::Hosihikari.Binding.Bedrock.Interop.WorldChangeTransaction arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_62927858((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_62927858((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,18 +79,18 @@ public sealed unsafe partial class WorldChangeTransaction : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e6787c1e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e6787c1e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTarget_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a69fc63b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a69fc63b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldChangeTransaction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WorldChangeTransaction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5fd31144((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5fd31144((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class WorldChangeTransaction : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_fc7b66b7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_fc7b66b7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

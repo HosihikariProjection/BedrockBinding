@@ -54,7 +54,7 @@ public sealed unsafe partial class StickInGroundSubcomponentDefinition : global:
 
     public static StickInGroundSubcomponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.StickInGroundSubcomponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d9847ec7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d9847ec7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,14 +66,14 @@ public sealed unsafe partial class StickInGroundSubcomponentDefinition : global:
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_2bb1cc17((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_2bb1cc17((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public float mShakeTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_46805113((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_46805113((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_46805113((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_46805113((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class StickInGroundSubcomponentDefinition : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_bef5e175((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_bef5e175((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

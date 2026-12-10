@@ -54,7 +54,7 @@ public sealed unsafe partial class AngerLevelComponentDefinition : global::Syste
 
     public static AngerLevelComponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.AngerLevelComponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_19b0b31c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_19b0b31c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,56 +74,56 @@ public sealed unsafe partial class AngerLevelComponentDefinition : global::Syste
 
     public float mAngerDecrementIntervalSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ab1ed7b9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ab1ed7b9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ab1ed7b9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ab1ed7b9((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAngryBoost
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d8e274d9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d8e274d9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d8e274d9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d8e274d9((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAngryThreshold
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f83d9154((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f83d9154((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f83d9154((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f83d9154((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAnnoyingness
     {
-        get => NativeMethods.TablePtr->C3.hs_get_408be203((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_408be203((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_408be203((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_408be203((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxAngerLevel
     {
-        get => NativeMethods.TablePtr->C3.hs_get_024f92a7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_024f92a7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_024f92a7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_024f92a7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNuisanceFilter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a8998795((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a8998795((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnIncreaseSoundDefinitions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_845b1615((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_845b1615((void*)__hosihikari_shim_handle);
     }
 
     public int mProjectileAnnoyingness
     {
-        get => NativeMethods.TablePtr->C3.hs_get_49e0d448((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_49e0d448((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_49e0d448((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_49e0d448((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mShouldRemoveTarget
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c3f3b9db((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c3f3b9db((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c3f3b9db((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c3f3b9db((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -133,7 +133,7 @@ public sealed unsafe partial class AngerLevelComponentDefinition : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cef5eb63((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cef5eb63((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

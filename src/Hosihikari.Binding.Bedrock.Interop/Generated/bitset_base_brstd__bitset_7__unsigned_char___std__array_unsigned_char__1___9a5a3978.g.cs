@@ -42,7 +42,7 @@ public sealed unsafe partial class bitset_base_brstd__bitset_7__unsigned_char___
 
     public nint? set(ulong pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e75c89a0((void*)__hosihikari_shim_handle, pos);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e75c89a0((void*)__hosihikari_shim_handle, pos);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class bitset_base_brstd__bitset_7__unsigned_char___
 
     public nint? set(ulong pos, bool value)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3d52ca56((void*)__hosihikari_shim_handle, pos, value);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3d52ca56((void*)__hosihikari_shim_handle, pos, value);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class bitset_base_brstd__bitset_7__unsigned_char___
 
     public bool test(ulong pos)
     {
-        return NativeMethods.TablePtr->C4.hs_method_f182f1b6((void*)__hosihikari_shim_handle, pos) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_f182f1b6((void*)__hosihikari_shim_handle, pos) != 0;
     }
 
     public void Dispose()
@@ -73,7 +73,7 @@ public sealed unsafe partial class bitset_base_brstd__bitset_7__unsigned_char___
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9a5a3978((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9a5a3978((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

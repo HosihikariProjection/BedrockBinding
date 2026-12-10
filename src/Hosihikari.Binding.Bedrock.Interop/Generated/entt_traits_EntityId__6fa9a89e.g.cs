@@ -48,7 +48,7 @@ public sealed unsafe partial class entt_traits_EntityId_ : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_6fa9a89e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_6fa9a89e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

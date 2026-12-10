@@ -143,49 +143,49 @@ public sealed unsafe partial class CameraPreset : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotX_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_43fb1c94((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_43fb1c94((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotY_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_084b40ba((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_084b40ba((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSnapToTarget_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c21be76b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c21be76b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTrackingRadius_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aff4d898((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aff4d898((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVerticalRotationLimit_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_40842107((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_40842107((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mViewOffset_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_32ccd22a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_32ccd22a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mYawLimitMax_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_93503cbe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_93503cbe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mYawLimitMin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ae6e335f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ae6e335f((void*)__hosihikari_shim_handle);
     }
 
 

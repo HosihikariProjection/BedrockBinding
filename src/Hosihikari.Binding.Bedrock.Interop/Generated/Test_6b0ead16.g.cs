@@ -54,7 +54,7 @@ public sealed unsafe partial class Test : global::System.IDisposable
 
     public static Test? Create(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.processors.PosRules.Test arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_406c3eda((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_406c3eda((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,18 +66,18 @@ public sealed unsafe partial class Test : global::System.IDisposable
 
     public void appendMetadataKey(global::Hosihikari.Binding.Bedrock.Interop.Util.XXHash hash)
     {
-        NativeMethods.TablePtr->C4.hs_method_0a92d976((void*)__hosihikari_shim_handle, (void*)hash.Handle);
+        NativeMethods.TablePtr->C5.hs_method_0a92d976((void*)__hosihikari_shim_handle, (void*)hash.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_aa75fc76((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_aa75fc76((void*)__hosihikari_shim_handle);
     }
 
     public bool test(global::Hosihikari.Binding.Bedrock.Interop.BlockPos inTemplatePos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos worldPos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos worldReference, global::Hosihikari.Binding.Bedrock.Interop.IRandom random)
     {
-        return NativeMethods.TablePtr->C4.hs_method_30e83ffd((void*)__hosihikari_shim_handle, (void*)inTemplatePos.Handle, (void*)worldPos.Handle, (void*)worldReference.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_30e83ffd((void*)__hosihikari_shim_handle, (void*)inTemplatePos.Handle, (void*)worldPos.Handle, (void*)worldReference.Handle, (void*)random.Handle) != 0;
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class Test : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_6b0ead16((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_6b0ead16((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

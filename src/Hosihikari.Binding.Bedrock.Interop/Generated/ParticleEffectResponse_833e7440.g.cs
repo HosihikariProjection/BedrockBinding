@@ -62,7 +62,7 @@ public sealed unsafe partial class ParticleEffectResponse : global::System.IDisp
 
     public static ParticleEffectResponse? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d7ae59fc();
+        var handle = NativeMethods.TablePtr->C3.hs_create_d7ae59fc();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ParticleEffectResponse : global::System.IDisp
 
     public static ParticleEffectResponse? Create(global::Hosihikari.Binding.Bedrock.Interop.ParticleEffectResponse arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_be98c94a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_be98c94a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,41 +86,41 @@ public sealed unsafe partial class ParticleEffectResponse : global::System.IDisp
 
     public void buildSchema(global::Hosihikari.Binding.Abi.SharedHandle? root, global::Hosihikari.Binding.Bedrock.Interop.Factory_EventResponse_ factory)
     {
-        NativeMethods.TablePtr->C2.hs_method_bfb87e6a((void*)__hosihikari_shim_handle, root?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)factory.Handle);
+        NativeMethods.TablePtr->C3.hs_method_bfb87e6a((void*)__hosihikari_shim_handle, root?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)factory.Handle);
     }
 
     public void executeAction(global::Hosihikari.Binding.Bedrock.Interop.RenderParams @params)
     {
-        NativeMethods.TablePtr->C2.hs_method_55cb0a83((void*)__hosihikari_shim_handle, (void*)@params.Handle);
+        NativeMethods.TablePtr->C3.hs_method_55cb0a83((void*)__hosihikari_shim_handle, (void*)@params.Handle);
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_1f948e27((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_1f948e27((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2885fb_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_eb11cc2b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_eb11cc2b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk971c30_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_bc25fcea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_bc25fcea((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaddbd0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ee8b4808((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ee8b4808((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ParticleEffectResponse? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ParticleEffectResponse arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_cc2b1baa((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_cc2b1baa((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,7 +136,7 @@ public sealed unsafe partial class ParticleEffectResponse : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_833e7440((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_833e7440((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

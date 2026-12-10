@@ -42,19 +42,19 @@ public sealed unsafe partial class HoldGroundGoalDefinition : global::System.IDi
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c75a6b32((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c75a6b32((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c75a6b32((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c75a6b32((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_470145d2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_470145d2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_470145d2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_470145d2((void*)__hosihikari_shim_handle, value);
     }
 
     public static HoldGroundGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.HoldGroundGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8c8b4632((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_8c8b4632((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,26 +74,26 @@ public sealed unsafe partial class HoldGroundGoalDefinition : global::System.IDi
 
     public bool mBroadcast
     {
-        get => NativeMethods.TablePtr->C3.hs_get_abcf2eec((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_abcf2eec((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_abcf2eec((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_abcf2eec((void*)__hosihikari_shim_handle, value);
     }
 
     public float mBroadcastRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b19ed40d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b19ed40d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b19ed40d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b19ed40d((void*)__hosihikari_shim_handle, value);
     }
 
     public float mHostileRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_102840b2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_102840b2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_102840b2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_102840b2((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWithinRadiusEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3b9a5f2c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3b9a5f2c((void*)__hosihikari_shim_handle);
     }
 
 
@@ -103,7 +103,7 @@ public sealed unsafe partial class HoldGroundGoalDefinition : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d6c65ed6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d6c65ed6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,26 +42,26 @@ public sealed unsafe partial class FleeSunGoalDefinition : global::System.IDispo
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_acc4ec3f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_acc4ec3f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_acc4ec3f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_acc4ec3f((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ae7e4cf1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ae7e4cf1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ae7e4cf1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ae7e4cf1((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldownTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_498a584e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_498a584e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_498a584e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_498a584e((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_dad4b24a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_dad4b24a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_dad4b24a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_dad4b24a((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -78,7 +78,7 @@ public sealed unsafe partial class FleeSunGoalDefinition : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a5a41fa0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a5a41fa0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,14 +42,14 @@ public sealed unsafe partial class RestrictOpenDoorGoalDefinition : global::Syst
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6f7c49f8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6f7c49f8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6f7c49f8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6f7c49f8((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_bd6c844d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_bd6c844d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_bd6c844d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_bd6c844d((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class RestrictOpenDoorGoalDefinition : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9f259539((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9f259539((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

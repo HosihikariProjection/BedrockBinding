@@ -46,7 +46,7 @@ public sealed unsafe partial class ZlibFileAccessWrapper : global::System.IDispo
 
     public static ZlibFileAccessWrapper? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_725a4653();
+        var handle = NativeMethods.TablePtr->C5.hs_create_725a4653();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ZlibFileAccessWrapper : global::System.IDispo
 
     public static ZlibFileAccessWrapper? Create(global::Hosihikari.Binding.Bedrock.Interop.ZlibFileAccessWrapper arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3f9a9bad((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_3f9a9bad((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,18 +75,18 @@ public sealed unsafe partial class ZlibFileAccessWrapper : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbd0b0f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3be9e968((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3be9e968((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkeadeee_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7ff732e7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7ff732e7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ZlibFileAccessWrapper? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ZlibFileAccessWrapper arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a033b03c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a033b03c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class ZlibFileAccessWrapper : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_849f394c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_849f394c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

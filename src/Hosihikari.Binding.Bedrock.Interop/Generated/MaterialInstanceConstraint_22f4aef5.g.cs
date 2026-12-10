@@ -46,7 +46,7 @@ public sealed unsafe partial class MaterialInstanceConstraint
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ConstraintDescription? doDescription(byte arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_fcab19f0((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fcab19f0((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

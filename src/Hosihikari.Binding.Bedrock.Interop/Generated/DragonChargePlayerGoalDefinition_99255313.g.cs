@@ -42,43 +42,43 @@ public sealed unsafe partial class DragonChargePlayerGoalDefinition : global::Sy
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_087a8fbb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_087a8fbb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_087a8fbb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_087a8fbb((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_297e05a6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_297e05a6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_297e05a6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_297e05a6((void*)__hosihikari_shim_handle, value);
     }
 
     public float mActiveSpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a3eaea5c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a3eaea5c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a3eaea5c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a3eaea5c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mFlightSpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_df7e5e33((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_df7e5e33((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_df7e5e33((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_df7e5e33((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetZone_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2414f9e9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2414f9e9((void*)__hosihikari_shim_handle);
     }
 
     public float mTurnSpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_438e8ae3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_438e8ae3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_438e8ae3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_438e8ae3((void*)__hosihikari_shim_handle, value);
     }
 
     public static DragonChargePlayerGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_0.DragonChargePlayerGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ee37f050((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ee37f050((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,8 +98,8 @@ public sealed unsafe partial class DragonChargePlayerGoalDefinition : global::Sy
 
     public float mContinueChargeThresholdTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e454620f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e454620f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e454620f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e454620f((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -109,7 +109,7 @@ public sealed unsafe partial class DragonChargePlayerGoalDefinition : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_99255313((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_99255313((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class FlammableComponent : global::System.IDisposab
 
     public static FlammableComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.FlammableComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6d033577((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6d033577((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class FlammableComponent : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlammableValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1fb034de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1fb034de((void*)__hosihikari_shim_handle);
     }
 
 
@@ -85,7 +85,7 @@ public sealed unsafe partial class FlammableComponent : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_44a525bc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_44a525bc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

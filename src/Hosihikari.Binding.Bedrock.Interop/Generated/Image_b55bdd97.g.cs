@@ -42,7 +42,7 @@ public sealed unsafe partial class Image : global::System.IDisposable
 
     public static Image? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_b0926a4e();
+        var handle = NativeMethods.TablePtr->C5.hs_create_b0926a4e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class Image : global::System.IDisposable
 
     public static Image? Create(global::Hosihikari.Binding.Bedrock.Interop.mce.Image arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_43e86491((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_43e86491((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class Image : global::System.IDisposable
 
     public static Image? Create(uint w, uint h, uint format, byte usage)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_fb89ed27(w, h, format, usage);
+        var handle = NativeMethods.TablePtr->C5.hs_create_fb89ed27(w, h, format, usage);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class Image : global::System.IDisposable
 
     public static Image? Create(uint w, uint h, uint d, uint format, byte usage)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ec52064f(w, h, d, format, usage);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ec52064f(w, h, d, format, usage);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class Image : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Image? clone()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8907b10c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8907b10c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,59 +109,59 @@ public sealed unsafe partial class Image : global::System.IDisposable
 
     public void copyRawImage(global::Hosihikari.Binding.Bedrock.Interop.mce.Blob arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_2f896a7f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_2f896a7f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public uint imageFormat
     {
-        get => NativeMethods.TablePtr->C4.hs_get_53b82650((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_53b82650((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_53b82650((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_53b82650((void*)__hosihikari_shim_handle, value);
     }
 
     public bool isEmpty()
     {
-        return NativeMethods.TablePtr->C4.hs_method_ebdd3749((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_ebdd3749((void*)__hosihikari_shim_handle) != 0;
     }
 
     public byte mAlphaUsage
     {
-        get => NativeMethods.TablePtr->C4.hs_get_e28bd215((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_e28bd215((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_e28bd215((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_e28bd215((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mDepth
     {
-        get => NativeMethods.TablePtr->C4.hs_get_e4c89378((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_e4c89378((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_e4c89378((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_e4c89378((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mHeight
     {
-        get => NativeMethods.TablePtr->C4.hs_get_460ae483((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_460ae483((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_460ae483((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_460ae483((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mImageBytes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1411cc87((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1411cc87((void*)__hosihikari_shim_handle);
     }
 
     public byte mUsage
     {
-        get => NativeMethods.TablePtr->C4.hs_get_969ae65b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_969ae65b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_969ae65b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_969ae65b((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mWidth
     {
-        get => NativeMethods.TablePtr->C4.hs_get_9247a852((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_9247a852((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_9247a852((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_9247a852((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Image? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.mce.Image arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a55d1dd0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a55d1dd0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -200,7 +200,7 @@ public sealed unsafe partial class Image : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_b55bdd97((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_b55bdd97((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

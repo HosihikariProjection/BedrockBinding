@@ -74,7 +74,7 @@ public sealed unsafe partial class associative_adapter_int__brstd__no_value_t__s
 
     public nint? keys()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d36b22d0((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d36b22d0((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,7 +87,7 @@ public sealed unsafe partial class associative_adapter_int__brstd__no_value_t__s
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t? values()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2568dcf3((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2568dcf3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

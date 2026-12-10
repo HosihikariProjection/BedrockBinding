@@ -42,7 +42,7 @@ public sealed unsafe partial class DetailedMiningSpeed : global::System.IDisposa
 
     public static DetailedMiningSpeed? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.DestructibleByMiningComponent_Nested.DetailedMiningSpeed arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_62ea5810((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_62ea5810((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class DetailedMiningSpeed : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemSpecificSpeeds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_095d28dd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_095d28dd((void*)__hosihikari_shim_handle);
     }
 
     public float mSecondsToDestroy
     {
-        get => NativeMethods.TablePtr->C3.hs_get_36cec083((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_36cec083((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_36cec083((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_36cec083((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class DetailedMiningSpeed : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8ffb9460((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8ffb9460((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

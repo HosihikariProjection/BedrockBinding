@@ -50,7 +50,7 @@ public sealed unsafe partial class PlanterItemComponentLegacyFactoryData : globa
 
     public static PlanterItemComponentLegacyFactoryData? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d82627f6();
+        var handle = NativeMethods.TablePtr->C3.hs_create_d82627f6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class PlanterItemComponentLegacyFactoryData : globa
 
     public static PlanterItemComponentLegacyFactoryData? Create(global::Hosihikari.Binding.Bedrock.Interop.PlanterItemComponentLegacyFactoryData arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_61b1d210((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_61b1d210((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,13 +79,13 @@ public sealed unsafe partial class PlanterItemComponentLegacyFactoryData : globa
     // The native field type is not projected; this is the address of the field storage.
     public nint mAllowedUseBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2a66b249((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2a66b249((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9bfdf81f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9bfdf81f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -94,7 +94,7 @@ public sealed unsafe partial class PlanterItemComponentLegacyFactoryData : globa
 
     public global::Hosihikari.Binding.Bedrock.Interop.PlanterItemComponentLegacyFactoryData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PlanterItemComponentLegacyFactoryData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4d4e74d8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4d4e74d8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class PlanterItemComponentLegacyFactoryData : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_c117161c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_c117161c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

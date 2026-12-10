@@ -42,7 +42,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public static IDataInput? Create(global::Hosihikari.Binding.Bedrock.Interop.IDataInput arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_18c50e4b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_18c50e4b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,17 +54,17 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public ulong numBytesLeft()
     {
-        return NativeMethods.TablePtr->C1.hs_method_7a40ca53((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_7a40ca53((void*)__hosihikari_shim_handle);
     }
 
     public byte readByte()
     {
-        return NativeMethods.TablePtr->C1.hs_method_8504c670((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_8504c670((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_unsigned_char__std__error_code_? readByteResult()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_1ba0a1d7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1ba0a1d7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,7 +79,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? readBytesResult(nint data, ulong bytes)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_bf74c6b6((void*)__hosihikari_shim_handle, (void*)data, bytes);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_bf74c6b6((void*)__hosihikari_shim_handle, (void*)data, bytes);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_double__std__error_code_? readDoubleResult()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_15c93728((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_15c93728((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_float__std__error_code_? readFloatResult()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d26b1fbd((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d26b1fbd((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_int__std__error_code_? readIntResult()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_1facc064((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1facc064((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_long_long__std__error_code_? readLongLongResult()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_bc125162((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_bc125162((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -146,7 +146,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_std__basic_string_char___std__error_code_? readLongStringResult()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_1c489a80((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1c489a80((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -161,7 +161,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_short__std__error_code_? readShortResult()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_28372816((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_28372816((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -176,7 +176,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_std__basic_string_char___std__error_code_? readStringResult()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_cdcf8c6f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_cdcf8c6f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -192,7 +192,7 @@ public sealed unsafe partial class IDataInput : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_fb7709f6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_fb7709f6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

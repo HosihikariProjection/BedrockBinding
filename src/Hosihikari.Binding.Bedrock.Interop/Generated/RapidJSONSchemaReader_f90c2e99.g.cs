@@ -162,7 +162,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public static RapidJSONSchemaReader? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_83a604b5();
+        var handle = NativeMethods.TablePtr->C5.hs_create_83a604b5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -174,7 +174,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public static RapidJSONSchemaReader? Create(global::Hosihikari.Binding.Bedrock.Interop.cereal.RapidJSONSchemaReader arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_d3b0491b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_d3b0491b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -195,27 +195,27 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
     public bool? additionalDataAsBool()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C4.hs_method_791fe588((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C5.hs_method_791fe588((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value != 0 : (bool?)null;
     }
 
     public string? additionalDataAsString(ulong arg0)
     {
         var __hs_hasValue = false;
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_ec2e2bc3((void*)__hosihikari_shim_handle, arg0, &__hs_hasValue);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_ec2e2bc3((void*)__hosihikari_shim_handle, arg0, &__hs_hasValue);
         return __hs_hasValue ? global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size)) : null;
     }
 
     public uint? additionalDataAsUInt32()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C4.hs_method_36e64a40((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C5.hs_method_36e64a40((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (uint?)null;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_bool__std__error_code_? asBool()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a31bc073((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a31bc073((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -226,7 +226,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_double__std__error_code_? asDouble()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a3e3ff00((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a3e3ff00((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -237,7 +237,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_float__std__error_code_? asFloat()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4a39174c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4a39174c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -248,7 +248,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_short__std__error_code_? asInt16()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_73c6f236((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_73c6f236((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -259,7 +259,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_int__std__error_code_? asInt32()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_14f34b17((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_14f34b17((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -270,7 +270,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_long_long__std__error_code_? asInt64()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ac30ed97((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ac30ed97((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -281,7 +281,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_signed_char__std__error_code_? asInt8()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2591b767((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2591b767((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -292,7 +292,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? asNull()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_19a392ed((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_19a392ed((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -307,7 +307,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_std__basic_string_char___std__error_code_? asString(ulong maxInputLength)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6cfae35c((void*)__hosihikari_shim_handle, maxInputLength);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6cfae35c((void*)__hosihikari_shim_handle, maxInputLength);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -318,7 +318,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_unsigned_short__std__error_code_? asUInt16()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c5c3d763((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c5c3d763((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -329,7 +329,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_unsigned_int__std__error_code_? asUInt32()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c9fbf2bf((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c9fbf2bf((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -340,7 +340,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_unsigned_long_long__std__error_code_? asUInt64()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a7f2c2ab((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a7f2c2ab((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -351,7 +351,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_unsigned_char__std__error_code_? asUInt8()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3ec3d889((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3ec3d889((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -362,57 +362,57 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
 
     public byte expectedType()
     {
-        return NativeMethods.TablePtr->C4.hs_method_3f13d89c((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_3f13d89c((void*)__hosihikari_shim_handle);
     }
 
     public ushort? inputError()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C4.hs_method_17577d73((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C5.hs_method_17577d73((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (ushort?)null;
     }
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C4.hs_method_ae07b3b8((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_ae07b3b8((void*)__hosihikari_shim_handle) != 0;
     }
 
     public ulong length(ulong expectedSize)
     {
-        return NativeMethods.TablePtr->C4.hs_method_13c1e9a2((void*)__hosihikari_shim_handle, expectedSize);
+        return NativeMethods.TablePtr->C5.hs_method_13c1e9a2((void*)__hosihikari_shim_handle, expectedSize);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDoc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_47785d9f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_47785d9f((void*)__hosihikari_shim_handle);
     }
 
     public int mParseResult
     {
-        get => NativeMethods.TablePtr->C4.hs_get_f9e7931f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_f9e7931f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_f9e7931f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_f9e7931f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mState_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e15ea7a2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e15ea7a2((void*)__hosihikari_shim_handle);
     }
 
     public ulong members()
     {
-        return NativeMethods.TablePtr->C4.hs_method_618527d6((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_618527d6((void*)__hosihikari_shim_handle);
     }
 
     public void pop()
     {
-        NativeMethods.TablePtr->C4.hs_method_5e2b9439((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_5e2b9439((void*)__hosihikari_shim_handle);
     }
 
     public void pushElement(ulong index)
     {
-        NativeMethods.TablePtr->C4.hs_method_8cf76fcb((void*)__hosihikari_shim_handle, index);
+        NativeMethods.TablePtr->C5.hs_method_8cf76fcb((void*)__hosihikari_shim_handle, index);
     }
 
     public bool pushMember(string name)
@@ -430,27 +430,27 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C4.hs_method_4e28e99e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C5.hs_method_4e28e99e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
     public string pushNextMember()
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_e6091396((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_e6091396((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
 
     public byte mSerializationTraits
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0c392b7d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0c392b7d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0c392b7d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0c392b7d((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mSerializationTraitsOverride
     {
-        get => NativeMethods.TablePtr->C4.hs_get_e648030c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_e648030c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_e648030c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_e648030c((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -459,7 +459,7 @@ public sealed unsafe partial class RapidJSONSchemaReader : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_f90c2e99((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_f90c2e99((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

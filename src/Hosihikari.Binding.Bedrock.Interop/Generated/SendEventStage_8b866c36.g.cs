@@ -46,7 +46,7 @@ public sealed unsafe partial class SendEventStage : global::System.IDisposable
 
     public static SendEventStage? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_970d0734();
+        var handle = NativeMethods.TablePtr->C4.hs_create_970d0734();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,25 +62,25 @@ public sealed unsafe partial class SendEventStage : global::System.IDisposable
 
     public float mBaseDelay
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1847ba1c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1847ba1c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1847ba1c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1847ba1c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e2fc52f8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e2fc52f8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSoundEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bd83e3ec((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bd83e3ec((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.SendEventStage? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.SendEventStage arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_793069bd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_793069bd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class SendEventStage : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8b866c36((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8b866c36((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

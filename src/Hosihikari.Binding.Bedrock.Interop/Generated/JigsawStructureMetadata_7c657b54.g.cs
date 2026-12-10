@@ -42,7 +42,7 @@ public sealed unsafe partial class JigsawStructureMetadata : global::System.IDis
 
     public static JigsawStructureMetadata? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_80.JigsawStructureMetadata arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f7a30dc5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f7a30dc5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class JigsawStructureMetadata : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mJigsawBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_38978c22((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_38978c22((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSize_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_727c8d05((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_727c8d05((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class JigsawStructureMetadata : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7c657b54((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7c657b54((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

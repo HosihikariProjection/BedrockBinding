@@ -46,7 +46,7 @@ public sealed unsafe partial class ShareableComponentDefinition : global::System
 
     public static ShareableComponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.ShareableComponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2375f829((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2375f829((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,38 +70,38 @@ public sealed unsafe partial class ShareableComponentDefinition : global::System
 
     public int mAllItemMaxAmount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c89a493f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c89a493f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c89a493f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c89a493f((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAllItemSurplusAmount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_75280e89((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_75280e89((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_75280e89((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_75280e89((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAllItemWantAmount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_382d87cc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_382d87cc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_382d87cc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_382d87cc((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9aaef301((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9aaef301((void*)__hosihikari_shim_handle);
     }
 
     public bool mShareAllItems
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8a9d24bb((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_8a9d24bb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8a9d24bb((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_8a9d24bb((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mSingularPickup
     {
-        get => NativeMethods.TablePtr->C3.hs_get_54c37d52((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_54c37d52((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_54c37d52((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_54c37d52((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -111,7 +111,7 @@ public sealed unsafe partial class ShareableComponentDefinition : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_190c5e16((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_190c5e16((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

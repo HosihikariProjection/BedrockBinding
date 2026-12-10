@@ -42,7 +42,7 @@ public sealed unsafe partial class GroupSizeDefinition : global::System.IDisposa
 
     public static GroupSizeDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_db866a9a();
+        var handle = NativeMethods.TablePtr->C2.hs_create_db866a9a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class GroupSizeDefinition : global::System.IDisposa
 
     public static GroupSizeDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.GroupSizeDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_903ccafb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_903ccafb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,18 +71,18 @@ public sealed unsafe partial class GroupSizeDefinition : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka73a42_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_dadcb8b9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_dadcb8b9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkba22e3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_db091864((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_db091864((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.GroupSizeDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.GroupSizeDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_6e8cd741((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_6e8cd741((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class GroupSizeDefinition : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_887b2c94((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_887b2c94((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

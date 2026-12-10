@@ -54,7 +54,7 @@ public sealed unsafe partial class MountTamingComponentDefinition : global::Syst
 
     public static MountTamingComponentDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c3100bb8();
+        var handle = NativeMethods.TablePtr->C4.hs_create_c3100bb8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,50 +82,50 @@ public sealed unsafe partial class MountTamingComponentDefinition : global::Syst
 
     public int mAttemptTemperMod
     {
-        get => NativeMethods.TablePtr->C3.hs_get_33adbafb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_33adbafb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_33adbafb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_33adbafb((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAutoRejectItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a6687e16((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a6687e16((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFeedItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c331ced3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c331ced3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFeedText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5f3e9682((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5f3e9682((void*)__hosihikari_shim_handle);
     }
 
     public int mMaxTemper
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f7cb6e83((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f7cb6e83((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f7cb6e83((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f7cb6e83((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinTemper
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e6989b67((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e6989b67((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e6989b67((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e6989b67((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnTame_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e09e7da6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e09e7da6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVehicleText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_414dec6d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_414dec6d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -147,7 +147,7 @@ public sealed unsafe partial class MountTamingComponentDefinition : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a5ee99cc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a5ee99cc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

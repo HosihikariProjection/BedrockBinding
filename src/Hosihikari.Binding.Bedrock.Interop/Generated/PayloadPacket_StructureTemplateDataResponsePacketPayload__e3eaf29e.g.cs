@@ -42,66 +42,66 @@ public sealed unsafe partial class PayloadPacket_StructureTemplateDataResponsePa
 
     public int mCompressible
     {
-        get => NativeMethods.TablePtr->C4.hs_get_874d46bf((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_874d46bf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_874d46bf((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_874d46bf((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mHandler
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_20ccca71((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_20ccca71((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsHandled
     {
-        get => NativeMethods.TablePtr->C4.hs_get_f4fc9da3((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_f4fc9da3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_f4fc9da3((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_f4fc9da3((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C4.hs_get_395d1c31((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_395d1c31((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_395d1c31((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_395d1c31((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mReceiveTimepoint_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e9cb1b2f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e9cb1b2f((void*)__hosihikari_shim_handle);
     }
 
     public int mReliability
     {
-        get => NativeMethods.TablePtr->C4.hs_get_462470fc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_462470fc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_462470fc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_462470fc((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mSenderSubId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_053f280d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_053f280d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_053f280d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_053f280d((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mResponseType
     {
-        get => NativeMethods.TablePtr->C4.hs_get_5f9a8913((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_5f9a8913((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_5f9a8913((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_5f9a8913((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_71b5c982((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_71b5c982((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureTag_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f624593b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f624593b((void*)__hosihikari_shim_handle);
     }
 
     public static PayloadPacket_StructureTemplateDataResponsePacketPayload_? Create(global::Hosihikari.Binding.Bedrock.Interop.ll.PayloadPacket_StructureTemplateDataResponsePacketPayload_ arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_d2f2808c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_d2f2808c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class PayloadPacket_StructureTemplateDataResponsePa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_e3eaf29e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_e3eaf29e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

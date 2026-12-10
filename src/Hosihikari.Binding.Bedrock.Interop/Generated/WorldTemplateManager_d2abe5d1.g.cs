@@ -43,7 +43,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7c2dd1a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7c2dd1a0((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -104,7 +104,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
 
     public static WorldTemplateManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_699bcc41();
+        var handle = NativeMethods.TablePtr->C5.hs_create_699bcc41();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
 
     public static WorldTemplateManager? Create(global::Hosihikari.Binding.Bedrock.Interop.WorldTemplateManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a0693e02((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_a0693e02((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,12 +136,12 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
 
     public void deleteWorldTemplateAndFiles(global::Hosihikari.Binding.Bedrock.Interop.PackIdVersion packIdentity)
     {
-        NativeMethods.TablePtr->C4.hs_method_f9169a70((void*)__hosihikari_shim_handle, (void*)packIdentity.Handle);
+        NativeMethods.TablePtr->C5.hs_method_f9169a70((void*)__hosihikari_shim_handle, (void*)packIdentity.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldTemplateInfo? findInstalledWorldTemplate(global::Hosihikari.Binding.Bedrock.Interop.PackIdVersion packIdentityToFind)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4dacbaf6((void*)__hosihikari_shim_handle, (void*)packIdentityToFind.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4dacbaf6((void*)__hosihikari_shim_handle, (void*)packIdentityToFind.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -161,7 +161,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
         fixed (nint* __hs_vectorHandleData0 = __hs_vectorHandles0)
         {
             var __hs_vectorData0 = (void**)__hs_vectorHandleData0;
-            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6e5a1520((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(packUUIDs?.Length ?? 0));
+            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6e5a1520((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(packUUIDs?.Length ?? 0));
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -173,7 +173,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
 
     public void flushResourceLoaderTasks()
     {
-        NativeMethods.TablePtr->C4.hs_method_ed83b22c((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_ed83b22c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -182,7 +182,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
 
     public nint? getLocalTemplates()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_252db4f4((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_252db4f4((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -193,7 +193,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldTemplateInfo? getWorldTemplateAtIndex(int index)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c2e12757((void*)__hosihikari_shim_handle, index);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c2e12757((void*)__hosihikari_shim_handle, index);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -204,76 +204,76 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
 
     public ulong getWorldTemplateSize()
     {
-        return NativeMethods.TablePtr->C4.hs_method_778b1d0c((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_778b1d0c((void*)__hosihikari_shim_handle);
     }
 
     public bool isInitialized()
     {
-        return NativeMethods.TablePtr->C4.hs_method_63e7c91c((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_63e7c91c((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWorldTemplateInstalled(global::Hosihikari.Binding.Bedrock.Interop.mce.UUID uuid)
     {
-        return NativeMethods.TablePtr->C4.hs_method_3b98c757((void*)__hosihikari_shim_handle, (void*)uuid.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_3b98c757((void*)__hosihikari_shim_handle, (void*)uuid.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk17d444_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6cadaf1a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6cadaf1a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3a5b23_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9bfd0005((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9bfd0005((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7f95c8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_02e7e1cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_02e7e1cb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk834bb6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a5820c84((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a5820c84((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8b6b74_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_343a6a27((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_343a6a27((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkacb3ef_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_768439ed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_768439ed((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbe7c43_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1b4661ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1b4661ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc27adc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_997eb7e8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_997eb7e8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke65739_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4ca5a18b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4ca5a18b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldTemplateManager? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WorldTemplateManager arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_aaaa4824((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_aaaa4824((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -284,7 +284,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
 
     public void populateWorldTemplates()
     {
-        NativeMethods.TablePtr->C4.hs_method_a82ebcad((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_a82ebcad((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -298,7 +298,7 @@ public sealed unsafe partial class WorldTemplateManager : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_d2abe5d1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_d2abe5d1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

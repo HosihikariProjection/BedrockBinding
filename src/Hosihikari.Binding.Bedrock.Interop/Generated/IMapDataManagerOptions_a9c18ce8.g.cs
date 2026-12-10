@@ -42,7 +42,7 @@ public sealed unsafe partial class IMapDataManagerOptions : global::System.IDisp
 
     public static IMapDataManagerOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.IMapDataManagerOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2fd24446((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_2fd24446((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IMapDataManagerOptions : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getWorldCenter()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_20df32af((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_20df32af((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,17 +65,17 @@ public sealed unsafe partial class IMapDataManagerOptions : global::System.IDisp
 
     public bool hasMapsCenteredToOrigin()
     {
-        return NativeMethods.TablePtr->C1.hs_method_72135134((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_72135134((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isLegacyLevel()
     {
-        return NativeMethods.TablePtr->C1.hs_method_d7971a28((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_d7971a28((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isPremiumWorldTemplate()
     {
-        return NativeMethods.TablePtr->C1.hs_method_e5ef841b((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_e5ef841b((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -85,7 +85,7 @@ public sealed unsafe partial class IMapDataManagerOptions : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_a9c18ce8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_a9c18ce8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

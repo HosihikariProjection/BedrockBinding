@@ -46,7 +46,7 @@ public sealed unsafe partial class NoiseGradientSurfaceSettings : global::System
 
     public static NoiseGradientSurfaceSettings? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_edcf5175();
+        var handle = NativeMethods.TablePtr->C4.hs_create_edcf5175();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class NoiseGradientSurfaceSettings : global::System
 
     public static NoiseGradientSurfaceSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.SurfaceBuilder.NoiseGradientSurfaceSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_26888880((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_26888880((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,19 +71,19 @@ public sealed unsafe partial class NoiseGradientSurfaceSettings : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mGradientBlockRanges_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e56e0d3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e56e0d3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoiseDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5e736929((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5e736929((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNonReplaceableBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e17a1cd8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e17a1cd8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -101,7 +101,7 @@ public sealed unsafe partial class NoiseGradientSurfaceSettings : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1693f8ff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1693f8ff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,38 +42,38 @@ public sealed unsafe partial class MeleeAttackGoalDefinition : global::System.ID
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7334041c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7334041c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7334041c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7334041c((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_54533df5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_54533df5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_54533df5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_54533df5((void*)__hosihikari_shim_handle, value);
     }
 
     public float mChanceToStart
     {
-        get => NativeMethods.TablePtr->C3.hs_get_eb62c7d7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_eb62c7d7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_eb62c7d7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_eb62c7d7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditionalFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5fa926c1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5fa926c1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationSeconds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c300512d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c300512d((void*)__hosihikari_shim_handle);
     }
 
     public float mRetryAttemptCooldownSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e8506737((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e8506737((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e8506737((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e8506737((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -106,38 +106,38 @@ public sealed unsafe partial class MeleeAttackGoalDefinition : global::System.ID
 
     public bool mCanSpreadOnFire
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5830f2f4((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_5830f2f4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5830f2f4((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_5830f2f4((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMeleeFov
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5df5c72c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5df5c72c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5df5c72c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5df5c72c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnAttack_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7a5610f8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a5610f8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnKill_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bd661c75((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bd661c75((void*)__hosihikari_shim_handle);
     }
 
     public float mReachMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4b0afb89((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4b0afb89((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4b0afb89((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4b0afb89((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_136a52aa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_136a52aa((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -155,7 +155,7 @@ public sealed unsafe partial class MeleeAttackGoalDefinition : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_74f08de1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_74f08de1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

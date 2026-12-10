@@ -42,14 +42,14 @@ public sealed unsafe partial class SummonActorGoalDefinition : global::System.ID
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0a8f8c09((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0a8f8c09((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0a8f8c09((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0a8f8c09((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0177dc62((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0177dc62((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0177dc62((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0177dc62((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class SummonActorGoalDefinition : global::System.ID
 
     public static SummonActorGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.SummonActorGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9ca87023((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9ca87023((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class SummonActorGoalDefinition : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mSummonChoices_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_70db9356((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_70db9356((void*)__hosihikari_shim_handle);
     }
 
 
@@ -85,7 +85,7 @@ public sealed unsafe partial class SummonActorGoalDefinition : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c26dd090((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c26dd090((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

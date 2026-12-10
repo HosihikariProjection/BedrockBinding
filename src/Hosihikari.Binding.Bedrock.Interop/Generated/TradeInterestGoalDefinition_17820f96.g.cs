@@ -42,14 +42,14 @@ public sealed unsafe partial class TradeInterestGoalDefinition : global::System.
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4b969064((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4b969064((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4b969064((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4b969064((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0d35d057((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0d35d057((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0d35d057((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0d35d057((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,32 +62,32 @@ public sealed unsafe partial class TradeInterestGoalDefinition : global::System.
 
     public float mCarriedItemSwitchTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_47a7bc54((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_47a7bc54((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_47a7bc54((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_47a7bc54((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldown
     {
-        get => NativeMethods.TablePtr->C3.hs_get_10fb7f53((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_10fb7f53((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_10fb7f53((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_10fb7f53((void*)__hosihikari_shim_handle, value);
     }
 
     public float mInterestTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2f4174f4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2f4174f4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2f4174f4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2f4174f4((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRemoveItemTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c15ff9fa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c15ff9fa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c15ff9fa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c15ff9fa((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWithinRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_30dbf94e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_30dbf94e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_30dbf94e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_30dbf94e((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -96,7 +96,7 @@ public sealed unsafe partial class TradeInterestGoalDefinition : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_17820f96((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_17820f96((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class Beardifier : global::System.IDisposable
 
     public static Beardifier? Create(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.Beardifier arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a9cb0e76((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_a9cb0e76((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,25 +63,25 @@ public sealed unsafe partial class Beardifier : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mJunctions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_454f51bb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_454f51bb((void*)__hosihikari_shim_handle);
     }
 
     public int mMaxAffectedY
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8b592aab((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_8b592aab((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8b592aab((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_8b592aab((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinAffectedY
     {
-        get => NativeMethods.TablePtr->C4.hs_get_ea29104e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_ea29104e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_ea29104e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_ea29104e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPieces_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5d80d42e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5d80d42e((void*)__hosihikari_shim_handle);
     }
 
 
@@ -91,7 +91,7 @@ public sealed unsafe partial class Beardifier : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_a3e23787((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_a3e23787((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

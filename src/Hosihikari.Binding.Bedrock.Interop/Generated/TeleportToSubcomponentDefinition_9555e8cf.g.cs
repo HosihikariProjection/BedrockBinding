@@ -54,7 +54,7 @@ public sealed unsafe partial class TeleportToSubcomponentDefinition : global::Sy
 
     public static TeleportToSubcomponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.TeleportToSubcomponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a3d9e5be((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a3d9e5be((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class TeleportToSubcomponentDefinition : global::Sy
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_b35772be((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_b35772be((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class TeleportToSubcomponentDefinition : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9555e8cf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9555e8cf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

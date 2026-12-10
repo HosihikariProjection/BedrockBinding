@@ -54,7 +54,7 @@ public sealed unsafe partial class ThrownPotionEffectSubcomponentDefinition : gl
 
     public static ThrownPotionEffectSubcomponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.ThrownPotionEffectSubcomponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5714a44f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5714a44f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,14 +66,14 @@ public sealed unsafe partial class ThrownPotionEffectSubcomponentDefinition : gl
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_0e7ab41d((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_0e7ab41d((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public int mPotionEffect
     {
-        get => NativeMethods.TablePtr->C3.hs_get_90c0e0c3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_90c0e0c3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_90c0e0c3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_90c0e0c3((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class ThrownPotionEffectSubcomponentDefinition : gl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d31750de((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d31750de((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ItemSpecificSpeed : global::System.IDisposabl
 
     public static ItemSpecificSpeed? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.DestructibleByMiningComponent_Nested.ItemSpecificSpeed arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fcc48822((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_fcc48822((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class ItemSpecificSpeed : global::System.IDisposabl
 
     public float mBlockDestroySpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4924ee93((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4924ee93((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4924ee93((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4924ee93((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ba867960((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ba867960((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ItemSpecificSpeed : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9a826199((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9a826199((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

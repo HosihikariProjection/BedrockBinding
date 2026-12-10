@@ -46,7 +46,7 @@ public sealed unsafe partial class PeekSystem : global::System.IDisposable
 
     public static PeekSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.PeekSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_1dd7c8b4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_1dd7c8b4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class PeekSystem : global::System.IDisposable
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C2.hs_method_87ec6f6c((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C3.hs_method_87ec6f6c((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class PeekSystem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_3a8e3a74((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_3a8e3a74((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

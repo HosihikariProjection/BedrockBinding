@@ -42,7 +42,7 @@ public sealed unsafe partial class PermissionsFile : global::System.IDisposable
 
     public static PermissionsFile? Create(global::Hosihikari.Binding.Bedrock.Interop.PermissionsFile arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_edbe3d55((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_edbe3d55((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,18 +63,18 @@ public sealed unsafe partial class PermissionsFile : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilePath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_28207037((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_28207037((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPermissions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_4ef33bd6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_4ef33bd6((void*)__hosihikari_shim_handle);
     }
 
     public void persistPlayerPermissionsToDisk(global::Hosihikari.Binding.Bedrock.Interop.Player player, sbyte permission)
     {
-        NativeMethods.TablePtr->C2.hs_method_6b995daa((void*)__hosihikari_shim_handle, (void*)player.Handle, permission);
+        NativeMethods.TablePtr->C3.hs_method_6b995daa((void*)__hosihikari_shim_handle, (void*)player.Handle, permission);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -100,7 +100,7 @@ public sealed unsafe partial class PermissionsFile : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_c6f71462((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_c6f71462((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

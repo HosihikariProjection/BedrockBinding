@@ -50,7 +50,7 @@ public sealed unsafe partial class MusicInfo : global::System.IDisposable
 
     public static MusicInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_107e4304();
+        var handle = NativeMethods.TablePtr->C4.hs_create_107e4304();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,25 +67,25 @@ public sealed unsafe partial class MusicInfo : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mArtist_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_80af7577((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_80af7577((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGenres_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1ef981b3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1ef981b3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMoods_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_17b2fe04((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_17b2fe04((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTitle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6e75753c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6e75753c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -103,7 +103,7 @@ public sealed unsafe partial class MusicInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c05d3c21((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c05d3c21((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

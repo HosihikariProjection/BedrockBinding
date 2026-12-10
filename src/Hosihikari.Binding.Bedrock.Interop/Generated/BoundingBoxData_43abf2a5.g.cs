@@ -42,7 +42,7 @@ public sealed unsafe partial class BoundingBoxData : global::System.IDisposable
 
     public static BoundingBoxData? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.BlockDefinition.BoundingBoxData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_89040340((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_89040340((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,38 +74,38 @@ public sealed unsafe partial class BoundingBoxData : global::System.IDisposable
 
     public bool mHasMax
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b7506ab6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_b7506ab6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b7506ab6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_b7506ab6((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mHasMin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_71d3c22c((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_71d3c22c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_71d3c22c((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_71d3c22c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMax_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_45ac7ad3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_45ac7ad3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0fd7c9cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0fd7c9cb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOrigin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_18cf7adc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_18cf7adc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSize_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b7bd5345((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b7bd5345((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -119,7 +119,7 @@ public sealed unsafe partial class BoundingBoxData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_43abf2a5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_43abf2a5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

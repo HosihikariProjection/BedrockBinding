@@ -58,7 +58,7 @@ public sealed unsafe partial class GrantXPSubcomponent : global::System.IDisposa
 
     public static GrantXPSubcomponent? Create(global::Hosihikari.Binding.Bedrock.Interop.GrantXPSubcomponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_0179922b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_0179922b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,12 +70,12 @@ public sealed unsafe partial class GrantXPSubcomponent : global::System.IDisposa
 
     public void doOnHitEffect(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ProjectileComponent component)
     {
-        NativeMethods.TablePtr->C1.hs_method_cbf0620e((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C2.hs_method_cbf0620e((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)component.Handle);
     }
 
     public nint? getName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_42fb3c5e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_42fb3c5e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,24 +86,24 @@ public sealed unsafe partial class GrantXPSubcomponent : global::System.IDisposa
 
     public void initFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.ProjectileOnHitSubcomponent component)
     {
-        NativeMethods.TablePtr->C1.hs_method_c82720de((void*)__hosihikari_shim_handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C2.hs_method_c82720de((void*)__hosihikari_shim_handle, (void*)component.Handle);
     }
 
     public int mMaxXPGranted
     {
-        get => NativeMethods.TablePtr->C1.hs_get_765fbbd1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_765fbbd1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_765fbbd1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_765fbbd1((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinXPGranted
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f5c03d20((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f5c03d20((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f5c03d20((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f5c03d20((void*)__hosihikari_shim_handle, value);
     }
 
     public void writetoJSON(global::Hosihikari.Binding.Bedrock.Interop.Json.Value component)
     {
-        NativeMethods.TablePtr->C1.hs_method_b68691ad((void*)__hosihikari_shim_handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C2.hs_method_b68691ad((void*)__hosihikari_shim_handle, (void*)component.Handle);
     }
 
 
@@ -113,7 +113,7 @@ public sealed unsafe partial class GrantXPSubcomponent : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_7eaf4d6e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_7eaf4d6e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

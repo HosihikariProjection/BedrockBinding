@@ -50,7 +50,7 @@ public sealed unsafe partial class HandEquippedItemComponent : global::System.ID
 
     public static HandEquippedItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.HandEquippedItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_19e580c9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_19e580c9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class HandEquippedItemComponent : global::System.ID
 
     public void _initializeComponent(global::Hosihikari.Binding.Bedrock.Interop.ComponentItem owner)
     {
-        NativeMethods.TablePtr->C1.hs_method_81fa789a((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C2.hs_method_81fa789a((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -71,15 +71,15 @@ public sealed unsafe partial class HandEquippedItemComponent : global::System.ID
 
     public bool mHandEquipped
     {
-        get => NativeMethods.TablePtr->C1.hs_get_2998725a((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_2998725a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_2998725a((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_2998725a((void*)__hosihikari_shim_handle, value);
     }
 
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_63ab69b8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_63ab69b8((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_63ab69b8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_63ab69b8((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -88,7 +88,7 @@ public sealed unsafe partial class HandEquippedItemComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ea2a3ec8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ea2a3ec8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

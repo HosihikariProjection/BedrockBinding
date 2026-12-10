@@ -42,19 +42,19 @@ public sealed unsafe partial class BaseGenericGoalDefinition : global::System.ID
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_97614e79((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_97614e79((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_97614e79((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_97614e79((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c6a03a62((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c6a03a62((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c6a03a62((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c6a03a62((void*)__hosihikari_shim_handle, value);
     }
 
     public static BaseGenericGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_10.Brain.BaseGenericGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e5c6eee3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e5c6eee3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,26 +71,26 @@ public sealed unsafe partial class BaseGenericGoalDefinition : global::System.ID
 
     public float mChanceToStart
     {
-        get => NativeMethods.TablePtr->C3.hs_get_44109b72((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_44109b72((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_44109b72((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_44109b72((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditionalFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_184f1f0c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_184f1f0c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationSeconds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5a8d6318((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5a8d6318((void*)__hosihikari_shim_handle);
     }
 
     public float mRetryAttemptCooldownSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c570f661((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c570f661((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c570f661((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c570f661((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -99,7 +99,7 @@ public sealed unsafe partial class BaseGenericGoalDefinition : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_17092d36((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_17092d36((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

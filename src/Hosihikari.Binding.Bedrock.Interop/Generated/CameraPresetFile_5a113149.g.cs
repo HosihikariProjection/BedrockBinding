@@ -42,7 +42,7 @@ public sealed unsafe partial class CameraPresetFile : global::System.IDisposable
 
     public static CameraPresetFile? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_80.CameraPresetFile arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_76324cbd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_76324cbd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class CameraPresetFile : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mPreset_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_128b71af((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_128b71af((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_87155226((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_87155226((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class CameraPresetFile : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5a113149((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5a113149((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

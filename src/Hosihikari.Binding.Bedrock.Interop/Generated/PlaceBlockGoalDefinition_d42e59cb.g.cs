@@ -42,14 +42,14 @@ public sealed unsafe partial class PlaceBlockGoalDefinition : global::System.IDi
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e982a400((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e982a400((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e982a400((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e982a400((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d599df6d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d599df6d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d599df6d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d599df6d((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class PlaceBlockGoalDefinition : global::System.IDi
 
     public static PlaceBlockGoalDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_20516695();
+        var handle = NativeMethods.TablePtr->C4.hs_create_20516695();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,50 +94,50 @@ public sealed unsafe partial class PlaceBlockGoalDefinition : global::System.IDi
 
     public bool mAffectedByGriefingRule
     {
-        get => NativeMethods.TablePtr->C3.hs_get_645687ba((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_645687ba((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_645687ba((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_645687ba((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCanPlace_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_751185e1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_751185e1((void*)__hosihikari_shim_handle);
     }
 
     public float mChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_16e77028((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_16e77028((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_16e77028((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_16e77028((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnPlace_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_65d518a8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_65d518a8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlaceableCarriedBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6881da5a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6881da5a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandomlyPlaceableBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_02571673((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_02571673((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mXZRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_61d50757((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_61d50757((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mYRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5cbabc6f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5cbabc6f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -159,7 +159,7 @@ public sealed unsafe partial class PlaceBlockGoalDefinition : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d42e59cb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d42e59cb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,12 +42,12 @@ public sealed unsafe partial class FloatN_Vec2__float__float_ : global::System.I
 
     public double angle(global::Hosihikari.Binding.Bedrock.Interop.Vec2 b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_03162a4e((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_03162a4e((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? cross(global::Hosihikari.Binding.Bedrock.Interop.Vec2 b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d72f52ee((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d72f52ee((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class FloatN_Vec2__float__float_ : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? normalize()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_bf417285((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bf417285((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,7 +73,7 @@ public sealed unsafe partial class FloatN_Vec2__float__float_ : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_38d43fd9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_38d43fd9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

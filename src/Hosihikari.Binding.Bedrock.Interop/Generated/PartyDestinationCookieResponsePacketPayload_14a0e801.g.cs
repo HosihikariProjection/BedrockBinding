@@ -42,7 +42,7 @@ public sealed unsafe partial class PartyDestinationCookieResponsePacketPayload :
 
     public static PartyDestinationCookieResponsePacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.PartyDestinationCookieResponsePacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f4e64683((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_f4e64683((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class PartyDestinationCookieResponsePacketPayload :
 
     public bool mAccepted
     {
-        get => NativeMethods.TablePtr->C2.hs_get_3679722f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_3679722f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_3679722f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_3679722f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCookie_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3d9cba79((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3d9cba79((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class PartyDestinationCookieResponsePacketPayload :
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_14a0e801((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_14a0e801((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

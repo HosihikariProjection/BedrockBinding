@@ -42,14 +42,14 @@ public sealed unsafe partial class MoveIndoorsGoalDefinition : global::System.ID
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8bd5af90((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8bd5af90((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8bd5af90((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8bd5af90((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3f66df57((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3f66df57((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3f66df57((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3f66df57((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,14 +62,14 @@ public sealed unsafe partial class MoveIndoorsGoalDefinition : global::System.ID
 
     public float mSpeedModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_80970a77((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_80970a77((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_80970a77((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_80970a77((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTimeoutCooldown
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a728cf07((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a728cf07((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a728cf07((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a728cf07((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -78,7 +78,7 @@ public sealed unsafe partial class MoveIndoorsGoalDefinition : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_bb9e058d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_bb9e058d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

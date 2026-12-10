@@ -42,7 +42,7 @@ public sealed unsafe partial class IActorManagerProxy : global::System.IDisposab
 
     public static IActorManagerProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.IActorManagerProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_7ff94b20((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_7ff94b20((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,32 +54,32 @@ public sealed unsafe partial class IActorManagerProxy : global::System.IDisposab
 
     public void addActor(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        NativeMethods.TablePtr->C1.hs_method_0160049a((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        NativeMethods.TablePtr->C2.hs_method_0160049a((void*)__hosihikari_shim_handle, (void*)actor.Handle);
     }
 
     public void deleteActorFromWorldInLevelChunk(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        NativeMethods.TablePtr->C1.hs_method_6a531fd2((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        NativeMethods.TablePtr->C2.hs_method_6a531fd2((void*)__hosihikari_shim_handle, (void*)actor.Handle);
     }
 
     public void initializeActor(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        NativeMethods.TablePtr->C1.hs_method_1c11e749((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        NativeMethods.TablePtr->C2.hs_method_1c11e749((void*)__hosihikari_shim_handle, (void*)actor.Handle);
     }
 
     public void removeActor(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        NativeMethods.TablePtr->C1.hs_method_422de6ab((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        NativeMethods.TablePtr->C2.hs_method_422de6ab((void*)__hosihikari_shim_handle, (void*)actor.Handle);
     }
 
     public void removeActorInLevelChunk(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        NativeMethods.TablePtr->C1.hs_method_20d69b65((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        NativeMethods.TablePtr->C2.hs_method_20d69b65((void*)__hosihikari_shim_handle, (void*)actor.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__ActorValidationError_? validate(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d34bef77((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d34bef77((void*)__hosihikari_shim_handle, (void*)actor.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,7 +95,7 @@ public sealed unsafe partial class IActorManagerProxy : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ec734247((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ec734247((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

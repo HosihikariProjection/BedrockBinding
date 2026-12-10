@@ -42,12 +42,12 @@ public sealed unsafe partial class ChunkGeneratorStructureState : global::System
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C4.hs_method_28d9f3f7((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_28d9f3f7((void*)__hosihikari_shim_handle);
     }
 
     public static ChunkGeneratorStructureState? Create(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.ChunkGeneratorStructureState arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_7346b301((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_7346b301((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ChunkGeneratorStructureState : global::System
 
     public static global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.ChunkGeneratorStructureState? createNormal(long levelSeed, global::Hosihikari.Binding.Bedrock.Interop.BiomeSource biomeSource, global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.StructureSetRegistry allStructures)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_eb982308(levelSeed, (void*)biomeSource.Handle, (void*)allStructures.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_eb982308(levelSeed, (void*)biomeSource.Handle, (void*)allStructures.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,26 +78,26 @@ public sealed unsafe partial class ChunkGeneratorStructureState : global::System
 
     public long mLevelSeed
     {
-        get => NativeMethods.TablePtr->C4.hs_get_7ffd4803((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_7ffd4803((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_7ffd4803((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_7ffd4803((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mMaxStructureCount
     {
-        get => NativeMethods.TablePtr->C4.hs_get_c9ea2708((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_c9ea2708((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_c9ea2708((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_c9ea2708((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPossibleStructures_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_44ff80be((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_44ff80be((void*)__hosihikari_shim_handle);
     }
 
     public long mRingsSeed
     {
-        get => NativeMethods.TablePtr->C4.hs_get_fcf9e5ce((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_fcf9e5ce((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_fcf9e5ce((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_fcf9e5ce((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -107,7 +107,7 @@ public sealed unsafe partial class ChunkGeneratorStructureState : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_166c48a1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_166c48a1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class IFileReadAccess : global::System.IDisposable
 
     public static IFileReadAccess? Create(global::Hosihikari.Binding.Bedrock.Interop.IFileReadAccess arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_8f81144b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_8f81144b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IFileReadAccess : global::System.IDisposable
 
     public ulong fread(nint buffer, ulong size, ulong count, nint file)
     {
-        return NativeMethods.TablePtr->C1.hs_method_176d1107((void*)__hosihikari_shim_handle, (void*)buffer, size, count, (void*)file);
+        return NativeMethods.TablePtr->C2.hs_method_176d1107((void*)__hosihikari_shim_handle, (void*)buffer, size, count, (void*)file);
     }
 
 
@@ -64,7 +64,7 @@ public sealed unsafe partial class IFileReadAccess : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_131c52de((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_131c52de((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

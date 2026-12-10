@@ -155,14 +155,14 @@ public sealed unsafe partial class ScriptWidget : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.AABB((nint)__hs_handle, false);
     }
 
-    public void _handleWidgetComponentStateChangePayload(nint payload)
+    public void _handleWidgetComponentStateChangePayload(global::Hosihikari.Binding.Bedrock.Interop.Editor.Network.WidgetComponentStateChangePayload payload)
     {
-        NativeMethods.TablePtr->C1.hs_method_c6490340((void*)__hosihikari_shim_handle, (void*)payload);
+        NativeMethods.TablePtr->C1.hs_method_c6490340((void*)__hosihikari_shim_handle, (void*)payload.Handle);
     }
 
-    public void _handleWidgetStateChangePayload(nint payload)
+    public void _handleWidgetStateChangePayload(global::Hosihikari.Binding.Bedrock.Interop.Editor.Network.WidgetStateChangePayload payload)
     {
-        NativeMethods.TablePtr->C1.hs_method_e8418d48((void*)__hosihikari_shim_handle, (void*)payload);
+        NativeMethods.TablePtr->C1.hs_method_e8418d48((void*)__hosihikari_shim_handle, (void*)payload.Handle);
     }
 
     public void _performDeleteWidget(bool suppressClientMessage)

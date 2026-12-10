@@ -58,7 +58,7 @@ public sealed unsafe partial class PlacementDirection : global::System.IDisposab
 
     public static PlacementDirection? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.PlacementDirection arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9ba2668e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9ba2668e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,19 +75,19 @@ public sealed unsafe partial class PlacementDirection : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlocksToCornerWith_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fbba24ef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fbba24ef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEnabledStates_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4530a521((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4530a521((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mYRotationOffset_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e3db387((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e3db387((void*)__hosihikari_shim_handle);
     }
 
 
@@ -97,7 +97,7 @@ public sealed unsafe partial class PlacementDirection : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b9b36d91((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b9b36d91((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

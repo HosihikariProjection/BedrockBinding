@@ -42,7 +42,7 @@ public sealed unsafe partial class DeprecatedQueuedTickingComponent : global::Sy
 
     public static DeprecatedQueuedTickingComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.DeprecatedQueuedTickingComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6737e0ad((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6737e0ad((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,26 +58,26 @@ public sealed unsafe partial class DeprecatedQueuedTickingComponent : global::Sy
 
     public uint mDelayIntervalMaxTicks
     {
-        get => NativeMethods.TablePtr->C3.hs_get_cdadb847((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_cdadb847((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_cdadb847((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_cdadb847((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mDelayIntervalMinTicks
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d16c627e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d16c627e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d16c627e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d16c627e((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mLooping
     {
-        get => NativeMethods.TablePtr->C3.hs_get_434138b4((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_434138b4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_434138b4((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_434138b4((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnTimeDown_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9d977e37((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9d977e37((void*)__hosihikari_shim_handle);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class DeprecatedQueuedTickingComponent : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6b1aac31((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6b1aac31((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

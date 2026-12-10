@@ -50,19 +50,19 @@ public sealed unsafe partial class PhysicsComponentDefinition
 
     public bool mHasCollision
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2bd66d78((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_2bd66d78((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2bd66d78((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_2bd66d78((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mHasGravity
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8d27e25f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_8d27e25f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8d27e25f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_8d27e25f((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mPushTowardsClosestSpace
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fd110360((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_fd110360((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fd110360((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_fd110360((void*)__hosihikari_shim_handle, value);
     }
 }

@@ -46,7 +46,7 @@ public sealed unsafe partial class GrowCropSystem : global::System.IDisposable
 
     public static GrowCropSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.GrowCropSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_260a062f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_260a062f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class GrowCropSystem : global::System.IDisposable
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C1.hs_method_65c16235((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C2.hs_method_65c16235((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class GrowCropSystem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_35266cc8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_35266cc8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class HasItemFilter : global::System.IDisposable
 
     public static HasItemFilter? Create(global::Hosihikari.Binding.Bedrock.Interop.HasItemFilter arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_4394bf60((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_4394bf60((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,31 +55,31 @@ public sealed unsafe partial class HasItemFilter : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint auxValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_69a44685((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_69a44685((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint itemName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6d38c7d5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6d38c7d5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint location_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0cc1c0e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0cc1c0e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint quantity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8fa59377((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8fa59377((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint slot_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_04de0b45((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_04de0b45((void*)__hosihikari_shim_handle);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class HasItemFilter : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_25d2ac55((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_25d2ac55((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -86,7 +86,7 @@ public sealed unsafe partial class FindNearestAttackableEntitySensorEntryDefinit
 
     public static FindNearestAttackableEntitySensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_141c1403();
+        var handle = NativeMethods.TablePtr->C4.hs_create_141c1403();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -147,54 +147,54 @@ public sealed unsafe partial class FindNearestAttackableEntitySensorEntryDefinit
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttackableTargetOptions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1fa64d5f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1fa64d5f((void*)__hosihikari_shim_handle);
     }
 
     public bool mForgetLostTarget
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f9c71346((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_f9c71346((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f9c71346((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_f9c71346((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundEntityMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0a1dc782((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a1dc782((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSearchPosMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cf73b9bc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cf73b9bc((void*)__hosihikari_shim_handle);
     }
 
     public float mSecondsBeforeForgettingLostTarget
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6e3a11b7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6e3a11b7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6e3a11b7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6e3a11b7((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSensingFOVDegrees
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7768b4b4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7768b4b4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7768b4b4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7768b4b4((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSensingRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_46dc69f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_46dc69f2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_008780f7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_008780f7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.FindNearestAttackableEntitySensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.FindNearestAttackableEntitySensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_94c057c1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_94c057c1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -214,7 +214,7 @@ public sealed unsafe partial class FindNearestAttackableEntitySensorEntryDefinit
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6a18a0f0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6a18a0f0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

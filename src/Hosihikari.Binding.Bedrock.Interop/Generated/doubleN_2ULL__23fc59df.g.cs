@@ -42,19 +42,19 @@ public sealed unsafe partial class doubleN_2ULL_ : global::System.IDisposable
 
     public double b
     {
-        get => NativeMethods.TablePtr->C4.hs_get_9e135437((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_9e135437((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_9e135437((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_9e135437((void*)__hosihikari_shim_handle, value);
     }
 
     public double g
     {
-        get => NativeMethods.TablePtr->C4.hs_get_77de1d20((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_77de1d20((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_77de1d20((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_77de1d20((void*)__hosihikari_shim_handle, value);
     }
 
     public static doubleN_2ULL_? Create_ea66fd78(nint arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ea66fd78((void*)arg0);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ea66fd78((void*)arg0);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class doubleN_2ULL_ : global::System.IDisposable
 
     public static doubleN_2ULL_? Create(double all)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_50680925(all);
+        var handle = NativeMethods.TablePtr->C5.hs_create_50680925(all);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class doubleN_2ULL_ : global::System.IDisposable
 
     public nint? operator_assign_d6849585(nint arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d6849585((void*)__hosihikari_shim_handle, (void*)arg0);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d6849585((void*)__hosihikari_shim_handle, (void*)arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,44 +104,44 @@ public sealed unsafe partial class doubleN_2ULL_ : global::System.IDisposable
 
     public double p
     {
-        get => NativeMethods.TablePtr->C4.hs_get_7961b9a8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_7961b9a8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_7961b9a8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_7961b9a8((void*)__hosihikari_shim_handle, value);
     }
 
     public double r
     {
-        get => NativeMethods.TablePtr->C4.hs_get_d9194c05((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_d9194c05((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_d9194c05((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_d9194c05((void*)__hosihikari_shim_handle, value);
     }
 
     public double s
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a71d27c5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_a71d27c5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_a71d27c5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_a71d27c5((void*)__hosihikari_shim_handle, value);
     }
 
     public double t
     {
-        get => NativeMethods.TablePtr->C4.hs_get_2247ff5a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_2247ff5a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_2247ff5a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_2247ff5a((void*)__hosihikari_shim_handle, value);
     }
 
     public double x
     {
-        get => NativeMethods.TablePtr->C4.hs_get_3206d2dd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_3206d2dd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_3206d2dd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_3206d2dd((void*)__hosihikari_shim_handle, value);
     }
 
     public double y
     {
-        get => NativeMethods.TablePtr->C4.hs_get_21e1e42e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_21e1e42e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_21e1e42e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_21e1e42e((void*)__hosihikari_shim_handle, value);
     }
 
     public double z
     {
-        get => NativeMethods.TablePtr->C4.hs_get_fc666fd3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_fc666fd3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_fc666fd3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_fc666fd3((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -150,7 +150,7 @@ public sealed unsafe partial class doubleN_2ULL_ : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_23fc59df((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_23fc59df((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

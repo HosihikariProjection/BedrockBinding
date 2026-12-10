@@ -46,7 +46,7 @@ public sealed unsafe partial class PlayerAbilitiesManager : global::System.IDisp
 
     public static PlayerAbilitiesManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_1de87603();
+        var handle = NativeMethods.TablePtr->C3.hs_create_1de87603();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class PlayerAbilitiesManager : global::System.IDisp
 
     public static PlayerAbilitiesManager? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerAbilitiesManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_a1e0cd47((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_a1e0cd47((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,25 +79,25 @@ public sealed unsafe partial class PlayerAbilitiesManager : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mAbilitiesData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e54ef6db((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e54ef6db((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGameplayUserManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_968c4b2b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_968c4b2b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPacketSender_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_abe6aa5a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_abe6aa5a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerAbilitiesChanged_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_75835af0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_75835af0((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -111,7 +111,7 @@ public sealed unsafe partial class PlayerAbilitiesManager : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f57e0341((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f57e0341((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

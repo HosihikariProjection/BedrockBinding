@@ -42,7 +42,7 @@ public sealed unsafe partial class ITreeRoot : global::System.IDisposable
 
     public static ITreeRoot? Create(global::Hosihikari.Binding.Bedrock.Interop.ITreeRoot arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_dc596401((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_dc596401((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class ITreeRoot : global::System.IDisposable
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? placeRoots(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockPos arg1, global::Hosihikari.Binding.Bedrock.Interop.Random arg2, int arg3, global::Hosihikari.Binding.Bedrock.Interop.RenderParams arg4, global::Hosihikari.Binding.Bedrock.Interop.TreeHelper.TreeParams arg5)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_f4e7296b((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle, arg3, (void*)arg4.Handle, (void*)arg5.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f4e7296b((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle, arg3, (void*)arg4.Handle, (void*)arg5.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class ITreeRoot : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_792f428c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_792f428c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

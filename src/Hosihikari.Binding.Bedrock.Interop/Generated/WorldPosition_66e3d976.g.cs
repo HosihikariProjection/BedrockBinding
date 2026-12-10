@@ -42,7 +42,7 @@ public sealed unsafe partial class WorldPosition : global::System.IDisposable
 
     public static WorldPosition? Create(global::Hosihikari.Binding.Bedrock.Interop.WorldPosition arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4aac8a66((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4aac8a66((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class WorldPosition : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7ed43508((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7ed43508((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f7300f1f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f7300f1f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class WorldPosition : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_66e3d976((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_66e3d976((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

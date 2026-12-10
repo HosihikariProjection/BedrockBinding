@@ -42,17 +42,17 @@ public sealed unsafe partial class BoolN_ll__math__boolN_4___bool__bool__bool__b
 
     public bool all()
     {
-        return NativeMethods.TablePtr->C4.hs_method_8ecbfd7d((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_8ecbfd7d((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool any()
     {
-        return NativeMethods.TablePtr->C4.hs_method_d4af8583((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_d4af8583((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool operator_bool()
     {
-        return NativeMethods.TablePtr->C4.hs_method_9bacbe69((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_9bacbe69((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<4>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -97,7 +97,7 @@ public sealed unsafe partial class BoolN_ll__math__boolN_4___bool__bool__bool__b
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_8454d13d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_8454d13d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

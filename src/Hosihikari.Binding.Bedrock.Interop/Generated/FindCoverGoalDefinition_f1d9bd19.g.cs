@@ -42,14 +42,14 @@ public sealed unsafe partial class FindCoverGoalDefinition : global::System.IDis
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_37753f2f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_37753f2f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_37753f2f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_37753f2f((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8efaa3a8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8efaa3a8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8efaa3a8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8efaa3a8((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,14 +62,14 @@ public sealed unsafe partial class FindCoverGoalDefinition : global::System.IDis
 
     public float mCooldownTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6c61e658((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6c61e658((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6c61e658((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6c61e658((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c1f5487d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c1f5487d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c1f5487d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c1f5487d((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -78,7 +78,7 @@ public sealed unsafe partial class FindCoverGoalDefinition : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f1d9bd19((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f1d9bd19((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

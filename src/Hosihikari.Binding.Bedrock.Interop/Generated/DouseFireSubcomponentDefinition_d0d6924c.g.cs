@@ -50,7 +50,7 @@ public sealed unsafe partial class DouseFireSubcomponentDefinition : global::Sys
 
     public static DouseFireSubcomponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.DouseFireSubcomponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3cf253ce((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3cf253ce((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class DouseFireSubcomponentDefinition : global::Sys
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_2d47bfa0((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_2d47bfa0((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class DouseFireSubcomponentDefinition : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d0d6924c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d0d6924c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

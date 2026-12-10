@@ -42,7 +42,7 @@ public sealed unsafe partial class HeartbeatServerComponent : global::System.IDi
 
     public static HeartbeatServerComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_ce7afce3();
+        var handle = NativeMethods.TablePtr->C2.hs_create_ce7afce3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class HeartbeatServerComponent : global::System.IDi
 
     public static HeartbeatServerComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.HeartbeatServerComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_990f002a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_990f002a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,13 +67,13 @@ public sealed unsafe partial class HeartbeatServerComponent : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mHeartRateExpression_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_98140133((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_98140133((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRenderParams_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9a25fb7a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9a25fb7a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -82,7 +82,7 @@ public sealed unsafe partial class HeartbeatServerComponent : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.HeartbeatServerComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.HeartbeatServerComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_5ac4390b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5ac4390b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class HeartbeatServerComponent : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_f37e2a41((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_f37e2a41((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

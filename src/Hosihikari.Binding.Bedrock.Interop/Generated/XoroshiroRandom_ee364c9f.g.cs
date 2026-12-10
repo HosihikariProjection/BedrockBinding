@@ -82,7 +82,7 @@ public sealed unsafe partial class XoroshiroRandom : global::System.IDisposable
 
     public static XoroshiroRandom? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_27a61d89();
+        var handle = NativeMethods.TablePtr->C5.hs_create_27a61d89();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,7 +94,7 @@ public sealed unsafe partial class XoroshiroRandom : global::System.IDisposable
 
     public static XoroshiroRandom? Create(global::Hosihikari.Binding.Bedrock.Interop.XoroshiroRandom arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2c7fe673((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_2c7fe673((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class XoroshiroRandom : global::System.IDisposable
 
     public void consumeCount(uint rounds)
     {
-        NativeMethods.TablePtr->C4.hs_method_d61e7418((void*)__hosihikari_shim_handle, rounds);
+        NativeMethods.TablePtr->C5.hs_method_d61e7418((void*)__hosihikari_shim_handle, rounds);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'IPositionalRandomFactory' has no accessible destructor.", false)]
@@ -116,53 +116,53 @@ public sealed unsafe partial class XoroshiroRandom : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7653d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e009db94((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e009db94((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka94e01_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4720d7f9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4720d7f9((void*)__hosihikari_shim_handle);
     }
 
     public bool nextBoolean()
     {
-        return NativeMethods.TablePtr->C4.hs_method_475b920f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_475b920f((void*)__hosihikari_shim_handle) != 0;
     }
 
     public double nextDouble()
     {
-        return NativeMethods.TablePtr->C4.hs_method_6711956a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_6711956a((void*)__hosihikari_shim_handle);
     }
 
     public float nextFloat()
     {
-        return NativeMethods.TablePtr->C4.hs_method_3f0c4b11((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_3f0c4b11((void*)__hosihikari_shim_handle);
     }
 
     public double nextGaussianDouble()
     {
-        return NativeMethods.TablePtr->C4.hs_method_aa2c9a87((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_aa2c9a87((void*)__hosihikari_shim_handle);
     }
 
     public int nextInt()
     {
-        return NativeMethods.TablePtr->C4.hs_method_68a99474((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_68a99474((void*)__hosihikari_shim_handle);
     }
 
     public int nextInt(int bound)
     {
-        return NativeMethods.TablePtr->C4.hs_method_6cba37e4((void*)__hosihikari_shim_handle, bound);
+        return NativeMethods.TablePtr->C5.hs_method_6cba37e4((void*)__hosihikari_shim_handle, bound);
     }
 
     public long nextLong()
     {
-        return NativeMethods.TablePtr->C4.hs_method_09091dd8((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_09091dd8((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.XoroshiroRandom? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.XoroshiroRandom arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fd7d85f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_fd7d85f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -178,7 +178,7 @@ public sealed unsafe partial class XoroshiroRandom : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ee364c9f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ee364c9f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

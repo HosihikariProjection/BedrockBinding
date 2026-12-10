@@ -43,19 +43,19 @@ public sealed unsafe partial class HealthAttributeDelegate : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttributeHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e93da981((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e93da981((void*)__hosihikari_shim_handle);
     }
 
     public float? _change(float oldValue, float newValue, global::Hosihikari.Binding.Bedrock.Interop.AttributeBuff buff)
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C1.hs_method_737cd9db((void*)__hosihikari_shim_handle, oldValue, newValue, (void*)buff.Handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C2.hs_method_737cd9db((void*)__hosihikari_shim_handle, oldValue, newValue, (void*)buff.Handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (float?)null;
     }
 
     public float _getBuffValueWithModifiers(global::Hosihikari.Binding.Bedrock.Interop.AttributeBuff buff)
     {
-        return NativeMethods.TablePtr->C1.hs_method_4f75fa76((void*)__hosihikari_shim_handle, (void*)buff.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_4f75fa76((void*)__hosihikari_shim_handle, (void*)buff.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,7 +72,7 @@ public sealed unsafe partial class HealthAttributeDelegate : global::System.IDis
 
     public static HealthAttributeDelegate? Create(global::Hosihikari.Binding.Bedrock.Interop.HealthAttributeDelegate arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_8c3b06df((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_8c3b06df((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -85,35 +85,35 @@ public sealed unsafe partial class HealthAttributeDelegate : global::System.IDis
     public float? change(float oldValue, float newValue, global::Hosihikari.Binding.Bedrock.Interop.AttributeBuff buff)
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C1.hs_method_e2399f83((void*)__hosihikari_shim_handle, oldValue, newValue, (void*)buff.Handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C2.hs_method_e2399f83((void*)__hosihikari_shim_handle, oldValue, newValue, (void*)buff.Handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (float?)null;
     }
 
     public float getBuffValueWithModifiers(global::Hosihikari.Binding.Bedrock.Interop.AttributeBuff buff)
     {
-        return NativeMethods.TablePtr->C1.hs_method_a3f376d2((void*)__hosihikari_shim_handle, (void*)buff.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_a3f376d2((void*)__hosihikari_shim_handle, (void*)buff.Handle);
     }
 
     public nint mMob
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_193496ed((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_193496ed((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_193496ed((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_193496ed((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public int mTickCounter
     {
-        get => NativeMethods.TablePtr->C1.hs_get_65aebe6f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_65aebe6f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_65aebe6f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_65aebe6f((void*)__hosihikari_shim_handle, value);
     }
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.AttributeInstance mutableInstance, nint context)
     {
-        NativeMethods.TablePtr->C1.hs_method_0c24a432((void*)__hosihikari_shim_handle, (void*)mutableInstance.Handle, (void*)context);
+        NativeMethods.TablePtr->C2.hs_method_0c24a432((void*)__hosihikari_shim_handle, (void*)mutableInstance.Handle, (void*)context);
     }
 
     public bool willChange(float oldValue, float newValue, global::Hosihikari.Binding.Bedrock.Interop.AttributeBuff buff)
     {
-        return NativeMethods.TablePtr->C1.hs_method_78b9094b((void*)__hosihikari_shim_handle, oldValue, newValue, (void*)buff.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_78b9094b((void*)__hosihikari_shim_handle, oldValue, newValue, (void*)buff.Handle) != 0;
     }
 
 
@@ -123,7 +123,7 @@ public sealed unsafe partial class HealthAttributeDelegate : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0b1d7cbf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0b1d7cbf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

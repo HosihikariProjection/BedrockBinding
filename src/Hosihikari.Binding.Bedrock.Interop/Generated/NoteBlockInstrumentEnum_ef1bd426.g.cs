@@ -46,7 +46,7 @@ public sealed unsafe partial class NoteBlockInstrumentEnum : global::System.IDis
 
     public static string noteBlockInstrumentToString(byte instrument)
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_eb7a528d(instrument);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_eb7a528d(instrument);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -56,7 +56,7 @@ public sealed unsafe partial class NoteBlockInstrumentEnum : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ef1bd426((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ef1bd426((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

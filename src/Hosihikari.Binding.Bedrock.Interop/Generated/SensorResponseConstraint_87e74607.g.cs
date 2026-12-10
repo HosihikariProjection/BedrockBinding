@@ -46,7 +46,7 @@ public sealed unsafe partial class SensorResponseConstraint
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ConstraintDescription? doDescription(byte contextArea)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e534497c((void*)__hosihikari_shim_handle, contextArea);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e534497c((void*)__hosihikari_shim_handle, contextArea);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

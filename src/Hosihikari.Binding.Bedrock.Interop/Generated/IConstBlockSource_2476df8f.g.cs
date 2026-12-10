@@ -42,7 +42,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public static IConstBlockSource? Create(global::Hosihikari.Binding.Bedrock.Interop.IConstBlockSource arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e1847c09((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e1847c09((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public bool containsAnyLiquid(global::Hosihikari.Binding.Bedrock.Interop.AABB box)
     {
-        return NativeMethods.TablePtr->C1.hs_method_2c94bc37((void*)__hosihikari_shim_handle, (void*)box.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_2c94bc37((void*)__hosihikari_shim_handle, (void*)box.Handle) != 0;
     }
 
     public bool containsMaterial(global::Hosihikari.Binding.Bedrock.Interop.AABB box, byte material)
     {
-        return NativeMethods.TablePtr->C1.hs_method_6fd61860((void*)__hosihikari_shim_handle, (void*)box.Handle, material) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_6fd61860((void*)__hosihikari_shim_handle, (void*)box.Handle, material) != 0;
     }
 
     public void fetchAABBs(global::Hosihikari.Binding.Bedrock.Interop.AABB[] shapes, global::Hosihikari.Binding.Bedrock.Interop.AABB intersectTestBox, bool withUnloadedChunks)
@@ -73,7 +73,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
         fixed (nint* __hs_vectorHandleData0 = __hs_vectorHandles0)
         {
             var __hs_vectorData0 = (void**)__hs_vectorHandleData0;
-            NativeMethods.TablePtr->C1.hs_method_2eb12097((void*)__hosihikari_shim_handle, (void*)intersectTestBox.Handle, withUnloadedChunks, __hs_vectorData0, (nuint)(shapes?.Length ?? 0));
+            NativeMethods.TablePtr->C2.hs_method_2eb12097((void*)__hosihikari_shim_handle, (void*)intersectTestBox.Handle, withUnloadedChunks, __hs_vectorData0, (nuint)(shapes?.Length ?? 0));
         }
     }
 
@@ -88,7 +88,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
         fixed (nint* __hs_vectorHandleData0 = __hs_vectorHandles0)
         {
             var __hs_vectorData0 = (void**)__hs_vectorHandleData0;
-            NativeMethods.TablePtr->C1.hs_method_14d8ecd4((void*)__hosihikari_shim_handle, (void*)intersectTestBox.Handle, withUnloadedChunks, (void*)(entity?.Handle ?? 0), (void*)tempShapes, __hs_vectorData0, (nuint)(shapes?.Length ?? 0), entity is not null);
+            NativeMethods.TablePtr->C2.hs_method_14d8ecd4((void*)__hosihikari_shim_handle, (void*)intersectTestBox.Handle, withUnloadedChunks, (void*)(entity?.Handle ?? 0), (void*)tempShapes, __hs_vectorData0, (nuint)(shapes?.Length ?? 0), entity is not null);
         }
     }
 
@@ -98,7 +98,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_178277fe((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_178277fe((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, uint layer)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0bc912a5((void*)__hosihikari_shim_handle, (void*)pos.Handle, layer);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0bc912a5((void*)__hosihikari_shim_handle, (void*)pos.Handle, layer);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockActor? getBlockEntity(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_df44539f((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_df44539f((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,12 +131,12 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public float getBrightness(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        return NativeMethods.TablePtr->C1.hs_method_1d82e463((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_1d82e463((void*)__hosihikari_shim_handle, (void*)pos.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.DimensionType? getDimensionId()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_772d2509((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_772d2509((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -147,7 +147,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getExtraBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_bd29f70a((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_bd29f70a((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -158,7 +158,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getLiquidBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b2c72777((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b2c72777((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -169,7 +169,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.Material? getMaterial(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ccb0e143((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ccb0e143((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -180,7 +180,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.Material? getMaterial(int x, int y, int z)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d35a3e0f((void*)__hosihikari_shim_handle, x, y, z);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d35a3e0f((void*)__hosihikari_shim_handle, x, y, z);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -191,7 +191,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.AABB? getTallestCollisionShape(global::Hosihikari.Binding.Bedrock.Interop.AABB intersectTestBox, nint actualSurfaceOffset, bool withUnloadedChunks, global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeInterface? entity)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_cf406731((void*)__hosihikari_shim_handle, (void*)intersectTestBox.Handle, (void*)actualSurfaceOffset, withUnloadedChunks, (void*)(entity?.Handle ?? 0), entity is not null);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_cf406731((void*)__hosihikari_shim_handle, (void*)intersectTestBox.Handle, (void*)actualSurfaceOffset, withUnloadedChunks, (void*)(entity?.Handle ?? 0), entity is not null);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -202,47 +202,47 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
 
     public bool hasBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        return NativeMethods.TablePtr->C1.hs_method_47976e66((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_47976e66((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
     }
 
     public bool hasBorderBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        return NativeMethods.TablePtr->C1.hs_method_2e3b2448((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_2e3b2448((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
     }
 
     public bool hasChunk(global::Hosihikari.Binding.Bedrock.Interop.ChunkPos pos, bool serverSideOnly)
     {
-        return NativeMethods.TablePtr->C1.hs_method_ca06a51f((void*)__hosihikari_shim_handle, (void*)pos.Handle, serverSideOnly) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_ca06a51f((void*)__hosihikari_shim_handle, (void*)pos.Handle, serverSideOnly) != 0;
     }
 
     public bool hasChunksAt(global::Hosihikari.Binding.Bedrock.Interop.AABB bb, bool ignoreClientChunk)
     {
-        return NativeMethods.TablePtr->C1.hs_method_6c5b3ad4((void*)__hosihikari_shim_handle, (void*)bb.Handle, ignoreClientChunk) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_6c5b3ad4((void*)__hosihikari_shim_handle, (void*)bb.Handle, ignoreClientChunk) != 0;
     }
 
     public bool hasChunksAt(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, int r, bool ignoreClientChunk)
     {
-        return NativeMethods.TablePtr->C1.hs_method_39a4fa7e((void*)__hosihikari_shim_handle, (void*)pos.Handle, r, ignoreClientChunk) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_39a4fa7e((void*)__hosihikari_shim_handle, (void*)pos.Handle, r, ignoreClientChunk) != 0;
     }
 
     public bool hasChunksAt(global::Hosihikari.Binding.Bedrock.Interop.Bounds bounds, bool ignoreClientChunk)
     {
-        return NativeMethods.TablePtr->C1.hs_method_86a5365b((void*)__hosihikari_shim_handle, (void*)bounds.Handle, ignoreClientChunk) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_86a5365b((void*)__hosihikari_shim_handle, (void*)bounds.Handle, ignoreClientChunk) != 0;
     }
 
     public bool isInWall(global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos)
     {
-        return NativeMethods.TablePtr->C1.hs_method_7e872e66((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_7e872e66((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
     }
 
     public bool isUnderWater(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C1.hs_method_12376d05((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_12376d05((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
     }
 
     public bool shouldFireEvents(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk c)
     {
-        return NativeMethods.TablePtr->C1.hs_method_1a3c2909((void*)__hosihikari_shim_handle, (void*)c.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_1a3c2909((void*)__hosihikari_shim_handle, (void*)c.Handle) != 0;
     }
 
 
@@ -252,7 +252,7 @@ public sealed unsafe partial class IConstBlockSource : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_2476df8f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_2476df8f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

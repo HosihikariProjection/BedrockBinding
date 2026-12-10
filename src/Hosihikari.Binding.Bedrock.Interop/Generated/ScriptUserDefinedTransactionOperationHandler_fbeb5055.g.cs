@@ -90,9 +90,9 @@ public sealed unsafe partial class ScriptUserDefinedTransactionOperationHandler 
         get => (nint)NativeMethods.TablePtr->C1.hs_get_38bbbb59((void*)__hosihikari_shim_handle);
     }
 
-    public void onTransactionOperationEvent(nint evt, global::Hosihikari.Binding.Bedrock.Interop.Scripting.WeakLifetimeScope arg1)
+    public void onTransactionOperationEvent(global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.TransactionOperationEvent evt, global::Hosihikari.Binding.Bedrock.Interop.Scripting.WeakLifetimeScope arg1)
     {
-        NativeMethods.TablePtr->C1.hs_method_712aed94((void*)__hosihikari_shim_handle, (void*)evt, (void*)arg1.Handle);
+        NativeMethods.TablePtr->C1.hs_method_712aed94((void*)__hosihikari_shim_handle, (void*)evt.Handle, (void*)arg1.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Editor.ScriptModule.ScriptUserDefinedTransactionOperationHandler? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Editor.ScriptModule.ScriptUserDefinedTransactionOperationHandler arg0)

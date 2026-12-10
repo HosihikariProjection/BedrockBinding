@@ -66,7 +66,7 @@ public sealed unsafe partial class IGameTestListener : global::System.IDisposabl
 
     public static IGameTestListener? Create(global::Hosihikari.Binding.Bedrock.Interop.gametest.IGameTestListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_876ba4d7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_876ba4d7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,32 +78,32 @@ public sealed unsafe partial class IGameTestListener : global::System.IDisposabl
 
     public void onTestFailed(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance testInstance)
     {
-        NativeMethods.TablePtr->C4.hs_method_7c9f4d78((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
+        NativeMethods.TablePtr->C5.hs_method_7c9f4d78((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
     }
 
     public void onTestPassed(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance testInstance)
     {
-        NativeMethods.TablePtr->C4.hs_method_905af8b5((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
+        NativeMethods.TablePtr->C5.hs_method_905af8b5((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
     }
 
     public void onTestRetryFinished(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_f4c7564e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_f4c7564e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void onTestRetryStarted(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_c0a442fe((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_c0a442fe((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void onTestStarted(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_bc348f4c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_bc348f4c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void onTestStructureLoaded(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance test)
     {
-        NativeMethods.TablePtr->C4.hs_method_4abf7819((void*)__hosihikari_shim_handle, (void*)test.Handle);
+        NativeMethods.TablePtr->C5.hs_method_4abf7819((void*)__hosihikari_shim_handle, (void*)test.Handle);
     }
 
 
@@ -113,7 +113,7 @@ public sealed unsafe partial class IGameTestListener : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9244bd22((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9244bd22((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -58,7 +58,7 @@ public sealed unsafe partial class GroundTravelTypeSystem : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_15fe64cf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_15fe64cf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

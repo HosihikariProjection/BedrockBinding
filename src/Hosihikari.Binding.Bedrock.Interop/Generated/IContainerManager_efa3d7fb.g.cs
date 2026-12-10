@@ -42,7 +42,7 @@ public sealed unsafe partial class IContainerManager : global::System.IDisposabl
 
     public static IContainerManager? Create(global::Hosihikari.Binding.Bedrock.Interop.IContainerManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_962d1dd9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_962d1dd9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,22 +54,22 @@ public sealed unsafe partial class IContainerManager : global::System.IDisposabl
 
     public void broadcastChanges()
     {
-        NativeMethods.TablePtr->C1.hs_method_f334cd1b((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_f334cd1b((void*)__hosihikari_shim_handle);
     }
 
     public sbyte getContainerId()
     {
-        return NativeMethods.TablePtr->C1.hs_method_0747ebbb((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_0747ebbb((void*)__hosihikari_shim_handle);
     }
 
     public sbyte getContainerType()
     {
-        return NativeMethods.TablePtr->C1.hs_method_8a83abae((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_8a83abae((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemStack? getFullContainerSlot(int slot, global::Hosihikari.Binding.Bedrock.Interop.FullContainerName name)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0cdcbf0c((void*)__hosihikari_shim_handle, slot, (void*)name.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0cdcbf0c((void*)__hosihikari_shim_handle, slot, (void*)name.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -85,13 +85,13 @@ public sealed unsafe partial class IContainerManager : global::System.IDisposabl
     public int? getSelectedRecipeIndex()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C1.hs_method_a7720c81((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C2.hs_method_a7720c81((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (int?)null;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemStack? getSlot(int slot)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_fee45252((void*)__hosihikari_shim_handle, slot);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_fee45252((void*)__hosihikari_shim_handle, slot);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,37 +106,37 @@ public sealed unsafe partial class IContainerManager : global::System.IDisposabl
 
     public void serverInitItemStackIds()
     {
-        NativeMethods.TablePtr->C1.hs_method_97c1c9ec((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_97c1c9ec((void*)__hosihikari_shim_handle);
     }
 
     public void setContainerId(sbyte id)
     {
-        NativeMethods.TablePtr->C1.hs_method_d660590a((void*)__hosihikari_shim_handle, id);
+        NativeMethods.TablePtr->C2.hs_method_d660590a((void*)__hosihikari_shim_handle, id);
     }
 
     public void setContainerType(sbyte type)
     {
-        NativeMethods.TablePtr->C1.hs_method_ca7b683f((void*)__hosihikari_shim_handle, type);
+        NativeMethods.TablePtr->C2.hs_method_ca7b683f((void*)__hosihikari_shim_handle, type);
     }
 
     public void setData(int id, int value)
     {
-        NativeMethods.TablePtr->C1.hs_method_6c633b2b((void*)__hosihikari_shim_handle, id, value);
+        NativeMethods.TablePtr->C2.hs_method_6c633b2b((void*)__hosihikari_shim_handle, id, value);
     }
 
     public void setFullContainerSlot(int arg0, global::Hosihikari.Binding.Bedrock.Interop.FullContainerName arg1, global::Hosihikari.Binding.Bedrock.Interop.ItemStack arg2, bool arg3)
     {
-        NativeMethods.TablePtr->C1.hs_method_5fcefa57((void*)__hosihikari_shim_handle, arg0, (void*)arg1.Handle, (void*)arg2.Handle, arg3);
+        NativeMethods.TablePtr->C2.hs_method_5fcefa57((void*)__hosihikari_shim_handle, arg0, (void*)arg1.Handle, (void*)arg2.Handle, arg3);
     }
 
     public void setSelectedRecipeIndex(int recipeIndex, bool fromNetwork)
     {
-        NativeMethods.TablePtr->C1.hs_method_99105430((void*)__hosihikari_shim_handle, recipeIndex, fromNetwork);
+        NativeMethods.TablePtr->C2.hs_method_99105430((void*)__hosihikari_shim_handle, recipeIndex, fromNetwork);
     }
 
     public void setSlot(int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, bool fromNetwork)
     {
-        NativeMethods.TablePtr->C1.hs_method_b519b246((void*)__hosihikari_shim_handle, slot, (void*)item.Handle, fromNetwork);
+        NativeMethods.TablePtr->C2.hs_method_b519b246((void*)__hosihikari_shim_handle, slot, (void*)item.Handle, fromNetwork);
     }
 
 
@@ -146,7 +146,7 @@ public sealed unsafe partial class IContainerManager : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_efa3d7fb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_efa3d7fb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class IBlockCustomComponent : global::System.IDispo
 
     public static IBlockCustomComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.IBlockCustomComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ec8757a8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ec8757a8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IBlockCustomComponent : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.DynamicValue? getParameters()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_234aed80((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_234aed80((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,12 +65,12 @@ public sealed unsafe partial class IBlockCustomComponent : global::System.IDispo
 
     public bool hasPlayerInteractEvent()
     {
-        return NativeMethods.TablePtr->C3.hs_method_640b3d44((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_640b3d44((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool hasPlayerPlacingEvent()
     {
-        return NativeMethods.TablePtr->C3.hs_method_2d129131((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_2d129131((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -80,7 +80,7 @@ public sealed unsafe partial class IBlockCustomComponent : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a512cd76((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a512cd76((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

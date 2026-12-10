@@ -46,7 +46,7 @@ public sealed unsafe partial class GroupSizeSystem : global::System.IDisposable
 
     public static GroupSizeSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.GroupSizeSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_55302e82((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_55302e82((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class GroupSizeSystem : global::System.IDisposable
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C1.hs_method_03f1eb72((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C2.hs_method_03f1eb72((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -72,7 +72,7 @@ public sealed unsafe partial class GroupSizeSystem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_31d66e7f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_31d66e7f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

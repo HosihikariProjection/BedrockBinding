@@ -42,49 +42,49 @@ public sealed unsafe partial class LookAtTradingPlayerGoalDefinition : global::S
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5c618ac4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5c618ac4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5c618ac4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5c618ac4((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_00c45c47((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_00c45c47((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_00c45c47((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_00c45c47((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAngleOfViewX
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a4ff2cf7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a4ff2cf7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a4ff2cf7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a4ff2cf7((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAngleOfViewY
     {
-        get => NativeMethods.TablePtr->C3.hs_get_37f9800d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_37f9800d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_37f9800d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_37f9800d((void*)__hosihikari_shim_handle, value);
     }
 
     public float mLookDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2e6536a1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2e6536a1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2e6536a1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2e6536a1((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLookTime_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e061230c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e061230c((void*)__hosihikari_shim_handle);
     }
 
     public float mProbability
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e7c9b7d8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e7c9b7d8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e7c9b7d8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e7c9b7d8((void*)__hosihikari_shim_handle, value);
     }
 
     public static LookAtTradingPlayerGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_0.LookAtTradingPlayerGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_26b1aebb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_26b1aebb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class LookAtTradingPlayerGoalDefinition : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4992c93d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4992c93d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,32 +42,32 @@ public sealed unsafe partial class MoveToVillageGoalDefinition : global::System.
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1364536d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1364536d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1364536d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1364536d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_61ea0ab1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_61ea0ab1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_61ea0ab1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_61ea0ab1((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldownTimeout
     {
-        get => NativeMethods.TablePtr->C3.hs_get_78120548((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_78120548((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_78120548((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_78120548((void*)__hosihikari_shim_handle, value);
     }
 
     public float mGoalRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_75b5eac0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_75b5eac0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_75b5eac0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_75b5eac0((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_89ee8491((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_89ee8491((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_89ee8491((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_89ee8491((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -80,8 +80,8 @@ public sealed unsafe partial class MoveToVillageGoalDefinition : global::System.
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f6658dcd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f6658dcd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f6658dcd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f6658dcd((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -90,7 +90,7 @@ public sealed unsafe partial class MoveToVillageGoalDefinition : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8e2c2671((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8e2c2671((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

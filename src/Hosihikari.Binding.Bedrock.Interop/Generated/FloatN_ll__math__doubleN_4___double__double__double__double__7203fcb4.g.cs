@@ -42,7 +42,7 @@ public sealed unsafe partial class FloatN_ll__math__doubleN_4___double__double__
 
     public double angle(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_c667be8a((void*)__hosihikari_shim_handle, (void*)b);
+        return NativeMethods.TablePtr->C5.hs_method_c667be8a((void*)__hosihikari_shim_handle, (void*)b);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::doubleN<4>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -59,7 +59,7 @@ public sealed unsafe partial class FloatN_ll__math__doubleN_4___double__double__
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7203fcb4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7203fcb4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

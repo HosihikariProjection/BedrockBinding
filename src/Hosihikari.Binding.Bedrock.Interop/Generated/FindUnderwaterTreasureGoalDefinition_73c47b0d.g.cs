@@ -42,14 +42,14 @@ public sealed unsafe partial class FindUnderwaterTreasureGoalDefinition : global
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b329a46d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b329a46d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b329a46d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b329a46d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b6e83276((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b6e83276((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b6e83276((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b6e83276((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,20 +62,20 @@ public sealed unsafe partial class FindUnderwaterTreasureGoalDefinition : global
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a0f2de10((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a0f2de10((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a0f2de10((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a0f2de10((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4efc8a09((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4efc8a09((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4efc8a09((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4efc8a09((void*)__hosihikari_shim_handle, value);
     }
 
     public float mStopDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_15f5f2b9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_15f5f2b9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_15f5f2b9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_15f5f2b9((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -84,7 +84,7 @@ public sealed unsafe partial class FindUnderwaterTreasureGoalDefinition : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_73c47b0d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_73c47b0d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

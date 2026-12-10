@@ -50,7 +50,7 @@ public sealed unsafe partial class HoverTextColorItemComponent : global::System.
 
     public static HoverTextColorItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.HoverTextColorItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_568b9421((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_568b9421((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class HoverTextColorItemComponent : global::System.
 
     public void _initializeComponent(global::Hosihikari.Binding.Bedrock.Interop.ComponentItem owner)
     {
-        NativeMethods.TablePtr->C1.hs_method_83deefc6((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C2.hs_method_83deefc6((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,14 +72,14 @@ public sealed unsafe partial class HoverTextColorItemComponent : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mHoverTextColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ae4fff3a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ae4fff3a((void*)__hosihikari_shim_handle);
     }
 
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_cbebd253((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_cbebd253((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_cbebd253((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_cbebd253((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -88,7 +88,7 @@ public sealed unsafe partial class HoverTextColorItemComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_eff802aa((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_eff802aa((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

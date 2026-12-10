@@ -46,7 +46,7 @@ public sealed unsafe partial class PlayerBlockActionDataConstraint
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ConstraintDescription? doDescription(byte arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_dea4d64a((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_dea4d64a((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

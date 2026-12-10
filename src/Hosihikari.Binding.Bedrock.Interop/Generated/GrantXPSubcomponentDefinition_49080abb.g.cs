@@ -50,7 +50,7 @@ public sealed unsafe partial class GrantXPSubcomponentDefinition : global::Syste
 
     public static GrantXPSubcomponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.GrantXPSubcomponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_23965bf8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_23965bf8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,20 +66,20 @@ public sealed unsafe partial class GrantXPSubcomponentDefinition : global::Syste
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_5d689fd5((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_5d689fd5((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public int mMaxXPGranted
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a4e3f26b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a4e3f26b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a4e3f26b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a4e3f26b((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinXPGranted
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7df9ca3b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7df9ca3b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7df9ca3b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7df9ca3b((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class GrantXPSubcomponentDefinition : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_49080abb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_49080abb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

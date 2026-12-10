@@ -46,7 +46,7 @@ public sealed unsafe partial class BasicSerializerContext : global::System.IDisp
 
     public static BasicSerializerContext? Create(global::Hosihikari.Binding.Bedrock.Interop.cereal.BasicSerializerContext arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_50a985e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_50a985e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,32 +70,32 @@ public sealed unsafe partial class BasicSerializerContext : global::System.IDisp
 
     public byte mContextArea
     {
-        get => NativeMethods.TablePtr->C4.hs_get_679ed50f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_679ed50f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_679ed50f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_679ed50f((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mCurrentIndex
     {
-        get => NativeMethods.TablePtr->C4.hs_get_34e6ec8d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_34e6ec8d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_34e6ec8d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_34e6ec8d((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mErrorCodes
     {
-        get => NativeMethods.TablePtr->C4.hs_get_1f70bebb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_1f70bebb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_1f70bebb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_1f70bebb((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLog_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_db684323((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_db684323((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStack_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5f32eafa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5f32eafa((void*)__hosihikari_shim_handle);
     }
 
 
@@ -105,7 +105,7 @@ public sealed unsafe partial class BasicSerializerContext : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_97931f20((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_97931f20((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

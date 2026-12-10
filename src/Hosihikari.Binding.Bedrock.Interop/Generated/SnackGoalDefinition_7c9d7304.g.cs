@@ -42,14 +42,14 @@ public sealed unsafe partial class SnackGoalDefinition : global::System.IDisposa
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b89b4ed0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b89b4ed0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b89b4ed0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b89b4ed0((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_affa3e81((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_affa3e81((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_affa3e81((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_affa3e81((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class SnackGoalDefinition : global::System.IDisposa
 
     public static SnackGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.SnackGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4d799a47((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_4d799a47((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,26 +74,26 @@ public sealed unsafe partial class SnackGoalDefinition : global::System.IDisposa
 
     public float mCooldown
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e6089d49((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e6089d49((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e6089d49((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e6089d49((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldownMin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ad5de054((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ad5de054((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ad5de054((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ad5de054((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bc9994ef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bc9994ef((void*)__hosihikari_shim_handle);
     }
 
     public float mStopChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e4416121((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e4416121((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e4416121((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e4416121((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -103,7 +103,7 @@ public sealed unsafe partial class SnackGoalDefinition : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7c9d7304((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7c9d7304((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,14 +42,14 @@ public sealed unsafe partial class TakeBlockGoalDefinition : global::System.IDis
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_55a0908e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_55a0908e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_55a0908e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_55a0908e((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3325e834((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3325e834((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3325e834((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3325e834((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class TakeBlockGoalDefinition : global::System.IDis
 
     public static TakeBlockGoalDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4a0a90e7();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4a0a90e7();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,50 +94,50 @@ public sealed unsafe partial class TakeBlockGoalDefinition : global::System.IDis
 
     public bool mAffectedByGriefingRule
     {
-        get => NativeMethods.TablePtr->C3.hs_get_232a1d1b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_232a1d1b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_232a1d1b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_232a1d1b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCanTake_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_65ff7fcb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_65ff7fcb((void*)__hosihikari_shim_handle);
     }
 
     public float mChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4fe0f9be((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4fe0f9be((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4fe0f9be((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4fe0f9be((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnTake_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_639423fc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_639423fc((void*)__hosihikari_shim_handle);
     }
 
     public bool mRequiresLineOfSight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6b2fa584((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_6b2fa584((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6b2fa584((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_6b2fa584((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValidBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7b710b57((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7b710b57((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mXZRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8de681a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8de681a1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mYRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_16ac7b44((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_16ac7b44((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -146,7 +146,7 @@ public sealed unsafe partial class TakeBlockGoalDefinition : global::System.IDis
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.TakeBlockGoalDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.TakeBlockGoalDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_85d2b1ab((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_85d2b1ab((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -166,7 +166,7 @@ public sealed unsafe partial class TakeBlockGoalDefinition : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_167bd1da((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_167bd1da((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

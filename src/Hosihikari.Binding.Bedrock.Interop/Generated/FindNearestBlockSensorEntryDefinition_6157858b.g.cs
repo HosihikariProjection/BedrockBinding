@@ -50,7 +50,7 @@ public sealed unsafe partial class FindNearestBlockSensorEntryDefinition : globa
 
     public static FindNearestBlockSensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_74528637();
+        var handle = NativeMethods.TablePtr->C4.hs_create_74528637();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,31 +75,31 @@ public sealed unsafe partial class FindNearestBlockSensorEntryDefinition : globa
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockDescriptors_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9e8c41b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9e8c41b4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundBlockPosMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_96ad1e9f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_96ad1e9f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSearchBlockPosMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4ed24490((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4ed24490((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_087c48cb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_087c48cb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_087c48cb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_087c48cb((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2d1a7f2f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2d1a7f2f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2d1a7f2f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2d1a7f2f((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -108,7 +108,7 @@ public sealed unsafe partial class FindNearestBlockSensorEntryDefinition : globa
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.FindNearestBlockSensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.FindNearestBlockSensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4869299c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4869299c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class FindNearestBlockSensorEntryDefinition : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6157858b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6157858b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

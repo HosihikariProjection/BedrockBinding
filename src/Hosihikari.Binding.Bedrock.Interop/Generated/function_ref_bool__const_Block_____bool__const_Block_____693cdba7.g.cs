@@ -46,7 +46,7 @@ public sealed unsafe partial class function_ref_bool__const_Block_____bool__cons
 
     public bool operator_call(global::Hosihikari.Binding.Bedrock.Interop.Block args)
     {
-        return NativeMethods.TablePtr->C4.hs_method_19137a29((void*)__hosihikari_shim_handle, (void*)args.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_19137a29((void*)__hosihikari_shim_handle, (void*)args.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record returns are not supported by symbol dispatch.", false)]
@@ -59,7 +59,7 @@ public sealed unsafe partial class function_ref_bool__const_Block_____bool__cons
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_693cdba7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_693cdba7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

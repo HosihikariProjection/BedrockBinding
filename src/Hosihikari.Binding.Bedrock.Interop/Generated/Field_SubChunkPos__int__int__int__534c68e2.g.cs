@@ -42,17 +42,17 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public double distanceTo(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_d0e9becf((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_d0e9becf((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     public double distanceToSqr(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_4ae0ff4c((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_4ae0ff4c((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos? div(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5c78b7cf((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5c78b7cf((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public double dot(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_4bf9b6b9((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_4bf9b6b9((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<3>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -84,12 +84,12 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public double length()
     {
-        return NativeMethods.TablePtr->C4.hs_method_40c84ea8((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_40c84ea8((void*)__hosihikari_shim_handle);
     }
 
     public double lengthSqr()
     {
-        return NativeMethods.TablePtr->C4.hs_method_e0ee7867((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_e0ee7867((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<3>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -98,7 +98,7 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos? mul(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ea36587d((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ea36587d((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos? operator_multiply(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e3370113((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e3370113((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos? operator_operator___9a9cad5f(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_9a9cad5f((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9a9cad5f((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos? operator_divide(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e61e1af6((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e61e1af6((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,7 +142,7 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos? operator_operator___0fe69d6b(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0fe69d6b((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0fe69d6b((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,22 +153,22 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
 
     public bool operator_less(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_969cf179((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_969cf179((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_less_equal(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_5e0224d3((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_5e0224d3((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_greater(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_619a4a36((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_619a4a36((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_greater_equal(global::Hosihikari.Binding.Bedrock.Interop.SubChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_2014e076((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_2014e076((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public void Dispose()
@@ -177,7 +177,7 @@ public sealed unsafe partial class Field_SubChunkPos__int__int__int_ : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_534c68e2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_534c68e2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class FindNearestTemptingPlayerSensorEntryDefinitio
 
     public static FindNearestTemptingPlayerSensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c42f0423();
+        var handle = NativeMethods.TablePtr->C4.hs_create_c42f0423();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,36 +75,36 @@ public sealed unsafe partial class FindNearestTemptingPlayerSensorEntryDefinitio
     // The native field type is not projected; this is the address of the field storage.
     public nint mSearchPosMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_83b79294((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_83b79294((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSearchRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b6ec5d85((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b6ec5d85((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_674dabe9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_674dabe9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTemptingItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f1f26e25((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f1f26e25((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTemptingPlayerMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_57aaea59((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_57aaea59((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.FindNearestTemptingPlayerSensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.FindNearestTemptingPlayerSensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_640e04ea((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_640e04ea((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class FindNearestTemptingPlayerSensorEntryDefinitio
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_57356be9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_57356be9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

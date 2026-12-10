@@ -50,7 +50,7 @@ public sealed unsafe partial class DeprecatedDefinitionEvent : global::System.ID
 
     public static DeprecatedDefinitionEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_0f6b036d();
+        var handle = NativeMethods.TablePtr->C4.hs_create_0f6b036d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,37 +67,37 @@ public sealed unsafe partial class DeprecatedDefinitionEvent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mChildren_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5ff74d25((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5ff74d25((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCondition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a93e34e0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a93e34e0((void*)__hosihikari_shim_handle);
     }
 
     public float mProbability
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7c4f24a5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7c4f24a5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7c4f24a5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7c4f24a5((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mResponses_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b1181aa8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b1181aa8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTrigger_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4c6b7a66((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4c6b7a66((void*)__hosihikari_shim_handle);
     }
 
     public int mType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_79999cb2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_79999cb2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_79999cb2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_79999cb2((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -115,7 +115,7 @@ public sealed unsafe partial class DeprecatedDefinitionEvent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8e87ac4b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8e87ac4b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

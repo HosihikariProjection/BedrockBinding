@@ -46,7 +46,7 @@ public sealed unsafe partial class HasPropertyFilter : global::System.IDisposabl
 
     public static HasPropertyFilter? Create(global::Hosihikari.Binding.Bedrock.Interop.HasPropertyFilter arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_7413ea3e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_7413ea3e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,20 +58,20 @@ public sealed unsafe partial class HasPropertyFilter : global::System.IDisposabl
 
     public bool mInverted
     {
-        get => NativeMethods.TablePtr->C1.hs_get_77366bfe((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_77366bfe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_77366bfe((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_77366bfe((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPropertyName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2b2cda6b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2b2cda6b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4329b036((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4329b036((void*)__hosihikari_shim_handle);
     }
 
 
@@ -81,7 +81,7 @@ public sealed unsafe partial class HasPropertyFilter : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_a9314ae0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_a9314ae0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

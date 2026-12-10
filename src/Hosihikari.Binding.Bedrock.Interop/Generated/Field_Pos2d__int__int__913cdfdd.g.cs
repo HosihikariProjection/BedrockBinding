@@ -42,17 +42,17 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public double distanceTo(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_0a584c43((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_0a584c43((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     public double distanceToSqr(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_9b86c755((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_9b86c755((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Pos2d? div(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_697df019((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_697df019((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public double dot(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_6d3709fe((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_6d3709fe((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<2>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -84,12 +84,12 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public double length()
     {
-        return NativeMethods.TablePtr->C4.hs_method_dd307441((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_dd307441((void*)__hosihikari_shim_handle);
     }
 
     public double lengthSqr()
     {
-        return NativeMethods.TablePtr->C4.hs_method_c7ad659c((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_c7ad659c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<2>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -98,7 +98,7 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.Pos2d? mul(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d3e2441a((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d3e2441a((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.Pos2d? operator_multiply(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ce6a3751((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ce6a3751((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.Pos2d? operator_operator___0a17a7ff(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0a17a7ff((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0a17a7ff((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.Pos2d? operator_divide(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c71b1b89((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c71b1b89((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,7 +142,7 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.Pos2d? operator_operator___bcad5542(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_bcad5542((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bcad5542((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,22 +153,22 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
 
     public bool operator_less(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_5621a43c((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_5621a43c((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_less_equal(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_6db14764((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_6db14764((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_greater(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_8dfea9eb((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_8dfea9eb((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_greater_equal(global::Hosihikari.Binding.Bedrock.Interop.Pos2d b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_ebae096b((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_ebae096b((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public void Dispose()
@@ -177,7 +177,7 @@ public sealed unsafe partial class Field_Pos2d__int__int_ : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_913cdfdd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_913cdfdd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

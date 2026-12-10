@@ -46,7 +46,7 @@ public sealed unsafe partial class GoalSelectorSystem : global::System.IDisposab
 
     public static GoalSelectorSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.GoalSelectorSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2b7e4045((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_2b7e4045((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,12 +58,12 @@ public sealed unsafe partial class GoalSelectorSystem : global::System.IDisposab
 
     public static void _tickGoalSelectorComponent(global::Hosihikari.Binding.Bedrock.Interop.ActorOwnerComponent actorOwnerComponent)
     {
-        NativeMethods.TablePtr->C1.hs_method_e394cbae((void*)actorOwnerComponent.Handle);
+        NativeMethods.TablePtr->C2.hs_method_e394cbae((void*)actorOwnerComponent.Handle);
     }
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C1.hs_method_c4a5a79b((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C2.hs_method_c4a5a79b((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class GoalSelectorSystem : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_7265322c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_7265322c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

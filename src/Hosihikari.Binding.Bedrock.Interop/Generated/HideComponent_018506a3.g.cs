@@ -46,14 +46,14 @@ public sealed unsafe partial class HideComponent : global::System.IDisposable
 
     public bool mIsInRaid
     {
-        get => NativeMethods.TablePtr->C1.hs_get_fe5169eb((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_fe5169eb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_fe5169eb((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_fe5169eb((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mReactToBell
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a49eb2d7((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_a49eb2d7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_a49eb2d7((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_a49eb2d7((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class HideComponent : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_018506a3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_018506a3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

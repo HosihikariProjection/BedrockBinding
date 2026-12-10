@@ -42,7 +42,7 @@ public sealed unsafe partial class IPlayerDeathManagerProxy : global::System.IDi
 
     public static IPlayerDeathManagerProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.IPlayerDeathManagerProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_916913e5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_916913e5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IPlayerDeathManagerProxy : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? fetchActor(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID actorUniqueID)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_99287f2f((void*)__hosihikari_shim_handle, (void*)actorUniqueID.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_99287f2f((void*)__hosihikari_shim_handle, (void*)actorUniqueID.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,12 +65,12 @@ public sealed unsafe partial class IPlayerDeathManagerProxy : global::System.IDi
 
     public void onWorldOwnerHasDied()
     {
-        NativeMethods.TablePtr->C1.hs_method_9face91d((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_9face91d((void*)__hosihikari_shim_handle);
     }
 
     public bool shouldShowDeathMessages()
     {
-        return NativeMethods.TablePtr->C1.hs_method_b5614c7d((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_b5614c7d((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -80,7 +80,7 @@ public sealed unsafe partial class IPlayerDeathManagerProxy : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_7d1e749c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_7d1e749c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

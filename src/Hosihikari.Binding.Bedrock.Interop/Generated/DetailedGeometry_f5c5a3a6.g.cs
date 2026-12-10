@@ -54,7 +54,7 @@ public sealed unsafe partial class DetailedGeometry : global::System.IDisposable
 
     public static DetailedGeometry? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_52772d3a();
+        var handle = NativeMethods.TablePtr->C4.hs_create_52772d3a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,43 +75,43 @@ public sealed unsafe partial class DetailedGeometry : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoneVisibilities_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e488772((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e488772((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCullingLayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9286d8a8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9286d8a8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCullingName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e1c76711((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e1c76711((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCullingShapeName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b436303a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b436303a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGeometryName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2ea64361((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2ea64361((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNWayVisualRotation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_609ccd72((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_609ccd72((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUVsLocked_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dbaf571a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dbaf571a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -133,7 +133,7 @@ public sealed unsafe partial class DetailedGeometry : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f5c5a3a6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f5c5a3a6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

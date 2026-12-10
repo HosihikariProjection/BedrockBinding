@@ -42,19 +42,19 @@ public sealed unsafe partial class GoAndGiveItemsToOwnerGoalDefinition : global:
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2142e443((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2142e443((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2142e443((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2142e443((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7cbf7c85((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7cbf7c85((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7cbf7c85((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7cbf7c85((void*)__hosihikari_shim_handle, value);
     }
 
     public static GoAndGiveItemsToOwnerGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.GoAndGiveItemsToOwnerGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_72e88fc3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_72e88fc3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,37 +75,37 @@ public sealed unsafe partial class GoAndGiveItemsToOwnerGoalDefinition : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnItemThrowTriggers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_65b13694((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_65b13694((void*)__hosihikari_shim_handle);
     }
 
     public float mReachMobDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ba64f693((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ba64f693((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ba64f693((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ba64f693((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRunSpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_80131131((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_80131131((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_80131131((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_80131131((void*)__hosihikari_shim_handle, value);
     }
 
     public float mThrowForce
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d6dd258a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d6dd258a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d6dd258a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d6dd258a((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mThrowSound
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0d01aaee((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0d01aaee((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0d01aaee((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0d01aaee((void*)__hosihikari_shim_handle, value);
     }
 
     public float mVerticalThrowMul
     {
-        get => NativeMethods.TablePtr->C3.hs_get_48d9c697((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_48d9c697((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_48d9c697((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_48d9c697((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -115,7 +115,7 @@ public sealed unsafe partial class GoAndGiveItemsToOwnerGoalDefinition : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e3286966((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e3286966((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

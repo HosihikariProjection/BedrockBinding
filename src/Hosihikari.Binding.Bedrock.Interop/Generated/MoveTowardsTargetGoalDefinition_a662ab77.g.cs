@@ -42,14 +42,14 @@ public sealed unsafe partial class MoveTowardsTargetGoalDefinition : global::Sys
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b602691c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b602691c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b602691c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b602691c((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3a1076da((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3a1076da((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3a1076da((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3a1076da((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,14 +62,14 @@ public sealed unsafe partial class MoveTowardsTargetGoalDefinition : global::Sys
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_70e7e40e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_70e7e40e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_70e7e40e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_70e7e40e((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWithin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5a4ceb88((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5a4ceb88((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5a4ceb88((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5a4ceb88((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -78,7 +78,7 @@ public sealed unsafe partial class MoveTowardsTargetGoalDefinition : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a662ab77((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a662ab77((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

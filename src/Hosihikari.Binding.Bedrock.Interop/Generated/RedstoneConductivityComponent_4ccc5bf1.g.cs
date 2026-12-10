@@ -58,14 +58,14 @@ public sealed unsafe partial class RedstoneConductivityComponent : global::Syste
 
     public bool mAllowsWireToStepDown
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d5c629e3((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_d5c629e3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d5c629e3((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_d5c629e3((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mRedstoneConductor
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f0b79775((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_f0b79775((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f0b79775((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_f0b79775((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -74,7 +74,7 @@ public sealed unsafe partial class RedstoneConductivityComponent : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4ccc5bf1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4ccc5bf1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

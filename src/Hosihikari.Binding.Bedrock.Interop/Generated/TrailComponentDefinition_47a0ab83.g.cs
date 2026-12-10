@@ -58,7 +58,7 @@ public sealed unsafe partial class TrailComponentDefinition : global::System.IDi
 
     public static TrailComponentDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_718c09d0();
+        var handle = NativeMethods.TablePtr->C4.hs_create_718c09d0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,37 +79,37 @@ public sealed unsafe partial class TrailComponentDefinition : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlocksToReplace_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_777a69c5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_777a69c5((void*)__hosihikari_shim_handle);
     }
 
     public bool mForceReplaceMatchedBlocks
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9d2b5069((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_9d2b5069((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9d2b5069((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_9d2b5069((void*)__hosihikari_shim_handle, value);
     }
 
     public int mRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e1429f5a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e1429f5a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e1429f5a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e1429f5a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mReplacementBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f2029873((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f2029873((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSpawnCondition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a8485830((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a8485830((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSpawnOffset_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0c0dca22((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0c0dca22((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -118,7 +118,7 @@ public sealed unsafe partial class TrailComponentDefinition : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.TrailComponentDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.TrailComponentDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_86b1b194((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_86b1b194((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,7 +138,7 @@ public sealed unsafe partial class TrailComponentDefinition : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_47a0ab83((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_47a0ab83((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

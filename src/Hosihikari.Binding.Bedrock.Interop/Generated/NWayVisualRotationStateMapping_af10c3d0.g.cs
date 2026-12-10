@@ -50,7 +50,7 @@ public sealed unsafe partial class NWayVisualRotationStateMapping : global::Syst
 
     public static NWayVisualRotationStateMapping? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d0d3ed14();
+        var handle = NativeMethods.TablePtr->C4.hs_create_d0d3ed14();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,19 +67,19 @@ public sealed unsafe partial class NWayVisualRotationStateMapping : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mXStateName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d5465956((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d5465956((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mYStateName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ef586aa3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ef586aa3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mZStateName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3173a842((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3173a842((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -101,7 +101,7 @@ public sealed unsafe partial class NWayVisualRotationStateMapping : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_af10c3d0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_af10c3d0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

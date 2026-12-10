@@ -42,7 +42,7 @@ public sealed unsafe partial class IScriptPluginSourceEnumerator : global::Syste
 
     public static IScriptPluginSourceEnumerator? Create(global::Hosihikari.Binding.Bedrock.Interop.IScriptPluginSourceEnumerator arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_78c97e89((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_78c97e89((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IScriptPluginSourceEnumerator : global::Syste
 
     public nint? getPluginSources()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_fe41d765((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_fe41d765((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class IScriptPluginSourceEnumerator : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_448db917((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_448db917((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

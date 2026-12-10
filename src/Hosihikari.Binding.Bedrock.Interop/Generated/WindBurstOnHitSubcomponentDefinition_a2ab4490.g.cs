@@ -54,7 +54,7 @@ public sealed unsafe partial class WindBurstOnHitSubcomponentDefinition : global
 
     public static WindBurstOnHitSubcomponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.WindBurstOnHitSubcomponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_76ceaef8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_76ceaef8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class WindBurstOnHitSubcomponentDefinition : global
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_70086b0d((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_70086b0d((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class WindBurstOnHitSubcomponentDefinition : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a2ab4490((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a2ab4490((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

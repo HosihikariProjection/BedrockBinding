@@ -42,38 +42,38 @@ public sealed unsafe partial class TimerActorFlag2GoalDefinition : global::Syste
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9008ae2f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9008ae2f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9008ae2f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9008ae2f((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_267f3c78((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_267f3c78((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_267f3c78((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_267f3c78((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCooldownRangeSeconds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d4e35529((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d4e35529((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationRangeSeconds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7741cb24((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7741cb24((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnEndEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c59106f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c59106f2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnStartEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_79ccb7af((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_79ccb7af((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -82,7 +82,7 @@ public sealed unsafe partial class TimerActorFlag2GoalDefinition : global::Syste
 
     public static TimerActorFlag2GoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_0.TimerActorFlag2GoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_176991b8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_176991b8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class TimerActorFlag2GoalDefinition : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e98c3c5e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e98c3c5e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

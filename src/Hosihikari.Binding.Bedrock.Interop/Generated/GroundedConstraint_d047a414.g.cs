@@ -42,7 +42,7 @@ public sealed unsafe partial class GroundedConstraint : global::System.IDisposab
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate structure, int groundLevel)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b439eabb((void*)__hosihikari_shim_handle, (void*)structure.Handle, groundLevel);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b439eabb((void*)__hosihikari_shim_handle, (void*)structure.Handle, groundLevel);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,12 +53,12 @@ public sealed unsafe partial class GroundedConstraint : global::System.IDisposab
 
     public bool _isSatisfied(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockPos structurePos, nint structureRot, global::Hosihikari.Binding.Bedrock.Interop.BlockPos centeringOffset)
     {
-        return NativeMethods.TablePtr->C1.hs_method_a79232f0((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)structurePos.Handle, (void*)structureRot, (void*)centeringOffset.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_a79232f0((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)structurePos.Handle, (void*)structureRot, (void*)centeringOffset.Handle) != 0;
     }
 
     public static GroundedConstraint? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d73538ea();
+        var handle = NativeMethods.TablePtr->C2.hs_create_d73538ea();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class GroundedConstraint : global::System.IDisposab
 
     public static GroundedConstraint? Create(global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate structure, int groundLevel)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b9ba1951((void*)structure.Handle, groundLevel);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b9ba1951((void*)structure.Handle, groundLevel);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class GroundedConstraint : global::System.IDisposab
 
     public static GroundedConstraint? Create(global::Hosihikari.Binding.Bedrock.Interop.GroundedConstraint arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_f9c74337((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_f9c74337((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,13 +94,13 @@ public sealed unsafe partial class GroundedConstraint : global::System.IDisposab
 
     public bool isSatisfied(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockPos structurePos, nint structureRot, global::Hosihikari.Binding.Bedrock.Interop.BlockPos centeringOffset)
     {
-        return NativeMethods.TablePtr->C1.hs_method_3eae097e((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)structurePos.Handle, (void*)structureRot, (void*)centeringOffset.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_3eae097e((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)structurePos.Handle, (void*)structureRot, (void*)centeringOffset.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundationOffsets_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3f9c773d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3f9c773d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -110,7 +110,7 @@ public sealed unsafe partial class GroundedConstraint : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_d047a414((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_d047a414((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,19 +42,19 @@ public sealed unsafe partial class ITreeFeature : global::System.IDisposable
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C1.hs_get_66c3c2f8((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_66c3c2f8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_66c3c2f8((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_66c3c2f8((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C1.hs_get_15ee8841((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_15ee8841((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_15ee8841((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_15ee8841((void*)__hosihikari_shim_handle, value);
     }
 
     public static ITreeFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.ITreeFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9cfd1016((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_9cfd1016((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,31 +71,31 @@ public sealed unsafe partial class ITreeFeature : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mCanopy_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b80b78cf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b80b78cf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRoots_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_dc9ad1be((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_dc9ad1be((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeParams_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b22068a8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b22068a8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTrunk_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e2dd5b87((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e2dd5b87((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d033c5fc((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d033c5fc((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class ITreeFeature : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0cb56ccf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0cb56ccf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

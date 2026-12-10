@@ -43,7 +43,7 @@ public sealed unsafe partial class WorldSessionEndPoint : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8bddf66c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8bddf66c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -68,7 +68,7 @@ public sealed unsafe partial class WorldSessionEndPoint : global::System.IDispos
 
     public static WorldSessionEndPoint? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_9f238416();
+        var handle = NativeMethods.TablePtr->C5.hs_create_9f238416();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,7 +80,7 @@ public sealed unsafe partial class WorldSessionEndPoint : global::System.IDispos
 
     public static WorldSessionEndPoint? Create(global::Hosihikari.Binding.Bedrock.Interop.WorldSessionEndPoint arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_040d8271((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_040d8271((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,39 +92,39 @@ public sealed unsafe partial class WorldSessionEndPoint : global::System.IDispos
 
     public void flush()
     {
-        NativeMethods.TablePtr->C4.hs_method_2638af78((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_2638af78((void*)__hosihikari_shim_handle);
     }
 
     public bool isEnabled()
     {
-        return NativeMethods.TablePtr->C4.hs_method_99c52ca5((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_99c52ca5((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void log(uint area, uint level, nint message)
     {
-        NativeMethods.TablePtr->C4.hs_method_8d19231a((void*)__hosihikari_shim_handle, area, level, (void*)message);
+        NativeMethods.TablePtr->C5.hs_method_8d19231a((void*)__hosihikari_shim_handle, area, level, (void*)message);
     }
 
     public bool logOnlyOnce()
     {
-        return NativeMethods.TablePtr->C4.hs_method_a7e1ba75((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_a7e1ba75((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4ec654_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3c889cc0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3c889cc0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5ccb44_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9ab5f965((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9ab5f965((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldSessionEndPoint? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WorldSessionEndPoint arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2c728e35((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2c728e35((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -135,7 +135,7 @@ public sealed unsafe partial class WorldSessionEndPoint : global::System.IDispos
 
     public void setEnabled(bool newState)
     {
-        NativeMethods.TablePtr->C4.hs_method_74304046((void*)__hosihikari_shim_handle, newState);
+        NativeMethods.TablePtr->C5.hs_method_74304046((void*)__hosihikari_shim_handle, newState);
     }
 
 
@@ -145,7 +145,7 @@ public sealed unsafe partial class WorldSessionEndPoint : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_43cfb96a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_43cfb96a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

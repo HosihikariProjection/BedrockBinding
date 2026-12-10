@@ -42,7 +42,7 @@ public sealed unsafe partial class TextureSource : global::System.IDisposable
 
     public static TextureSource? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4abe9705();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4abe9705();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class TextureSource : global::System.IDisposable
 
     public static TextureSource? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.PersonaPieceMetaDef.TextureSource arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7154edb6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7154edb6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,31 +67,31 @@ public sealed unsafe partial class TextureSource : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mAnimated_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_33e2da32((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_33e2da32((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFrames_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_754eccc7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_754eccc7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTexture_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aee7f2f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aee7f2f1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTintMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6f0e2cf5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6f0e2cf5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUseFaceUv_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c686c574((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c686c574((void*)__hosihikari_shim_handle);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class TextureSource : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9e1cd089((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9e1cd089((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class CropArchetype : global::System.IDisposable
 
     public static CropArchetype? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_cb29be88();
+        var handle = NativeMethods.TablePtr->C4.hs_create_cb29be88();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,61 +67,61 @@ public sealed unsafe partial class CropArchetype : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mGrowsIntoBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d88e594d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d88e594d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGrowsIntoFeature_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4b211572((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4b211572((void*)__hosihikari_shim_handle);
     }
 
     public float mGrowthPointsThreshold
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2c6f309e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2c6f309e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2c6f309e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2c6f309e((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxAge
     {
-        get => NativeMethods.TablePtr->C3.hs_get_370c2927((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_370c2927((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_370c2927((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_370c2927((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxBonemealAgeIncrease
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d49f3205((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d49f3205((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d49f3205((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d49f3205((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinBonemealAgeIncrease
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a2b409f0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a2b409f0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a2b409f0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a2b409f0((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinGrowthLightLevel
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ec0afe48((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ec0afe48((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ec0afe48((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ec0afe48((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinSurvivalLightLevel
     {
-        get => NativeMethods.TablePtr->C3.hs_get_41fc13b0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_41fc13b0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_41fc13b0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_41fc13b0((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlacementSurface_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4e87f054((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4e87f054((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeedItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3d225984((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3d225984((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -143,7 +143,7 @@ public sealed unsafe partial class CropArchetype : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e0a954a7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e0a954a7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

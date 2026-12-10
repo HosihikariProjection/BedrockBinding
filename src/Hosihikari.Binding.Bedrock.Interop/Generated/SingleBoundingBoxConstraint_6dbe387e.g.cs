@@ -54,7 +54,7 @@ public sealed unsafe partial class SingleBoundingBoxConstraint : global::System.
 
     public static SingleBoundingBoxConstraint? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.SingleBoundingBoxConstraint arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5eb58277((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5eb58277((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class SingleBoundingBoxConstraint : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ConstraintDescription? doDescription(byte arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_6340b52b((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6340b52b((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,13 +78,13 @@ public sealed unsafe partial class SingleBoundingBoxConstraint : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaxBounds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_52ee0be6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_52ee0be6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMinBounds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5d98e8d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5d98e8d2((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -98,7 +98,7 @@ public sealed unsafe partial class SingleBoundingBoxConstraint : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6dbe387e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6dbe387e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

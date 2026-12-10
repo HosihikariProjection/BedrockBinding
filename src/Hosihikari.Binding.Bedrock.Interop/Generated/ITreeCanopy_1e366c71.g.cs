@@ -42,7 +42,7 @@ public sealed unsafe partial class ITreeCanopy : global::System.IDisposable
 
     public static ITreeCanopy? Create(global::Hosihikari.Binding.Bedrock.Interop.ITreeCanopy arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_66f0f809((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_66f0f809((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ITreeCanopy : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_1e366c71((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_1e366c71((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

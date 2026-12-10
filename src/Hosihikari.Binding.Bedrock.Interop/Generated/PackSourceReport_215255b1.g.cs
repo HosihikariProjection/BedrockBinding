@@ -58,7 +58,7 @@ public sealed unsafe partial class PackSourceReport : global::System.IDisposable
 
     public static PackSourceReport? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_bf2191a9();
+        var handle = NativeMethods.TablePtr->C3.hs_create_bf2191a9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class PackSourceReport : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk99296d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_615c3601((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_615c3601((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -104,7 +104,7 @@ public sealed unsafe partial class PackSourceReport : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.PackSourceReport? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PackSourceReport arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_2e67041f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2e67041f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class PackSourceReport : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_215255b1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_215255b1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

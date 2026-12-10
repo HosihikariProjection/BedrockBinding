@@ -42,7 +42,7 @@ public sealed unsafe partial class IPhotoManagerConnector : global::System.IDisp
 
     public static IPhotoManagerConnector? Create(global::Hosihikari.Binding.Bedrock.Interop.IPhotoManagerConnector arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e3daaa88((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e3daaa88((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class IPhotoManagerConnector : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_a42c0cac((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_a42c0cac((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

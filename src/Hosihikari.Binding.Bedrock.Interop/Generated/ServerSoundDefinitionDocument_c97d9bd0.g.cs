@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerSoundDefinitionDocument : global::Syste
 
     public static ServerSoundDefinitionDocument? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.Sound.ServerSoundDefinitionDocument arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4599779f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_4599779f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ServerSoundDefinitionDocument : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mServerSoundDefinitions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c90ac978((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c90ac978((void*)__hosihikari_shim_handle);
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class ServerSoundDefinitionDocument : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c97d9bd0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c97d9bd0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

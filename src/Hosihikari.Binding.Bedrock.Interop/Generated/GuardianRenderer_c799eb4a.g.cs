@@ -46,7 +46,7 @@ public sealed unsafe partial class GuardianRenderer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_c799eb4a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_c799eb4a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

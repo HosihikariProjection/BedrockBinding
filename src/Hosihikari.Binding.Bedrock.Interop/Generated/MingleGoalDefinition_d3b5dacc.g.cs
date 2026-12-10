@@ -42,37 +42,37 @@ public sealed unsafe partial class MingleGoalDefinition : global::System.IDispos
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_62110860((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_62110860((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_62110860((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_62110860((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_59c5c380((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_59c5c380((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_59c5c380((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_59c5c380((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldownTimeout
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c2eb4577((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c2eb4577((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c2eb4577((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c2eb4577((void*)__hosihikari_shim_handle, value);
     }
 
     public float mGoalRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e9b4e062((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e9b4e062((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e9b4e062((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e9b4e062((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_be408297((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_be408297((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_be408297((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_be408297((void*)__hosihikari_shim_handle, value);
     }
 
     public static MingleGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.MingleGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c9e5f9fd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c9e5f9fd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,39 +92,39 @@ public sealed unsafe partial class MingleGoalDefinition : global::System.IDispos
 
     public float mCooldown
     {
-        get => NativeMethods.TablePtr->C3.hs_get_05124560((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_05124560((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_05124560((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_05124560((void*)__hosihikari_shim_handle, value);
     }
 
     public float mDuration
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e81a1775((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e81a1775((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e81a1775((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e81a1775((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMingleDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_18b28304((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_18b28304((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_18b28304((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_18b28304((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMinglePartnerType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_451564fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_451564fd((void*)__hosihikari_shim_handle);
     }
 
     public int mPOIType_764292f7
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3b1102d2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3b1102d2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3b1102d2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3b1102d2((void*)__hosihikari_shim_handle, value);
     }
 
 
     public int mPOIType_4060fbc0
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4869ed71((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4869ed71((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4869ed71((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4869ed71((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -133,7 +133,7 @@ public sealed unsafe partial class MingleGoalDefinition : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d3b5dacc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d3b5dacc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

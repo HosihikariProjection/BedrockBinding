@@ -50,7 +50,7 @@ public sealed unsafe partial class FindJumpableBlockSensorEntryDefinition : glob
 
     public static FindJumpableBlockSensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ef9c5ede();
+        var handle = NativeMethods.TablePtr->C4.hs_create_ef9c5ede();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,54 +75,54 @@ public sealed unsafe partial class FindJumpableBlockSensorEntryDefinition : glob
     // The native field type is not projected; this is the address of the field storage.
     public nint mJumpVelocityMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_16a8760d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_16a8760d((void*)__hosihikari_shim_handle);
     }
 
     public float mMaxVelocity
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4e6326b9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4e6326b9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4e6326b9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4e6326b9((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mMinDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f18db8f5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f18db8f5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f18db8f5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f18db8f5((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mMinPathLength
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7ad2e545((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7ad2e545((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7ad2e545((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7ad2e545((void*)__hosihikari_shim_handle, value);
     }
 
     public float mScaleFactor
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6659c79c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6659c79c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6659c79c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6659c79c((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_51df5ceb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_51df5ceb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_51df5ceb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_51df5ceb((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1ef8b0ca((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1ef8b0ca((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1ef8b0ca((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1ef8b0ca((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetBlockPosMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f49c77b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f49c77b8((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.FindJumpableBlockSensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.FindJumpableBlockSensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_65bc62c5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_65bc62c5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,7 +138,7 @@ public sealed unsafe partial class FindJumpableBlockSensorEntryDefinition : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_927a2e55((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_927a2e55((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

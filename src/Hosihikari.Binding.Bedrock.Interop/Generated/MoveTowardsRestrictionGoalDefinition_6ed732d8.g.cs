@@ -42,14 +42,14 @@ public sealed unsafe partial class MoveTowardsRestrictionGoalDefinition : global
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2343d547((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2343d547((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2343d547((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2343d547((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ec25bf6c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ec25bf6c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ec25bf6c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ec25bf6c((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,8 +58,8 @@ public sealed unsafe partial class MoveTowardsRestrictionGoalDefinition : global
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2665b30f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2665b30f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2665b30f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2665b30f((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -68,7 +68,7 @@ public sealed unsafe partial class MoveTowardsRestrictionGoalDefinition : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6ed732d8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6ed732d8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class InRangeOfBlockSensorEntryDefinition : global:
 
     public static InRangeOfBlockSensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a01959a0();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a01959a0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,31 +75,31 @@ public sealed unsafe partial class InRangeOfBlockSensorEntryDefinition : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mInRangeEventName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d3b7097c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d3b7097c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOutOfRangeEventName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e51d25c5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e51d25c5((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fce7a269((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_fce7a269((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fce7a269((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_fce7a269((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d60c06fd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d60c06fd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d60c06fd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d60c06fd((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetPositionMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8dcfe9b0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8dcfe9b0((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -108,7 +108,7 @@ public sealed unsafe partial class InRangeOfBlockSensorEntryDefinition : global:
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.InRangeOfBlockSensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.InRangeOfBlockSensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f21003c3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f21003c3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class InRangeOfBlockSensorEntryDefinition : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_757fd171((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_757fd171((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

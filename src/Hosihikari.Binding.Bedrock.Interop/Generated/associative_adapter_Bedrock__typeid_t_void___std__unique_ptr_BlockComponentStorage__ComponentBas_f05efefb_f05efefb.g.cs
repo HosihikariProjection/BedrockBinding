@@ -42,7 +42,7 @@ public sealed unsafe partial class associative_adapter_Bedrock__typeid_t_void___
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.associative_adapter_Bedrock__typeid_t_void___std__unique_ptr_BlockCompon_3d58a188.iterator_impl_std___Vector_const_iterator_std___Vector_val_std___Simple_types_Bedrock__typeid_t__30eeaff9? begin_d4425280()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d4425280((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d4425280((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class associative_adapter_Bedrock__typeid_t_void___
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.associative_adapter_Bedrock__typeid_t_void___std__unique_ptr_BlockCompon_3d58a188.iterator_impl_std___Vector_iterator_std___Vector_val_std___Simple_types_Bedrock__typeid_t_void___35ccfb98? begin_3ea0ceef()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3ea0ceef((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3ea0ceef((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class associative_adapter_Bedrock__typeid_t_void___
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.associative_adapter_Bedrock__typeid_t_void___std__unique_ptr_BlockCompon_3d58a188.iterator_impl_std___Vector_const_iterator_std___Vector_val_std___Simple_types_Bedrock__typeid_t__30eeaff9? cbegin()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f36b702f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f36b702f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class associative_adapter_Bedrock__typeid_t_void___
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.associative_adapter_Bedrock__typeid_t_void___std__unique_ptr_BlockCompon_3d58a188.iterator_impl_std___Vector_const_iterator_std___Vector_val_std___Simple_types_Bedrock__typeid_t__30eeaff9? cend()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ed75a5ad((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ed75a5ad((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class associative_adapter_Bedrock__typeid_t_void___
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.associative_adapter_Bedrock__typeid_t_void___std__unique_ptr_BlockCompon_3d58a188.iterator_impl_std___Vector_const_iterator_std___Vector_val_std___Simple_types_Bedrock__typeid_t__30eeaff9? end_16f6aca9()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_16f6aca9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_16f6aca9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class associative_adapter_Bedrock__typeid_t_void___
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.associative_adapter_Bedrock__typeid_t_void___std__unique_ptr_BlockCompon_3d58a188.iterator_impl_std___Vector_iterator_std___Vector_val_std___Simple_types_Bedrock__typeid_t_void___35ccfb98? end_856cd213()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_856cd213((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_856cd213((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class associative_adapter_Bedrock__typeid_t_void___
 
     public nint? keys()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_07b1c4c9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_07b1c4c9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class associative_adapter_Bedrock__typeid_t_void___
 
     public nint? values()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0708ac83((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0708ac83((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

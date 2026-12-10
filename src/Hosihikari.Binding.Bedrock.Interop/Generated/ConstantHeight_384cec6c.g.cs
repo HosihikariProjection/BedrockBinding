@@ -50,7 +50,7 @@ public sealed unsafe partial class ConstantHeight : global::System.IDisposable
 
     public static ConstantHeight? Create(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.ConstantHeight arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_10cfcb55((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_10cfcb55((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,12 +63,12 @@ public sealed unsafe partial class ConstantHeight : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mAnchor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a5464642((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a5464642((void*)__hosihikari_shim_handle);
     }
 
     public int sample(global::Hosihikari.Binding.Bedrock.Interop.IRandom arg0, global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.WorldGenContext heightAccessor)
     {
-        return NativeMethods.TablePtr->C4.hs_method_15bd1e46((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)heightAccessor.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_15bd1e46((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)heightAccessor.Handle);
     }
 
 
@@ -78,7 +78,7 @@ public sealed unsafe partial class ConstantHeight : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_384cec6c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_384cec6c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

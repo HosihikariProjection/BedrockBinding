@@ -42,8 +42,8 @@ public sealed unsafe partial class ProjectileAnchorProxy : global::System.IDispo
 
     public int mAnchor
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3997e90f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3997e90f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3997e90f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3997e90f((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class ProjectileAnchorProxy : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_260ee7cc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_260ee7cc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,37 +42,37 @@ public sealed unsafe partial class SerializerContext : global::System.IDisposabl
 
     public byte mContextArea
     {
-        get => NativeMethods.TablePtr->C4.hs_get_07c96840((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_07c96840((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_07c96840((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_07c96840((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mCurrentIndex
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8fe2f38c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_8fe2f38c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8fe2f38c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_8fe2f38c((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mErrorCodes
     {
-        get => NativeMethods.TablePtr->C4.hs_get_2f4e15bf((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_2f4e15bf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_2f4e15bf((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_2f4e15bf((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLog_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f738a74e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f738a74e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStack_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_dc2da599((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_dc2da599((void*)__hosihikari_shim_handle);
     }
 
     public static SerializerContext? Create(global::Hosihikari.Binding.Bedrock.Interop.cereal.SerializerContext arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3ee0e6dd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_3ee0e6dd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,14 +92,14 @@ public sealed unsafe partial class SerializerContext : global::System.IDisposabl
 
     public uint mGeneration
     {
-        get => NativeMethods.TablePtr->C4.hs_get_3292674b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_3292674b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_3292674b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_3292674b((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mLastError
     {
-        get => NativeMethods.TablePtr->C4.hs_get_00dba4b5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_00dba4b5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_00dba4b5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_00dba4b5((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -121,7 +121,7 @@ public sealed unsafe partial class SerializerContext : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_e07bd9da((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_e07bd9da((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

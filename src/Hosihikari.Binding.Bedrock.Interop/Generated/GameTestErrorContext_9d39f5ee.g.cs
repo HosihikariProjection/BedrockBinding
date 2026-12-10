@@ -42,7 +42,7 @@ public sealed unsafe partial class GameTestErrorContext : global::System.IDispos
 
     public static GameTestErrorContext? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_afbc7f1d();
+        var handle = NativeMethods.TablePtr->C5.hs_create_afbc7f1d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class GameTestErrorContext : global::System.IDispos
 
     public static GameTestErrorContext? Create(global::Hosihikari.Binding.Bedrock.Interop.gametest.GameTestErrorContext arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_42882d43((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_42882d43((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class GameTestErrorContext : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk144395_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c04f7c69((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c04f7c69((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2a25a2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8f6f73b1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8f6f73b1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkdcbc69_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_72c4caa1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_72c4caa1((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.gametest.GameTestErrorContext? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.gametest.GameTestErrorContext arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4bd02216((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4bd02216((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class GameTestErrorContext : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9d39f5ee((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9d39f5ee((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

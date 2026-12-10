@@ -46,7 +46,7 @@ public sealed unsafe partial class IExternalServerFile : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ade0f8a8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ade0f8a8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

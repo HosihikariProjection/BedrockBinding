@@ -46,7 +46,7 @@ public sealed unsafe partial class SurfaceBuilderParameters : global::System.IDi
 
     public static SurfaceBuilderParameters? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d336cd93();
+        var handle = NativeMethods.TablePtr->C2.hs_create_d336cd93();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class SurfaceBuilderParameters : global::System.IDi
 
     public static SurfaceBuilderParameters? Create(global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.SurfaceBuilderParameters arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9c9bd3f8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_9c9bd3f8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,27 +75,27 @@ public sealed unsafe partial class SurfaceBuilderParameters : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mGetTemperatureCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ac62e689((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ac62e689((void*)__hosihikari_shim_handle);
     }
 
     public nint mMountainAttributes
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_61191747((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_61191747((void*)__hosihikari_shim_handle);
     }
 
     public nint mSurfaceBuilder
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4e696847((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4e696847((void*)__hosihikari_shim_handle);
     }
 
     public nint mSurfaceBuilderData
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_40bac84f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_40bac84f((void*)__hosihikari_shim_handle);
     }
 
     public nint mSurfaceMaterialAdjustmentAttributes
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8479cbdd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8479cbdd((void*)__hosihikari_shim_handle);
     }
 
 
@@ -105,7 +105,7 @@ public sealed unsafe partial class SurfaceBuilderParameters : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_594d296e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_594d296e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

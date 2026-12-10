@@ -42,7 +42,7 @@ public sealed unsafe partial class BlockEntityComponent : global::System.IDispos
 
     public static BlockEntityComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.BlockEntityComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_269d48d6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_269d48d6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,13 +67,13 @@ public sealed unsafe partial class BlockEntityComponent : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mContainer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a213f4d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a213f4d4((void*)__hosihikari_shim_handle);
     }
 
     public bool mDynamicProperties
     {
-        get => NativeMethods.TablePtr->C3.hs_get_54c62999((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_54c62999((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_54c62999((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_54c62999((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class BlockEntityComponent : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_99f312c8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_99f312c8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

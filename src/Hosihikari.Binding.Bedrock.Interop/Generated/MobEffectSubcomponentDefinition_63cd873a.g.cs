@@ -50,7 +50,7 @@ public sealed unsafe partial class MobEffectSubcomponentDefinition : global::Sys
 
     public static MobEffectSubcomponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.MobEffectSubcomponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e5f90353((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e5f90353((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,14 +66,14 @@ public sealed unsafe partial class MobEffectSubcomponentDefinition : global::Sys
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_e663cba2((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_e663cba2((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMobEffects_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_720c8f87((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_720c8f87((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class MobEffectSubcomponentDefinition : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_63cd873a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_63cd873a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

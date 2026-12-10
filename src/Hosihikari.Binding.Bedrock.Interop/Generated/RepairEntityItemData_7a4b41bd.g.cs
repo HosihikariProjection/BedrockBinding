@@ -46,7 +46,7 @@ public sealed unsafe partial class RepairEntityItemData : global::System.IDispos
 
     public static RepairEntityItemData? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.InteractionData_Nested.RepairEntityItemData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6082c244((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6082c244((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,14 +62,14 @@ public sealed unsafe partial class RepairEntityItemData : global::System.IDispos
 
     public int mRepairAmount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f777a80d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f777a80d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f777a80d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f777a80d((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSlot_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4ec8dd2e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4ec8dd2e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -87,7 +87,7 @@ public sealed unsafe partial class RepairEntityItemData : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7a4b41bd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7a4b41bd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

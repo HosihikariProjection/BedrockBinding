@@ -42,7 +42,7 @@ public sealed unsafe partial class StructureRegistry : global::System.IDisposabl
 
     public static StructureRegistry? Create(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.StructureRegistry arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_abcf3876((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_abcf3876((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class StructureRegistry : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(key, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_shared = NativeMethods.TablePtr->C4.hs_method_8a6bfae2((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_shared = NativeMethods.TablePtr->C5.hs_method_8a6bfae2((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
         }
     }
@@ -75,25 +75,25 @@ public sealed unsafe partial class StructureRegistry : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnStructurePlaced_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ec58bc9b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ec58bc9b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnStructurePlacedMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3821a330((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3821a330((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnStructurePlacedNames_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_014ebeaa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_014ebeaa((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructures_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e89ec2de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e89ec2de((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -111,7 +111,7 @@ public sealed unsafe partial class StructureRegistry : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_12e30fe6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_12e30fe6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

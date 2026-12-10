@@ -43,19 +43,19 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2ff3dc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3b47f626((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3b47f626((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk962cf5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_81724dd6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_81724dd6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb0ada6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3c662065((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3c662065((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -140,7 +140,7 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public static ZipPackAccessStrategy? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_13728eeb();
+        var handle = NativeMethods.TablePtr->C5.hs_create_13728eeb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -152,7 +152,7 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public static ZipPackAccessStrategy? Create(global::Hosihikari.Binding.Bedrock.Interop.ZipPackAccessStrategy arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_bd2f6c10((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_bd2f6c10((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -204,7 +204,7 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
         {
             try
             {
-                return NativeMethods.TablePtr->C4.hs_method_12e71545((void*)__hosihikari_shim_handle, (void*)packRelativePath.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, trustedContentOnly, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C5.hs_method_12e71545((void*)__hosihikari_shim_handle, (void*)packRelativePath.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, trustedContentOnly, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -215,7 +215,7 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.ResourceLocation? getPackLocation()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1ccab376((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1ccab376((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -226,23 +226,23 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public string getPackName()
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_26903569((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_26903569((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public ulong getPackSize()
     {
-        return NativeMethods.TablePtr->C4.hs_method_08e7671f((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_08e7671f((void*)__hosihikari_shim_handle);
     }
 
     public int getStrategyType()
     {
-        return NativeMethods.TablePtr->C4.hs_method_1fbd969f((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_1fbd969f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_StreamableAssetSource__std__error_code_? getStreamableSource(global::Hosihikari.Binding.Bedrock.Interop.Core.Path packRelativePath, global::Hosihikari.Binding.Bedrock.Interop.Core.PathView? tempDirectory)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_af814038((void*)__hosihikari_shim_handle, (void*)packRelativePath.Handle, (void*)(tempDirectory?.Handle ?? 0), tempDirectory is not null);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_af814038((void*)__hosihikari_shim_handle, (void*)packRelativePath.Handle, (void*)(tempDirectory?.Handle ?? 0), tempDirectory is not null);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -253,7 +253,7 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Core.PathBuffer_std__basic_string_char__? getSubPath()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_718c0b3d((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_718c0b3d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -264,12 +264,12 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public bool hasAsset(global::Hosihikari.Binding.Bedrock.Interop.Core.PathView packRelativePath, bool trustedContentOnly, bool caseSensative)
     {
-        return NativeMethods.TablePtr->C4.hs_method_3f161e5e((void*)__hosihikari_shim_handle, (void*)packRelativePath.Handle, trustedContentOnly, caseSensative) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_3f161e5e((void*)__hosihikari_shim_handle, (void*)packRelativePath.Handle, trustedContentOnly, caseSensative) != 0;
     }
 
     public bool hasFolder(global::Hosihikari.Binding.Bedrock.Interop.Core.Path packRelativePath)
     {
-        return NativeMethods.TablePtr->C4.hs_method_fe6924e8((void*)__hosihikari_shim_handle, (void*)packRelativePath.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_fe6924e8((void*)__hosihikari_shim_handle, (void*)packRelativePath.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -278,65 +278,65 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public bool isTrusted()
     {
-        return NativeMethods.TablePtr->C4.hs_method_c4de1491((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_c4de1491((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWritable()
     {
-        return NativeMethods.TablePtr->C4.hs_method_9426a50d((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_9426a50d((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk18fd21_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6bc738d7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6bc738d7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk21066c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f285edfd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f285edfd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk773214_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d9517505((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d9517505((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkadd3fa_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_df837ee5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_df837ee5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcea598_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7b02f061((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7b02f061((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkea609d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_dd2a2d27((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_dd2a2d27((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf758b1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8db2aa51((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8db2aa51((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfb82e0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8e75e0f9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8e75e0f9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ZipPackAccessStrategy? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ZipPackAccessStrategy arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fc0982c7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_fc0982c7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -347,7 +347,7 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.ContentIdentity? readContentIdentity()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0a5b4329((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0a5b4329((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -358,12 +358,12 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
 
     public bool supportsSignatureVerification()
     {
-        return NativeMethods.TablePtr->C4.hs_method_b9d692af((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_b9d692af((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void unload()
     {
-        NativeMethods.TablePtr->C4.hs_method_9b44eab4((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_9b44eab4((void*)__hosihikari_shim_handle);
     }
 
 
@@ -373,7 +373,7 @@ public sealed unsafe partial class ZipPackAccessStrategy : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_68a656eb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_68a656eb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

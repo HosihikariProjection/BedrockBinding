@@ -54,7 +54,7 @@ public sealed unsafe partial class ItemDocument : global::System.IDisposable
 
     public static ItemDocument? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_85f3d09b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_85f3d09b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,25 +83,25 @@ public sealed unsafe partial class ItemDocument : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1b1f17e5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1b1f17e5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDeprecatedComponentData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_27cef40d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_27cef40d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ba3a5225((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ba3a5225((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLegacyData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac197f12((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ac197f12((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -110,7 +110,7 @@ public sealed unsafe partial class ItemDocument : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.ItemDocument? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.ItemDocument arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_157ccaa7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_157ccaa7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class ItemDocument : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_849c1052((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_849c1052((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

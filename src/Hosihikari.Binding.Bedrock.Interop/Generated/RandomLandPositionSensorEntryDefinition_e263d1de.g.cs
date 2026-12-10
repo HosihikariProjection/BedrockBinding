@@ -46,7 +46,7 @@ public sealed unsafe partial class RandomLandPositionSensorEntryDefinition : glo
 
     public static RandomLandPositionSensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_20104988();
+        var handle = NativeMethods.TablePtr->C4.hs_create_20104988();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class RandomLandPositionSensorEntryDefinition : glo
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandomPosMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0c514152((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0c514152((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_eb24e50e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_eb24e50e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_eb24e50e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_eb24e50e((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b616390a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b616390a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b616390a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b616390a((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.RandomLandPositionSensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemorySensors.RandomLandPositionSensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_aaa8c524((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_aaa8c524((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class RandomLandPositionSensorEntryDefinition : glo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e263d1de((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e263d1de((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

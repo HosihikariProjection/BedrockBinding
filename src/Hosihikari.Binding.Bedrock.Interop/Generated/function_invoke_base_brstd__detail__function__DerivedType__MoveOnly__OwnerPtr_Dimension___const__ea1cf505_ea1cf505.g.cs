@@ -55,7 +55,7 @@ public sealed unsafe partial class function_invoke_base_brstd__detail__function_
         global::System.Text.Encoding.UTF8.GetBytes(args1, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2b3fe9aa((void*)__hosihikari_shim_handle, (void*)args.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2b3fe9aa((void*)__hosihikari_shim_handle, (void*)args.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -72,7 +72,7 @@ public sealed unsafe partial class function_invoke_base_brstd__detail__function_
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ea1cf505((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ea1cf505((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

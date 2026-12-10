@@ -42,7 +42,7 @@ public sealed unsafe partial class IActorManagerConnector : global::System.IDisp
 
     public static IActorManagerConnector? Create(global::Hosihikari.Binding.Bedrock.Interop.IActorManagerConnector arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_48d7b0ca((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_48d7b0ca((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class IActorManagerConnector : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_6cb272b7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_6cb272b7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

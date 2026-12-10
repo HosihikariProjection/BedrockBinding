@@ -46,7 +46,7 @@ public sealed unsafe partial class CraftingCatalogDocument : global::System.IDis
 
     public static CraftingCatalogDocument? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.CraftingCatalogDocument arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f284cd13((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f284cd13((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class CraftingCatalogDocument : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mCategories_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_faea2cb9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_faea2cb9((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class CraftingCatalogDocument : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f5a25857((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f5a25857((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

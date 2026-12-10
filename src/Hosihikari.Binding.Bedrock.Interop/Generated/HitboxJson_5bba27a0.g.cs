@@ -42,7 +42,7 @@ public sealed unsafe partial class HitboxJson : global::System.IDisposable
 
     public static HitboxJson? Create(global::Hosihikari.Binding.Bedrock.Interop.HitboxJson arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d6f9be16((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_d6f9be16((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,20 +54,20 @@ public sealed unsafe partial class HitboxJson : global::System.IDisposable
 
     public float mHeight
     {
-        get => NativeMethods.TablePtr->C1.hs_get_54a8999d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_54a8999d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_54a8999d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_54a8999d((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPivot_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0722d25a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0722d25a((void*)__hosihikari_shim_handle);
     }
 
     public float mWidth
     {
-        get => NativeMethods.TablePtr->C1.hs_get_de0625b4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_de0625b4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_de0625b4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_de0625b4((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class HitboxJson : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_5bba27a0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_5bba27a0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
