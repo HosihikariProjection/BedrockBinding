@@ -42,14 +42,14 @@ public sealed unsafe partial class SwimIdleGoalDefinition : global::System.IDisp
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c36cfb46((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c36cfb46((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c36cfb46((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c36cfb46((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_00521451((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_00521451((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_00521451((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_00521451((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,14 +62,14 @@ public sealed unsafe partial class SwimIdleGoalDefinition : global::System.IDisp
 
     public float mIdleTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3192cae4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3192cae4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3192cae4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3192cae4((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSuccessRate
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fbc9c755((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_fbc9c755((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fbc9c755((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_fbc9c755((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -78,7 +78,7 @@ public sealed unsafe partial class SwimIdleGoalDefinition : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_dff5d410((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_dff5d410((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

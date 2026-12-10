@@ -42,7 +42,7 @@ public sealed unsafe partial class Shape : global::System.IDisposable
 
     public static Shape? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_110.Shape arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6c9c12c0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6c9c12c0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class Shape : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoxes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e4b5dc4c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e4b5dc4c((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class Shape : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_750cbd9d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_750cbd9d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class ActorDocument : global::System.IDisposable
 
     public static ActorDocument? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2430e5c6();
+        var handle = NativeMethods.TablePtr->C4.hs_create_2430e5c6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,25 +75,25 @@ public sealed unsafe partial class ActorDocument : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefinitionGroups_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4ed8cbc3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4ed8cbc3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefinitions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9a3f7b41((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9a3f7b41((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d4890ef0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d4890ef0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ed7cfad7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ed7cfad7((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -107,7 +107,7 @@ public sealed unsafe partial class ActorDocument : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3b388348((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3b388348((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

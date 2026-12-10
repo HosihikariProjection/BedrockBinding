@@ -43,124 +43,124 @@ public sealed unsafe partial class WindChargedMobEffect : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttributeBuffs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_741e58f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_741e58f0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttributeModifiers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a207dbf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7a207dbf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_800b7f22((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_800b7f22((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponentName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_cf5a728c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_cf5a728c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescriptionId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_fd1cec3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_fd1cec3c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationAmplifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_df456f66((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_df456f66((void*)__hosihikari_shim_handle);
     }
 
     public float mDurationModifier
     {
-        get => NativeMethods.TablePtr->C4.hs_get_9d398af2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_9d398af2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_9d398af2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_9d398af2((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mEffectVisible
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b0b43b19((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_b0b43b19((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b0b43b19((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_b0b43b19((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFactorCalculationData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_dfaeab94((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_dfaeab94((void*)__hosihikari_shim_handle);
     }
 
     public int mIcon
     {
-        get => NativeMethods.TablePtr->C4.hs_get_bab340ce((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_bab340ce((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_bab340ce((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_bab340ce((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIconName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_02b5b3ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_02b5b3ae((void*)__hosihikari_shim_handle);
     }
 
     public uint mId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a87b764e((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C5.hs_get_a87b764e((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsDisabled
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4773d9a5((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_4773d9a5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4773d9a5((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_4773d9a5((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsHarmful
     {
-        get => NativeMethods.TablePtr->C4.hs_get_f9974df7((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_f9974df7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_f9974df7((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_f9974df7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnApplySound_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a2381081((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a2381081((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParticleEffectAmbientId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3ee363d6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3ee363d6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParticleEffectId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e35783ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e35783ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mResourceName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_938f0d64((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_938f0d64((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValueAmplifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8270e185((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8270e185((void*)__hosihikari_shim_handle);
     }
 
     public void _onActorDied(global::Hosihikari.Binding.Bedrock.Interop.Actor target, int amplifier)
     {
-        NativeMethods.TablePtr->C4.hs_method_95cbe215((void*)__hosihikari_shim_handle, (void*)target.Handle, amplifier);
+        NativeMethods.TablePtr->C5.hs_method_95cbe215((void*)__hosihikari_shim_handle, (void*)target.Handle, amplifier);
     }
 
     public static WindChargedMobEffect? Create(global::Hosihikari.Binding.Bedrock.Interop.WindChargedMobEffect arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_1654b81c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_1654b81c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -172,7 +172,7 @@ public sealed unsafe partial class WindChargedMobEffect : global::System.IDispos
 
     public void onActorDied(global::Hosihikari.Binding.Bedrock.Interop.Actor target, int amplifier)
     {
-        NativeMethods.TablePtr->C4.hs_method_114461c3((void*)__hosihikari_shim_handle, (void*)target.Handle, amplifier);
+        NativeMethods.TablePtr->C5.hs_method_114461c3((void*)__hosihikari_shim_handle, (void*)target.Handle, amplifier);
     }
 
 
@@ -182,7 +182,7 @@ public sealed unsafe partial class WindChargedMobEffect : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_edcafcdc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_edcafcdc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

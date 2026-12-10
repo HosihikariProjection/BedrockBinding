@@ -51,7 +51,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint BIRCH_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_906e4697((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_906e4697((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -61,7 +61,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint COLD_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a5c1ba1c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a5c1ba1c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -71,7 +71,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint DEEP_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a4391e25((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a4391e25((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -81,7 +81,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint DESERT_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_905a1b48((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_905a1b48((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -91,7 +91,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint EXTREME_HILLS_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6c2ab11d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6c2ab11d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -101,7 +101,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint FAST_FISHING_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4c5c6083((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4c5c6083((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -111,7 +111,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint FLOWER_FOREST_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_97c7129c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_97c7129c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -121,7 +121,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint FOREST_GEN_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_565ba408((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_565ba408((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -131,7 +131,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint FOREST_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1f7dc412((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1f7dc412((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -141,7 +141,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint FROZEN_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c479457f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c479457f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -151,7 +151,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint HIGH_SEAS_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_15cab210((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_15cab210((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -161,7 +161,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint HILLS_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_97839d4a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_97839d4a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -171,7 +171,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint ICE_PLAINS_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_207e0a2a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_207e0a2a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -181,7 +181,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint ICE_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1b20c056((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1b20c056((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -191,7 +191,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint JUNGLE_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c642869f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c642869f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -201,7 +201,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint MEADOW_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f9e1890a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f9e1890a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -211,7 +211,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint MESA_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2b2e8c3a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2b2e8c3a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -221,7 +221,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint MOUNTAIN_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_46fa94d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_46fa94d4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -231,7 +231,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint MUTATED_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_275a1e46((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_275a1e46((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -241,7 +241,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint NO_LEGACY_WORLDGEN_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a863ffa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7a863ffa((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -251,7 +251,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint OCEAN_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ce91cd7f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ce91cd7f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -261,7 +261,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint OVERWORLD_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_017d8d3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_017d8d3c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -271,7 +271,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint PALE_GARDEN_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_286d0d40((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_286d0d40((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -281,7 +281,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint PLAINS_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_09d89920((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_09d89920((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -291,7 +291,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint RARE_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_dcfcb601((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_dcfcb601((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -301,7 +301,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint SLIME_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c2fb9410((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c2fb9410((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -311,7 +311,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint SURFACE_MINESHAFT_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_59ca85d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_59ca85d2((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -321,7 +321,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint SWAMP_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5014cf9c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5014cf9c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -331,7 +331,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint SWAMP_WATER_HUGE_MUSHROOM_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b4a94982((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b4a94982((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -341,12 +341,12 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint TAIGA_TAG_ID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0992cc81((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0992cc81((void*)__hosihikari_shim_handle);
     }
 
     public static WellKnownBiomeTags? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e2b91e0a();
+        var handle = NativeMethods.TablePtr->C5.hs_create_e2b91e0a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -362,7 +362,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
 
     public static WellKnownBiomeTags? Create(global::Hosihikari.Binding.Bedrock.Interop.WellKnownBiomeTags arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ad347694((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ad347694((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -379,7 +379,7 @@ public sealed unsafe partial class WellKnownBiomeTags : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9171bc7e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9171bc7e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

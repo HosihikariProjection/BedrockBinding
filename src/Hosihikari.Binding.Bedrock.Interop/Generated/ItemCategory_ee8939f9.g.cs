@@ -58,7 +58,7 @@ public sealed unsafe partial class ItemCategory : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ee8939f9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ee8939f9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class PrecipitationClientBiomeJsonComponent : globa
 
     public static PrecipitationClientBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_110.PrecipitationClientBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_32a4cf38((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_32a4cf38((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,31 +70,31 @@ public sealed unsafe partial class PrecipitationClientBiomeJsonComponent : globa
 
     public int getType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_41b20302((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_41b20302((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAsh_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9afa961((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9afa961((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlueSpores_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0f24dbef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0f24dbef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRedSpores_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b13d2762((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b13d2762((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWhiteAsh_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_67c06707((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_67c06707((void*)__hosihikari_shim_handle);
     }
 
 
@@ -104,7 +104,7 @@ public sealed unsafe partial class PrecipitationClientBiomeJsonComponent : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b11ef68c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b11ef68c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

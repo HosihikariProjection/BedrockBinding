@@ -42,14 +42,14 @@ public sealed unsafe partial class SwimUpForBreathGoalDefinition : global::Syste
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_80e3e359((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_80e3e359((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_80e3e359((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_80e3e359((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ea9a2484((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ea9a2484((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ea9a2484((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ea9a2484((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class SwimUpForBreathGoalDefinition : global::Syste
 
     public static SwimUpForBreathGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_110.SwimUpForBreathGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c7290cff((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c7290cff((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,25 +75,25 @@ public sealed unsafe partial class SwimUpForBreathGoalDefinition : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaterialTypeName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_493625ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_493625ae((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8ab53608((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8ab53608((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8ab53608((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8ab53608((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d4b16e7b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d4b16e7b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d4b16e7b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d4b16e7b((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMod
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ac970175((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ac970175((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ac970175((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ac970175((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -103,7 +103,7 @@ public sealed unsafe partial class SwimUpForBreathGoalDefinition : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_75092f94((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_75092f94((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -83,7 +83,7 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
         return NativeMethods.TablePtr->C2.hs_method_0362893f((void*)__hosihikari_shim_handle);
     }
 
-    public nint? getSource()
+    public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.SourceTree? getSource()
     {
         var __hs_handle = NativeMethods.TablePtr->C2.hs_method_03b69df9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -91,7 +91,7 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.Molang.details.SourceTree((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? getValueIfConstant()

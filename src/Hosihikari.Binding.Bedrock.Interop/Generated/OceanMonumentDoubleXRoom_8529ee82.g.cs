@@ -98,13 +98,13 @@ public sealed unsafe partial class OceanMonumentDoubleXRoom : global::System.IDi
     public int mOrientation
     {
         get => NativeMethods.TablePtr->C2.hs_get_49951493((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_49951493((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C3.hs_set_49951493((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTerrainAdjustmentToken_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_4148a6b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_4148a6b4((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()

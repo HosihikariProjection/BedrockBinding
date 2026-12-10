@@ -42,7 +42,7 @@ public sealed unsafe partial class WeightedStructureTemplateRegistration : globa
 
     public static WeightedStructureTemplateRegistration? Create(global::Hosihikari.Binding.Bedrock.Interop.WeightedStructureTemplateRegistration arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_5c9dc319((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_5c9dc319((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class WeightedStructureTemplateRegistration : globa
     // The native field type is not projected; this is the address of the field storage.
     public nint mElementFactory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8911678d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8911678d((void*)__hosihikari_shim_handle);
     }
 
     public int mWeight
     {
-        get => NativeMethods.TablePtr->C4.hs_get_6d58358b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_6d58358b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_6d58358b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_6d58358b((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class WeightedStructureTemplateRegistration : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_94b27494((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_94b27494((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

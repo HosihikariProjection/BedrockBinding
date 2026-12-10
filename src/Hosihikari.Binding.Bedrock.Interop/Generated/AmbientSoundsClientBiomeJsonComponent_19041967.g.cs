@@ -50,7 +50,7 @@ public sealed unsafe partial class AmbientSoundsClientBiomeJsonComponent : globa
 
     public static AmbientSoundsClientBiomeJsonComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ad0aaa12();
+        var handle = NativeMethods.TablePtr->C4.hs_create_ad0aaa12();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class AmbientSoundsClientBiomeJsonComponent : globa
 
     public static AmbientSoundsClientBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.AmbientSoundsClientBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_237b6612((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_237b6612((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,48 +78,48 @@ public sealed unsafe partial class AmbientSoundsClientBiomeJsonComponent : globa
 
     public int getType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_3d4932c8((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_3d4932c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAddition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c01fdfd2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c01fdfd2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLoop_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e648a2ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e648a2ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMood_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_41ac811b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_41ac811b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnderwaterAddition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6de6ab97((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6de6ab97((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnderwaterLoop_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8944d33a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8944d33a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnderwaterMood_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_38447a66((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_38447a66((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.AmbientSoundsClientBiomeJsonComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.AmbientSoundsClientBiomeJsonComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_942372b8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_942372b8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -135,7 +135,7 @@ public sealed unsafe partial class AmbientSoundsClientBiomeJsonComponent : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_19041967((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_19041967((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

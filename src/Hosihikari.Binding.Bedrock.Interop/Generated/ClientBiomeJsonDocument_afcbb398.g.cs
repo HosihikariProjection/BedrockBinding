@@ -42,7 +42,7 @@ public sealed unsafe partial class ClientBiomeJsonDocument : global::System.IDis
 
     public static ClientBiomeJsonDocument? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c7f5d91c();
+        var handle = NativeMethods.TablePtr->C4.hs_create_c7f5d91c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ClientBiomeJsonDocument : global::System.IDis
 
     public static ClientBiomeJsonDocument? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_110.ClientBiomeJsonDocument arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_addb3b44((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_addb3b44((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,18 +71,18 @@ public sealed unsafe partial class ClientBiomeJsonDocument : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mClientBiomeJsonObject_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_372acd4b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_372acd4b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFormatVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_805a00d0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_805a00d0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_110.ClientBiomeJsonDocument? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_110.ClientBiomeJsonDocument arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b3897803((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b3897803((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class ClientBiomeJsonDocument : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_afcbb398((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_afcbb398((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

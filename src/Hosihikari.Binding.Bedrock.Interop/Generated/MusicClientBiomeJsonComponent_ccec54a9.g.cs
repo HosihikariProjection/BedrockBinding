@@ -50,7 +50,7 @@ public sealed unsafe partial class MusicClientBiomeJsonComponent : global::Syste
 
     public static MusicClientBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_110.MusicClientBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fc57b6e5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_fc57b6e5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,25 +70,25 @@ public sealed unsafe partial class MusicClientBiomeJsonComponent : global::Syste
 
     public int getType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_7cf95d31((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_7cf95d31((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMusicDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2f95776a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2f95776a((void*)__hosihikari_shim_handle);
     }
 
     public bool mUnderwaterMusic
     {
-        get => NativeMethods.TablePtr->C3.hs_get_526789e6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_526789e6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_526789e6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_526789e6((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVolumeMultiplier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_94a92986((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_94a92986((void*)__hosihikari_shim_handle);
     }
 
 
@@ -98,7 +98,7 @@ public sealed unsafe partial class MusicClientBiomeJsonComponent : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ccec54a9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ccec54a9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

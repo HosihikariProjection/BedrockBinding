@@ -43,37 +43,37 @@ public sealed unsafe partial class MesaSurfaceSettings : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundationMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_60b0cee7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_60b0cee7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMidMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a531fd54((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a531fd54((void*)__hosihikari_shim_handle);
     }
 
     public int mSeaFloorDepth
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2fb2d71e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2fb2d71e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2fb2d71e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2fb2d71e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeaFloorMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_15922dbd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_15922dbd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeaMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_81f66b90((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_81f66b90((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTopMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_37f7207b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_37f7207b((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -82,7 +82,7 @@ public sealed unsafe partial class MesaSurfaceSettings : global::System.IDisposa
 
     public static MesaSurfaceSettings? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9ecea1a5();
+        var handle = NativeMethods.TablePtr->C4.hs_create_9ecea1a5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,26 +98,26 @@ public sealed unsafe partial class MesaSurfaceSettings : global::System.IDisposa
 
     public bool mBrycePillars
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c011206e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c011206e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c011206e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c011206e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mClayMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bf61220d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bf61220d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHardClayMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a17644f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a17644f1((void*)__hosihikari_shim_handle);
     }
 
     public bool mHasForest
     {
-        get => NativeMethods.TablePtr->C3.hs_get_83f1fe66((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_83f1fe66((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_83f1fe66((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_83f1fe66((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -135,7 +135,7 @@ public sealed unsafe partial class MesaSurfaceSettings : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3272a8d5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3272a8d5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

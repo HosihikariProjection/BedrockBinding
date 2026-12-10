@@ -42,14 +42,14 @@ public sealed unsafe partial class SlimeFloatGoalDefinition : global::System.IDi
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3e803a8c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3e803a8c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3e803a8c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3e803a8c((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c2961bcb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c2961bcb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c2961bcb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c2961bcb((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,14 +58,14 @@ public sealed unsafe partial class SlimeFloatGoalDefinition : global::System.IDi
 
     public float mJumpChancePercentage
     {
-        get => NativeMethods.TablePtr->C3.hs_get_89a19cf9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_89a19cf9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_89a19cf9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_89a19cf9((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_de99d98d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_de99d98d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_de99d98d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_de99d98d((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -74,7 +74,7 @@ public sealed unsafe partial class SlimeFloatGoalDefinition : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cc6629e1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cc6629e1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

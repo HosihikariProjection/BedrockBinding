@@ -50,7 +50,7 @@ public sealed unsafe partial class ActorDefinitionTrigger : global::System.IDisp
 
     public static ActorDefinitionTrigger? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a3e2bbd1();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a3e2bbd1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class ActorDefinitionTrigger : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0cc0016e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0cc0016e((void*)__hosihikari_shim_handle);
     }
 
     public short mTarget
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e74f5b60((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e74f5b60((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e74f5b60((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e74f5b60((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ec6d065a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ec6d065a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.ActorDefinitionTrigger? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.ActorDefinitionTrigger arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_98c25108((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_98c25108((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class ActorDefinitionTrigger : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3867839b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3867839b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

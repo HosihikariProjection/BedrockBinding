@@ -71,37 +71,37 @@ public sealed unsafe partial class DefaultSurfaceSettings : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundationMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2e67add3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2e67add3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMidMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_645008a6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_645008a6((void*)__hosihikari_shim_handle);
     }
 
     public int mSeaFloorDepth
     {
-        get => NativeMethods.TablePtr->C3.hs_get_295d19ae((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_295d19ae((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_295d19ae((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_295d19ae((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeaFloorMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5e54793d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5e54793d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeaMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8efa2172((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8efa2172((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTopMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a7a58e6c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a7a58e6c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -119,7 +119,7 @@ public sealed unsafe partial class DefaultSurfaceSettings : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_fc3c22cf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_fc3c22cf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
