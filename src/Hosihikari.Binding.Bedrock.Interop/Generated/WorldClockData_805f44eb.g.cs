@@ -46,7 +46,7 @@ public sealed unsafe partial class WorldClockData : global::System.IDisposable
 
     public static WorldClockData? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a092629e();
+        var handle = NativeMethods.TablePtr->C5.hs_create_a092629e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,37 +62,37 @@ public sealed unsafe partial class WorldClockData : global::System.IDisposable
 
     public ulong mId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_da14612b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_da14612b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_da14612b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_da14612b((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsPaused
     {
-        get => NativeMethods.TablePtr->C4.hs_get_39471af9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_39471af9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_39471af9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_39471af9((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b87da860((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b87da860((void*)__hosihikari_shim_handle);
     }
 
     public int mTime
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0043946c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0043946c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0043946c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0043946c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTimeMarkers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3925db36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3925db36((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldClockData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WorldClockData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d4d3b9f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d4d3b9f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class WorldClockData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_805f44eb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_805f44eb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

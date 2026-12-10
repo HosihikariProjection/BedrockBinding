@@ -42,14 +42,14 @@ public sealed unsafe partial class SilverfishWakeUpFriendsGoalDefinition : globa
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b7a2d8b2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b7a2d8b2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b7a2d8b2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b7a2d8b2((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9e3b9126((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9e3b9126((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9e3b9126((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9e3b9126((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class SilverfishWakeUpFriendsGoalDefinition : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_20617635((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_20617635((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

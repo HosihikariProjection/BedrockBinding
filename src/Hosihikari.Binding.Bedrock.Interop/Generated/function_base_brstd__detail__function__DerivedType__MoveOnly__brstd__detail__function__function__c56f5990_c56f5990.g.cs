@@ -42,7 +42,7 @@ public sealed unsafe partial class function_base_brstd__detail__function__Derive
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.detail.function.function_base_brstd__detail__function__DerivedType__MoveOnly__brstd__detail__function__function__c56f5990? operator_assign()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e396f977((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e396f977((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

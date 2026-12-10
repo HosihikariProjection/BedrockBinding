@@ -54,7 +54,7 @@ public sealed unsafe partial class RedstoneProducerComponent : global::System.ID
 
     public static RedstoneProducerComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.RedstoneProducerComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_00c434e0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_00c434e0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,25 +79,25 @@ public sealed unsafe partial class RedstoneProducerComponent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mConnectedFaces_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f33f6cc9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f33f6cc9((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsTransformRelative
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e2150cbf((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_e2150cbf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e2150cbf((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_e2150cbf((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mPower
     {
-        get => NativeMethods.TablePtr->C3.hs_get_98115337((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_98115337((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_98115337((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_98115337((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStronglyPoweredFace_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9264531d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9264531d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -107,7 +107,7 @@ public sealed unsafe partial class RedstoneProducerComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8f4c43e9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8f4c43e9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

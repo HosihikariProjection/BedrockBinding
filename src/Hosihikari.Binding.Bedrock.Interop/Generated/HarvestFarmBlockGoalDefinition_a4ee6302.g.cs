@@ -42,50 +42,50 @@ public sealed unsafe partial class HarvestFarmBlockGoalDefinition : global::Syst
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_34139e79((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_34139e79((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_34139e79((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_34139e79((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_bbc816c8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_bbc816c8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_bbc816c8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_bbc816c8((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchCount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9642b1ea((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9642b1ea((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9642b1ea((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9642b1ea((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_af4bb116((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_af4bb116((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_af4bb116((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_af4bb116((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d8d66d2c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d8d66d2c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d8d66d2c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d8d66d2c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldownTimeout
     {
-        get => NativeMethods.TablePtr->C3.hs_get_664df2db((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_664df2db((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_664df2db((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_664df2db((void*)__hosihikari_shim_handle, value);
     }
 
     public float mGoalRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_270e27d9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_270e27d9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_270e27d9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_270e27d9((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6ba11282((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6ba11282((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6ba11282((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6ba11282((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -94,20 +94,20 @@ public sealed unsafe partial class HarvestFarmBlockGoalDefinition : global::Syst
 
     public float mMaximumSecondsUntilSearch
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0ad0bfb9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0ad0bfb9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0ad0bfb9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0ad0bfb9((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSearchCooldownMaximumSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_530fade4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_530fade4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_530fade4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_530fade4((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTaskCooldownSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f7bd79e1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f7bd79e1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f7bd79e1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f7bd79e1((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -116,7 +116,7 @@ public sealed unsafe partial class HarvestFarmBlockGoalDefinition : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a4ee6302((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a4ee6302((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

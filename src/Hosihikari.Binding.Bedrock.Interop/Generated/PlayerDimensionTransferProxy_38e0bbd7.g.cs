@@ -114,7 +114,7 @@ public sealed unsafe partial class PlayerDimensionTransferProxy : global::System
 
     public static PlayerDimensionTransferProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerDimensionTransferProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_4c368723((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_4c368723((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class PlayerDimensionTransferProxy : global::System
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec3? calculateAgentSpawnPosition(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_885dc9e0((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_885dc9e0((void*)__hosihikari_shim_handle, (void*)player.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -137,7 +137,7 @@ public sealed unsafe partial class PlayerDimensionTransferProxy : global::System
 
     public global::Hosihikari.Binding.Bedrock.Interop.MovePlayerPacket? createMovePlayerPacket(global::Hosihikari.Binding.Bedrock.Interop.Player player, byte resetPosition)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_155b4866((void*)__hosihikari_shim_handle, (void*)player.Handle, resetPosition);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_155b4866((void*)__hosihikari_shim_handle, (void*)player.Handle, resetPosition);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -148,12 +148,12 @@ public sealed unsafe partial class PlayerDimensionTransferProxy : global::System
 
     public void fireWillChangeDimension(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        NativeMethods.TablePtr->C2.hs_method_f63d30d2((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        NativeMethods.TablePtr->C3.hs_method_f63d30d2((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? getAgent(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_dddc1cac((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_dddc1cac((void*)__hosihikari_shim_handle, (void*)player.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -164,7 +164,7 @@ public sealed unsafe partial class PlayerDimensionTransferProxy : global::System
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getSpawnPosition(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_adee1b81((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_adee1b81((void*)__hosihikari_shim_handle, (void*)player.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -175,7 +175,7 @@ public sealed unsafe partial class PlayerDimensionTransferProxy : global::System
 
     public bool hasRespawnPosition(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        return NativeMethods.TablePtr->C2.hs_method_d9368ad3((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_d9368ad3((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'std::pair<bool, std::optional<SubChunkPos>>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -184,57 +184,57 @@ public sealed unsafe partial class PlayerDimensionTransferProxy : global::System
 
     public bool isRespawnReady(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        return NativeMethods.TablePtr->C2.hs_method_7bbbbc05((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_7bbbbc05((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
     }
 
     public bool isRespawningFromTheEnd(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        return NativeMethods.TablePtr->C2.hs_method_bbf4e63e((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_bbf4e63e((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
     }
 
     public void moveTo(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.Vec3 position)
     {
-        NativeMethods.TablePtr->C2.hs_method_f9fcf4db((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)position.Handle);
+        NativeMethods.TablePtr->C3.hs_method_f9fcf4db((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)position.Handle);
     }
 
     public void playerDimensionChangedEvent(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.DimensionType fromDimensionId, global::Hosihikari.Binding.Bedrock.Interop.DimensionType toDimensionId)
     {
-        NativeMethods.TablePtr->C2.hs_method_d566cd70((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)fromDimensionId.Handle, (void*)toDimensionId.Handle);
+        NativeMethods.TablePtr->C3.hs_method_d566cd70((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)fromDimensionId.Handle, (void*)toDimensionId.Handle);
     }
 
     public void prepareRegion(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.Dimension dimension)
     {
-        NativeMethods.TablePtr->C2.hs_method_ea558af7((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)dimension.Handle);
+        NativeMethods.TablePtr->C3.hs_method_ea558af7((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)dimension.Handle);
     }
 
     public void resetAgent(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        NativeMethods.TablePtr->C2.hs_method_6a4f0680((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        NativeMethods.TablePtr->C3.hs_method_6a4f0680((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     public void resetInterpolation(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        NativeMethods.TablePtr->C2.hs_method_42ab14b9((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        NativeMethods.TablePtr->C3.hs_method_42ab14b9((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     public void setAgent(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.Actor agent)
     {
-        NativeMethods.TablePtr->C2.hs_method_d573190f((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)agent.Handle);
+        NativeMethods.TablePtr->C3.hs_method_d573190f((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)agent.Handle);
     }
 
     public void setPreviousPosition(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        NativeMethods.TablePtr->C2.hs_method_bfb40e20((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        NativeMethods.TablePtr->C3.hs_method_bfb40e20((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     public void stopUsingItem(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        NativeMethods.TablePtr->C2.hs_method_6b1a09f2((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        NativeMethods.TablePtr->C3.hs_method_6b1a09f2((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     public void transferTickingArea(global::Hosihikari.Binding.Bedrock.Interop.Actor actor, global::Hosihikari.Binding.Bedrock.Interop.Dimension dimension)
     {
-        NativeMethods.TablePtr->C2.hs_method_13e6113c((void*)__hosihikari_shim_handle, (void*)actor.Handle, (void*)dimension.Handle);
+        NativeMethods.TablePtr->C3.hs_method_13e6113c((void*)__hosihikari_shim_handle, (void*)actor.Handle, (void*)dimension.Handle);
     }
 
 
@@ -244,7 +244,7 @@ public sealed unsafe partial class PlayerDimensionTransferProxy : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_38e0bbd7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_38e0bbd7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

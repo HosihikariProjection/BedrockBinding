@@ -50,7 +50,7 @@ public sealed unsafe partial class BiomeReplacement : global::System.IDisposable
 
     public static BiomeReplacement? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b951208a();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b951208a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,31 +66,31 @@ public sealed unsafe partial class BiomeReplacement : global::System.IDisposable
 
     public float mAmount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9969f2f5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9969f2f5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9969f2f5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9969f2f5((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_117a35da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_117a35da((void*)__hosihikari_shim_handle);
     }
 
     public float mNoiseFrequencyScale
     {
-        get => NativeMethods.TablePtr->C3.hs_get_88750779((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_88750779((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_88750779((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_88750779((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetBiomes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a073f1db((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a073f1db((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_0.ReplaceBiomesBiomeJsonComponent_Nested.BiomeReplacement? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_0.ReplaceBiomesBiomeJsonComponent_Nested.BiomeReplacement arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_69db366c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_69db366c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class BiomeReplacement : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_148ba17c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_148ba17c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

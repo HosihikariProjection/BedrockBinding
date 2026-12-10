@@ -42,7 +42,7 @@ public sealed unsafe partial class IStructureConstraint : global::System.IDispos
 
     public static IStructureConstraint? Create(global::Hosihikari.Binding.Bedrock.Interop.IStructureConstraint arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b4bb3fa6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b4bb3fa6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IStructureConstraint : global::System.IDispos
 
     public bool isSatisfied(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockPos structurePos, nint structureRot, global::Hosihikari.Binding.Bedrock.Interop.BlockPos centeringOffset)
     {
-        return NativeMethods.TablePtr->C1.hs_method_53e13821((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)structurePos.Handle, (void*)structureRot, (void*)centeringOffset.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_53e13821((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)structurePos.Handle, (void*)structureRot, (void*)centeringOffset.Handle) != 0;
     }
 
 
@@ -64,7 +64,7 @@ public sealed unsafe partial class IStructureConstraint : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_e5bdbd31((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_e5bdbd31((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -142,9 +142,9 @@ public sealed unsafe partial class ScriptWidgetComponentGizmo : global::System.I
     public nint _getWorldScale() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _handleWidgetComponentStateChange(nint payload)
+    public void _handleWidgetComponentStateChange(global::Hosihikari.Binding.Bedrock.Interop.Editor.Network.WidgetComponentStateChangePayload payload)
     {
-        NativeMethods.TablePtr->C1.hs_method_7b5cd32a((void*)__hosihikari_shim_handle, (void*)payload);
+        NativeMethods.TablePtr->C1.hs_method_7b5cd32a((void*)__hosihikari_shim_handle, (void*)payload.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

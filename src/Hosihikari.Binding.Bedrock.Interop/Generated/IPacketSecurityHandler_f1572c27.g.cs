@@ -42,7 +42,7 @@ public sealed unsafe partial class IPacketSecurityHandler : global::System.IDisp
 
     public static IPacketSecurityHandler? Create(global::Hosihikari.Binding.Bedrock.Interop.IPacketSecurityHandler arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_7fb90c2f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_7fb90c2f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class IPacketSecurityHandler : global::System.IDisp
 
     public int checkForViolation(int packetId, nint result, nint outIsNewOrUpdatedViolation)
     {
-        return NativeMethods.TablePtr->C1.hs_method_61825df3((void*)__hosihikari_shim_handle, packetId, (void*)result, (void*)outIsNewOrUpdatedViolation);
+        return NativeMethods.TablePtr->C2.hs_method_61825df3((void*)__hosihikari_shim_handle, packetId, (void*)result, (void*)outIsNewOrUpdatedViolation);
     }
 
     public uint getTelemetryData()
     {
-        return NativeMethods.TablePtr->C1.hs_method_6bce645a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_6bce645a((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class IPacketSecurityHandler : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_f1572c27((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_f1572c27((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

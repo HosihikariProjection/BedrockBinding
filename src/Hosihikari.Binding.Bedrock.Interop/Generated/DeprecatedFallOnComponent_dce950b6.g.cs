@@ -43,24 +43,24 @@ public sealed unsafe partial class DeprecatedFallOnComponent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mCondition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dc98a734((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dc98a734((void*)__hosihikari_shim_handle);
     }
 
     public short mTarget
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6f5400e0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6f5400e0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6f5400e0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6f5400e0((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bd8a0c81((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bd8a0c81((void*)__hosihikari_shim_handle);
     }
 
     public static DeprecatedFallOnComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.DeprecatedFallOnComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6f781412((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6f781412((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,8 +76,8 @@ public sealed unsafe partial class DeprecatedFallOnComponent : global::System.ID
 
     public float mMinimumFallDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2123e0e1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2123e0e1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2123e0e1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2123e0e1((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class DeprecatedFallOnComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_dce950b6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_dce950b6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

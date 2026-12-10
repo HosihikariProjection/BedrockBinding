@@ -42,7 +42,7 @@ public sealed unsafe partial class InteractComponentDefinition : global::System.
 
     public static InteractComponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.InteractComponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_00fc3d1e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_00fc3d1e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class InteractComponentDefinition : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mInteractions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ee5f4fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6ee5f4fd((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class InteractComponentDefinition : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ee7f40f7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ee7f40f7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

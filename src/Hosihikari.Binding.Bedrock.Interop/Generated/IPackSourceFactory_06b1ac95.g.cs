@@ -43,12 +43,12 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bf8c5e18((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bf8c5e18((void*)__hosihikari_shim_handle);
     }
 
     public static IPackSourceFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.IPackSourceFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_23676a74((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_23676a74((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.DirectoryPackSource? createDirectoryPackSource(global::Hosihikari.Binding.Bedrock.Interop.Core.Path path, sbyte packType, byte packOrigin, bool isDevDirectory)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_1055bb66((void*)__hosihikari_shim_handle, (void*)path.Handle, packType, packOrigin, isDevDirectory);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1055bb66((void*)__hosihikari_shim_handle, (void*)path.Handle, packType, packOrigin, isDevDirectory);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.InPackagePackSource? createInPackagePackSource(sbyte packType)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a4573675((void*)__hosihikari_shim_handle, packType);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a4573675((void*)__hosihikari_shim_handle, packType);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldHistoryPackSource? createWorldHistoryPackSource(global::Hosihikari.Binding.Bedrock.Interop.Core.Path pathToWorld, sbyte packType)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_18e6da02((void*)__hosihikari_shim_handle, (void*)pathToWorld.Handle, packType);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_18e6da02((void*)__hosihikari_shim_handle, (void*)pathToWorld.Handle, packType);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldTemplatePackSource? createWorldTemplatePackSource(global::Hosihikari.Binding.Abi.SharedHandle? worldTemplateManager, global::Hosihikari.Binding.Bedrock.Interop.mce.UUID worldTemplateId, sbyte packType, byte packOrigin)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d4c6be6a((void*)__hosihikari_shim_handle, worldTemplateManager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)worldTemplateId.Handle, packType, packOrigin);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d4c6be6a((void*)__hosihikari_shim_handle, worldTemplateManager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)worldTemplateId.Handle, packType, packOrigin);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.DirectoryPackSource? getDirectoryPackSource(global::Hosihikari.Binding.Bedrock.Interop.Core.Path path, sbyte packType)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_31621a01((void*)__hosihikari_shim_handle, (void*)path.Handle, packType);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_31621a01((void*)__hosihikari_shim_handle, (void*)path.Handle, packType);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -127,7 +127,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.DirectoryPackSource? getDirectoryPackSourceContaining(global::Hosihikari.Binding.Bedrock.Interop.PackIdVersion packId)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c0b45d98((void*)__hosihikari_shim_handle, (void*)packId.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c0b45d98((void*)__hosihikari_shim_handle, (void*)packId.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,7 +138,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.InPackagePackSource? getInPackagePackSource(sbyte packType)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_488df00d((void*)__hosihikari_shim_handle, packType);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_488df00d((void*)__hosihikari_shim_handle, packType);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -149,7 +149,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldHistoryPackSource? getWorldHistoryPackSource(global::Hosihikari.Binding.Bedrock.Interop.Core.Path pathToWorld, sbyte packType)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_81c2cc00((void*)__hosihikari_shim_handle, (void*)pathToWorld.Handle, packType);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_81c2cc00((void*)__hosihikari_shim_handle, (void*)pathToWorld.Handle, packType);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -160,7 +160,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldTemplatePackSource? getWorldTemplatePackSource(global::Hosihikari.Binding.Bedrock.Interop.mce.UUID worldTemplateId, sbyte packType)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a29051d3((void*)__hosihikari_shim_handle, (void*)worldTemplateId.Handle, packType);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a29051d3((void*)__hosihikari_shim_handle, (void*)worldTemplateId.Handle, packType);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -171,7 +171,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
 
     public void removeFromDirectoryPackSource(global::Hosihikari.Binding.Bedrock.Interop.Core.Path fullPathToPack)
     {
-        NativeMethods.TablePtr->C1.hs_method_b1f6e759((void*)__hosihikari_shim_handle, (void*)fullPathToPack.Handle);
+        NativeMethods.TablePtr->C2.hs_method_b1f6e759((void*)__hosihikari_shim_handle, (void*)fullPathToPack.Handle);
     }
 
 
@@ -181,7 +181,7 @@ public sealed unsafe partial class IPackSourceFactory : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_06b1ac95((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_06b1ac95((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

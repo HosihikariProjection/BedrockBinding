@@ -46,7 +46,7 @@ public sealed unsafe partial class PermissionsHandler : global::System.IDisposab
 
     public static PermissionsHandler? Create(global::Hosihikari.Binding.Bedrock.Interop.PermissionsHandler arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5234245f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_5234245f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,19 +67,19 @@ public sealed unsafe partial class PermissionsHandler : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mClientPlayerPermissionsPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_472621cd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_472621cd((void*)__hosihikari_shim_handle);
     }
 
     public byte mCommandPermissions
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d9d020e2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d9d020e2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d9d020e2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d9d020e2((void*)__hosihikari_shim_handle, value);
     }
 
     public sbyte mPlayerPermissions
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1a97871b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_1a97871b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1a97871b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_1a97871b((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -97,7 +97,7 @@ public sealed unsafe partial class PermissionsHandler : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_396dd70d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_396dd70d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

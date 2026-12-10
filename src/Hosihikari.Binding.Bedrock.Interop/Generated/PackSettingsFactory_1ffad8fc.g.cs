@@ -54,7 +54,7 @@ public sealed unsafe partial class PackSettingsFactory : global::System.IDisposa
 
     public static PackSettingsFactory? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_cd7883ab();
+        var handle = NativeMethods.TablePtr->C3.hs_create_cd7883ab();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class PackSettingsFactory : global::System.IDisposa
 
     public ulong getAccessTimestamp()
     {
-        return NativeMethods.TablePtr->C2.hs_method_f2cb0fa1((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_f2cb0fa1((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.PackSettings? getPackSettings(global::Hosihikari.Binding.Bedrock.Interop.PackManifest manifest, string? worldId)
@@ -104,7 +104,7 @@ public sealed unsafe partial class PackSettingsFactory : global::System.IDisposa
         global::System.Text.Encoding.UTF8.GetBytes(worldId ?? string.Empty, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ffd2feff((void*)__hosihikari_shim_handle, (void*)manifest.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, worldId is not null);
+            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ffd2feff((void*)__hosihikari_shim_handle, (void*)manifest.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, worldId is not null);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -121,60 +121,60 @@ public sealed unsafe partial class PackSettingsFactory : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mGlobalPackSettings_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d97b3de2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d97b3de2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGlobalPackSettingsPath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3496232e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3496232e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGlobalUserOverrides_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2ca8f329((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2ca8f329((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLoader_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e0a8a000((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e0a8a000((void*)__hosihikari_shim_handle);
     }
 
     public ulong mMaxGlobalPackSettingEntriesPerFile
     {
-        get => NativeMethods.TablePtr->C2.hs_get_13fb90c9((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_13fb90c9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnChangePublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_be9b29c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_be9b29c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPerWorldUserOverrides_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_55b15c21((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_55b15c21((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mReflectionCtx_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_541b05e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_541b05e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStats_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_63ab6839((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_63ab6839((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWorldPackSettings_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_13bed4fc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_13bed4fc((void*)__hosihikari_shim_handle);
     }
 
 
@@ -184,7 +184,7 @@ public sealed unsafe partial class PackSettingsFactory : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_1ffad8fc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_1ffad8fc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,12 +43,12 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_f3fc20f6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_f3fc20f6((void*)__hosihikari_shim_handle);
     }
 
     public static ILevelListCache? Create(global::Hosihikari.Binding.Bedrock.Interop.ILevelListCache arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_95d15d5c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_95d15d5c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
 
     public void addObserver(global::Hosihikari.Binding.Bedrock.Interop.LevelListCacheObserver observer)
     {
-        NativeMethods.TablePtr->C1.hs_method_6ce3cbee((void*)__hosihikari_shim_handle, (void*)observer.Handle);
+        NativeMethods.TablePtr->C2.hs_method_6ce3cbee((void*)__hosihikari_shim_handle, (void*)observer.Handle);
     }
 
     public bool checkIfLevelIsCorruptOrMissing(string levelId)
@@ -82,7 +82,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C1.hs_method_4b1be202((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C2.hs_method_4b1be202((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -127,7 +127,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
             {
                 fixed (byte* __hs_stringData2 = __hs_stringBytes2)
                 {
-                    NativeMethods.TablePtr->C1.hs_method_b69d7786((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2);
+                    NativeMethods.TablePtr->C2.hs_method_b69d7786((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2);
                 }
             }
         }
@@ -160,7 +160,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_6eb99d53((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C2.hs_method_6eb99d53((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
@@ -179,7 +179,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_264e080f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C2.hs_method_264e080f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
@@ -198,13 +198,13 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_e651b69a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C2.hs_method_e651b69a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Core.PathBuffer_std__basic_string_char__? getBasePath()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c8da35ac((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c8da35ac((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -228,7 +228,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_9562a951((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9562a951((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -253,7 +253,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_7930f7e7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_7930f7e7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -265,7 +265,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
 
     public string getLevelIdFromPath(global::Hosihikari.Binding.Bedrock.Interop.Core.Path fullPath, global::Hosihikari.Binding.Bedrock.Interop.Core.Path worldsPath)
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_4c37e0fd((void*)__hosihikari_shim_handle, (void*)fullPath.Handle, (void*)worldsPath.Handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_4c37e0fd((void*)__hosihikari_shim_handle, (void*)fullPath.Handle, (void*)worldsPath.Handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -288,7 +288,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a09fc14f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a09fc14f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -313,7 +313,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a427c993((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a427c993((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -325,7 +325,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.LevelSummary? getOrCreateLevelSummary(global::Hosihikari.Binding.Bedrock.Interop.Core.Path directory)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_89674857((void*)__hosihikari_shim_handle, (void*)directory.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_89674857((void*)__hosihikari_shim_handle, (void*)directory.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -349,7 +349,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_4a4a97fd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4a4a97fd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -374,7 +374,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_1434fd6a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1434fd6a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -386,7 +386,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
 
     public bool hasCachedLevels(bool includeShallowSummaries)
     {
-        return NativeMethods.TablePtr->C1.hs_method_0e6da31d((void*)__hosihikari_shim_handle, includeShallowSummaries) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_0e6da31d((void*)__hosihikari_shim_handle, includeShallowSummaries) != 0;
     }
 
     public bool hasLevelWithId(string levelId)
@@ -404,7 +404,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C1.hs_method_94ff9241((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C2.hs_method_94ff9241((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -423,13 +423,13 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_ab32271d((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C2.hs_method_ab32271d((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void onStorageChanged()
     {
-        NativeMethods.TablePtr->C1.hs_method_2c74cc2e((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_2c74cc2e((void*)__hosihikari_shim_handle);
     }
 
     public void postDeleteLevel(string levelId)
@@ -447,7 +447,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_d3823a46((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C2.hs_method_d3823a46((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
@@ -466,13 +466,13 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_15f0c3f9((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C2.hs_method_15f0c3f9((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void removeObserver(global::Hosihikari.Binding.Bedrock.Interop.LevelListCacheObserver observer)
     {
-        NativeMethods.TablePtr->C1.hs_method_7ea63332((void*)__hosihikari_shim_handle, (void*)observer.Handle);
+        NativeMethods.TablePtr->C2.hs_method_7ea63332((void*)__hosihikari_shim_handle, (void*)observer.Handle);
     }
 
     public void renameAndSaveLevelData(string levelId, string newLevelName, global::Hosihikari.Binding.Bedrock.Interop.LevelData levelData)
@@ -503,7 +503,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                NativeMethods.TablePtr->C1.hs_method_8a4a3820((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, (void*)levelData.Handle);
+                NativeMethods.TablePtr->C2.hs_method_8a4a3820((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, (void*)levelData.Handle);
             }
         }
     }
@@ -536,7 +536,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                NativeMethods.TablePtr->C1.hs_method_a8c4a1ee((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
+                NativeMethods.TablePtr->C2.hs_method_a8c4a1ee((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1);
             }
         }
     }
@@ -556,7 +556,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_9987a8ad((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)levelData.Handle);
+            NativeMethods.TablePtr->C2.hs_method_9987a8ad((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)levelData.Handle);
         }
     }
 
@@ -575,7 +575,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_5a95909f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C2.hs_method_5a95909f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
@@ -586,7 +586,7 @@ public sealed unsafe partial class ILevelListCache : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_f09cbb41((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_f09cbb41((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

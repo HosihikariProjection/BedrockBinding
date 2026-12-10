@@ -42,104 +42,104 @@ public sealed unsafe partial class NearestPrioritizedAttackableTargetGoalDefinit
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f3a87c79((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f3a87c79((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f3a87c79((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f3a87c79((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b4030912((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b4030912((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b4030912((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b4030912((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mAttackOwner
     {
-        get => NativeMethods.TablePtr->C3.hs_get_478fa094((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_478fa094((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_478fa094((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_478fa094((void*)__hosihikari_shim_handle, value);
     }
 
     public float mDefaultFollowDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_89167840((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_89167840((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_89167840((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_89167840((void*)__hosihikari_shim_handle, value);
     }
 
     public float mForgetTargetTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2ef093fe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2ef093fe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2ef093fe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2ef093fe((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mMustReach
     {
-        get => NativeMethods.TablePtr->C3.hs_get_79f54972((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_79f54972((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_79f54972((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_79f54972((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mMustSee
     {
-        get => NativeMethods.TablePtr->C3.hs_get_75721f67((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_75721f67((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_75721f67((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_75721f67((void*)__hosihikari_shim_handle, value);
     }
 
     public float mPersistTargetTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3ff5e3e7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3ff5e3e7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3ff5e3e7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3ff5e3e7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetTypes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_af1869c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_af1869c9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttackInterval_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8bbbebca((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8bbbebca((void*)__hosihikari_shim_handle);
     }
 
     public bool mReselectTargets
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fd686dab((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_fd686dab((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fd686dab((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_fd686dab((void*)__hosihikari_shim_handle, value);
     }
 
     public int mScanInterval
     {
-        get => NativeMethods.TablePtr->C3.hs_get_857bc2aa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_857bc2aa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_857bc2aa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_857bc2aa((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mSetPersistent
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2c86f912((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_2c86f912((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2c86f912((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_2c86f912((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTargetAcquisitionProbability
     {
-        get => NativeMethods.TablePtr->C3.hs_get_cc403e51((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_cc403e51((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_cc403e51((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_cc403e51((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTargetInvisibleMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8b137ab1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8b137ab1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8b137ab1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8b137ab1((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTargetSearchHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fae89856((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_fae89856((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fae89856((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_fae89856((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTargetSneakVisibilityMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_745b0de6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_745b0de6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_745b0de6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_745b0de6((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -148,7 +148,7 @@ public sealed unsafe partial class NearestPrioritizedAttackableTargetGoalDefinit
 
     public static NearestPrioritizedAttackableTargetGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.NearestPrioritizedAttackableTargetGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c691ab76((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c691ab76((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -164,8 +164,8 @@ public sealed unsafe partial class NearestPrioritizedAttackableTargetGoalDefinit
 
     public int mAttackIntervalSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_62e5c6a8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_62e5c6a8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_62e5c6a8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_62e5c6a8((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -175,7 +175,7 @@ public sealed unsafe partial class NearestPrioritizedAttackableTargetGoalDefinit
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1acdba72((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1acdba72((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

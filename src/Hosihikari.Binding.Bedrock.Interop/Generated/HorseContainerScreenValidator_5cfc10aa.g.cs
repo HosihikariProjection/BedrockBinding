@@ -43,7 +43,7 @@ public sealed unsafe partial class HorseContainerScreenValidator : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mValidContainerEnumNames_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c9d8e636((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c9d8e636((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class HorseContainerScreenValidator : global::Syste
 
     public static HorseContainerScreenValidator? Create(global::Hosihikari.Binding.Bedrock.Interop.HorseContainerScreenValidator arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_5acaf1fa((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_5acaf1fa((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,7 +69,7 @@ public sealed unsafe partial class HorseContainerScreenValidator : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_5cfc10aa((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_5cfc10aa((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

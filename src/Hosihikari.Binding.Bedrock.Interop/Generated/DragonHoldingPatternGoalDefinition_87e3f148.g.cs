@@ -42,14 +42,14 @@ public sealed unsafe partial class DragonHoldingPatternGoalDefinition : global::
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_254885d2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_254885d2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_254885d2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_254885d2((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e05df56a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e05df56a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e05df56a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e05df56a((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class DragonHoldingPatternGoalDefinition : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_87e3f148((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_87e3f148((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

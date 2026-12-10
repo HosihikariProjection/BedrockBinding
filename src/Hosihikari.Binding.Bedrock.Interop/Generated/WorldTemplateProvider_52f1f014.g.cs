@@ -46,7 +46,7 @@ public sealed unsafe partial class WorldTemplateProvider : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_52f1f014((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_52f1f014((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

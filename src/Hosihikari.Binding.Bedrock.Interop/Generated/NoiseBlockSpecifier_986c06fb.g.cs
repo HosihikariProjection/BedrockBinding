@@ -50,7 +50,7 @@ public sealed unsafe partial class NoiseBlockSpecifier : global::System.IDisposa
 
     public static NoiseBlockSpecifier? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_17f48692();
+        var handle = NativeMethods.TablePtr->C4.hs_create_17f48692();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,25 +71,25 @@ public sealed unsafe partial class NoiseBlockSpecifier : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_695790aa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_695790aa((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9e28a5a7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9e28a5a7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_abb4adf3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_abb4adf3((void*)__hosihikari_shim_handle);
     }
 
     public float mThreshold
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1bae5af2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1bae5af2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1bae5af2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1bae5af2((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -107,7 +107,7 @@ public sealed unsafe partial class NoiseBlockSpecifier : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_986c06fb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_986c06fb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

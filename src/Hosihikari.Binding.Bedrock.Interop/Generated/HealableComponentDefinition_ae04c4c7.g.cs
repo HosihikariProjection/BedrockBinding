@@ -50,7 +50,7 @@ public sealed unsafe partial class HealableComponentDefinition : global::System.
 
     public static HealableComponentDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f112e4b9();
+        var handle = NativeMethods.TablePtr->C4.hs_create_f112e4b9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,24 +75,24 @@ public sealed unsafe partial class HealableComponentDefinition : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_96f3eb86((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_96f3eb86((void*)__hosihikari_shim_handle);
     }
 
     public bool mForceUse
     {
-        get => NativeMethods.TablePtr->C3.hs_get_184c3ead((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_184c3ead((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_184c3ead((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_184c3ead((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHealItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9556313d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9556313d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.HealableComponentDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.HealableComponentDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_31fe1f82((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_31fe1f82((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class HealableComponentDefinition : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ae04c4c7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ae04c4c7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

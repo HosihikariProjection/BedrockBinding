@@ -42,7 +42,7 @@ public sealed unsafe partial class function_invoke_base_brstd__detail__function_
 
     public void operator_call(global::Hosihikari.Binding.Bedrock.Interop.Dimension args)
     {
-        NativeMethods.TablePtr->C4.hs_method_c8a50321((void*)__hosihikari_shim_handle, (void*)args.Handle);
+        NativeMethods.TablePtr->C5.hs_method_c8a50321((void*)__hosihikari_shim_handle, (void*)args.Handle);
     }
 
 
@@ -52,7 +52,7 @@ public sealed unsafe partial class function_invoke_base_brstd__detail__function_
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_5dbc1b31((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_5dbc1b31((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

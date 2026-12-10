@@ -42,54 +42,54 @@ public sealed unsafe partial class PayloadPacket_PlayerArmorDamagePacketPayload_
 
     public int mCompressible
     {
-        get => NativeMethods.TablePtr->C4.hs_get_e76b4915((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_e76b4915((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_e76b4915((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_e76b4915((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mHandler
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5360ea21((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5360ea21((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsHandled
     {
-        get => NativeMethods.TablePtr->C4.hs_get_ae101439((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_ae101439((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_ae101439((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_ae101439((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C4.hs_get_13862b2a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_13862b2a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_13862b2a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_13862b2a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mReceiveTimepoint_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0ffd7618((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0ffd7618((void*)__hosihikari_shim_handle);
     }
 
     public int mReliability
     {
-        get => NativeMethods.TablePtr->C4.hs_get_fe2b0be2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_fe2b0be2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_fe2b0be2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_fe2b0be2((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mSenderSubId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_cf02697c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_cf02697c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_cf02697c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_cf02697c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSlotAndDamagePairs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d1e6aa63((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d1e6aa63((void*)__hosihikari_shim_handle);
     }
 
     public static PayloadPacket_PlayerArmorDamagePacketPayload_? Create(global::Hosihikari.Binding.Bedrock.Interop.ll.PayloadPacket_PlayerArmorDamagePacketPayload_ arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_f3489479((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_f3489479((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class PayloadPacket_PlayerArmorDamagePacketPayload_
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_c62bae1c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_c62bae1c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class RideableComponentDefinition : global::System.
 
     public static RideableComponentDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_25c5396d();
+        var handle = NativeMethods.TablePtr->C4.hs_create_25c5396d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,74 +78,74 @@ public sealed unsafe partial class RideableComponentDefinition : global::System.
 
     public int mControllingSeat
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d7573883((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d7573883((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d7573883((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d7573883((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mDismountMode
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ad6920e7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ad6920e7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ad6920e7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ad6920e7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFamilyTypes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_29c87b27((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_29c87b27((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInteractText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b189ce1d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b189ce1d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRiderEnterEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f5bc3c8a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f5bc3c8a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRiderExitEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9ec4123((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9ec4123((void*)__hosihikari_shim_handle);
     }
 
     public bool mPassengerCanPick
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c4b197be((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c4b197be((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c4b197be((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c4b197be((void*)__hosihikari_shim_handle, value);
     }
 
     public float mPassengerMaxWidth
     {
-        get => NativeMethods.TablePtr->C3.hs_get_21733b3f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_21733b3f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_21733b3f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_21733b3f((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mPullInEntities
     {
-        get => NativeMethods.TablePtr->C3.hs_get_02f816a6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_02f816a6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_02f816a6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_02f816a6((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSeatCount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0443b737((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0443b737((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0443b737((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0443b737((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeats_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f1db71d3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f1db71d3((void*)__hosihikari_shim_handle);
     }
 
     public bool mSkipInteractIfCrouching
     {
-        get => NativeMethods.TablePtr->C3.hs_get_707e8c74((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_707e8c74((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_707e8c74((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_707e8c74((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -167,7 +167,7 @@ public sealed unsafe partial class RideableComponentDefinition : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e57de35a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e57de35a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

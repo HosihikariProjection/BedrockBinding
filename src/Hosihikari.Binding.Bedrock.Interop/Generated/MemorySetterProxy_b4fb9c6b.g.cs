@@ -42,7 +42,7 @@ public sealed unsafe partial class MemorySetterProxy : global::System.IDisposabl
 
     public static MemorySetterProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.Brain.MemorySetterProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7c4906a0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7c4906a0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class MemorySetterProxy : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mMemoryName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_39cd63a6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_39cd63a6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0882d588((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0882d588((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class MemorySetterProxy : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b4fb9c6b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b4fb9c6b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

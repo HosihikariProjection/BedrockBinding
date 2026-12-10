@@ -42,7 +42,7 @@ public sealed unsafe partial class HeartbeatDefinition : global::System.IDisposa
 
     public static HeartbeatDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9dc7ee5a();
+        var handle = NativeMethods.TablePtr->C2.hs_create_9dc7ee5a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class HeartbeatDefinition : global::System.IDisposa
 
     public static HeartbeatDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.HeartbeatDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_51780fce((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_51780fce((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,18 +75,18 @@ public sealed unsafe partial class HeartbeatDefinition : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk45c731_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_72e1912f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_72e1912f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6a3f0a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_80964df0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_80964df0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.HeartbeatDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.HeartbeatDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_bb364899((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_bb364899((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class HeartbeatDefinition : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_4d0d00bd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_4d0d00bd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

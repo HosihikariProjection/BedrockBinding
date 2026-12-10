@@ -58,7 +58,7 @@ public sealed unsafe partial class PackDiscoveryError : global::System.IDisposab
 
     public static PackDiscoveryError? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_be2fe4f8();
+        var handle = NativeMethods.TablePtr->C3.hs_create_be2fe4f8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class PackDiscoveryError : global::System.IDisposab
 
     public static PackDiscoveryError? Create(global::Hosihikari.Binding.Bedrock.Interop.PackDiscoveryError arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9938c291((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_9938c291((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,19 +96,19 @@ public sealed unsafe partial class PackDiscoveryError : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mErrorParameters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_80098be2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_80098be2((void*)__hosihikari_shim_handle);
     }
 
     public int mErrorValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_973d7c15((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_973d7c15((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_973d7c15((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_973d7c15((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPackErrorType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_031dd39b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_031dd39b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_031dd39b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_031dd39b((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -117,7 +117,7 @@ public sealed unsafe partial class PackDiscoveryError : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_879bb52e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_879bb52e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

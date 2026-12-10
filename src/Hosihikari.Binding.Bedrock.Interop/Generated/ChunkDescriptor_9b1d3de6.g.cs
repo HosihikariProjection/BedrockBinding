@@ -42,7 +42,7 @@ public sealed unsafe partial class ChunkDescriptor : global::System.IDisposable
 
     public static ChunkDescriptor? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_747aa211();
+        var handle = NativeMethods.TablePtr->C5.hs_create_747aa211();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ChunkDescriptor : global::System.IDisposable
 
     public static ChunkDescriptor? Create(global::Hosihikari.Binding.Bedrock.Interop.dcsctp.SctpPacket_Nested.ChunkDescriptor arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_043c0ce4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_043c0ce4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class ChunkDescriptor : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5a7a37_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_088536e3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_088536e3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8286f5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e9d55ca((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0e9d55ca((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfc7a17_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_04b4b548((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_04b4b548((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.dcsctp.SctpPacket_Nested.ChunkDescriptor? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.dcsctp.SctpPacket_Nested.ChunkDescriptor arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b91cc15a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b91cc15a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class ChunkDescriptor : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9b1d3de6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9b1d3de6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

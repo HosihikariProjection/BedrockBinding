@@ -46,7 +46,7 @@ public sealed unsafe partial class GlowStickRenderer : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b05b224a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b05b224a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

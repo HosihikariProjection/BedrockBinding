@@ -46,7 +46,7 @@ public sealed unsafe partial class Dimension : global::System.IDisposable
 
     public static Dimension? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7be5a48c();
+        var handle = NativeMethods.TablePtr->C4.hs_create_7be5a48c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,13 +63,13 @@ public sealed unsafe partial class Dimension : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5c19587b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5c19587b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b814d648((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b814d648((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -78,7 +78,7 @@ public sealed unsafe partial class Dimension : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.DimensionDefinition.Dimension? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.DimensionDefinition.Dimension arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_00096ae5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_00096ae5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,7 +94,7 @@ public sealed unsafe partial class Dimension : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0d8b2acd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0d8b2acd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

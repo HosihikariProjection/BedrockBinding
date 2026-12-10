@@ -42,19 +42,19 @@ public sealed unsafe partial class FollowMobGoalDefinition : global::System.IDis
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b636c3eb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b636c3eb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b636c3eb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b636c3eb((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0dd3131b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0dd3131b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0dd3131b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0dd3131b((void*)__hosihikari_shim_handle, value);
     }
 
     public static FollowMobGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.FollowMobGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b79dead9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b79dead9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,44 +70,44 @@ public sealed unsafe partial class FollowMobGoalDefinition : global::System.IDis
 
     public bool mAbortNavigationOnStop
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f1c98acb((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_f1c98acb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f1c98acb((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_f1c98acb((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b2b87d65((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b2b87d65((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPreferredActorType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f7299076((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f7299076((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8bab310c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8bab310c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8bab310c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8bab310c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7e8527a8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7e8527a8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7e8527a8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7e8527a8((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStopDistance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ffad4f64((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ffad4f64((void*)__hosihikari_shim_handle);
     }
 
     public bool mUseHomePositionRestriction
     {
-        get => NativeMethods.TablePtr->C3.hs_get_43873160((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_43873160((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_43873160((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_43873160((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -117,7 +117,7 @@ public sealed unsafe partial class FollowMobGoalDefinition : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5ffc8eb2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5ffc8eb2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

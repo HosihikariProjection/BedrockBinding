@@ -42,7 +42,7 @@ public sealed unsafe partial class LogArchetype : global::System.IDisposable
 
     public static LogArchetype? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.LogArchetype arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5a0d1016((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5a0d1016((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class LogArchetype : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mStrippedBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d3680d69((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d3680d69((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class LogArchetype : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_73bcddf1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_73bcddf1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

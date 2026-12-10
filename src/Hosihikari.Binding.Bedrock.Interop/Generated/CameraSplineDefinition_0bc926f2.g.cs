@@ -50,7 +50,7 @@ public sealed unsafe partial class CameraSplineDefinition : global::System.IDisp
 
     public static CameraSplineDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9763d2bc();
+        var handle = NativeMethods.TablePtr->C4.hs_create_9763d2bc();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,37 +71,37 @@ public sealed unsafe partial class CameraSplineDefinition : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_45a60bfc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_45a60bfc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSplineControlPoints_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_37577515((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_37577515((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSplineProgressFrames_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5a62c577((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5a62c577((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSplineRotationFrames_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e8e29db7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e8e29db7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSplineType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f9b533d7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f9b533d7((void*)__hosihikari_shim_handle);
     }
 
     public float mTotalTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_616d3364((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_616d3364((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_616d3364((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_616d3364((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -123,7 +123,7 @@ public sealed unsafe partial class CameraSplineDefinition : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0bc926f2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0bc926f2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

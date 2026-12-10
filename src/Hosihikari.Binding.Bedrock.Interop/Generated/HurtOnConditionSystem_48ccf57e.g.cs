@@ -46,7 +46,7 @@ public sealed unsafe partial class HurtOnConditionSystem : global::System.IDispo
 
     public static HurtOnConditionSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.HurtOnConditionSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_dc140757((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_dc140757((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class HurtOnConditionSystem : global::System.IDispo
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C1.hs_method_7cb671e0((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C2.hs_method_7cb671e0((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class HurtOnConditionSystem : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_48ccf57e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_48ccf57e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class AddItemsData : global::System.IDisposable
 
     public static AddItemsData? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.InteractionData_Nested.AddItemsData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_40536465((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_40536465((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class AddItemsData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mTable_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_12fcd62b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_12fcd62b((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -73,7 +73,7 @@ public sealed unsafe partial class AddItemsData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9e4339f8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9e4339f8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

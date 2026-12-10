@@ -40,8 +40,8 @@ public sealed unsafe partial class ScriptWidget_ServiceInterface
         return __hs_handle;
     }
 
-    public void _handleWidgetComponentStateChangePayload(nint payload)
+    public void _handleWidgetComponentStateChangePayload(global::Hosihikari.Binding.Bedrock.Interop.Editor.Network.WidgetComponentStateChangePayload payload)
     {
-        NativeMethods.TablePtr->C1.hs_method_72a5124f((void*)__hosihikari_shim_handle, (void*)payload);
+        NativeMethods.TablePtr->C1.hs_method_72a5124f((void*)__hosihikari_shim_handle, (void*)payload.Handle);
     }
 }

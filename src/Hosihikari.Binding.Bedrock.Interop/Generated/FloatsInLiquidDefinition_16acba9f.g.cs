@@ -54,7 +54,7 @@ public sealed unsafe partial class FloatsInLiquidDefinition : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_16acba9f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_16acba9f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

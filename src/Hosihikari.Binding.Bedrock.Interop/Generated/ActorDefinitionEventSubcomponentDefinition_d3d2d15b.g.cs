@@ -50,7 +50,7 @@ public sealed unsafe partial class ActorDefinitionEventSubcomponentDefinition : 
 
     public static ActorDefinitionEventSubcomponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.ActorDefinitionEventSubcomponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_61a9eee1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_61a9eee1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,44 +66,44 @@ public sealed unsafe partial class ActorDefinitionEventSubcomponentDefinition : 
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_3a7d7550((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_3a7d7550((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public bool mAffectProjectile
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c10ed391((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c10ed391((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c10ed391((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c10ed391((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mAffectShooter
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2cc61270((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_2cc61270((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2cc61270((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_2cc61270((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mAffectSplashArea
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0d46b7d0((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_0d46b7d0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0d46b7d0((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_0d46b7d0((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mAffectTarget
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e4a2390d((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_e4a2390d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e4a2390d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_e4a2390d((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSplashArea
     {
-        get => NativeMethods.TablePtr->C3.hs_get_87a83ebf((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_87a83ebf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_87a83ebf((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_87a83ebf((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTrigger_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_da6ad82d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_da6ad82d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -113,7 +113,7 @@ public sealed unsafe partial class ActorDefinitionEventSubcomponentDefinition : 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d3d2d15b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d3d2d15b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

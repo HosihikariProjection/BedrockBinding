@@ -42,7 +42,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_value_t? operator_multiply()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c54476f3((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c54476f3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator? operator_add(long arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a7e9aa84((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a7e9aa84((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator? operator_operator___dd22f9d2()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_dd22f9d2((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_dd22f9d2((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator? operator_operator___6b9b38a3(int arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6b9b38a3((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6b9b38a3((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator? operator_operator___8d7313a1(long arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8d7313a1((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8d7313a1((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator? operator_subtract(long arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4e61766f((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4e61766f((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,12 +108,12 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public long operator_subtract(global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator arg0)
     {
-        return NativeMethods.TablePtr->C4.hs_method_574cef6d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_574cef6d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator? operator_operator___784cc2ad()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_784cc2ad((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_784cc2ad((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator? operator_operator___48a0342d(int arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_48a0342d((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_48a0342d((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -135,7 +135,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator? operator_operator___b6276ed8(long arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b6276ed8((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b6276ed8((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -150,7 +150,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
 
     public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.brstd.no_mapped_container_t_Nested.iterator arg0)
     {
-        return NativeMethods.TablePtr->C4.hs_method_8275c216((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_8275c216((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public void Dispose()
@@ -159,7 +159,7 @@ public sealed unsafe partial class iterator : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_a037995d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_a037995d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

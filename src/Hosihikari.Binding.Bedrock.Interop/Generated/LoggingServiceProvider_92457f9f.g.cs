@@ -72,9 +72,9 @@ public sealed unsafe partial class LoggingServiceProvider : global::System.IDisp
     public nint listenForLogMessage(nint func) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'Scripting::Result_deprecated<Bedrock::PubSub::Subscription>' requires --link-carrier or --virtual-dispatch.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'Editor::LogContent' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.", false)]
     public void log(nint content, nint player, nint level, nint areaTags, nint logChannel, nint alert) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'Editor::LogContent' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.");
 
 
     public void Dispose()

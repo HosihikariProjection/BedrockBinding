@@ -46,7 +46,7 @@ public sealed unsafe partial class PacketViolationWarningPacketPayload : global:
 
     public static PacketViolationWarningPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_020f2675();
+        var handle = NativeMethods.TablePtr->C3.hs_create_020f2675();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class PacketViolationWarningPacketPayload : global:
 
     public static PacketViolationWarningPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.PacketViolationWarningPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7346bddf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_7346bddf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,26 +74,26 @@ public sealed unsafe partial class PacketViolationWarningPacketPayload : global:
 
     public int mViolatingPacketId
     {
-        get => NativeMethods.TablePtr->C2.hs_get_49494210((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_49494210((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_49494210((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_49494210((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mViolationContext_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_27371e4e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_27371e4e((void*)__hosihikari_shim_handle);
     }
 
     public int mViolationSeverity
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d7672d6d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d7672d6d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d7672d6d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d7672d6d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mViolationType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_062d525f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_062d525f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_062d525f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_062d525f((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -103,7 +103,7 @@ public sealed unsafe partial class PacketViolationWarningPacketPayload : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_0189c514((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_0189c514((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

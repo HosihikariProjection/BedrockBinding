@@ -42,12 +42,12 @@ public sealed unsafe partial class Field_ll__math__longlongN_2___long_long__long
 
     public double distanceTo(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_a5672ca2((void*)__hosihikari_shim_handle, (void*)b);
+        return NativeMethods.TablePtr->C5.hs_method_a5672ca2((void*)__hosihikari_shim_handle, (void*)b);
     }
 
     public double distanceToSqr(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_ae28fced((void*)__hosihikari_shim_handle, (void*)b);
+        return NativeMethods.TablePtr->C5.hs_method_ae28fced((void*)__hosihikari_shim_handle, (void*)b);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::longlongN<2>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -56,7 +56,7 @@ public sealed unsafe partial class Field_ll__math__longlongN_2___long_long__long
 
     public double dot(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_440ed56c((void*)__hosihikari_shim_handle, (void*)b);
+        return NativeMethods.TablePtr->C5.hs_method_440ed56c((void*)__hosihikari_shim_handle, (void*)b);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<2>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -77,12 +77,12 @@ public sealed unsafe partial class Field_ll__math__longlongN_2___long_long__long
 
     public double length()
     {
-        return NativeMethods.TablePtr->C4.hs_method_2dcf8a8a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_2dcf8a8a((void*)__hosihikari_shim_handle);
     }
 
     public double lengthSqr()
     {
-        return NativeMethods.TablePtr->C4.hs_method_533df823((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_533df823((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<2>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -99,7 +99,7 @@ public sealed unsafe partial class Field_ll__math__longlongN_2___long_long__long
 
     public nint? operator_operator___f39d6bf1(nint b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f39d6bf1((void*)__hosihikari_shim_handle, (void*)b);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f39d6bf1((void*)__hosihikari_shim_handle, (void*)b);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class Field_ll__math__longlongN_2___long_long__long
 
     public nint? operator_operator___53ffbb52(nint b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_53ffbb52((void*)__hosihikari_shim_handle, (void*)b);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_53ffbb52((void*)__hosihikari_shim_handle, (void*)b);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,22 +125,22 @@ public sealed unsafe partial class Field_ll__math__longlongN_2___long_long__long
 
     public bool operator_less(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_df3d60e2((void*)__hosihikari_shim_handle, (void*)b) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_df3d60e2((void*)__hosihikari_shim_handle, (void*)b) != 0;
     }
 
     public bool operator_less_equal(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_2bfdc2ca((void*)__hosihikari_shim_handle, (void*)b) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_2bfdc2ca((void*)__hosihikari_shim_handle, (void*)b) != 0;
     }
 
     public bool operator_greater(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_5b3d8555((void*)__hosihikari_shim_handle, (void*)b) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_5b3d8555((void*)__hosihikari_shim_handle, (void*)b) != 0;
     }
 
     public bool operator_greater_equal(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_07c03c74((void*)__hosihikari_shim_handle, (void*)b) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_07c03c74((void*)__hosihikari_shim_handle, (void*)b) != 0;
     }
 
     public void Dispose()
@@ -149,7 +149,7 @@ public sealed unsafe partial class Field_ll__math__longlongN_2___long_long__long
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7a45452b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7a45452b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

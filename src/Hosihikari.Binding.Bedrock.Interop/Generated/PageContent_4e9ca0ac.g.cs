@@ -72,7 +72,7 @@ public sealed unsafe partial class PageContent : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                var __hs_handle = NativeMethods.TablePtr->C2.hs_method_8acef29e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, nFilteredText is not null);
+                var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8acef29e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, nFilteredText is not null);
                 if (__hs_handle == null)
                 {
                     NativeMethods.GetLastError();
@@ -85,7 +85,7 @@ public sealed unsafe partial class PageContent : global::System.IDisposable
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C2.hs_method_d38b0f2f((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_d38b0f2f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -94,7 +94,7 @@ public sealed unsafe partial class PageContent : global::System.IDisposable
 
     public static PageContent? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c1eb0ce0();
+        var handle = NativeMethods.TablePtr->C3.hs_create_c1eb0ce0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,7 +136,7 @@ public sealed unsafe partial class PageContent : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                var handle = NativeMethods.TablePtr->C2.hs_create_fec601a6(__hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, nFilteredText is not null);
+                var handle = NativeMethods.TablePtr->C3.hs_create_fec601a6(__hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, nFilteredText is not null);
                 if (handle == null)
                 {
                     NativeMethods.GetLastError();
@@ -155,37 +155,37 @@ public sealed unsafe partial class PageContent : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilteredPhotoName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_80dd9dda((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_80dd9dda((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilteredText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6a9c3783((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6a9c3783((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParsedFilteredText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e4431b7f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e4431b7f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParsedText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fc6ca8da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fc6ca8da((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPhotoName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_01ba88ab((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_01ba88ab((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c771488c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c771488c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -207,7 +207,7 @@ public sealed unsafe partial class PageContent : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_4e9ca0ac((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_4e9ca0ac((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

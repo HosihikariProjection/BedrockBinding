@@ -42,54 +42,54 @@ public sealed unsafe partial class PayloadPacket_SetHealthPacketPayload_ : globa
 
     public int mCompressible
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b76d0e48((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b76d0e48((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b76d0e48((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b76d0e48((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mHandler
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_fd4d941c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_fd4d941c((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsHandled
     {
-        get => NativeMethods.TablePtr->C4.hs_get_6da3035d((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_6da3035d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_6da3035d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_6da3035d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0f44da93((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0f44da93((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0f44da93((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0f44da93((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mReceiveTimepoint_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9a83db05((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9a83db05((void*)__hosihikari_shim_handle);
     }
 
     public int mReliability
     {
-        get => NativeMethods.TablePtr->C4.hs_get_92f68d06((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_92f68d06((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_92f68d06((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_92f68d06((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mSenderSubId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_651ed97d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_651ed97d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_651ed97d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_651ed97d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mHealth
     {
-        get => NativeMethods.TablePtr->C4.hs_get_fe45143c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_fe45143c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_fe45143c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_fe45143c((void*)__hosihikari_shim_handle, value);
     }
 
     public static PayloadPacket_SetHealthPacketPayload_? Create(global::Hosihikari.Binding.Bedrock.Interop.ll.PayloadPacket_SetHealthPacketPayload_ arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_b4d8c06f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_b4d8c06f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class PayloadPacket_SetHealthPacketPayload_ : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_f3c27fa3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_f3c27fa3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

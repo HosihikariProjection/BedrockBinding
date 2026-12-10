@@ -42,26 +42,26 @@ public sealed unsafe partial class ParticleData : global::System.IDisposable
 
     public uint mCopperEvent
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d8017096((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d8017096((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d8017096((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d8017096((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mOffsetTowardsInteractor
     {
-        get => NativeMethods.TablePtr->C3.hs_get_eaa05337((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_eaa05337((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_eaa05337((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_eaa05337((void*)__hosihikari_shim_handle, value);
     }
 
     public float mOffsetY
     {
-        get => NativeMethods.TablePtr->C3.hs_get_af316e2e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_af316e2e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_af316e2e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_af316e2e((void*)__hosihikari_shim_handle, value);
     }
 
     public int mOnStartType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_876bd7f4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_876bd7f4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_876bd7f4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_876bd7f4((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -78,7 +78,7 @@ public sealed unsafe partial class ParticleData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ea0c757d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ea0c757d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

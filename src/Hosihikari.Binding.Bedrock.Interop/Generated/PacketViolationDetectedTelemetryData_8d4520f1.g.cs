@@ -42,7 +42,7 @@ public sealed unsafe partial class PacketViolationDetectedTelemetryData : global
 
     public static PacketViolationDetectedTelemetryData? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c34232e5();
+        var handle = NativeMethods.TablePtr->C3.hs_create_c34232e5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class PacketViolationDetectedTelemetryData : global
 
     public static PacketViolationDetectedTelemetryData? Create(global::Hosihikari.Binding.Bedrock.Interop.PacketViolationDetectedTelemetryData arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_126c5935((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_126c5935((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,36 +75,36 @@ public sealed unsafe partial class PacketViolationDetectedTelemetryData : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk38d1a1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_38b9787b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_38b9787b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk42dcb4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_60ea365a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_60ea365a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6ab08a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f0983f4c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f0983f4c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkec8fe0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_97bb6eb2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_97bb6eb2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfa3960_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_daa5f365((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_daa5f365((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.PacketViolationDetectedTelemetryData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PacketViolationDetectedTelemetryData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_84669da6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_84669da6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -119,7 +119,7 @@ public sealed unsafe partial class PacketViolationDetectedTelemetryData : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8d4520f1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8d4520f1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

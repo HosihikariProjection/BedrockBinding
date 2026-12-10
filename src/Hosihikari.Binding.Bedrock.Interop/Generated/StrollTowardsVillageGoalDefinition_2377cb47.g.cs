@@ -42,38 +42,38 @@ public sealed unsafe partial class StrollTowardsVillageGoalDefinition : global::
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_52f9111a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_52f9111a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_52f9111a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_52f9111a((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b23a4e73((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b23a4e73((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b23a4e73((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b23a4e73((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldownTimeout
     {
-        get => NativeMethods.TablePtr->C3.hs_get_be01e13e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_be01e13e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_be01e13e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_be01e13e((void*)__hosihikari_shim_handle, value);
     }
 
     public float mGoalRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5638a26d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5638a26d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5638a26d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5638a26d((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_48cdae7d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_48cdae7d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_48cdae7d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_48cdae7d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_35a41aa4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_35a41aa4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_35a41aa4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_35a41aa4((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -86,8 +86,8 @@ public sealed unsafe partial class StrollTowardsVillageGoalDefinition : global::
 
     public float mStartChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e4d45f58((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e4d45f58((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e4d45f58((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e4d45f58((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -96,7 +96,7 @@ public sealed unsafe partial class StrollTowardsVillageGoalDefinition : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2377cb47((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2377cb47((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

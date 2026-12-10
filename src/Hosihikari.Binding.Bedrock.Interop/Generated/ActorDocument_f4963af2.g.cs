@@ -50,7 +50,7 @@ public sealed unsafe partial class ActorDocument : global::System.IDisposable
 
     public static ActorDocument? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f1a048a0();
+        var handle = NativeMethods.TablePtr->C4.hs_create_f1a048a0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,37 +75,37 @@ public sealed unsafe partial class ActorDocument : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBrainDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_09daf8a9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_09daf8a9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefinitionGroups_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7b165db8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7b165db8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefinitions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_65e415ed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_65e415ed((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_64a5de47((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_64a5de47((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_98b9362f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_98b9362f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUpgrades_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_015eb900((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_015eb900((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -127,7 +127,7 @@ public sealed unsafe partial class ActorDocument : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f4963af2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f4963af2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,17 +42,17 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public double distanceTo(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_1bf323a5((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_1bf323a5((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     public double distanceToSqr(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_1c703ad1((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_1c703ad1((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Color? div(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_85d22b7d((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_85d22b7d((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public double dot(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_42b341ee((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_42b341ee((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<4>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -84,12 +84,12 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public double length()
     {
-        return NativeMethods.TablePtr->C4.hs_method_fa5d132b((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_fa5d132b((void*)__hosihikari_shim_handle);
     }
 
     public double lengthSqr()
     {
-        return NativeMethods.TablePtr->C4.hs_method_2bd003af((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_2bd003af((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<4>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -98,7 +98,7 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Color? mul(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_358db3e4((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_358db3e4((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Color? operator_multiply(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fd0ae300((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_fd0ae300((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Color? operator_operator___f4eaac2a(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f4eaac2a((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f4eaac2a((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Color? operator_divide(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1c35a29a((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1c35a29a((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,7 +142,7 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Color? operator_operator___cf3b87cb(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_cf3b87cb((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_cf3b87cb((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,22 +153,22 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
 
     public bool operator_less(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_0d562f6f((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_0d562f6f((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_less_equal(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_0c9490ec((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_0c9490ec((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_greater(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_f535bf11((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_f535bf11((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_greater_equal(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_97cdef49((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_97cdef49((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public void Dispose()
@@ -177,7 +177,7 @@ public sealed unsafe partial class Field_mce__Color__float__float__float__float_
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_90e48dc7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_90e48dc7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

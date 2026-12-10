@@ -62,7 +62,7 @@ public sealed unsafe partial class TransformationComponent : global::System.IDis
 
     public static TransformationComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.TransformationComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_abefbf79((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_abefbf79((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,31 +83,31 @@ public sealed unsafe partial class TransformationComponent : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d799e606((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d799e606((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotationPivot_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ee6b3dc3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ee6b3dc3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScale_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a90cf68a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a90cf68a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScalePivot_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_872f3694((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_872f3694((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTranslation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b74bc7bb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b74bc7bb((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -121,7 +121,7 @@ public sealed unsafe partial class TransformationComponent : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4aa9d3d9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4aa9d3d9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

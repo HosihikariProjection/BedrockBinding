@@ -46,7 +46,7 @@ public sealed unsafe partial class IPacketHandlerDispatcher : global::System.IDi
 
     public static IPacketHandlerDispatcher? Create(global::Hosihikari.Binding.Bedrock.Interop.IPacketHandlerDispatcher arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_bb8da372((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_bb8da372((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class IPacketHandlerDispatcher : global::System.IDi
 
     public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.NetEventCallback callback, global::Hosihikari.Binding.Abi.SharedHandle? packet)
     {
-        NativeMethods.TablePtr->C1.hs_method_c079d0e1((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)callback.Handle, packet?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C2.hs_method_c079d0e1((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)callback.Handle, packet?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class IPacketHandlerDispatcher : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_179f5ff8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_179f5ff8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

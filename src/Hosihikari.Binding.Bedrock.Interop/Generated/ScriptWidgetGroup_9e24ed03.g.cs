@@ -96,14 +96,14 @@ public sealed unsafe partial class ScriptWidgetGroup : global::System.IDisposabl
     public void _forEachWidget(nint fn) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _handleWidgetComponentStateChangePayload(nint payload)
+    public void _handleWidgetComponentStateChangePayload(global::Hosihikari.Binding.Bedrock.Interop.Editor.Network.WidgetComponentStateChangePayload payload)
     {
-        NativeMethods.TablePtr->C1.hs_method_8ae57468((void*)__hosihikari_shim_handle, (void*)payload);
+        NativeMethods.TablePtr->C1.hs_method_8ae57468((void*)__hosihikari_shim_handle, (void*)payload.Handle);
     }
 
-    public void _handleWidgetStateChangePayload(nint payload)
+    public void _handleWidgetStateChangePayload(global::Hosihikari.Binding.Bedrock.Interop.Editor.Network.WidgetStateChangePayload payload)
     {
-        NativeMethods.TablePtr->C1.hs_method_6a35ff0f((void*)__hosihikari_shim_handle, (void*)payload);
+        NativeMethods.TablePtr->C1.hs_method_6a35ff0f((void*)__hosihikari_shim_handle, (void*)payload.Handle);
     }
 
     public void _performDeleteGroup()

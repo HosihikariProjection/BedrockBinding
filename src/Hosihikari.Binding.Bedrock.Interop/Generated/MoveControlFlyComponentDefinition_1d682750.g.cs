@@ -42,8 +42,8 @@ public sealed unsafe partial class MoveControlFlyComponentDefinition : global::S
 
     public float mMaxTurn
     {
-        get => NativeMethods.TablePtr->C3.hs_get_34d9f046((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_34d9f046((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_34d9f046((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_34d9f046((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class MoveControlFlyComponentDefinition : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1d682750((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1d682750((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class CommutativeGroup_BlockPos__int__int__int_ : g
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? add(global::Hosihikari.Binding.Bedrock.Interop.BlockPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_917786be((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_917786be((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class CommutativeGroup_BlockPos__int__int__int_ : g
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? operator_add(global::Hosihikari.Binding.Bedrock.Interop.BlockPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b7ddfd21((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b7ddfd21((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class CommutativeGroup_BlockPos__int__int__int_ : g
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? operator_operator___30af1ff2(global::Hosihikari.Binding.Bedrock.Interop.BlockPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_30af1ff2((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_30af1ff2((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class CommutativeGroup_BlockPos__int__int__int_ : g
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? operator_subtract(global::Hosihikari.Binding.Bedrock.Interop.BlockPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_47ad4aae((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_47ad4aae((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class CommutativeGroup_BlockPos__int__int__int_ : g
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? operator_operator___86e779ed(global::Hosihikari.Binding.Bedrock.Interop.BlockPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_86e779ed((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_86e779ed((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class CommutativeGroup_BlockPos__int__int__int_ : g
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? sub(global::Hosihikari.Binding.Bedrock.Interop.BlockPos b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_011e1980((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_011e1980((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class CommutativeGroup_BlockPos__int__int__int_ : g
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_aad6159d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_aad6159d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

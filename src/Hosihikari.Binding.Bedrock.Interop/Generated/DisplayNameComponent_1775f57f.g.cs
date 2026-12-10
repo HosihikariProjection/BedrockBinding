@@ -42,7 +42,7 @@ public sealed unsafe partial class DisplayNameComponent : global::System.IDispos
 
     public static DisplayNameComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.DisplayNameComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9ccc7ba3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9ccc7ba3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class DisplayNameComponent : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mDisplayName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2c025364((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2c025364((void*)__hosihikari_shim_handle);
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class DisplayNameComponent : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1775f57f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1775f57f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

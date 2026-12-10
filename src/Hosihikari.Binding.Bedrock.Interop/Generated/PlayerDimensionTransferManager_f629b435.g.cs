@@ -50,7 +50,7 @@ public sealed unsafe partial class PlayerDimensionTransferManager : global::Syst
 
     public static PlayerDimensionTransferManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_25c2f60c();
+        var handle = NativeMethods.TablePtr->C3.hs_create_25c2f60c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class PlayerDimensionTransferManager : global::Syst
 
     public static PlayerDimensionTransferManager? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerDimensionTransferManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_dd88e61b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_dd88e61b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,49 +99,49 @@ public sealed unsafe partial class PlayerDimensionTransferManager : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d7452c2a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d7452c2a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d99d3c99((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d99d3c99((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGameplayUserManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_de95315a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_de95315a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelCrashDumpManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_87cef43a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_87cef43a((void*)__hosihikari_shim_handle);
     }
 
     public bool mLevelFinishedInitializing
     {
-        get => NativeMethods.TablePtr->C2.hs_get_3b06578b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_3b06578b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_3b06578b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_3b06578b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserRemoved_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2006dbec((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2006dbec((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerDimensionTransferer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ac8d69a8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac8d69a8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerLimboActorManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2c816814((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2c816814((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
@@ -155,7 +155,7 @@ public sealed unsafe partial class PlayerDimensionTransferManager : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f629b435((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f629b435((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

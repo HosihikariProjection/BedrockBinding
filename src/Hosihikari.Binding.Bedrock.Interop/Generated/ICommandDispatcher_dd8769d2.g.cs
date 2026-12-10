@@ -42,7 +42,7 @@ public sealed unsafe partial class ICommandDispatcher : global::System.IDisposab
 
     public static ICommandDispatcher? Create(global::Hosihikari.Binding.Bedrock.Interop.ICommandDispatcher arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_04d6102d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_04d6102d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ICommandDispatcher : global::System.IDisposab
 
     public int performCommand(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.Command command)
     {
-        return NativeMethods.TablePtr->C1.hs_method_6a0c5588((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)command.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_6a0c5588((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)command.Handle);
     }
 
 
@@ -64,7 +64,7 @@ public sealed unsafe partial class ICommandDispatcher : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_dd8769d2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_dd8769d2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

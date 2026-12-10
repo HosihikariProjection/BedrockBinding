@@ -42,7 +42,7 @@ public sealed unsafe partial class EmbeddedVisualComponent : global::System.IDis
 
     public static EmbeddedVisualComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.EmbeddedVisualComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_02b4f0d7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_02b4f0d7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,13 +71,13 @@ public sealed unsafe partial class EmbeddedVisualComponent : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mGeometry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1418ab0c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1418ab0c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaterialInstances_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e0579e7e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e0579e7e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -91,7 +91,7 @@ public sealed unsafe partial class EmbeddedVisualComponent : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cdd525e8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cdd525e8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

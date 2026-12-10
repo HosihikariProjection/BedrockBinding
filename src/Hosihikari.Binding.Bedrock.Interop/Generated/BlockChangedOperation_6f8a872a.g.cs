@@ -113,9 +113,9 @@ public sealed unsafe partial class BlockChangedOperation : global::System.IDispo
     public nint _performOperation(nint services, bool isUndo) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult? _processRedo(nint services)
+    public global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult? _processRedo(global::Hosihikari.Binding.Bedrock.Interop.Editor.ServiceProviderCollection services)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e1871beb((void*)__hosihikari_shim_handle, (void*)services);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e1871beb((void*)__hosihikari_shim_handle, (void*)services.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,9 +124,9 @@ public sealed unsafe partial class BlockChangedOperation : global::System.IDispo
         return new global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult((nint)__hs_handle);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult? _processUndo(nint services)
+    public global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult? _processUndo(global::Hosihikari.Binding.Bedrock.Interop.Editor.ServiceProviderCollection services)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c621d5e9((void*)__hosihikari_shim_handle, (void*)services);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c621d5e9((void*)__hosihikari_shim_handle, (void*)services.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

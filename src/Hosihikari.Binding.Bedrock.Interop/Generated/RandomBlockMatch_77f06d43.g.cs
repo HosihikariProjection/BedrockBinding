@@ -54,7 +54,7 @@ public sealed unsafe partial class RandomBlockMatch : global::System.IDisposable
 
     public static RandomBlockMatch? Create(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.processors.BlockRules.RandomBlockMatch arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e9f68bf9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e9f68bf9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,23 +66,23 @@ public sealed unsafe partial class RandomBlockMatch : global::System.IDisposable
 
     public void appendMetadataKey(global::Hosihikari.Binding.Bedrock.Interop.Util.XXHash hash)
     {
-        NativeMethods.TablePtr->C4.hs_method_8df70182((void*)__hosihikari_shim_handle, (void*)hash.Handle);
+        NativeMethods.TablePtr->C5.hs_method_8df70182((void*)__hosihikari_shim_handle, (void*)hash.Handle);
     }
 
     public nint mBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_aae7da00((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_aae7da00((void*)__hosihikari_shim_handle);
     }
 
     public float mProbability
     {
-        get => NativeMethods.TablePtr->C4.hs_get_1af03886((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_1af03886((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_1af03886((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_1af03886((void*)__hosihikari_shim_handle, value);
     }
 
     public bool test(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.IRandom random)
     {
-        return NativeMethods.TablePtr->C4.hs_method_6feb54f8((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_6feb54f8((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)random.Handle) != 0;
     }
 
 
@@ -92,7 +92,7 @@ public sealed unsafe partial class RandomBlockMatch : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_77f06d43((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_77f06d43((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

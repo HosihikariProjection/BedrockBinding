@@ -46,7 +46,7 @@ public sealed unsafe partial class GameEventComponentDefinition : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c5bac255((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c5bac255((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

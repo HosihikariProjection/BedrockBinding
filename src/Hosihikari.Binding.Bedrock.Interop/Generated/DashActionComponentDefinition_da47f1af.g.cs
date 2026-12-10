@@ -66,32 +66,32 @@ public sealed unsafe partial class DashActionComponentDefinition : global::Syste
 
     public bool mCanDashUnderwater
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c3e1aaaa((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c3e1aaaa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c3e1aaaa((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c3e1aaaa((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldownTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d0d71077((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d0d71077((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d0d71077((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d0d71077((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mDirection
     {
-        get => NativeMethods.TablePtr->C3.hs_get_59a0fcb6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_59a0fcb6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_59a0fcb6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_59a0fcb6((void*)__hosihikari_shim_handle, value);
     }
 
     public float mHorizontalMomentum
     {
-        get => NativeMethods.TablePtr->C3.hs_get_bb98c14c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_bb98c14c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_bb98c14c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_bb98c14c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mVerticalMomentum
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9f823f90((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9f823f90((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9f823f90((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9f823f90((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -100,7 +100,7 @@ public sealed unsafe partial class DashActionComponentDefinition : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_da47f1af((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_da47f1af((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

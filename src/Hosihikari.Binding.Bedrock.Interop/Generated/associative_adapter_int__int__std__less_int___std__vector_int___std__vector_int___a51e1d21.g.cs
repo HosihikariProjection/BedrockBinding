@@ -74,7 +74,7 @@ public sealed unsafe partial class associative_adapter_int__int__std__less_int__
 
     public nint? keys()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_311b5960((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_311b5960((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,7 +87,7 @@ public sealed unsafe partial class associative_adapter_int__int__std__less_int__
 
     public nint? values()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5a74d184((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5a74d184((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

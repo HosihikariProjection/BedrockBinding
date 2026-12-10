@@ -58,7 +58,7 @@ public sealed unsafe partial class GraphicsOverrideParameterPacketPayload : glob
 
     public static GraphicsOverrideParameterPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_93945ffd();
+        var handle = NativeMethods.TablePtr->C2.hs_create_93945ffd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class GraphicsOverrideParameterPacketPayload : glob
 
     public static GraphicsOverrideParameterPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.GraphicsOverrideParameterPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e98f9649((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e98f9649((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,43 +95,43 @@ public sealed unsafe partial class GraphicsOverrideParameterPacketPayload : glob
     // The native field type is not projected; this is the address of the field storage.
     public nint mBiomeID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bbb1cfd3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bbb1cfd3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFloatValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_5af683f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_5af683f2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mKeyframes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ca56b3ed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ca56b3ed((void*)__hosihikari_shim_handle);
     }
 
     public byte mParameterId
     {
-        get => NativeMethods.TablePtr->C1.hs_get_7086ca31((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_7086ca31((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_7086ca31((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_7086ca31((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b44bfc10((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b44bfc10((void*)__hosihikari_shim_handle);
     }
 
     public bool mResetParameter
     {
-        get => NativeMethods.TablePtr->C1.hs_get_710e0a65((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_710e0a65((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_710e0a65((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_710e0a65((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVec3Value_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_dd8e7e5f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_dd8e7e5f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -141,7 +141,7 @@ public sealed unsafe partial class GraphicsOverrideParameterPacketPayload : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_689cdaad((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_689cdaad((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

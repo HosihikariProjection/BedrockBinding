@@ -58,7 +58,7 @@ public sealed unsafe partial class IEducationOptions : global::System.IDisposabl
 
     public static IEducationOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.IEducationOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_baa8bfd4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_baa8bfd4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,52 +70,52 @@ public sealed unsafe partial class IEducationOptions : global::System.IDisposabl
 
     public bool educationFeaturesEnabled()
     {
-        return NativeMethods.TablePtr->C1.hs_method_c536eab5((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_c536eab5((void*)__hosihikari_shim_handle) != 0;
     }
 
     public uint getEducationEditionOffer()
     {
-        return NativeMethods.TablePtr->C1.hs_method_625893bb((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_625893bb((void*)__hosihikari_shim_handle);
     }
 
     public bool isBaseCodeBuilderEnabled()
     {
-        return NativeMethods.TablePtr->C1.hs_method_b12591a7((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_b12591a7((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isChemistryEnabled()
     {
-        return NativeMethods.TablePtr->C1.hs_method_eee48f55((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_eee48f55((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isCodeBuilderEnabled()
     {
-        return NativeMethods.TablePtr->C1.hs_method_dfe6b0df((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_dfe6b0df((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isEditionCompatible(uint eduOffer)
     {
-        return NativeMethods.TablePtr->C1.hs_method_f76c9820((void*)__hosihikari_shim_handle, eduOffer) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_f76c9820((void*)__hosihikari_shim_handle, eduOffer) != 0;
     }
 
     public bool isEducationEditionLevel()
     {
-        return NativeMethods.TablePtr->C1.hs_method_8b9849be((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_8b9849be((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void setCodeBuilderEnabled(bool codeBuilderEnabled)
     {
-        NativeMethods.TablePtr->C1.hs_method_679bf810((void*)__hosihikari_shim_handle, codeBuilderEnabled);
+        NativeMethods.TablePtr->C2.hs_method_679bf810((void*)__hosihikari_shim_handle, codeBuilderEnabled);
     }
 
     public void setEducationEditionOffer(uint eduOffer)
     {
-        NativeMethods.TablePtr->C1.hs_method_f2277a91((void*)__hosihikari_shim_handle, eduOffer);
+        NativeMethods.TablePtr->C2.hs_method_f2277a91((void*)__hosihikari_shim_handle, eduOffer);
     }
 
     public void setEducationFeaturesEnabled(bool educationEnabled)
     {
-        NativeMethods.TablePtr->C1.hs_method_b8983dc4((void*)__hosihikari_shim_handle, educationEnabled);
+        NativeMethods.TablePtr->C2.hs_method_b8983dc4((void*)__hosihikari_shim_handle, educationEnabled);
     }
 
 
@@ -125,7 +125,7 @@ public sealed unsafe partial class IEducationOptions : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_84866a72((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_84866a72((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

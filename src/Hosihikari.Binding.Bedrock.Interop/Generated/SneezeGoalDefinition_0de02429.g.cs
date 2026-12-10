@@ -42,14 +42,14 @@ public sealed unsafe partial class SneezeGoalDefinition : global::System.IDispos
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6cebc384((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6cebc384((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6cebc384((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6cebc384((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_763c8b3d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_763c8b3d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_763c8b3d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_763c8b3d((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class SneezeGoalDefinition : global::System.IDispos
 
     public static SneezeGoalDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f2ab1c61();
+        var handle = NativeMethods.TablePtr->C4.hs_create_f2ab1c61();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,56 +86,56 @@ public sealed unsafe partial class SneezeGoalDefinition : global::System.IDispos
 
     public float mCooldownTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4bdaadb3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4bdaadb3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4bdaadb3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4bdaadb3((void*)__hosihikari_shim_handle, value);
     }
 
     public float mDropItemChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_77064568((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_77064568((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_77064568((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_77064568((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityTypes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_04f3ae5d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_04f3ae5d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLootTable_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bef3312c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bef3312c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPrepareSound_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_68e6d953((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_68e6d953((void*)__hosihikari_shim_handle);
     }
 
     public float mPrepareTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_12563aeb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_12563aeb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_12563aeb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_12563aeb((void*)__hosihikari_shim_handle, value);
     }
 
     public float mProbability
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1c4294ff((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1c4294ff((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1c4294ff((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1c4294ff((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSound_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c6e4e092((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c6e4e092((void*)__hosihikari_shim_handle);
     }
 
     public float mWithinRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2b0087e0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2b0087e0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2b0087e0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2b0087e0((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -157,7 +157,7 @@ public sealed unsafe partial class SneezeGoalDefinition : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0de02429((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0de02429((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

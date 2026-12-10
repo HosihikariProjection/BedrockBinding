@@ -42,7 +42,7 @@ public sealed unsafe partial class function_invoke_brstd__detail__function__Deri
 
     public static function_invoke_brstd__detail__function__DerivedType__MoveOnly__OwnerPtr_Dimension___const_Owner_8d16bdb4? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_1a48bb76();
+        var handle = NativeMethods.TablePtr->C5.hs_create_1a48bb76();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class function_invoke_brstd__detail__function__Deri
 
     public static function_invoke_brstd__detail__function__DerivedType__MoveOnly__OwnerPtr_Dimension___const_Owner_8d16bdb4? Create_1d3b086a()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_1d3b086a();
+        var handle = NativeMethods.TablePtr->C5.hs_create_1d3b086a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class function_invoke_brstd__detail__function__Deri
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_8d16bdb4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_8d16bdb4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

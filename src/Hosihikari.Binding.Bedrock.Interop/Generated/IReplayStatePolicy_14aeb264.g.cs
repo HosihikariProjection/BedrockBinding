@@ -42,7 +42,7 @@ public sealed unsafe partial class IReplayStatePolicy : global::System.IDisposab
 
     public static IReplayStatePolicy? Create(global::Hosihikari.Binding.Bedrock.Interop.IReplayStatePolicy arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_556ecbc0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_556ecbc0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,17 +54,17 @@ public sealed unsafe partial class IReplayStatePolicy : global::System.IDisposab
 
     public bool isReplayNeeded(byte result)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5a0f07e8((void*)__hosihikari_shim_handle, result) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5a0f07e8((void*)__hosihikari_shim_handle, result) != 0;
     }
 
     public void notifyOfExternalCorrection(ulong frame)
     {
-        NativeMethods.TablePtr->C1.hs_method_df4e85e1((void*)__hosihikari_shim_handle, frame);
+        NativeMethods.TablePtr->C2.hs_method_df4e85e1((void*)__hosihikari_shim_handle, frame);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MovementCorrection? shouldCorrectMovement(global::Hosihikari.Binding.Bedrock.Interop.EntityContext arg0, global::Hosihikari.Binding.Bedrock.Interop.PlayerAuthInputPacket arg1, ulong arg2, byte arg3, bool arg4)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d5425b62((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, arg2, arg3, arg4);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d5425b62((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, arg2, arg3, arg4);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,7 +80,7 @@ public sealed unsafe partial class IReplayStatePolicy : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_14aeb264((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_14aeb264((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

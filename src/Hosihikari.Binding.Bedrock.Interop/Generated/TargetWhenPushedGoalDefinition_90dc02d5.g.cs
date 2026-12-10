@@ -42,14 +42,14 @@ public sealed unsafe partial class TargetWhenPushedGoalDefinition : global::Syst
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2b62235a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2b62235a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2b62235a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2b62235a((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_817524ec((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_817524ec((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_817524ec((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_817524ec((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class TargetWhenPushedGoalDefinition : global::Syst
 
     public static TargetWhenPushedGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.TargetWhenPushedGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_013e6aad((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_013e6aad((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,13 +75,13 @@ public sealed unsafe partial class TargetWhenPushedGoalDefinition : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityTypes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2ff6352a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2ff6352a((void*)__hosihikari_shim_handle);
     }
 
     public float mPercentChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2d347ef9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2d347ef9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2d347ef9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2d347ef9((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -91,7 +91,7 @@ public sealed unsafe partial class TargetWhenPushedGoalDefinition : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_90dc02d5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_90dc02d5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

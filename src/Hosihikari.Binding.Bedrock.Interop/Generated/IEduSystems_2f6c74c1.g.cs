@@ -43,12 +43,12 @@ public sealed unsafe partial class IEduSystems : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_d9ee994b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d9ee994b((void*)__hosihikari_shim_handle);
     }
 
     public static IEduSystems? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_0fd6ef43();
+        var handle = NativeMethods.TablePtr->C2.hs_create_0fd6ef43();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,7 +60,7 @@ public sealed unsafe partial class IEduSystems : global::System.IDisposable
 
     public static IEduSystems? Create(global::Hosihikari.Binding.Bedrock.Interop.IEduSystems arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_6bf4fe59((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_6bf4fe59((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,7 +72,7 @@ public sealed unsafe partial class IEduSystems : global::System.IDisposable
 
     public nint? getEduAuth()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_80e773bf((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_80e773bf((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,7 +83,7 @@ public sealed unsafe partial class IEduSystems : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Social.IEduMultiplayerHeadless? getMultiplayerHeadless()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b2433cd8((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b2433cd8((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,12 +95,12 @@ public sealed unsafe partial class IEduSystems : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2a5edf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7099b5ba((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7099b5ba((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.IEduSystems? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.IEduSystems arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_9ea01e7c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9ea01e7c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class IEduSystems : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_2f6c74c1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_2f6c74c1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

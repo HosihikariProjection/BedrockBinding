@@ -56,7 +56,7 @@ public sealed unsafe partial class ServerBlockUtilityServiceProvider : global::S
     public void fillVolume(nint volume, nint optBlock) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: optional parameter type 'Block *' is not supported.");
 
-    public nint? getCommonInterface()
+    public global::Hosihikari.Binding.Bedrock.Interop.Editor.BlockUtils.CommonBlockUtilityServiceProvider? getCommonInterface()
     {
         var __hs_handle = NativeMethods.TablePtr->C1.hs_method_00b57b0b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -64,7 +64,7 @@ public sealed unsafe partial class ServerBlockUtilityServiceProvider : global::S
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.Editor.BlockUtils.CommonBlockUtilityServiceProvider((nint)__hs_handle, false);
     }
 
 

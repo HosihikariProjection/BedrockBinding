@@ -46,7 +46,7 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
 
     public static IDimension? Create(global::Hosihikari.Binding.Bedrock.Interop.IDimension arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_41d5075c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_41d5075c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,13 +67,13 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
         fixed (nint* __hs_vectorHandleData2 = __hs_vectorHandles2)
         {
             var __hs_vectorData2 = (void**)__hs_vectorHandleData2;
-            NativeMethods.TablePtr->C1.hs_method_7a77795e((void*)__hosihikari_shim_handle, (void*)position.Handle, (void*)(except?.Handle ?? 0), __hs_vectorData2, (nuint)(result?.Length ?? 0));
+            NativeMethods.TablePtr->C2.hs_method_7a77795e((void*)__hosihikari_shim_handle, (void*)position.Handle, (void*)(except?.Handle ?? 0), __hs_vectorData2, (nuint)(result?.Length ?? 0));
         }
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? fetchEntity(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID actorID, bool getRemoved)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_80cce15e((void*)__hosihikari_shim_handle, (void*)actorID.Handle, getRemoved);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_80cce15e((void*)__hosihikari_shim_handle, (void*)actorID.Handle, getRemoved);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,7 +84,7 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
 
     public void flushLevelChunkGarbageCollector()
     {
-        NativeMethods.TablePtr->C1.hs_method_dc7b6a6c((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_dc7b6a6c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -93,7 +93,7 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry? getBiomeRegistry_e0f80a06()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e0f80a06((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_e0f80a06((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry? getBiomeRegistry_93b2675b()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_93b2675b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_93b2675b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockSource? getBlockSourceFromMainChunkSource()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_124e1e8b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_124e1e8b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.DimensionType? getDimensionId()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_661ad47e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_661ad47e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -137,32 +137,32 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
 
     public void initializeWithLevelStorageManagerConnector(global::Hosihikari.Binding.Bedrock.Interop.ILevelStorageManagerConnector levelStorageManagerConnector)
     {
-        NativeMethods.TablePtr->C1.hs_method_1635c511((void*)__hosihikari_shim_handle, (void*)levelStorageManagerConnector.Handle);
+        NativeMethods.TablePtr->C2.hs_method_1635c511((void*)__hosihikari_shim_handle, (void*)levelStorageManagerConnector.Handle);
     }
 
     public bool isNaturalDimension()
     {
-        return NativeMethods.TablePtr->C1.hs_method_2ce601ba((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_2ce601ba((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void sendPacketForEntity(global::Hosihikari.Binding.Bedrock.Interop.Actor actor, global::Hosihikari.Binding.Bedrock.Interop.Packet packet, global::Hosihikari.Binding.Bedrock.Interop.Player? except)
     {
-        NativeMethods.TablePtr->C1.hs_method_7dd78ca1((void*)__hosihikari_shim_handle, (void*)actor.Handle, (void*)packet.Handle, (void*)(except?.Handle ?? 0));
+        NativeMethods.TablePtr->C2.hs_method_7dd78ca1((void*)__hosihikari_shim_handle, (void*)actor.Handle, (void*)packet.Handle, (void*)(except?.Handle ?? 0));
     }
 
     public void sendPacketForPosition(global::Hosihikari.Binding.Bedrock.Interop.BlockPos position, global::Hosihikari.Binding.Bedrock.Interop.Packet packet, global::Hosihikari.Binding.Bedrock.Interop.Player? except)
     {
-        NativeMethods.TablePtr->C1.hs_method_66f4a2de((void*)__hosihikari_shim_handle, (void*)position.Handle, (void*)packet.Handle, (void*)(except?.Handle ?? 0));
+        NativeMethods.TablePtr->C2.hs_method_66f4a2de((void*)__hosihikari_shim_handle, (void*)position.Handle, (void*)packet.Handle, (void*)(except?.Handle ?? 0));
     }
 
     public bool shouldRenderClouds()
     {
-        return NativeMethods.TablePtr->C1.hs_method_5403ed48((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5403ed48((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec3? translatePosAcrossDimension(global::Hosihikari.Binding.Bedrock.Interop.Vec3 originalPos, global::Hosihikari.Binding.Bedrock.Interop.DimensionType fromId)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_f89e09f7((void*)__hosihikari_shim_handle, (void*)originalPos.Handle, (void*)fromId.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f89e09f7((void*)__hosihikari_shim_handle, (void*)originalPos.Handle, (void*)fromId.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -173,7 +173,7 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
 
     public void updatePoiBlockStateChange(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block removed, global::Hosihikari.Binding.Bedrock.Interop.Block placed)
     {
-        NativeMethods.TablePtr->C1.hs_method_6c68c146((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)removed.Handle, (void*)placed.Handle);
+        NativeMethods.TablePtr->C2.hs_method_6c68c146((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)removed.Handle, (void*)placed.Handle);
     }
 
 
@@ -183,7 +183,7 @@ public sealed unsafe partial class IDimension : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ac5040ed((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ac5040ed((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

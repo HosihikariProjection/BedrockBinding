@@ -42,7 +42,7 @@ public sealed unsafe partial class HitResultWrapper : global::System.IDisposable
 
     public static HitResultWrapper? Create(global::Hosihikari.Binding.Bedrock.Interop.HitResultWrapper arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_937e8213((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_937e8213((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,25 +67,25 @@ public sealed unsafe partial class HitResultWrapper : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mHitResult_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8c9bf64b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8c9bf64b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLiquidHitResult_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_331e44a9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_331e44a9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserRemoved_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_cd2ca0f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_cd2ca0f1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRemoveActorEntityReferences_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ce6905c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ce6905c6((void*)__hosihikari_shim_handle);
     }
 
 
@@ -95,7 +95,7 @@ public sealed unsafe partial class HitResultWrapper : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_4d1f343c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_4d1f343c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

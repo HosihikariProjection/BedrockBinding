@@ -69,9 +69,9 @@ public sealed unsafe partial class IOperation : global::System.IDisposable
         return NativeMethods.TablePtr->C1.hs_method_e68b86ba((void*)__hosihikari_shim_handle);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult? _processRedo(nint services)
+    public global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult? _processRedo(global::Hosihikari.Binding.Bedrock.Interop.Editor.ServiceProviderCollection services)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_8e863313((void*)__hosihikari_shim_handle, (void*)services);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_8e863313((void*)__hosihikari_shim_handle, (void*)services.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,9 +80,9 @@ public sealed unsafe partial class IOperation : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult((nint)__hs_handle);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult? _processUndo(nint services)
+    public global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.IOperation_Nested.ProcessResult? _processUndo(global::Hosihikari.Binding.Bedrock.Interop.Editor.ServiceProviderCollection services)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_cfde9b10((void*)__hosihikari_shim_handle, (void*)services);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_cfde9b10((void*)__hosihikari_shim_handle, (void*)services.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

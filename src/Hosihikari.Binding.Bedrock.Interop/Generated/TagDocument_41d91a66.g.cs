@@ -50,7 +50,7 @@ public sealed unsafe partial class TagDocument : global::System.IDisposable
 
     public static TagDocument? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7ab8b450();
+        var handle = NativeMethods.TablePtr->C4.hs_create_7ab8b450();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,24 +75,24 @@ public sealed unsafe partial class TagDocument : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mChildren_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3622821a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3622821a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6f7c1dda((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6f7c1dda((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_79f96c2b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_79f96c2b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.Poi.TagDocument? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.Poi.TagDocument arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_36da41e6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_36da41e6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class TagDocument : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_41d91a66((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_41d91a66((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

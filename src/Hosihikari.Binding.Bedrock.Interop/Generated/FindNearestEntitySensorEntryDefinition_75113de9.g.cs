@@ -58,7 +58,7 @@ public sealed unsafe partial class FindNearestEntitySensorEntryDefinition : glob
 
     public static FindNearestEntitySensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9a1262fc();
+        var handle = NativeMethods.TablePtr->C4.hs_create_9a1262fc();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,37 +99,37 @@ public sealed unsafe partial class FindNearestEntitySensorEntryDefinition : glob
     // The native field type is not projected; this is the address of the field storage.
     public nint mFailureResponse_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a38db283((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a38db283((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundEntityMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0a5fc4da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a5fc4da((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSearchPosMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b421dfb6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b421dfb6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSearchRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b3319e96((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b3319e96((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSuccessResponse_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_37819afc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_37819afc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0c7033ea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0c7033ea((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -147,7 +147,7 @@ public sealed unsafe partial class FindNearestEntitySensorEntryDefinition : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_75113de9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_75113de9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

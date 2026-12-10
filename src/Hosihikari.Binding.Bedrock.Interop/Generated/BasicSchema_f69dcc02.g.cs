@@ -58,7 +58,7 @@ public sealed unsafe partial class BasicSchema : global::System.IDisposable
 
     public static BasicSchema? Create(global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.BasicSchema arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_f8ae9a14((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_f8ae9a14((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,22 +70,22 @@ public sealed unsafe partial class BasicSchema : global::System.IDisposable
 
     public void doLoad(global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaReader reader, nint any, nint udata, nint state)
     {
-        NativeMethods.TablePtr->C4.hs_method_092ead57((void*)__hosihikari_shim_handle, (void*)reader.Handle, (void*)any, (void*)udata, (void*)state);
+        NativeMethods.TablePtr->C5.hs_method_092ead57((void*)__hosihikari_shim_handle, (void*)reader.Handle, (void*)any, (void*)udata, (void*)state);
     }
 
     public bool doMap(nint src, nint dst, nint visitor)
     {
-        return NativeMethods.TablePtr->C4.hs_method_6293fe89((void*)__hosihikari_shim_handle, (void*)src, (void*)dst, (void*)visitor) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_6293fe89((void*)__hosihikari_shim_handle, (void*)src, (void*)dst, (void*)visitor) != 0;
     }
 
     public void doSave(global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaWriter value, nint any, nint state)
     {
-        NativeMethods.TablePtr->C4.hs_method_29fce2d5((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)any, (void*)state);
+        NativeMethods.TablePtr->C5.hs_method_29fce2d5((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)any, (void*)state);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.BasicSchema? doUnwrap(nint elem, bool fillIfEmpty)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_31a1ec7d((void*)__hosihikari_shim_handle, (void*)elem, fillIfEmpty);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_31a1ec7d((void*)__hosihikari_shim_handle, (void*)elem, fillIfEmpty);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,12 +96,12 @@ public sealed unsafe partial class BasicSchema : global::System.IDisposable
 
     public bool isGreedy(nint ctx)
     {
-        return NativeMethods.TablePtr->C4.hs_method_4be79c13((void*)__hosihikari_shim_handle, (void*)ctx) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_4be79c13((void*)__hosihikari_shim_handle, (void*)ctx) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaDescription? makeDescription(global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ReflectionContext ctx, global::Hosihikari.Binding.Bedrock.Interop.cereal.DescriptionConfig config)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a8b244b1((void*)__hosihikari_shim_handle, (void*)ctx.Handle, (void*)config.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a8b244b1((void*)__hosihikari_shim_handle, (void*)ctx.Handle, (void*)config.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class BasicSchema : global::System.IDisposable
 
     public byte minVariantPriorityLevel(nint ctx)
     {
-        return NativeMethods.TablePtr->C4.hs_method_711dd238((void*)__hosihikari_shim_handle, (void*)ctx);
+        return NativeMethods.TablePtr->C5.hs_method_711dd238((void*)__hosihikari_shim_handle, (void*)ctx);
     }
 
 
@@ -126,7 +126,7 @@ public sealed unsafe partial class BasicSchema : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_f69dcc02((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_f69dcc02((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

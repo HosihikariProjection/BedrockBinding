@@ -42,7 +42,7 @@ public sealed unsafe partial class AnimationSource : global::System.IDisposable
 
     public static AnimationSource? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6775b1cd();
+        var handle = NativeMethods.TablePtr->C4.hs_create_6775b1cd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class AnimationSource : global::System.IDisposable
 
     public static AnimationSource? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.PersonaPieceMetaDef.AnimationSource arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d562c6fd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d562c6fd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class AnimationSource : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mAnimationFile_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b1a1088d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b1a1088d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_00634f6a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_00634f6a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.PersonaPieceMetaDef.AnimationSource? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.PersonaPieceMetaDef.AnimationSource arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0ec79819((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0ec79819((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,7 +94,7 @@ public sealed unsafe partial class AnimationSource : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c07607b5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c07607b5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

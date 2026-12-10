@@ -50,7 +50,7 @@ public sealed unsafe partial class GameEventSensorEntryDefinition : global::Syst
 
     public static GameEventSensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_cccefac6();
+        var handle = NativeMethods.TablePtr->C4.hs_create_cccefac6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,42 +75,42 @@ public sealed unsafe partial class GameEventSensorEntryDefinition : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mEventPositionMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d8a3869b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d8a3869b((void*)__hosihikari_shim_handle);
     }
 
     public byte mEventType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_70a581ef((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_70a581ef((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_70a581ef((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_70a581ef((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameEventResponse_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7a53cfc6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a53cfc6((void*)__hosihikari_shim_handle);
     }
 
     public uint mRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_33195b7f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_33195b7f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_33195b7f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_33195b7f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSourceEntityFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_90a0ab0c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_90a0ab0c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSourceEntityMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f4c3648e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f4c3648e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.Brain.MemorySensors.GameEventSensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.Brain.MemorySensors.GameEventSensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d1b20da5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d1b20da5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -130,7 +130,7 @@ public sealed unsafe partial class GameEventSensorEntryDefinition : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1be82c05((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1be82c05((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

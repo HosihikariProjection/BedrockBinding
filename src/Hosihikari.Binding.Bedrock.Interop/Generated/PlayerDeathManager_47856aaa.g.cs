@@ -59,19 +59,19 @@ public sealed unsafe partial class PlayerDeathManager : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnPlayerDeathPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1694e8db((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1694e8db((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPacketSender_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_13cc93ee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_13cc93ee((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerDeathManagerProxy_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_932540c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_932540c9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -85,7 +85,7 @@ public sealed unsafe partial class PlayerDeathManager : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_47856aaa((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_47856aaa((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

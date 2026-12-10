@@ -46,14 +46,14 @@ public sealed unsafe partial class AdmireItemComponentDefinition : global::Syste
 
     public int mCooldown
     {
-        get => NativeMethods.TablePtr->C3.hs_get_edf48765((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_edf48765((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_edf48765((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_edf48765((void*)__hosihikari_shim_handle, value);
     }
 
     public int mDuration
     {
-        get => NativeMethods.TablePtr->C3.hs_get_72af7fdd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_72af7fdd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_72af7fdd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_72af7fdd((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -62,7 +62,7 @@ public sealed unsafe partial class AdmireItemComponentDefinition : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_30abfdf6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_30abfdf6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

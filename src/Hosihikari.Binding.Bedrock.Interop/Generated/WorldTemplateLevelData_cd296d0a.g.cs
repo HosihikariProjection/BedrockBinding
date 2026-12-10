@@ -50,7 +50,7 @@ public sealed unsafe partial class WorldTemplateLevelData : global::System.IDisp
 
     public static WorldTemplateLevelData? Create(global::Hosihikari.Binding.Bedrock.Interop.WorldTemplateLevelData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_09bcdcd1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_09bcdcd1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,37 +71,37 @@ public sealed unsafe partial class WorldTemplateLevelData : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mBaseGameVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2b8d86f4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2b8d86f4((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsFromWorldTemplate
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b4c13f82((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_b4c13f82((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b4c13f82((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_b4c13f82((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsWorldTemplateOptionLocked
     {
-        get => NativeMethods.TablePtr->C4.hs_get_f9afe09d((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_f9afe09d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_f9afe09d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_f9afe09d((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaxBaseGameVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_67fe3664((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_67fe3664((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPremiumTemplateContentIdentity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e6d6a2b2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e6d6a2b2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWorldTemplateIdentity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b5cd23af((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b5cd23af((void*)__hosihikari_shim_handle);
     }
 
 
@@ -111,7 +111,7 @@ public sealed unsafe partial class WorldTemplateLevelData : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_cd296d0a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_cd296d0a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

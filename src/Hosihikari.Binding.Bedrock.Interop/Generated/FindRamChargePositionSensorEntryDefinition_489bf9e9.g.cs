@@ -50,7 +50,7 @@ public sealed unsafe partial class FindRamChargePositionSensorEntryDefinition : 
 
     public static FindRamChargePositionSensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_be73d762();
+        var handle = NativeMethods.TablePtr->C4.hs_create_be73d762();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,42 +75,42 @@ public sealed unsafe partial class FindRamChargePositionSensorEntryDefinition : 
     // The native field type is not projected; this is the address of the field storage.
     public nint mChargePositionMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_25da710f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_25da710f((void*)__hosihikari_shim_handle);
     }
 
     public int mMaxRamDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8409d059((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8409d059((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8409d059((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8409d059((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinRamDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_400d1f28((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_400d1f28((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_400d1f28((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_400d1f28((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRamPositionMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c9be2e8f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c9be2e8f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetEntityMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8bf0ff28((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8bf0ff28((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetPositionMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ff41dbbb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ff41dbbb((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.Brain.MemorySensors.FindRamChargePositionSensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.Brain.MemorySensors.FindRamChargePositionSensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b5136343((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b5136343((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class FindRamChargePositionSensorEntryDefinition : 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_489bf9e9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_489bf9e9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

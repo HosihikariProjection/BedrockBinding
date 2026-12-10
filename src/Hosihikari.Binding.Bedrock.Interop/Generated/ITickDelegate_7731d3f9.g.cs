@@ -42,7 +42,7 @@ public sealed unsafe partial class ITickDelegate : global::System.IDisposable
 
     public static ITickDelegate? Create(global::Hosihikari.Binding.Bedrock.Interop.ITickDelegate arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_a21858d1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_a21858d1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class ITickDelegate : global::System.IDisposable
 
     public void breakBlock(global::Hosihikari.Binding.Bedrock.Interop.FallingBlockActor fallingBlock)
     {
-        NativeMethods.TablePtr->C1.hs_method_5c9801dc((void*)__hosihikari_shim_handle, (void*)fallingBlock.Handle);
+        NativeMethods.TablePtr->C2.hs_method_5c9801dc((void*)__hosihikari_shim_handle, (void*)fallingBlock.Handle);
     }
 
     public void onLand(global::Hosihikari.Binding.Bedrock.Interop.FallingBlock block, global::Hosihikari.Binding.Bedrock.Interop.IBlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        NativeMethods.TablePtr->C1.hs_method_ea7926a0((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)region.Handle, (void*)pos.Handle);
+        NativeMethods.TablePtr->C2.hs_method_ea7926a0((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)region.Handle, (void*)pos.Handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class ITickDelegate : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_7731d3f9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_7731d3f9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

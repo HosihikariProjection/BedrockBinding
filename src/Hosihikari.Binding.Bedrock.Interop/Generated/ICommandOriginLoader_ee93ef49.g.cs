@@ -42,7 +42,7 @@ public sealed unsafe partial class ICommandOriginLoader : global::System.IDispos
 
     public static ICommandOriginLoader? Create(global::Hosihikari.Binding.Bedrock.Interop.ICommandOriginLoader arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_acccdd84((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_acccdd84((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ICommandOriginLoader : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ee93ef49((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ee93ef49((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

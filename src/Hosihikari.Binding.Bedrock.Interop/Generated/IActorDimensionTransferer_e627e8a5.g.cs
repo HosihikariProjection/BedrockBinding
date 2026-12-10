@@ -42,7 +42,7 @@ public sealed unsafe partial class IActorDimensionTransferer : global::System.ID
 
     public static IActorDimensionTransferer? Create(global::Hosihikari.Binding.Bedrock.Interop.IActorDimensionTransferer arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_edf9b0c2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_edf9b0c2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IActorDimensionTransferer : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec3? findTargetPositionAndSetPosition(global::Hosihikari.Binding.Bedrock.Interop.Actor actor, nint actorDimensionTransferRequest, global::Hosihikari.Binding.Bedrock.Interop.IDimension toDimension, global::Hosihikari.Binding.Bedrock.Interop.PortalForcer portalForcer)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_dedeca99((void*)__hosihikari_shim_handle, (void*)actor.Handle, (void*)actorDimensionTransferRequest, (void*)toDimension.Handle, (void*)portalForcer.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_dedeca99((void*)__hosihikari_shim_handle, (void*)actor.Handle, (void*)actorDimensionTransferRequest, (void*)toDimension.Handle, (void*)portalForcer.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,12 +65,12 @@ public sealed unsafe partial class IActorDimensionTransferer : global::System.ID
 
     public void setupActorForTransfer(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        NativeMethods.TablePtr->C1.hs_method_3c66ccc9((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        NativeMethods.TablePtr->C2.hs_method_3c66ccc9((void*)__hosihikari_shim_handle, (void*)actor.Handle);
     }
 
     public void transferActor(global::Hosihikari.Binding.Bedrock.Interop.Actor actor, global::Hosihikari.Binding.Bedrock.Interop.Dimension toDimension, global::Hosihikari.Binding.Bedrock.Interop.Vec3 targetPosition)
     {
-        NativeMethods.TablePtr->C1.hs_method_f5215dba((void*)__hosihikari_shim_handle, (void*)actor.Handle, (void*)toDimension.Handle, (void*)targetPosition.Handle);
+        NativeMethods.TablePtr->C2.hs_method_f5215dba((void*)__hosihikari_shim_handle, (void*)actor.Handle, (void*)toDimension.Handle, (void*)targetPosition.Handle);
     }
 
 
@@ -80,7 +80,7 @@ public sealed unsafe partial class IActorDimensionTransferer : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_e627e8a5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_e627e8a5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

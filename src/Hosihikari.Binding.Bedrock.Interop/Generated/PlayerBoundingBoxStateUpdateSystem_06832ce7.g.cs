@@ -51,17 +51,17 @@ public sealed unsafe partial class PlayerBoundingBoxStateUpdateSystem : global::
     // The native field type is not projected; this is the address of the field storage.
     public nint mViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7441acd0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7441acd0((void*)__hosihikari_shim_handle);
     }
 
     public void tick(nint strictContext)
     {
-        NativeMethods.TablePtr->C2.hs_method_9abc4895((void*)__hosihikari_shim_handle, (void*)strictContext);
+        NativeMethods.TablePtr->C3.hs_method_9abc4895((void*)__hosihikari_shim_handle, (void*)strictContext);
     }
 
     public static void tickPlayerBoundingBoxStateUpdateSystem(global::Hosihikari.Binding.Bedrock.Interop.StrictEntityContext context, global::Hosihikari.Binding.Bedrock.Interop.AABBShapeComponent aabb, global::Hosihikari.Binding.Bedrock.Interop.PlayerInputRequestComponent request, float sneakHeight, global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeViews collisionViews, global::Hosihikari.Binding.Bedrock.Interop.IConstBlockSource region)
     {
-        NativeMethods.TablePtr->C2.hs_method_e22a26cc((void*)context.Handle, (void*)aabb.Handle, (void*)request.Handle, sneakHeight, (void*)collisionViews.Handle, (void*)region.Handle);
+        NativeMethods.TablePtr->C3.hs_method_e22a26cc((void*)context.Handle, (void*)aabb.Handle, (void*)request.Handle, sneakHeight, (void*)collisionViews.Handle, (void*)region.Handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class PlayerBoundingBoxStateUpdateSystem : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_06832ce7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_06832ce7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

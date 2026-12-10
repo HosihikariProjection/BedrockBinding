@@ -84,9 +84,9 @@ public sealed unsafe partial class ScriptWidgetComponentBase : global::System.ID
     public static ScriptWidgetComponentBase Create(nint arg0) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _handleWidgetComponentStateChange(nint payload)
+    public void _handleWidgetComponentStateChange(global::Hosihikari.Binding.Bedrock.Interop.Editor.Network.WidgetComponentStateChangePayload payload)
     {
-        NativeMethods.TablePtr->C1.hs_method_46933c15((void*)__hosihikari_shim_handle, (void*)payload);
+        NativeMethods.TablePtr->C1.hs_method_46933c15((void*)__hosihikari_shim_handle, (void*)payload.Handle);
     }
 
     public void _onOwnerPositionUpdate()

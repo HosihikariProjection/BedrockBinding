@@ -42,7 +42,7 @@ public sealed unsafe partial class HealableComponent : global::System.IDisposabl
 
     public static HealableComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.HealableComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_119737c9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_119737c9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class HealableComponent : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.Interaction? getInteraction(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.Player player, byte handSlot)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_36b3f688((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)player.Handle, handSlot);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_36b3f688((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)player.Handle, handSlot);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,19 +66,19 @@ public sealed unsafe partial class HealableComponent : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3cb186d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3cb186d1((void*)__hosihikari_shim_handle);
     }
 
     public bool mForceUse
     {
-        get => NativeMethods.TablePtr->C1.hs_get_11828706((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_11828706((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_11828706((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_11828706((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHealItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_db3a5036((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_db3a5036((void*)__hosihikari_shim_handle);
     }
 
 
@@ -88,7 +88,7 @@ public sealed unsafe partial class HealableComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_61a3ae54((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_61a3ae54((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

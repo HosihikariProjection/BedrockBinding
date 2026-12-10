@@ -46,7 +46,7 @@ public sealed unsafe partial class IMultiPlayerRequest : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ad20aefb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ad20aefb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

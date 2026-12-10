@@ -46,7 +46,7 @@ public sealed unsafe partial class LegacyTradeableComponentDefinition : global::
 
     public static LegacyTradeableComponentDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ebdabc9b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_ebdabc9b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,32 +70,32 @@ public sealed unsafe partial class LegacyTradeableComponentDefinition : global::
 
     public bool mConvertTradesEconomy
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5d46868b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_5d46868b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5d46868b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_5d46868b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDisplayName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8e836f00((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8e836f00((void*)__hosihikari_shim_handle);
     }
 
     public bool mPersistTrades
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e7c80083((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_e7c80083((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e7c80083((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_e7c80083((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTradeTablePath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f8387c35((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f8387c35((void*)__hosihikari_shim_handle);
     }
 
     public bool mUseNewTradeScreen
     {
-        get => NativeMethods.TablePtr->C3.hs_get_55d49cda((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_55d49cda((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_55d49cda((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_55d49cda((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -104,7 +104,7 @@ public sealed unsafe partial class LegacyTradeableComponentDefinition : global::
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.LegacyTradeableComponentDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.LegacyTradeableComponentDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_6e6dbd8a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6e6dbd8a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class LegacyTradeableComponentDefinition : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ad7386f8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ad7386f8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

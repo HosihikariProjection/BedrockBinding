@@ -42,7 +42,7 @@ public sealed unsafe partial class CommutativeGroup_Vec2__float__float_ : global
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? add(global::Hosihikari.Binding.Bedrock.Interop.Vec2 b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_58d657d2((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_58d657d2((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class CommutativeGroup_Vec2__float__float_ : global
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? operator_add(global::Hosihikari.Binding.Bedrock.Interop.Vec2 b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c1d05b9c((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c1d05b9c((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class CommutativeGroup_Vec2__float__float_ : global
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? operator_operator___82ab5534(global::Hosihikari.Binding.Bedrock.Interop.Vec2 b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_82ab5534((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_82ab5534((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class CommutativeGroup_Vec2__float__float_ : global
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? operator_subtract(global::Hosihikari.Binding.Bedrock.Interop.Vec2 b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_879fe47b((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_879fe47b((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class CommutativeGroup_Vec2__float__float_ : global
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? operator_operator___22dc4754(global::Hosihikari.Binding.Bedrock.Interop.Vec2 b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_22dc4754((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_22dc4754((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class CommutativeGroup_Vec2__float__float_ : global
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec2? sub(global::Hosihikari.Binding.Bedrock.Interop.Vec2 b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1801470f((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1801470f((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class CommutativeGroup_Vec2__float__float_ : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_42d0cf1f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_42d0cf1f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

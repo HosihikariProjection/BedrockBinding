@@ -146,7 +146,7 @@ public sealed unsafe partial class Parser : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_c944e2ed((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_c944e2ed((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

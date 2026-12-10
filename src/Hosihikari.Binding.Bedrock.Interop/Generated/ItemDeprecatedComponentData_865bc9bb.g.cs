@@ -43,49 +43,49 @@ public sealed unsafe partial class ItemDeprecatedComponentData : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint legacyOnConsumeTriggerItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e621e321((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e621e321((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint legacyOnHitActorTriggerItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aa5c70f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aa5c70f5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint legacyOnHitBlockTriggerItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_79007389((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_79007389((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint legacyOnHurtActorTriggerItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_33fce91e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_33fce91e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint legacyOnUseOnTriggerItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ccc78dad((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ccc78dad((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint legacyOnUseTriggerItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_040603ee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_040603ee((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint renderOffsetsItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_20db6d2a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_20db6d2a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint legacyOnCompleteTriggerItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9019e836((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9019e836((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -102,7 +102,7 @@ public sealed unsafe partial class ItemDeprecatedComponentData : global::System.
 
     public static ItemDeprecatedComponentData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6116a7a1();
+        var handle = NativeMethods.TablePtr->C4.hs_create_6116a7a1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,13 +123,13 @@ public sealed unsafe partial class ItemDeprecatedComponentData : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint customComponentsItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d710119a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d710119a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint legacyOnDigTriggerItemComponent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3057e426((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3057e426((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -151,7 +151,7 @@ public sealed unsafe partial class ItemDeprecatedComponentData : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_865bc9bb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_865bc9bb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class UseModifiersItemComponent : global::System.ID
 
     public static UseModifiersItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.UseModifiersItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_0477bc39((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_0477bc39((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,32 +66,32 @@ public sealed unsafe partial class UseModifiersItemComponent : global::System.ID
 
     public bool mEmitVibrations
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ab275cc2((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_ab275cc2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ab275cc2((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_ab275cc2((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMovementModifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_862a2001((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_862a2001((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStartSound_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c9e30368((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c9e30368((void*)__hosihikari_shim_handle);
     }
 
     public byte mStartUsing
     {
-        get => NativeMethods.TablePtr->C3.hs_get_460dde9f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_460dde9f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_460dde9f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_460dde9f((void*)__hosihikari_shim_handle, value);
     }
 
     public float mUseDuration
     {
-        get => NativeMethods.TablePtr->C3.hs_get_28374c31((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_28374c31((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_28374c31((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_28374c31((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -105,7 +105,7 @@ public sealed unsafe partial class UseModifiersItemComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_32f97c05((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_32f97c05((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

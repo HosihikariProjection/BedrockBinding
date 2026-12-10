@@ -42,7 +42,7 @@ public sealed unsafe partial class ActorDefinitions : global::System.IDisposable
 
     public static ActorDefinitions? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.ActorDefinitions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_75dc694d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_75dc694d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ActorDefinitions : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ba24c19e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ba24c19e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

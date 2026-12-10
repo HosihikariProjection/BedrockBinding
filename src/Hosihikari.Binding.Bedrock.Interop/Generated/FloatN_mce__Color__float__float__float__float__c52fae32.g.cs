@@ -42,12 +42,12 @@ public sealed unsafe partial class FloatN_mce__Color__float__float__float__float
 
     public double angle(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_ea30ba38((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_ea30ba38((void*)__hosihikari_shim_handle, (void*)b.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Color? cross(global::Hosihikari.Binding.Bedrock.Interop.mce.Color b)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_839c4c64((void*)__hosihikari_shim_handle, (void*)b.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_839c4c64((void*)__hosihikari_shim_handle, (void*)b.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class FloatN_mce__Color__float__float__float__float
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.Color? normalize()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e3fca69f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e3fca69f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,7 +73,7 @@ public sealed unsafe partial class FloatN_mce__Color__float__float__float__float
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_c52fae32((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_c52fae32((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

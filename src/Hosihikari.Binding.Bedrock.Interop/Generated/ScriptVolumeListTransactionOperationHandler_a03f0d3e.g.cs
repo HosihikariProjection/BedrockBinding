@@ -90,9 +90,9 @@ public sealed unsafe partial class ScriptVolumeListTransactionOperationHandler :
         get => (nint)NativeMethods.TablePtr->C1.hs_get_90f5fa0d((void*)__hosihikari_shim_handle);
     }
 
-    public void onTransactionOperationEvent(nint evt, global::Hosihikari.Binding.Bedrock.Interop.Scripting.WeakLifetimeScope scope)
+    public void onTransactionOperationEvent(global::Hosihikari.Binding.Bedrock.Interop.Editor.Transactions.TransactionOperationEvent evt, global::Hosihikari.Binding.Bedrock.Interop.Scripting.WeakLifetimeScope scope)
     {
-        NativeMethods.TablePtr->C1.hs_method_1d38d7eb((void*)__hosihikari_shim_handle, (void*)evt, (void*)scope.Handle);
+        NativeMethods.TablePtr->C1.hs_method_1d38d7eb((void*)__hosihikari_shim_handle, (void*)evt.Handle, (void*)scope.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Editor.ScriptModule.ScriptVolumeListTransactionOperationHandler? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Editor.ScriptModule.ScriptVolumeListTransactionOperationHandler arg0)

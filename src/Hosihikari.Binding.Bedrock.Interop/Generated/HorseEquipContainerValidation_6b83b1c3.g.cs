@@ -58,7 +58,7 @@ public sealed unsafe partial class HorseEquipContainerValidation : global::Syste
 
     public bool _isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext arg0, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
     {
-        return NativeMethods.TablePtr->C1.hs_method_742c8c1b((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_742c8c1b((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -67,7 +67,7 @@ public sealed unsafe partial class HorseEquipContainerValidation : global::Syste
 
     public static HorseEquipContainerValidation? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_c624bf99();
+        var handle = NativeMethods.TablePtr->C2.hs_create_c624bf99();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,7 +83,7 @@ public sealed unsafe partial class HorseEquipContainerValidation : global::Syste
 
     public static HorseEquipContainerValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.HorseEquipContainerValidation arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_92eaf64e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_92eaf64e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,34 +95,34 @@ public sealed unsafe partial class HorseEquipContainerValidation : global::Syste
 
     public int getAllowedAddCount(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext arg0, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase arg1)
     {
-        return NativeMethods.TablePtr->C1.hs_method_4010a39b((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_4010a39b((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
     }
 
     public int getAvailableSetCount(int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item)
     {
-        return NativeMethods.TablePtr->C1.hs_method_67a29322((void*)__hosihikari_shim_handle, slot, (void*)item.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_67a29322((void*)__hosihikari_shim_handle, slot, (void*)item.Handle);
     }
 
     public int getContainerSize(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, global::Hosihikari.Binding.Bedrock.Interop.Container container)
     {
-        return NativeMethods.TablePtr->C1.hs_method_0c357e15((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)container.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_0c357e15((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, (void*)container.Handle);
     }
 
     public bool isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext arg0, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
     {
-        return NativeMethods.TablePtr->C1.hs_method_1dfe0cc6((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_1dfe0cc6((void*)__hosihikari_shim_handle, (void*)arg0.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mArmorAllowedItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_cb9e4dde((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_cb9e4dde((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSaddleAllowedItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_48cb85ba((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_48cb85ba((void*)__hosihikari_shim_handle);
     }
 
 
@@ -132,7 +132,7 @@ public sealed unsafe partial class HorseEquipContainerValidation : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_6b83b1c3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_6b83b1c3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

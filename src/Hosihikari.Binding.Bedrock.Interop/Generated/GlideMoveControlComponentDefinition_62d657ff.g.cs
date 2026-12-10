@@ -50,20 +50,20 @@ public sealed unsafe partial class GlideMoveControlComponentDefinition : global:
 
     public float mSpeedWhenTurning
     {
-        get => NativeMethods.TablePtr->C3.hs_get_98554352((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_98554352((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_98554352((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_98554352((void*)__hosihikari_shim_handle, value);
     }
 
     public float mStartSpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_de325b84((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_de325b84((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_de325b84((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_de325b84((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMaxTurn
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5e4db0e4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5e4db0e4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5e4db0e4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5e4db0e4((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -72,7 +72,7 @@ public sealed unsafe partial class GlideMoveControlComponentDefinition : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_62d657ff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_62d657ff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,7 +43,7 @@ public sealed unsafe partial class GrowingPlantFeature : global::System.IDisposa
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? _place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0d6408af((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0d6408af((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class GrowingPlantFeature : global::System.IDisposa
 
     public static GrowingPlantFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.GrowingPlantFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_8dbba834((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_8dbba834((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,43 +71,43 @@ public sealed unsafe partial class GrowingPlantFeature : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mAge_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_5f2feb83((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_5f2feb83((void*)__hosihikari_shim_handle);
     }
 
     public bool mAllowWater
     {
-        get => NativeMethods.TablePtr->C1.hs_get_aaa0489e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_aaa0489e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_aaa0489e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_aaa0489e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBodyBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3eb3f62e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3eb3f62e((void*)__hosihikari_shim_handle);
     }
 
     public byte mGrowthDirection
     {
-        get => NativeMethods.TablePtr->C1.hs_get_fbd3c0cf((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_fbd3c0cf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_fbd3c0cf((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_fbd3c0cf((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHeadBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8efc0015((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8efc0015((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHeightDistribution_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b67f279a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b67f279a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_77a123d0((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_77a123d0((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -119,14 +119,14 @@ public sealed unsafe partial class GrowingPlantFeature : global::System.IDisposa
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C1.hs_get_e455fc0f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_e455fc0f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_e455fc0f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_e455fc0f((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c82de806((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_c82de806((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c82de806((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_c82de806((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -135,7 +135,7 @@ public sealed unsafe partial class GrowingPlantFeature : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_7eecee26((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_7eecee26((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

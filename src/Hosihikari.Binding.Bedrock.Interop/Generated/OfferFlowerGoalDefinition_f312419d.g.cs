@@ -42,14 +42,14 @@ public sealed unsafe partial class OfferFlowerGoalDefinition : global::System.ID
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6f4cc3ba((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6f4cc3ba((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6f4cc3ba((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6f4cc3ba((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_464b4d2c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_464b4d2c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_464b4d2c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_464b4d2c((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class OfferFlowerGoalDefinition : global::System.ID
 
     public static OfferFlowerGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_10.OfferFlowerGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_61fd4baf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_61fd4baf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,38 +78,38 @@ public sealed unsafe partial class OfferFlowerGoalDefinition : global::System.ID
 
     public float mChanceToStart
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4bdf81c9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4bdf81c9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4bdf81c9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4bdf81c9((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0380698d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0380698d((void*)__hosihikari_shim_handle);
     }
 
     public float mMaxHeadRotationY
     {
-        get => NativeMethods.TablePtr->C3.hs_get_dad20c93((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_dad20c93((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_dad20c93((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_dad20c93((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMaxOfferFlowerDurationSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_39715243((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_39715243((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_39715243((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_39715243((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMaxRotationX
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a83d28ed((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a83d28ed((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a83d28ed((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a83d28ed((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSearchArea_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a0b49da6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a0b49da6((void*)__hosihikari_shim_handle);
     }
 
 
@@ -119,7 +119,7 @@ public sealed unsafe partial class OfferFlowerGoalDefinition : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f312419d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f312419d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,19 +42,19 @@ public sealed unsafe partial class CroakGoalDefinition : global::System.IDisposa
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1a11b7ad((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1a11b7ad((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1a11b7ad((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1a11b7ad((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5b171b9e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5b171b9e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5b171b9e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5b171b9e((void*)__hosihikari_shim_handle, value);
     }
 
     public static CroakGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.CroakGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_38295d95((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_38295d95((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,19 +71,19 @@ public sealed unsafe partial class CroakGoalDefinition : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_242cb8db((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_242cb8db((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d0fa52ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d0fa52ae((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIntervalRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8b7fdb71((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8b7fdb71((void*)__hosihikari_shim_handle);
     }
 
 
@@ -93,7 +93,7 @@ public sealed unsafe partial class CroakGoalDefinition : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4d604cac((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4d604cac((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

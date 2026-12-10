@@ -50,8 +50,8 @@ public sealed unsafe partial class LightEmissionComponent : global::System.IDisp
 
     public byte mLightEmission
     {
-        get => NativeMethods.TablePtr->C3.hs_get_faec20de((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_faec20de((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_faec20de((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_faec20de((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -60,7 +60,7 @@ public sealed unsafe partial class LightEmissionComponent : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_20aaae54((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_20aaae54((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

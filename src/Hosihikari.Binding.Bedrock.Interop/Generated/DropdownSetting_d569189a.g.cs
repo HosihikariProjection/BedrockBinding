@@ -50,7 +50,7 @@ public sealed unsafe partial class DropdownSetting : global::System.IDisposable
 
     public static DropdownSetting? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c30e656d();
+        var handle = NativeMethods.TablePtr->C4.hs_create_c30e656d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,31 +71,31 @@ public sealed unsafe partial class DropdownSetting : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefault_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ed1a07dc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ed1a07dc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_912cc21e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_912cc21e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOptions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5f97bbe6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5f97bbe6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4d228304((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4d228304((void*)__hosihikari_shim_handle);
     }
 
     public byte mType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_49c16265((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_49c16265((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_49c16265((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_49c16265((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -113,7 +113,7 @@ public sealed unsafe partial class DropdownSetting : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d569189a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d569189a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

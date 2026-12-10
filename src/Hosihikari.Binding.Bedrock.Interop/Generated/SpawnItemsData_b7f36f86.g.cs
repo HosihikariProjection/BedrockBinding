@@ -46,7 +46,7 @@ public sealed unsafe partial class SpawnItemsData : global::System.IDisposable
 
     public static SpawnItemsData? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.InteractionData_Nested.SpawnItemsData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_43b670ab((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_43b670ab((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class SpawnItemsData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mTable_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_62c5c181((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_62c5c181((void*)__hosihikari_shim_handle);
     }
 
     public float mYOffset
     {
-        get => NativeMethods.TablePtr->C3.hs_get_78082b5a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_78082b5a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_78082b5a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_78082b5a((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -79,7 +79,7 @@ public sealed unsafe partial class SpawnItemsData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b7f36f86((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b7f36f86((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

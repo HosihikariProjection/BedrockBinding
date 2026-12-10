@@ -42,38 +42,38 @@ public sealed unsafe partial class WaitGoalDefinition : global::System.IDisposab
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_908d78d4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_908d78d4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_908d78d4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_908d78d4((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e73d364c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e73d364c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e73d364c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e73d364c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mChanceToStart
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7e7dffda((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7e7dffda((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7e7dffda((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7e7dffda((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditionalFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e7ba1378((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e7ba1378((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationSeconds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4c927b82((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4c927b82((void*)__hosihikari_shim_handle);
     }
 
     public float mRetryAttemptCooldownSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f3b85bd9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f3b85bd9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f3b85bd9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f3b85bd9((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -86,7 +86,7 @@ public sealed unsafe partial class WaitGoalDefinition : global::System.IDisposab
 
     public static WaitGoalDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_597d6d37();
+        var handle = NativeMethods.TablePtr->C4.hs_create_597d6d37();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,12 +107,12 @@ public sealed unsafe partial class WaitGoalDefinition : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnCompleteTriggers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_791baae1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_791baae1((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemoryGoals.WaitGoalDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.Brain.MemoryGoals.WaitGoalDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_79e8543f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_79e8543f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class WaitGoalDefinition : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3f95c485((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3f95c485((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

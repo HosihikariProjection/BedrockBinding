@@ -42,31 +42,31 @@ public sealed unsafe partial class HelpCommand : global::System.IDisposable
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f5342263((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f5342263((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f5342263((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f5342263((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_89c7bd5f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_89c7bd5f((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C1.hs_get_cae50fd8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_cae50fd8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_cae50fd8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_cae50fd8((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9dcc827f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9dcc827f((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C1.hs_get_36b7704c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_36b7704c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_36b7704c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_36b7704c((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class HelpCommand : global::System.IDisposable
 
     public static HelpCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.HelpCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_1a1be4fa((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_1a1be4fa((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,19 +87,19 @@ public sealed unsafe partial class HelpCommand : global::System.IDisposable
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C1.hs_method_0885eb63((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C2.hs_method_0885eb63((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCommand_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_728300b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_728300b4((void*)__hosihikari_shim_handle);
     }
 
     public int mPage
     {
-        get => NativeMethods.TablePtr->C1.hs_get_3de4fcaa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_3de4fcaa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_3de4fcaa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_3de4fcaa((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -113,7 +113,7 @@ public sealed unsafe partial class HelpCommand : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_97275001((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_97275001((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

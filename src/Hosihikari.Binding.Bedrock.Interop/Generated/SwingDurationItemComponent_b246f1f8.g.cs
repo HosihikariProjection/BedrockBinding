@@ -50,8 +50,8 @@ public sealed unsafe partial class SwingDurationItemComponent : global::System.I
 
     public float mValueInSeconds
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7bc505a3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7bc505a3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7bc505a3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7bc505a3((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -60,7 +60,7 @@ public sealed unsafe partial class SwingDurationItemComponent : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b246f1f8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b246f1f8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

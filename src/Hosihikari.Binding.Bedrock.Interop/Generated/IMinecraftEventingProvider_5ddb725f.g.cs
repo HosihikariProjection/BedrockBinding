@@ -42,7 +42,7 @@ public sealed unsafe partial class IMinecraftEventingProvider : global::System.I
 
     public static IMinecraftEventingProvider? Create(global::Hosihikari.Binding.Bedrock.Interop.IMinecraftEventingProvider arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d77181d6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_d77181d6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IMinecraftEventingProvider : global::System.I
 
     public nint? getPurchaseEventing()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b11a7d2e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b11a7d2e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class IMinecraftEventingProvider : global::System.I
 
     public nint? getWorldLoadPerformanceEventing()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_08162866((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_08162866((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -81,7 +81,7 @@ public sealed unsafe partial class IMinecraftEventingProvider : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_5ddb725f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_5ddb725f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

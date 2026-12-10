@@ -50,7 +50,7 @@ public sealed unsafe partial class FindNearestPoiSensorEntryDefinition : global:
 
     public static FindNearestPoiSensorEntryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_22a9d2d1();
+        var handle = NativeMethods.TablePtr->C4.hs_create_22a9d2d1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,24 +75,24 @@ public sealed unsafe partial class FindNearestPoiSensorEntryDefinition : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundPoiMemory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d1f65a79((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d1f65a79((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPoiName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9464919a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9464919a((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_94149913((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_94149913((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_94149913((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_94149913((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.Brain.MemorySensors.FindNearestPoiSensorEntryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.Brain.MemorySensors.FindNearestPoiSensorEntryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_94f34c02((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_94f34c02((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class FindNearestPoiSensorEntryDefinition : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_80f48505((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_80f48505((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

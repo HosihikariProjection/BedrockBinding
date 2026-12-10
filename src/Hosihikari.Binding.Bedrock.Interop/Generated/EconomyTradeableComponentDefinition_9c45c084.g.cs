@@ -50,7 +50,7 @@ public sealed unsafe partial class EconomyTradeableComponentDefinition : global:
 
     public static EconomyTradeableComponentDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1cc040d9();
+        var handle = NativeMethods.TablePtr->C4.hs_create_1cc040d9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,74 +74,74 @@ public sealed unsafe partial class EconomyTradeableComponentDefinition : global:
 
     public bool mConvertTradesEconomy
     {
-        get => NativeMethods.TablePtr->C3.hs_get_dcc262c2((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_dcc262c2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_dcc262c2((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_dcc262c2((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCuredDiscount_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a30dbbbe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a30dbbbe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDisplayName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_adb99d27((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_adb99d27((void*)__hosihikari_shim_handle);
     }
 
     public int mHeroDemandDiscount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f5960555((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f5960555((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f5960555((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f5960555((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaxCuredDiscount_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_45582bbf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_45582bbf((void*)__hosihikari_shim_handle);
     }
 
     public int mMaxNearbyCuredDiscount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d12bce76((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d12bce76((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d12bce76((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d12bce76((void*)__hosihikari_shim_handle, value);
     }
 
     public int mNearbyCuredDiscount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_87784565((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_87784565((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_87784565((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_87784565((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mPersistTrades
     {
-        get => NativeMethods.TablePtr->C3.hs_get_78e7bdf6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_78e7bdf6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_78e7bdf6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_78e7bdf6((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mShowTradeScreen
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c5896de3((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c5896de3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c5896de3((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c5896de3((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTradeTablePath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_91368436((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_91368436((void*)__hosihikari_shim_handle);
     }
 
     public bool mUseLegacyPrices
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3930315e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_3930315e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3930315e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_3930315e((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mUseNewTradeScreen
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c70bf7c2((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c70bf7c2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c70bf7c2((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c70bf7c2((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -150,7 +150,7 @@ public sealed unsafe partial class EconomyTradeableComponentDefinition : global:
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.EconomyTradeableComponentDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.EconomyTradeableComponentDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_656c0d3a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_656c0d3a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -170,7 +170,7 @@ public sealed unsafe partial class EconomyTradeableComponentDefinition : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9c45c084((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9c45c084((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

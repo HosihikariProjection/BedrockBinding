@@ -50,8 +50,8 @@ public sealed unsafe partial class FrictionComponent : global::System.IDisposabl
 
     public float mFriction
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1f293d4b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1f293d4b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1f293d4b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1f293d4b((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -60,7 +60,7 @@ public sealed unsafe partial class FrictionComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cf1064eb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cf1064eb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

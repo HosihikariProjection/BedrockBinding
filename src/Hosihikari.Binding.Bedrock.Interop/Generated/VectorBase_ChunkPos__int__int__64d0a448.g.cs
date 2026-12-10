@@ -46,7 +46,7 @@ public sealed unsafe partial class VectorBase_ChunkPos__int__int_ : global::Syst
 
     public ulong hash()
     {
-        return NativeMethods.TablePtr->C4.hs_method_76a21755((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_76a21755((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<2>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -55,17 +55,17 @@ public sealed unsafe partial class VectorBase_ChunkPos__int__int_ : global::Syst
 
     public bool operator_not_equal(global::Hosihikari.Binding.Bedrock.Interop.ChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_65cfb8da((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_65cfb8da((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.ChunkPos b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_1243d9b4((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_1243d9b4((void*)__hosihikari_shim_handle, (void*)b.Handle) != 0;
     }
 
     public nint? operator_index_9f4fe1ce(ulong index)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_9f4fe1ce((void*)__hosihikari_shim_handle, index);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9f4fe1ce((void*)__hosihikari_shim_handle, index);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class VectorBase_ChunkPos__int__int_ : global::Syst
 
     public nint? operator_index_ce54c427(ulong index)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ce54c427((void*)__hosihikari_shim_handle, index);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ce54c427((void*)__hosihikari_shim_handle, index);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class VectorBase_ChunkPos__int__int_ : global::Syst
 
     public string toString()
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_57eb4778((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_57eb4778((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class VectorBase_ChunkPos__int__int_ : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_64d0a448((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_64d0a448((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

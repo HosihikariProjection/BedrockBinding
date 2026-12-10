@@ -42,14 +42,14 @@ public sealed unsafe partial class EatBlockGoalDefinition : global::System.IDisp
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b45c8846((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b45c8846((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b45c8846((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b45c8846((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5ca883e5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5ca883e5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5ca883e5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5ca883e5((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class EatBlockGoalDefinition : global::System.IDisp
 
     public static EatBlockGoalDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1fc88bd9();
+        var handle = NativeMethods.TablePtr->C4.hs_create_1fc88bd9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class EatBlockGoalDefinition : global::System.IDisp
 
     public static EatBlockGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.EatBlockGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b6f2b74f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b6f2b74f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,25 +99,25 @@ public sealed unsafe partial class EatBlockGoalDefinition : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mEatAndReplaceBlockPairs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ed57805e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ed57805e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnEat_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_66ba4301((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_66ba4301((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSuccessChance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_375ca70b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_375ca70b((void*)__hosihikari_shim_handle);
     }
 
     public float mTimeUntilEat
     {
-        get => NativeMethods.TablePtr->C3.hs_get_754bd8e0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_754bd8e0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_754bd8e0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_754bd8e0((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -126,7 +126,7 @@ public sealed unsafe partial class EatBlockGoalDefinition : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.EatBlockGoalDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.EatBlockGoalDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8822c44f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8822c44f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,7 +142,7 @@ public sealed unsafe partial class EatBlockGoalDefinition : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_152c9c7b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_152c9c7b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

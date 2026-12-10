@@ -42,54 +42,54 @@ public sealed unsafe partial class PayloadPacket_AwardAchievementPacketPayload_ 
 
     public int mAchievementID
     {
-        get => NativeMethods.TablePtr->C4.hs_get_be2815d0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_be2815d0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_be2815d0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_be2815d0((void*)__hosihikari_shim_handle, value);
     }
 
     public int mCompressible
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b8344054((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b8344054((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b8344054((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b8344054((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mHandler
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_06765e4c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_06765e4c((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsHandled
     {
-        get => NativeMethods.TablePtr->C4.hs_get_810dbc5b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_810dbc5b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_810dbc5b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_810dbc5b((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C4.hs_get_352049ea((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_352049ea((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_352049ea((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_352049ea((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mReceiveTimepoint_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_759fbdba((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_759fbdba((void*)__hosihikari_shim_handle);
     }
 
     public int mReliability
     {
-        get => NativeMethods.TablePtr->C4.hs_get_fe7174ef((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_fe7174ef((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_fe7174ef((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_fe7174ef((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mSenderSubId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_de919ee9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_de919ee9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_de919ee9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_de919ee9((void*)__hosihikari_shim_handle, value);
     }
 
     public static PayloadPacket_AwardAchievementPacketPayload_? Create(global::Hosihikari.Binding.Bedrock.Interop.ll.PayloadPacket_AwardAchievementPacketPayload_ arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_76a68eb1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_76a68eb1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class PayloadPacket_AwardAchievementPacketPayload_ 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_883384bc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_883384bc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

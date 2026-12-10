@@ -46,7 +46,7 @@ public sealed unsafe partial class TagDescription : global::System.IDisposable
 
     public static TagDescription? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.Poi.TagDescription arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6dae20f5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6dae20f5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class TagDescription : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_43e33e61((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_43e33e61((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class TagDescription : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_fafa6eb1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_fafa6eb1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

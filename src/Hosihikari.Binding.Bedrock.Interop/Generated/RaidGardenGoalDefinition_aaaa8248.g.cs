@@ -42,50 +42,50 @@ public sealed unsafe partial class RaidGardenGoalDefinition : global::System.IDi
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fc6b5814((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_fc6b5814((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fc6b5814((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_fc6b5814((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e91089ea((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e91089ea((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e91089ea((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e91089ea((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchCount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0241acc5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0241acc5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0241acc5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0241acc5((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c29d2902((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c29d2902((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c29d2902((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c29d2902((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_07106b87((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_07106b87((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_07106b87((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_07106b87((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCooldownTimeout
     {
-        get => NativeMethods.TablePtr->C3.hs_get_60026aac((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_60026aac((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_60026aac((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_60026aac((void*)__hosihikari_shim_handle, value);
     }
 
     public float mGoalRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_99023087((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_99023087((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_99023087((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_99023087((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_12be3ca8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_12be3ca8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_12be3ca8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_12be3ca8((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -94,7 +94,7 @@ public sealed unsafe partial class RaidGardenGoalDefinition : global::System.IDi
 
     public static RaidGardenGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_10.RaidGardenGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c2a3b7a6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c2a3b7a6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,31 +107,31 @@ public sealed unsafe partial class RaidGardenGoalDefinition : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mEatBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb08c2a7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cb08c2a7((void*)__hosihikari_shim_handle);
     }
 
     public int mEatDelay
     {
-        get => NativeMethods.TablePtr->C3.hs_get_056c4162((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_056c4162((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_056c4162((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_056c4162((void*)__hosihikari_shim_handle, value);
     }
 
     public int mFullDelay
     {
-        get => NativeMethods.TablePtr->C3.hs_get_67a93d6a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_67a93d6a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_67a93d6a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_67a93d6a((void*)__hosihikari_shim_handle, value);
     }
 
     public int mInitialEatDelay
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6d863369((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6d863369((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6d863369((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6d863369((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxToEat
     {
-        get => NativeMethods.TablePtr->C3.hs_get_16d2e1cd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_16d2e1cd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_16d2e1cd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_16d2e1cd((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -141,7 +141,7 @@ public sealed unsafe partial class RaidGardenGoalDefinition : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_aaaa8248((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_aaaa8248((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

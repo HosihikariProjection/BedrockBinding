@@ -42,8 +42,8 @@ public sealed unsafe partial class MoveControlSkipComponentDefinition : global::
 
     public float mMaxTurn
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e5ea4d64((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e5ea4d64((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e5ea4d64((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e5ea4d64((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class MoveControlSkipComponentDefinition : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_20e472f9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_20e472f9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

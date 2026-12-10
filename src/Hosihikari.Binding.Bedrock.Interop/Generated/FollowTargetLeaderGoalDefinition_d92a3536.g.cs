@@ -42,31 +42,31 @@ public sealed unsafe partial class FollowTargetLeaderGoalDefinition : global::Sy
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d13ec223((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d13ec223((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d13ec223((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d13ec223((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_dadb5444((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_dadb5444((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_dadb5444((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_dadb5444((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_46dae00a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_46dae00a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_46dae00a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_46dae00a((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWithin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a47dbb7d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a47dbb7d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a47dbb7d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a47dbb7d((void*)__hosihikari_shim_handle, value);
     }
 
     public static FollowTargetLeaderGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_30.FollowTargetLeaderGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6a617e0a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6a617e0a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,26 +86,26 @@ public sealed unsafe partial class FollowTargetLeaderGoalDefinition : global::Sy
 
     public bool mAlwaysLookForLeader
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9cef5efe((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_9cef5efe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9cef5efe((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_9cef5efe((void*)__hosihikari_shim_handle, value);
     }
 
     public float mFollowDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_587bd942((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_587bd942((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_587bd942((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_587bd942((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLeaderFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0a66f256((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a66f256((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchCooldown
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1b33e6f0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1b33e6f0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1b33e6f0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1b33e6f0((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -119,7 +119,7 @@ public sealed unsafe partial class FollowTargetLeaderGoalDefinition : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d92a3536((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d92a3536((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

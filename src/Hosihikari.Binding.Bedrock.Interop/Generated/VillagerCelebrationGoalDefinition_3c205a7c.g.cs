@@ -42,14 +42,14 @@ public sealed unsafe partial class VillagerCelebrationGoalDefinition : global::S
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5e905f61((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5e905f61((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5e905f61((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5e905f61((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1ef63211((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1ef63211((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1ef63211((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1ef63211((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class VillagerCelebrationGoalDefinition : global::S
 
     public static VillagerCelebrationGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_10.VillagerCelebrationGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7bc7c3c0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7bc7c3c0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,19 +75,19 @@ public sealed unsafe partial class VillagerCelebrationGoalDefinition : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mCelebrationEndEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f87a0f63((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f87a0f63((void*)__hosihikari_shim_handle);
     }
 
     public float mDuration
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9004708f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9004708f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9004708f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9004708f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFireworksInterval_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_98aa0131((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_98aa0131((void*)__hosihikari_shim_handle);
     }
 
 
@@ -97,7 +97,7 @@ public sealed unsafe partial class VillagerCelebrationGoalDefinition : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3c205a7c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3c205a7c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

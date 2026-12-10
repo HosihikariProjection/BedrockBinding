@@ -46,7 +46,7 @@ public sealed unsafe partial class VectorBase_ll__math__doubleN_4___double__doub
 
     public ulong hash()
     {
-        return NativeMethods.TablePtr->C4.hs_method_dd510b2b((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_dd510b2b((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'll::math::boolN<4>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -55,17 +55,17 @@ public sealed unsafe partial class VectorBase_ll__math__doubleN_4___double__doub
 
     public bool operator_not_equal(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_152380d7((void*)__hosihikari_shim_handle, (void*)b) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_152380d7((void*)__hosihikari_shim_handle, (void*)b) != 0;
     }
 
     public bool operator_equal(nint b)
     {
-        return NativeMethods.TablePtr->C4.hs_method_78b01524((void*)__hosihikari_shim_handle, (void*)b) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_78b01524((void*)__hosihikari_shim_handle, (void*)b) != 0;
     }
 
     public nint? operator_index_94e3fa66(ulong index)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_94e3fa66((void*)__hosihikari_shim_handle, index);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_94e3fa66((void*)__hosihikari_shim_handle, index);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class VectorBase_ll__math__doubleN_4___double__doub
 
     public nint? operator_index_29d14b77(ulong index)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_29d14b77((void*)__hosihikari_shim_handle, index);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_29d14b77((void*)__hosihikari_shim_handle, index);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class VectorBase_ll__math__doubleN_4___double__doub
 
     public string toString()
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_de356a7f((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_de356a7f((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class VectorBase_ll__math__doubleN_4___double__doub
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_1c26ed82((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_1c26ed82((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

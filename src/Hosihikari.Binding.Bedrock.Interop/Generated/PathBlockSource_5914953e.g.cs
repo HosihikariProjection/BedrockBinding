@@ -62,7 +62,7 @@ public sealed unsafe partial class PathBlockSource : global::System.IDisposable
 
     public static PathBlockSource? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_de3cd498();
+        var handle = NativeMethods.TablePtr->C3.hs_create_de3cd498();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class PathBlockSource : global::System.IDisposable
 
     public static PathBlockSource? Create(global::Hosihikari.Binding.Bedrock.Interop.PathBlockSource arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b2770d59((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_b2770d59((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,48 +86,48 @@ public sealed unsafe partial class PathBlockSource : global::System.IDisposable
 
     public bool isInLava()
     {
-        return NativeMethods.TablePtr->C2.hs_method_70934a30((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_70934a30((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isInWater()
     {
-        return NativeMethods.TablePtr->C2.hs_method_db6a4252((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_db6a4252((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isLavaBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos blockPos)
     {
-        return NativeMethods.TablePtr->C2.hs_method_84a4a05b((void*)__hosihikari_shim_handle, (void*)blockPos.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_84a4a05b((void*)__hosihikari_shim_handle, (void*)blockPos.Handle) != 0;
     }
 
     public bool isSolidBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos blockPos)
     {
-        return NativeMethods.TablePtr->C2.hs_method_45428b4e((void*)__hosihikari_shim_handle, (void*)blockPos.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_45428b4e((void*)__hosihikari_shim_handle, (void*)blockPos.Handle) != 0;
     }
 
     public bool isWaterBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos blockPos)
     {
-        return NativeMethods.TablePtr->C2.hs_method_e6d50850((void*)__hosihikari_shim_handle, (void*)blockPos.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_e6d50850((void*)__hosihikari_shim_handle, (void*)blockPos.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_014a56e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_014a56e4((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsInLava
     {
-        get => NativeMethods.TablePtr->C2.hs_get_4ceeebee((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C3.hs_get_4ceeebee((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool mIsInWater
     {
-        get => NativeMethods.TablePtr->C2.hs_get_287cd025((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C3.hs_get_287cd025((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.PathBlockSource? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PathBlockSource arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b25108d4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b25108d4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -143,7 +143,7 @@ public sealed unsafe partial class PathBlockSource : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_5914953e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_5914953e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

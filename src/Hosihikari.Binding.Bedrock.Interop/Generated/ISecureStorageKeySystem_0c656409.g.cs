@@ -42,7 +42,7 @@ public sealed unsafe partial class ISecureStorageKeySystem : global::System.IDis
 
     public static ISecureStorageKeySystem? Create(global::Hosihikari.Binding.Bedrock.Interop.ISecureStorageKeySystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_0454ac92((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_0454ac92((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class ISecureStorageKeySystem : global::System.IDis
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_38421a36((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_38421a36((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -92,7 +92,7 @@ public sealed unsafe partial class ISecureStorageKeySystem : global::System.IDis
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_885e094c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)arg1.Handle);
+            NativeMethods.TablePtr->C2.hs_method_885e094c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)arg1.Handle);
         }
     }
 
@@ -103,7 +103,7 @@ public sealed unsafe partial class ISecureStorageKeySystem : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0c656409((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0c656409((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

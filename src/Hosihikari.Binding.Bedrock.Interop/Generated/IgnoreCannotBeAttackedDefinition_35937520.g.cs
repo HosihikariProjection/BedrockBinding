@@ -50,7 +50,7 @@ public sealed unsafe partial class IgnoreCannotBeAttackedDefinition : global::Sy
 
     public static IgnoreCannotBeAttackedDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_40.IgnoreCannotBeAttackedDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_62b278e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_62b278e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class IgnoreCannotBeAttackedDefinition : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2e3fad62((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2e3fad62((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class IgnoreCannotBeAttackedDefinition : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_35937520((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_35937520((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

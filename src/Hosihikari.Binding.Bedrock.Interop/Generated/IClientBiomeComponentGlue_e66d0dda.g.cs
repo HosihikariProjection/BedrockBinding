@@ -46,7 +46,7 @@ public sealed unsafe partial class IClientBiomeComponentGlue : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_e66d0dda((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_e66d0dda((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

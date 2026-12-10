@@ -58,7 +58,7 @@ public sealed unsafe partial class UndefinedSchema : global::System.IDisposable
 
     public static UndefinedSchema? Create(global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.UndefinedSchema arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4914515c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4914515c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,17 +70,17 @@ public sealed unsafe partial class UndefinedSchema : global::System.IDisposable
 
     public void doLoad(global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaReader arg0, nint arg1, nint arg2, nint state)
     {
-        NativeMethods.TablePtr->C4.hs_method_356fc0fe((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1, (void*)arg2, (void*)state);
+        NativeMethods.TablePtr->C5.hs_method_356fc0fe((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1, (void*)arg2, (void*)state);
     }
 
     public void doSave(global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaWriter arg0, nint any, nint state)
     {
-        NativeMethods.TablePtr->C4.hs_method_07e9c8d5((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)any, (void*)state);
+        NativeMethods.TablePtr->C5.hs_method_07e9c8d5((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)any, (void*)state);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.SchemaDescription? makeDescription(global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ReflectionContext arg0, global::Hosihikari.Binding.Bedrock.Interop.cereal.DescriptionConfig arg1)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2c397e5f((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2c397e5f((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class UndefinedSchema : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0c0d6055((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0c0d6055((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

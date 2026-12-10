@@ -42,14 +42,14 @@ public sealed unsafe partial class LayDownGoalDefinition : global::System.IDispo
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8e904f0a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8e904f0a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8e904f0a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8e904f0a((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4665a089((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4665a089((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4665a089((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4665a089((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,14 +62,14 @@ public sealed unsafe partial class LayDownGoalDefinition : global::System.IDispo
 
     public int mInterval
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e4c31c6f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e4c31c6f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e4c31c6f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e4c31c6f((void*)__hosihikari_shim_handle, value);
     }
 
     public int mRandomStopInterval
     {
-        get => NativeMethods.TablePtr->C3.hs_get_04c73119((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_04c73119((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_04c73119((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_04c73119((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -78,7 +78,7 @@ public sealed unsafe partial class LayDownGoalDefinition : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8fc08597((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8fc08597((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

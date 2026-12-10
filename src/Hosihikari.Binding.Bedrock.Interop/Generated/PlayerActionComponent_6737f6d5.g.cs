@@ -50,7 +50,7 @@ public sealed unsafe partial class PlayerActionComponent : global::System.IDispo
 
     public static PlayerActionComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b2832f30();
+        var handle = NativeMethods.TablePtr->C3.hs_create_b2832f30();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class PlayerActionComponent : global::System.IDispo
 
     public static PlayerActionComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.PlayerActionComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_4c8b5acd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_4c8b5acd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,31 +79,31 @@ public sealed unsafe partial class PlayerActionComponent : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStackRequest_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_21de3cd2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_21de3cd2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemUseTransaction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_13436c5f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_13436c5f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerActions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_4b27dd8a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_4b27dd8a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerBlockActions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7e28d6fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7e28d6fe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPreSimulationRotation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_03911752((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_03911752((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -112,7 +112,7 @@ public sealed unsafe partial class PlayerActionComponent : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.PlayerActionComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.PlayerActionComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_98fde0f3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_98fde0f3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class PlayerActionComponent : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_6737f6d5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_6737f6d5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

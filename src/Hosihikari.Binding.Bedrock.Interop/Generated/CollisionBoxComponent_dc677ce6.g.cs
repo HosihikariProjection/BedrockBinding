@@ -42,7 +42,7 @@ public sealed unsafe partial class CollisionBoxComponent : global::System.IDispo
 
     public static CollisionBoxComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.CollisionBoxComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2c51e97e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2c51e97e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class CollisionBoxComponent : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mCollisionBoxData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3de534c0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3de534c0((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class CollisionBoxComponent : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_dc677ce6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_dc677ce6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

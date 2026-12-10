@@ -46,7 +46,7 @@ public sealed unsafe partial class RandomOffsetComponent : global::System.IDispo
 
     public static RandomOffsetComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_20.BlockDefinition.RandomOffsetComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_946f67a2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_946f67a2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,19 +83,19 @@ public sealed unsafe partial class RandomOffsetComponent : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mRangeX_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5361f864((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5361f864((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRangeY_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0f954c12((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0f954c12((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRangeZ_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d6d8d34a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d6d8d34a((void*)__hosihikari_shim_handle);
     }
 
 
@@ -105,7 +105,7 @@ public sealed unsafe partial class RandomOffsetComponent : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a0708b8b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a0708b8b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,19 +42,19 @@ public sealed unsafe partial class DetailedFlammable
 
     public ushort mCatchChanceModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b50e8cb9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b50e8cb9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b50e8cb9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b50e8cb9((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mDestroyChanceModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_374c9f56((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_374c9f56((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_374c9f56((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_374c9f56((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mLavaFlammable
     {
-        get => NativeMethods.TablePtr->C3.hs_get_bb97d230((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_bb97d230((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_bb97d230((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_bb97d230((void*)__hosihikari_shim_handle, value);
     }
 }

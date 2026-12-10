@@ -46,7 +46,7 @@ public sealed unsafe partial class FenceArchetype : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d2d864d9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d2d864d9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

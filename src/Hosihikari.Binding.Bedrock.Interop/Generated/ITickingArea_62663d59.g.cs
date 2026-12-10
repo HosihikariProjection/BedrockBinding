@@ -42,7 +42,7 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public static ITickingArea? Create(global::Hosihikari.Binding.Bedrock.Interop.ITickingArea arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_94c25e04((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_94c25e04((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public bool entityHasBeenFound()
     {
-        return NativeMethods.TablePtr->C1.hs_method_e5e078fd((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_e5e078fd((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? findOwner(nint pendingChunks)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_be28b661((void*)__hosihikari_shim_handle, (void*)pendingChunks);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_be28b661((void*)__hosihikari_shim_handle, (void*)pendingChunks);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,19 +70,19 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getBlockSource_cda22dd3()
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_cda22dd3((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C2.hs_method_cda22dd3((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getBlockSource_5e499d60()
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_5e499d60((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C2.hs_method_5e499d60((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bounds? getBoundsCopy()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_4d273764((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4d273764((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.TickingAreaDescription? getDescription()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_614b653c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_614b653c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID? getEntityId()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_73fa7c42((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_73fa7c42((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.UUID? getId()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_f71380c8((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f71380c8((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,23 +126,23 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public byte getLoadMode()
     {
-        return NativeMethods.TablePtr->C1.hs_method_49e3f2be((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_49e3f2be((void*)__hosihikari_shim_handle);
     }
 
     public float getMaxDistToPlayers()
     {
-        return NativeMethods.TablePtr->C1.hs_method_472e6515((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_472e6515((void*)__hosihikari_shim_handle);
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_885c7ff1((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_885c7ff1((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public nint? getScope()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_44ac0f5c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_44ac0f5c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,7 +153,7 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ITickingAreaView? getView_b3425855()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b3425855((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b3425855((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -164,7 +164,7 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ITickingAreaView? getView_b221dcf5()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b221dcf5((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b221dcf5((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -175,77 +175,77 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
 
     public bool isAlwaysActive()
     {
-        return NativeMethods.TablePtr->C1.hs_method_56f81b4f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_56f81b4f((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isDoneLoadingScoped()
     {
-        return NativeMethods.TablePtr->C1.hs_method_4c897e5c((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_4c897e5c((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isEntityOwned()
     {
-        return NativeMethods.TablePtr->C1.hs_method_91749aba((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_91749aba((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isPreloadDone()
     {
-        return NativeMethods.TablePtr->C1.hs_method_cb4472b1((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_cb4472b1((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isRemoved()
     {
-        return NativeMethods.TablePtr->C1.hs_method_b0200b4e((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_b0200b4e((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isScoped()
     {
-        return NativeMethods.TablePtr->C1.hs_method_3a538f16((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_3a538f16((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isStandalone()
     {
-        return NativeMethods.TablePtr->C1.hs_method_05ec79e2((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_05ec79e2((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void onComponentChanged(uint radius, float maxDistToPlayers, bool alwaysActive, global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
     {
-        NativeMethods.TablePtr->C1.hs_method_9bdbab05((void*)__hosihikari_shim_handle, radius, maxDistToPlayers, alwaysActive, (void*)levelStorage.Handle);
+        NativeMethods.TablePtr->C2.hs_method_9bdbab05((void*)__hosihikari_shim_handle, radius, maxDistToPlayers, alwaysActive, (void*)levelStorage.Handle);
     }
 
     public void remove(global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
     {
-        NativeMethods.TablePtr->C1.hs_method_4d7c7cfb((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle);
+        NativeMethods.TablePtr->C2.hs_method_4d7c7cfb((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle);
     }
 
     public void setEntityFound()
     {
-        NativeMethods.TablePtr->C1.hs_method_25650ce2((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_25650ce2((void*)__hosihikari_shim_handle);
     }
 
     public void setLoadMode(byte loadMode, global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
     {
-        NativeMethods.TablePtr->C1.hs_method_43f56dac((void*)__hosihikari_shim_handle, loadMode, (void*)levelStorage.Handle);
+        NativeMethods.TablePtr->C2.hs_method_43f56dac((void*)__hosihikari_shim_handle, loadMode, (void*)levelStorage.Handle);
     }
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.Tick currentTick, bool randomize)
     {
-        NativeMethods.TablePtr->C1.hs_method_e031636c((void*)__hosihikari_shim_handle, (void*)currentTick.Handle, randomize);
+        NativeMethods.TablePtr->C2.hs_method_e031636c((void*)__hosihikari_shim_handle, (void*)currentTick.Handle, randomize);
     }
 
     public void tickSeasons(global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        NativeMethods.TablePtr->C1.hs_method_395fff28((void*)__hosihikari_shim_handle, (void*)random.Handle);
+        NativeMethods.TablePtr->C2.hs_method_395fff28((void*)__hosihikari_shim_handle, (void*)random.Handle);
     }
 
     public void updateAndCenter(global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage, global::Hosihikari.Binding.Bedrock.Interop.Tick currentLevelTick)
     {
-        NativeMethods.TablePtr->C1.hs_method_ecd5e074((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle, (void*)currentLevelTick.Handle);
+        NativeMethods.TablePtr->C2.hs_method_ecd5e074((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle, (void*)currentLevelTick.Handle);
     }
 
     public void updatePosition(global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos)
     {
-        NativeMethods.TablePtr->C1.hs_method_b2c7e952((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        NativeMethods.TablePtr->C2.hs_method_b2c7e952((void*)__hosihikari_shim_handle, (void*)pos.Handle);
     }
 
 
@@ -255,7 +255,7 @@ public sealed unsafe partial class ITickingArea : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_62663d59((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_62663d59((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
