@@ -42,13 +42,13 @@ public sealed unsafe partial class GlowStickItem : global::System.IDisposable
 
     public bool mIsChemistryEnabled
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a22c246b((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C2.hs_get_a22c246b((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int mMaxActiveTime
     {
-        get => NativeMethods.TablePtr->C1.hs_get_2757b998((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_2757b998((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_2757b998((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_2757b998((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -73,13 +73,13 @@ public sealed unsafe partial class GlowStickItem : global::System.IDisposable
 
     public string buildDescriptionId(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor itemDescriptor, global::Hosihikari.Binding.Bedrock.Interop.CompoundTag? userData)
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_60cec762((void*)__hosihikari_shim_handle, (void*)itemDescriptor.Handle, (void*)(userData?.Handle ?? 0));
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_60cec762((void*)__hosihikari_shim_handle, (void*)itemDescriptor.Handle, (void*)(userData?.Handle ?? 0));
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Brightness? getLightEmission(int auxValue)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ced0f1e0((void*)__hosihikari_shim_handle, auxValue);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ced0f1e0((void*)__hosihikari_shim_handle, auxValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,38 +90,38 @@ public sealed unsafe partial class GlowStickItem : global::System.IDisposable
 
     public bool isValidAuxValue(int auxValue)
     {
-        return NativeMethods.TablePtr->C1.hs_method_a2d90b6c((void*)__hosihikari_shim_handle, auxValue) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_a2d90b6c((void*)__hosihikari_shim_handle, auxValue) != 0;
     }
 
 
     public byte mAllowOffhand
     {
-        get => NativeMethods.TablePtr->C1.hs_get_8ef9d14c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_8ef9d14c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_8ef9d14c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_8ef9d14c((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mAnimatesInToolbar
     {
-        get => NativeMethods.TablePtr->C1.hs_get_5bdf6812((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_5bdf6812((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_5bdf6812((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_5bdf6812((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAtlasFrame
     {
-        get => NativeMethods.TablePtr->C1.hs_get_e024c969((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_e024c969((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_e024c969((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_e024c969((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAtlasName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_64c7bbd7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_64c7bbd7((void*)__hosihikari_shim_handle);
     }
 
     public int mAtlasTotalFrames
     {
-        get => NativeMethods.TablePtr->C1.hs_get_d5159691((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_d5159691((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_d5159691((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_d5159691((void*)__hosihikari_shim_handle, value);
     }
 
     public int mBaseRarity
@@ -363,7 +363,7 @@ public sealed unsafe partial class GlowStickItem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_007f7027((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_007f7027((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

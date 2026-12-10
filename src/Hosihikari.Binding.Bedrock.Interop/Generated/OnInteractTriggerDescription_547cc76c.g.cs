@@ -70,17 +70,17 @@ public sealed unsafe partial class OnInteractTriggerDescription
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_d279987c((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_d279987c((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public void initializeFromNetwork(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag, global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx ctx)
     {
-        NativeMethods.TablePtr->C2.hs_method_edda87f5((void*)__hosihikari_shim_handle, (void*)tag.Handle, (void*)ctx.Handle);
+        NativeMethods.TablePtr->C3.hs_method_edda87f5((void*)__hosihikari_shim_handle, (void*)tag.Handle, (void*)ctx.Handle);
     }
 
     public bool isNetworkComponent()
     {
-        return NativeMethods.TablePtr->C2.hs_method_eaf68f63((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_eaf68f63((void*)__hosihikari_shim_handle) != 0;
     }
 }

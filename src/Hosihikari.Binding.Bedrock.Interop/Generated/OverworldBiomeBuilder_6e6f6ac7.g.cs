@@ -47,19 +47,19 @@ public sealed unsafe partial class OverworldBiomeBuilder : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint EXTREME_HILLS_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_bc89796d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_bc89796d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint EXTREME_HILLS_IDS_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c27b22e3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c27b22e3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint FROZEN_RANGE_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_39b25f61((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_39b25f61((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -73,42 +73,42 @@ public sealed unsafe partial class OverworldBiomeBuilder : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint MIDDLE_BIOMES_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_55ea9c07((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_55ea9c07((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint MIDDLE_BIOMES_IDS_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_de077ab2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_de077ab2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint MIDDLE_BIOMES_VARIANT_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_79baa0cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_79baa0cb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint MIDDLE_BIOMES_VARIANT_IDS_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_4f4f0006((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_4f4f0006((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint OCEANS_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7fc06b2f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7fc06b2f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint OCEANS_IDS_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8ba0b5d8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8ba0b5d8((void*)__hosihikari_shim_handle);
     }
 
     public static OverworldBiomeBuilder? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9e1a1801();
+        var handle = NativeMethods.TablePtr->C3.hs_create_9e1a1801();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class OverworldBiomeBuilder : global::System.IDispo
 
     public static OverworldBiomeBuilder? Create(global::Hosihikari.Binding.Bedrock.Interop.OverworldBiomeBuilder arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fa8b2e01((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_fa8b2e01((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -133,37 +133,37 @@ public sealed unsafe partial class OverworldBiomeBuilder : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint PLATEAU_BIOMES_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5315a7f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5315a7f2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint PLATEAU_BIOMES_IDS_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_466dc661((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_466dc661((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint PLATEAU_BIOMES_IDS_1_21_60_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e5a45a88((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e5a45a88((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint PLATEAU_BIOMES_VARIANT_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5b0b142a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5b0b142a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint PLATEAU_BIOMES_VARIANT_IDS_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a2a28af3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a2a28af3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint PLATEAU_BIOMES_VARIANT_IDS_1_21_60_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8ee25c92((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8ee25c92((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -173,7 +173,7 @@ public sealed unsafe partial class OverworldBiomeBuilder : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint UNFROZEN_RANGE_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1dc9f747((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1dc9f747((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -247,13 +247,13 @@ public sealed unsafe partial class OverworldBiomeBuilder : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mBaseGameVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_016bab91((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_016bab91((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mExperiments_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1204b91d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1204b91d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -274,7 +274,7 @@ public sealed unsafe partial class OverworldBiomeBuilder : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.OverworldBiomeBuilder? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.OverworldBiomeBuilder arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d3713731((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d3713731((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -306,7 +306,7 @@ public sealed unsafe partial class OverworldBiomeBuilder : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_6e6f6ac7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_6e6f6ac7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

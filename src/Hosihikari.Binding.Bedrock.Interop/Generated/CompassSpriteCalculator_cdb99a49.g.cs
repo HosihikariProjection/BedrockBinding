@@ -50,38 +50,38 @@ public sealed unsafe partial class CompassSpriteCalculator : global::System.IDis
 
     public int mFrame
     {
-        get => NativeMethods.TablePtr->C0.hs_get_0b6d4e33((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_0b6d4e33((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_0b6d4e33((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_0b6d4e33((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIsPointingAtTarget_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_0290d140((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_0290d140((void*)__hosihikari_shim_handle);
     }
 
     public int mLastUpdatedAt
     {
-        get => NativeMethods.TablePtr->C0.hs_get_8bb700d2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_8bb700d2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_8bb700d2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_8bb700d2((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRot
     {
-        get => NativeMethods.TablePtr->C0.hs_get_260000fe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_260000fe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_260000fe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_260000fe((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRotA
     {
-        get => NativeMethods.TablePtr->C0.hs_get_bf0332c8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_bf0332c8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_bf0332c8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_bf0332c8((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetToPointTo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_fd7dcee8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_fd7dcee8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -102,7 +102,7 @@ public sealed unsafe partial class CompassSpriteCalculator : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_cdb99a49((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_cdb99a49((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

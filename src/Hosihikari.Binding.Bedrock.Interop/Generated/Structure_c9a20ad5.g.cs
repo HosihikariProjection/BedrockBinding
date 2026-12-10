@@ -42,7 +42,7 @@ public sealed unsafe partial class Structure : global::System.IDisposable
 
     public static Structure? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.JigsawStructureSet.Structure arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_634b83d2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_634b83d2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class Structure : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructure_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d61eba3d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d61eba3d((void*)__hosihikari_shim_handle);
     }
 
     public byte mWeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_00749f9a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_00749f9a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_00749f9a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_00749f9a((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class Structure : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c9a20ad5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c9a20ad5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

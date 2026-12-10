@@ -62,23 +62,23 @@ public sealed unsafe partial class OnFallOnTriggerDescription
 
     public void buildSchema(global::Hosihikari.Binding.Abi.SharedHandle? componentSchema, global::Hosihikari.Binding.Bedrock.Interop.BlockComponentFactory factory)
     {
-        NativeMethods.TablePtr->C2.hs_method_688df9ce((void*)__hosihikari_shim_handle, componentSchema?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)factory.Handle);
+        NativeMethods.TablePtr->C3.hs_method_688df9ce((void*)__hosihikari_shim_handle, componentSchema?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)factory.Handle);
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_3efa96be((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_3efa96be((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public void initializeComponent(global::Hosihikari.Binding.Bedrock.Interop.BlockComponentStorage blockComponentStorage)
     {
-        NativeMethods.TablePtr->C2.hs_method_2ccad338((void*)__hosihikari_shim_handle, (void*)blockComponentStorage.Handle);
+        NativeMethods.TablePtr->C3.hs_method_2ccad338((void*)__hosihikari_shim_handle, (void*)blockComponentStorage.Handle);
     }
 
     public float mMinimumFallDistance
     {
-        get => NativeMethods.TablePtr->C2.hs_get_4f1cc558((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_4f1cc558((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_4f1cc558((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_4f1cc558((void*)__hosihikari_shim_handle, value);
     }
 }

@@ -46,7 +46,7 @@ public sealed unsafe partial class FilterGroupDataMap : global::System.IDisposab
 
     public static FilterGroupDataMap? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.FilterGroupDataMap arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_dc11f9f5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_dc11f9f5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class FilterGroupDataMap : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mCollectionGroups_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_19542748((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_19542748((void*)__hosihikari_shim_handle);
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class FilterGroupDataMap : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7a1ea07e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7a1ea07e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class OnActorEnterVolumeComponent : global::System.
 
     public static OnActorEnterVolumeComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.OnActorEnterVolumeComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fef741f0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_fef741f0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class OnActorEnterVolumeComponent : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mTriggers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5c9d6c59((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5c9d6c59((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class OnActorEnterVolumeComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_ebdd178f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_ebdd178f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

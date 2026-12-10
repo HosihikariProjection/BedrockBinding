@@ -139,43 +139,43 @@ public sealed unsafe partial class AvoidMobTypeGoalDefinition : global::System.I
     public bool mRemoveTarget
     {
         get => NativeMethods.TablePtr->C3.hs_get_23345775((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_23345775((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C4.hs_set_23345775((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRiverSpeedModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f63d75fb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f63d75fb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f63d75fb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f63d75fb((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mSoundEvent
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e842404e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e842404e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e842404e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e842404e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSoundIntervalRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b7bf24cc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b7bf24cc((void*)__hosihikari_shim_handle);
     }
 
     public float mSprintDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4cebf7ff((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4cebf7ff((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4cebf7ff((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4cebf7ff((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSprintSpeedModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_50063067((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_50063067((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_50063067((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_50063067((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWalkSpeedModifier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b6ec55d3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b6ec55d3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b6ec55d3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b6ec55d3((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -184,7 +184,7 @@ public sealed unsafe partial class AvoidMobTypeGoalDefinition : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.AvoidMobTypeGoalDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.AvoidMobTypeGoalDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_6de0174a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6de0174a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

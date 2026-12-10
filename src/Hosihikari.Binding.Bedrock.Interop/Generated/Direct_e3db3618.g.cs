@@ -46,7 +46,7 @@ public sealed unsafe partial class Direct : global::System.IDisposable
 
     public static Direct? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d13caa08();
+        var handle = NativeMethods.TablePtr->C4.hs_create_d13caa08();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,18 +63,18 @@ public sealed unsafe partial class Direct : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mAlias_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7d866dbc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7d866dbc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTarget_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1844816d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1844816d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.PoolAliases.Direct? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.PoolAliases.Direct arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b2d64481((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b2d64481((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class Direct : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e3db3618((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e3db3618((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

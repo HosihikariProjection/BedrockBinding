@@ -90,7 +90,7 @@ public sealed unsafe partial class ComplexAliasDescriptor : global::System.IDisp
 
     public static ComplexAliasDescriptor? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_8e0ed52e();
+        var handle = NativeMethods.TablePtr->C1.hs_create_8e0ed52e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class ComplexAliasDescriptor : global::System.IDisp
 
     public static ComplexAliasDescriptor? Create(global::Hosihikari.Binding.Bedrock.Interop.ComplexAliasDescriptor arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_3c313c99((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_3c313c99((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,18 +126,18 @@ public sealed unsafe partial class ComplexAliasDescriptor : global::System.IDisp
 
     public string getFullName()
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_76be6071((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_76be6071((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public ulong getHash()
     {
-        return NativeMethods.TablePtr->C0.hs_method_9d26c201((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_9d26c201((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor_Nested.ItemEntry? getItem()
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e49c2bd5((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e49c2bd5((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -148,35 +148,35 @@ public sealed unsafe partial class ComplexAliasDescriptor : global::System.IDisp
 
     public byte getType()
     {
-        return NativeMethods.TablePtr->C0.hs_method_a849e27b((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_a849e27b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefaultItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_7af2bfc2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_7af2bfc2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFullName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_40f2acd0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_40f2acd0((void*)__hosihikari_shim_handle);
     }
 
     public bool sameItem(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor_Nested.ItemEntry otherItem, bool arg1)
     {
-        return NativeMethods.TablePtr->C0.hs_method_f2c6c165((void*)__hosihikari_shim_handle, (void*)otherItem.Handle, arg1) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_f2c6c165((void*)__hosihikari_shim_handle, (void*)otherItem.Handle, arg1) != 0;
     }
 
     public bool sameItems(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor_Nested.BaseDescriptor otherDescriptor, bool compareAux)
     {
-        return NativeMethods.TablePtr->C0.hs_method_c6efff7b((void*)__hosihikari_shim_handle, (void*)otherDescriptor.Handle, compareAux) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_c6efff7b((void*)__hosihikari_shim_handle, (void*)otherDescriptor.Handle, compareAux) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTag? save()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_97458604((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_97458604((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -187,7 +187,7 @@ public sealed unsafe partial class ComplexAliasDescriptor : global::System.IDisp
 
     public void serialize(global::Hosihikari.Binding.Bedrock.Interop.BinaryStream stream)
     {
-        NativeMethods.TablePtr->C0.hs_method_bdc4acf5((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        NativeMethods.TablePtr->C1.hs_method_bdc4acf5((void*)__hosihikari_shim_handle, (void*)stream.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'std::map<std::basic_string<char>, std::basic_string<char>>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -201,7 +201,7 @@ public sealed unsafe partial class ComplexAliasDescriptor : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_161d220c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_161d220c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class MansionPiecePlacer : global::System.IDisposab
 
     public static MansionPiecePlacer? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_47507032();
+        var handle = NativeMethods.TablePtr->C5.hs_create_47507032();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class MansionPiecePlacer : global::System.IDisposab
 
     public static MansionPiecePlacer? Create(global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionPieces_Nested.MansionPiecePlacer arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a7013ef0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_a7013ef0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,30 +83,30 @@ public sealed unsafe partial class MansionPiecePlacer : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandom_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7bae7331((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7bae7331((void*)__hosihikari_shim_handle);
     }
 
     public int mStartX
     {
-        get => NativeMethods.TablePtr->C4.hs_get_15ea6b49((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_15ea6b49((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_15ea6b49((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_15ea6b49((void*)__hosihikari_shim_handle, value);
     }
 
     public int mStartY
     {
-        get => NativeMethods.TablePtr->C4.hs_get_6406d460((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_6406d460((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_6406d460((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_6406d460((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStructureManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_70f7ce93((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_70f7ce93((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionPieces_Nested.MansionPiecePlacer? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionPieces_Nested.MansionPiecePlacer arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a73a144d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a73a144d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class MansionPiecePlacer : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_b4688628((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_b4688628((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

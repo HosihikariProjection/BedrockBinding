@@ -50,7 +50,7 @@ public sealed unsafe partial class UIComposition : global::System.IDisposable
 
     public static UIComposition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_44b15d88();
+        var handle = NativeMethods.TablePtr->C4.hs_create_44b15d88();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,19 +79,19 @@ public sealed unsafe partial class UIComposition : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttribs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5bcddd15((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5bcddd15((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a4529bbb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a4529bbb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLayout_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_01153003((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_01153003((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -105,7 +105,7 @@ public sealed unsafe partial class UIComposition : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_69ba0190((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_69ba0190((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

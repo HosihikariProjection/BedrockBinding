@@ -46,7 +46,7 @@ public sealed unsafe partial class OnDestructionCancelResourceLoaders : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_c9d9a6fd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_c9d9a6fd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

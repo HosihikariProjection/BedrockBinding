@@ -46,32 +46,32 @@ public sealed unsafe partial class JigsawJunction : global::System.IDisposable
 
     public int mDeltaY
     {
-        get => NativeMethods.TablePtr->C3.hs_get_15347704((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_15347704((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_15347704((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_15347704((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mDestProjection
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fea8a39b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_fea8a39b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fea8a39b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_fea8a39b((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSourceGroundY
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fb50f1f3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_fb50f1f3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fb50f1f3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_fb50f1f3((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSourceX
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0af46090((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0af46090((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0af46090((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0af46090((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSourceZ
     {
-        get => NativeMethods.TablePtr->C3.hs_get_406495b6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_406495b6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_406495b6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_406495b6((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -80,7 +80,7 @@ public sealed unsafe partial class JigsawJunction : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9283de2a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9283de2a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
