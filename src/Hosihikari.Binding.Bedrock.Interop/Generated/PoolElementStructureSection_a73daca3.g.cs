@@ -46,7 +46,7 @@ public sealed unsafe partial class PoolElementStructureSection : global::System.
 
     public static PoolElementStructureSection? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b0542971();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b0542971();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,37 +67,37 @@ public sealed unsafe partial class PoolElementStructureSection : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoundingBox_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ee9cb0c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ee9cb0c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mElementID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f02966fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f02966fe((void*)__hosihikari_shim_handle);
     }
 
     public int mGroundOffset
     {
-        get => NativeMethods.TablePtr->C3.hs_get_42ebb9c5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_42ebb9c5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_42ebb9c5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_42ebb9c5((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mJunctions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ad645892((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ad645892((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_61933b24((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_61933b24((void*)__hosihikari_shim_handle);
     }
 
     public byte mRotation
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1ec3d484((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1ec3d484((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1ec3d484((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1ec3d484((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -106,7 +106,7 @@ public sealed unsafe partial class PoolElementStructureSection : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_50.PoolElementStructureSection? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_50.PoolElementStructureSection arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_be435f79((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_be435f79((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class PoolElementStructureSection : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a73daca3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a73daca3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

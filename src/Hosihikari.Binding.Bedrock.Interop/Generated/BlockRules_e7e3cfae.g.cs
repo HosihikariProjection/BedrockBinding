@@ -42,7 +42,7 @@ public sealed unsafe partial class BlockRules : global::System.IDisposable
 
     public static BlockRules? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.JigsawStructure.Processors.BlockRules arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c284d7eb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c284d7eb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class BlockRules : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_786a7c06((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_786a7c06((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class BlockRules : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e7e3cfae((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e7e3cfae((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

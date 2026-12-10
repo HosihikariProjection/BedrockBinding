@@ -171,9 +171,9 @@ public sealed unsafe partial class PlayerEventListener : global::System.IDisposa
         return NativeMethods.TablePtr->C3.hs_method_675ac6dd((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)itemBeforeUse.Handle);
     }
 
-    public int _onPlayerKineticDamageDealt(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID target, nint dealKinematicDamageComponent)
+    public int _onPlayerKineticDamageDealt(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID target, global::Hosihikari.Binding.Bedrock.Interop.DealKineticDamageComponent dealKinematicDamageComponent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_fe7e074f((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)target.Handle, (void*)dealKinematicDamageComponent);
+        return NativeMethods.TablePtr->C3.hs_method_fe7e074f((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)target.Handle, (void*)dealKinematicDamageComponent.Handle);
     }
 
     public int _onPlayerMove(global::Hosihikari.Binding.Bedrock.Interop.Player player)
@@ -448,9 +448,9 @@ public sealed unsafe partial class PlayerEventListener : global::System.IDisposa
         return NativeMethods.TablePtr->C3.hs_method_acf442bb((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)itemBeforeUse.Handle);
     }
 
-    public int onPlayerKineticDamageDealt(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID target, nint dealKinematicDamageComponent)
+    public int onPlayerKineticDamageDealt(global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID target, global::Hosihikari.Binding.Bedrock.Interop.DealKineticDamageComponent dealKinematicDamageComponent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_90305b04((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)target.Handle, (void*)dealKinematicDamageComponent);
+        return NativeMethods.TablePtr->C3.hs_method_90305b04((void*)__hosihikari_shim_handle, (void*)player.Handle, (void*)target.Handle, (void*)dealKinematicDamageComponent.Handle);
     }
 
     public int onPlayerMove(global::Hosihikari.Binding.Bedrock.Interop.Player player)

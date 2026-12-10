@@ -42,7 +42,7 @@ public sealed unsafe partial class IClientBiomeJsonComponent : global::System.ID
 
     public static IClientBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_40.IClientBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_62c0ddb8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_62c0ddb8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IClientBiomeJsonComponent : global::System.ID
 
     public int getType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_653eccbf((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_653eccbf((void*)__hosihikari_shim_handle);
     }
 
 
@@ -64,7 +64,7 @@ public sealed unsafe partial class IClientBiomeJsonComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_fd8c1ce9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_fd8c1ce9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

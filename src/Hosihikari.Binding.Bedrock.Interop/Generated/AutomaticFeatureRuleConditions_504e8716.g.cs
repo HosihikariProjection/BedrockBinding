@@ -46,7 +46,7 @@ public sealed unsafe partial class AutomaticFeatureRuleConditions : global::Syst
 
     public static AutomaticFeatureRuleConditions? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.AutomaticFeatureRuleConditions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_47abd7e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_47abd7e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class AutomaticFeatureRuleConditions : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mBiomeFilter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e9efe818((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e9efe818((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlacementPass_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8d72d07a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8d72d07a((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class AutomaticFeatureRuleConditions : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_504e8716((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_504e8716((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

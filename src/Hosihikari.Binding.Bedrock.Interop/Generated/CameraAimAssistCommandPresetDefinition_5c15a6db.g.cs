@@ -42,7 +42,7 @@ public sealed unsafe partial class CameraAimAssistCommandPresetDefinition : glob
 
     public static CameraAimAssistCommandPresetDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_50.CameraAimAssistCommandPresetDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_af530015((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_af530015((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,25 +59,25 @@ public sealed unsafe partial class CameraAimAssistCommandPresetDefinition : glob
     // The native field type is not projected; this is the address of the field storage.
     public nint mAngle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5e0e33c0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5e0e33c0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDistance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1a3fb64b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1a3fb64b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPresetId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dc793691((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dc793691((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetMode_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_23f71253((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_23f71253((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -91,7 +91,7 @@ public sealed unsafe partial class CameraAimAssistCommandPresetDefinition : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5c15a6db((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5c15a6db((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -187,30 +187,30 @@ public sealed unsafe partial class OcelotAttackGoal : global::System.IDisposable
     public float mReachMultiplier
     {
         get => NativeMethods.TablePtr->C2.hs_get_65a1b42f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_65a1b42f((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C3.hs_set_65a1b42f((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSneakSpeedModifier
     {
-        get => NativeMethods.TablePtr->C2.hs_get_7dbd8064((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_7dbd8064((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_7dbd8064((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_7dbd8064((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSprintSpeedModifier
     {
-        get => NativeMethods.TablePtr->C2.hs_get_2de14d6c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_2de14d6c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_2de14d6c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_2de14d6c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWalkSpeedModifier
     {
-        get => NativeMethods.TablePtr->C2.hs_get_751ba79b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_751ba79b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_751ba79b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_751ba79b((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.OcelotAttackGoal? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.OcelotAttackGoal arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_6b46e51f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_6b46e51f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -221,12 +221,12 @@ public sealed unsafe partial class OcelotAttackGoal : global::System.IDisposable
 
     public void stop()
     {
-        NativeMethods.TablePtr->C2.hs_method_a396315e((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_a396315e((void*)__hosihikari_shim_handle);
     }
 
     public void tick()
     {
-        NativeMethods.TablePtr->C2.hs_method_75b763b1((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_75b763b1((void*)__hosihikari_shim_handle);
     }
 
 

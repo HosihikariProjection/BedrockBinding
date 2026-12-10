@@ -54,7 +54,7 @@ public sealed unsafe partial class IsShearedDefinition : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_06d16cd3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_06d16cd3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

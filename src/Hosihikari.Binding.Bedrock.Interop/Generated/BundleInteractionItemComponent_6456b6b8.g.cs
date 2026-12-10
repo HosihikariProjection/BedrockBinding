@@ -50,8 +50,8 @@ public sealed unsafe partial class BundleInteractionItemComponent : global::Syst
 
     public int mNumViewableSlots
     {
-        get => NativeMethods.TablePtr->C3.hs_get_36c91e6f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_36c91e6f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_36c91e6f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_36c91e6f((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -60,7 +60,7 @@ public sealed unsafe partial class BundleInteractionItemComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6456b6b8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6456b6b8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

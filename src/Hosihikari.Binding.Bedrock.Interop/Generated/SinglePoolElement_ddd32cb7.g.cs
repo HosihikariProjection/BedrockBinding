@@ -46,7 +46,7 @@ public sealed unsafe partial class SinglePoolElement : global::System.IDisposabl
 
     public static SinglePoolElement? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5f10a989();
+        var handle = NativeMethods.TablePtr->C4.hs_create_5f10a989();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,24 +63,24 @@ public sealed unsafe partial class SinglePoolElement : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3837c250((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3837c250((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProcessors_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f40ab502((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f40ab502((void*)__hosihikari_shim_handle);
     }
 
     public byte mProjection
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7a483122((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7a483122((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7a483122((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7a483122((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.JigsawStructureTemplatePool.SinglePoolElement? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.JigsawStructureTemplatePool.SinglePoolElement arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_704dab80((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_704dab80((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class SinglePoolElement : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ddd32cb7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ddd32cb7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

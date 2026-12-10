@@ -54,7 +54,7 @@ public sealed unsafe partial class BodyRotationAlwaysFollowsHeadDefinition : glo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_54ad8efc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_54ad8efc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

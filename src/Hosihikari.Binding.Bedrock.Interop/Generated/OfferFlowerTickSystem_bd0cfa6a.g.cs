@@ -54,7 +54,7 @@ public sealed unsafe partial class OfferFlowerTickSystem : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_bd0cfa6a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_bd0cfa6a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

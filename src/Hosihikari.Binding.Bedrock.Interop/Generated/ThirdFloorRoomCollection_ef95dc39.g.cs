@@ -42,7 +42,7 @@ public sealed unsafe partial class ThirdFloorRoomCollection : global::System.IDi
 
     public static ThirdFloorRoomCollection? Create(global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionPieces_Nested.ThirdFloorRoomCollection arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2cf7c405((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_2cf7c405((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class ThirdFloorRoomCollection : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ef95dc39((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ef95dc39((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

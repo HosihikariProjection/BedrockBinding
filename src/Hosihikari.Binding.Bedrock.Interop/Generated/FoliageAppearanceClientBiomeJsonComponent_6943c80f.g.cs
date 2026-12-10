@@ -46,7 +46,7 @@ public sealed unsafe partial class FoliageAppearanceClientBiomeJsonComponent : g
 
     public static FoliageAppearanceClientBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_40.FoliageAppearanceClientBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_05d515df((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_05d515df((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,13 +58,13 @@ public sealed unsafe partial class FoliageAppearanceClientBiomeJsonComponent : g
 
     public int getType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_fba29412((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_fba29412((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b6c2e30b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b6c2e30b((void*)__hosihikari_shim_handle);
     }
 
 
@@ -74,7 +74,7 @@ public sealed unsafe partial class FoliageAppearanceClientBiomeJsonComponent : g
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6943c80f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6943c80f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

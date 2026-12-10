@@ -42,7 +42,7 @@ public sealed unsafe partial class MansionGrid : global::System.IDisposable
 
     public static MansionGrid? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_fdf8d61d();
+        var handle = NativeMethods.TablePtr->C5.hs_create_fdf8d61d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class MansionGrid : global::System.IDisposable
 
     public static MansionGrid? Create(global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionPieces_Nested.MansionGrid arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_0a9ab2e2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_0a9ab2e2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,42 +83,42 @@ public sealed unsafe partial class MansionGrid : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBaseGrid_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_998a7792((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_998a7792((void*)__hosihikari_shim_handle);
     }
 
     public int mEntranceX
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a20b2b2c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_a20b2b2c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_a20b2b2c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_a20b2b2c((void*)__hosihikari_shim_handle, value);
     }
 
     public int mEntranceY
     {
-        get => NativeMethods.TablePtr->C4.hs_get_87bcabf7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_87bcabf7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_87bcabf7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_87bcabf7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFloorRooms_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d8f4a6b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d8f4a6b5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandom_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5c8518a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5c8518a1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mThirdFloorGrid_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6cad0e7d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6cad0e7d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionPieces_Nested.MansionGrid? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionPieces_Nested.MansionGrid arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_cddd6d5e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_cddd6d5e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -134,7 +134,7 @@ public sealed unsafe partial class MansionGrid : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_b320482d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_b320482d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

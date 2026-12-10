@@ -54,7 +54,7 @@ public sealed unsafe partial class GlideMoveControl : global::System.IDisposable
 
     public static GlideMoveControl? Create(global::Hosihikari.Binding.Bedrock.Interop.GlideMoveControl arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_18222903((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_18222903((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,42 +66,42 @@ public sealed unsafe partial class GlideMoveControl : global::System.IDisposable
 
     public void initializeInternal(global::Hosihikari.Binding.Bedrock.Interop.Mob mob, global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.MoveControlComponentDefinition? description)
     {
-        NativeMethods.TablePtr->C1.hs_method_49d0ab78((void*)__hosihikari_shim_handle, (void*)mob.Handle, (void*)(description?.Handle ?? 0));
+        NativeMethods.TablePtr->C2.hs_method_49d0ab78((void*)__hosihikari_shim_handle, (void*)mob.Handle, (void*)(description?.Handle ?? 0));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCurrentWantedPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_cd7ca696((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_cd7ca696((void*)__hosihikari_shim_handle);
     }
 
     public int mNumberOfFrontalCollisions
     {
-        get => NativeMethods.TablePtr->C1.hs_get_d4d5a093((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_d4d5a093((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_d4d5a093((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_d4d5a093((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeed
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f079c4b0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f079c4b0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f079c4b0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f079c4b0((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedWhenTurning
     {
-        get => NativeMethods.TablePtr->C1.hs_get_05729c36((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_05729c36((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_05729c36((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_05729c36((void*)__hosihikari_shim_handle, value);
     }
 
     public float mStartSpeed
     {
-        get => NativeMethods.TablePtr->C1.hs_get_97648199((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_97648199((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_97648199((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_97648199((void*)__hosihikari_shim_handle, value);
     }
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.MoveControlComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob)
     {
-        NativeMethods.TablePtr->C1.hs_method_bbb481dd((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
+        NativeMethods.TablePtr->C2.hs_method_bbb481dd((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
     }
 
 
@@ -111,7 +111,7 @@ public sealed unsafe partial class GlideMoveControl : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_68d3ca37((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_68d3ca37((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class CameraAimAssistCategoryPriorities : global::S
 
     public static CameraAimAssistCategoryPriorities? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_50.CameraAimAssistCategoryPriorities arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_904923ef((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_904923ef((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,37 +71,37 @@ public sealed unsafe partial class CameraAimAssistCategoryPriorities : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockDefault_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9c1c5b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9c1c5b4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockTags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e369d7e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e369d7e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9b1748e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9b1748e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntities_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dcc3649f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dcc3649f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityDefault_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_14f11636((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_14f11636((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityTypeFamilies_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c299f20a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c299f20a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -119,7 +119,7 @@ public sealed unsafe partial class CameraAimAssistCategoryPriorities : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d408b03a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d408b03a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

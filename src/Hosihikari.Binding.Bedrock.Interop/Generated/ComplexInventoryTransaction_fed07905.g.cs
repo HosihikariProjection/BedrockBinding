@@ -42,7 +42,7 @@ public sealed unsafe partial class ComplexInventoryTransaction : global::System.
 
     public int _handle(global::Hosihikari.Binding.Bedrock.Interop.Player player, bool isSenderAuthority)
     {
-        return NativeMethods.TablePtr->C0.hs_method_e3aa30ce((void*)__hosihikari_shim_handle, (void*)player.Handle, isSenderAuthority);
+        return NativeMethods.TablePtr->C1.hs_method_e3aa30ce((void*)__hosihikari_shim_handle, (void*)player.Handle, isSenderAuthority);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -59,7 +59,7 @@ public sealed unsafe partial class ComplexInventoryTransaction : global::System.
 
     public static ComplexInventoryTransaction? Create(global::Hosihikari.Binding.Bedrock.Interop.ComplexInventoryTransaction arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_f1ade197((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_f1ade197((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,29 +83,29 @@ public sealed unsafe partial class ComplexInventoryTransaction : global::System.
 
     public int handle(global::Hosihikari.Binding.Bedrock.Interop.Player player, bool isSenderAuthority)
     {
-        return NativeMethods.TablePtr->C0.hs_method_04ff0f83((void*)__hosihikari_shim_handle, (void*)player.Handle, isSenderAuthority);
+        return NativeMethods.TablePtr->C1.hs_method_04ff0f83((void*)__hosihikari_shim_handle, (void*)player.Handle, isSenderAuthority);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTransaction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_ac5bf53c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_ac5bf53c((void*)__hosihikari_shim_handle);
     }
 
     public uint mType
     {
-        get => NativeMethods.TablePtr->C0.hs_get_a06fb582((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_a06fb582((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_a06fb582((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_a06fb582((void*)__hosihikari_shim_handle, value);
     }
 
     public void onTransactionError(global::Hosihikari.Binding.Bedrock.Interop.Player player, int error)
     {
-        NativeMethods.TablePtr->C0.hs_method_49194471((void*)__hosihikari_shim_handle, (void*)player.Handle, error);
+        NativeMethods.TablePtr->C1.hs_method_49194471((void*)__hosihikari_shim_handle, (void*)player.Handle, error);
     }
 
     public void postLoadItems(global::Hosihikari.Binding.Bedrock.Interop.BlockPalette blockPalette, bool isClientSide)
     {
-        NativeMethods.TablePtr->C0.hs_method_aa97f5f8((void*)__hosihikari_shim_handle, (void*)blockPalette.Handle, isClientSide);
+        NativeMethods.TablePtr->C1.hs_method_aa97f5f8((void*)__hosihikari_shim_handle, (void*)blockPalette.Handle, isClientSide);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -119,7 +119,7 @@ public sealed unsafe partial class ComplexInventoryTransaction : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_fed07905((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_fed07905((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

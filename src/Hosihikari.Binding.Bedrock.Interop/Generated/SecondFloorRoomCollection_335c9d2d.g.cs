@@ -70,7 +70,7 @@ public sealed unsafe partial class SecondFloorRoomCollection : global::System.ID
 
     public static SecondFloorRoomCollection? Create(global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionPieces_Nested.SecondFloorRoomCollection arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_c65a2876((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_c65a2876((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,43 +82,43 @@ public sealed unsafe partial class SecondFloorRoomCollection : global::System.ID
 
     public string get1x1(global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_ca2495b0((void*)__hosihikari_shim_handle, (void*)random.Handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_ca2495b0((void*)__hosihikari_shim_handle, (void*)random.Handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string get1x1Secret(global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_b43a1042((void*)__hosihikari_shim_handle, (void*)random.Handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_b43a1042((void*)__hosihikari_shim_handle, (void*)random.Handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string get1x2FrontEntrance(global::Hosihikari.Binding.Bedrock.Interop.Random random, bool isStairsRoom)
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_5759904c((void*)__hosihikari_shim_handle, (void*)random.Handle, isStairsRoom);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_5759904c((void*)__hosihikari_shim_handle, (void*)random.Handle, isStairsRoom);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string get1x2Secret(global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_485dd159((void*)__hosihikari_shim_handle, (void*)random.Handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_485dd159((void*)__hosihikari_shim_handle, (void*)random.Handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string get1x2SideEntrance(global::Hosihikari.Binding.Bedrock.Interop.Random random, bool isStairsRoom)
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_ab23ef10((void*)__hosihikari_shim_handle, (void*)random.Handle, isStairsRoom);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_ab23ef10((void*)__hosihikari_shim_handle, (void*)random.Handle, isStairsRoom);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string get2x2(global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_86281b03((void*)__hosihikari_shim_handle, (void*)random.Handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_86281b03((void*)__hosihikari_shim_handle, (void*)random.Handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string get2x2Secret(global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_9407b1fb((void*)__hosihikari_shim_handle, (void*)random.Handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_9407b1fb((void*)__hosihikari_shim_handle, (void*)random.Handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -129,7 +129,7 @@ public sealed unsafe partial class SecondFloorRoomCollection : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_335c9d2d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_335c9d2d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

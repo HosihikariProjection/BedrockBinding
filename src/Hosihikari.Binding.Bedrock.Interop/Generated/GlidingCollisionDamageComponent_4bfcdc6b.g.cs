@@ -42,8 +42,8 @@ public sealed unsafe partial class GlidingCollisionDamageComponent : global::Sys
 
     public float mDamage
     {
-        get => NativeMethods.TablePtr->C1.hs_get_45409c30((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_45409c30((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_45409c30((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_45409c30((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class GlidingCollisionDamageComponent : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_4bfcdc6b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_4bfcdc6b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

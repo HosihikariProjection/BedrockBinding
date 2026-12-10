@@ -54,7 +54,7 @@ public sealed unsafe partial class CameraAimAssistCategoryDefinition : global::S
 
     public static CameraAimAssistCategoryDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f52f50e4();
+        var handle = NativeMethods.TablePtr->C4.hs_create_f52f50e4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,18 +79,18 @@ public sealed unsafe partial class CameraAimAssistCategoryDefinition : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f2afcbe7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f2afcbe7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPriorities_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3203b078((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3203b078((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_50.CameraAimAssistCategoryDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_50.CameraAimAssistCategoryDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_485c61e3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_485c61e3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class CameraAimAssistCategoryDefinition : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f327fa83((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f327fa83((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,8 +46,8 @@ public sealed unsafe partial class BurnsInDaylightComponentDefinition : global::
 
     public int mProtectionSlot
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b99d7df5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b99d7df5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b99d7df5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b99d7df5((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -56,7 +56,7 @@ public sealed unsafe partial class BurnsInDaylightComponentDefinition : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b979e4e4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b979e4e4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

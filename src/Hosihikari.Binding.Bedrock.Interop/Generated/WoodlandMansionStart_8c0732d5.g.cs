@@ -43,31 +43,31 @@ public sealed unsafe partial class WoodlandMansionStart : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint boundingBox_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_dee162d6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_dee162d6((void*)__hosihikari_shim_handle);
     }
 
     public int chunkX
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0437b458((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0437b458((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0437b458((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0437b458((void*)__hosihikari_shim_handle, value);
     }
 
     public int chunkZ
     {
-        get => NativeMethods.TablePtr->C4.hs_get_addf3543((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_addf3543((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_addf3543((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_addf3543((void*)__hosihikari_shim_handle, value);
     }
 
     public int maxYSpawnOffset
     {
-        get => NativeMethods.TablePtr->C4.hs_get_7274c233((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_7274c233((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_7274c233((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_7274c233((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint pieces_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8850244e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8850244e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -80,7 +80,7 @@ public sealed unsafe partial class WoodlandMansionStart : global::System.IDispos
 
     public static WoodlandMansionStart? Create(global::Hosihikari.Binding.Bedrock.Interop.WoodlandMansionStart arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a0de58f4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_a0de58f4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,25 +96,25 @@ public sealed unsafe partial class WoodlandMansionStart : global::System.IDispos
 
     public string getStructureName()
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_2c52c710((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_2c52c710((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPositionGenerated_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_62cc3522((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_62cc3522((void*)__hosihikari_shim_handle);
     }
 
     public byte mRotationGenerated
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a529212e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_a529212e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_a529212e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_a529212e((void*)__hosihikari_shim_handle, value);
     }
 
     public bool postProcess(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.BoundingBox chunkBB)
     {
-        return NativeMethods.TablePtr->C4.hs_method_23e4f7c9((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)random.Handle, (void*)chunkBB.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_23e4f7c9((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)random.Handle, (void*)chunkBB.Handle) != 0;
     }
 
 
@@ -124,7 +124,7 @@ public sealed unsafe partial class WoodlandMansionStart : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_8c0732d5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_8c0732d5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

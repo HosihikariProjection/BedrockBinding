@@ -50,7 +50,7 @@ public sealed unsafe partial class CameraAimAssistPresetExclusionDefinition : gl
 
     public static CameraAimAssistPresetExclusionDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_49f954bb();
+        var handle = NativeMethods.TablePtr->C4.hs_create_49f954bb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,30 +71,30 @@ public sealed unsafe partial class CameraAimAssistPresetExclusionDefinition : gl
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorExclusionList_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_88910bb2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_88910bb2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockExclusionList_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a6df3d96((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a6df3d96((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockTagExclusionList_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3136fd69((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3136fd69((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityTypeFamilyExclusionList_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2365d8fb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2365d8fb((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.CameraAimAssistPresetExclusionDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.CameraAimAssistPresetExclusionDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8eeac61f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8eeac61f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class CameraAimAssistPresetExclusionDefinition : gl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_de20a951((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_de20a951((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

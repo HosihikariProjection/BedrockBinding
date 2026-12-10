@@ -46,7 +46,7 @@ public sealed unsafe partial class OptionalServerInfoGetter : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_aaa29a40((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_aaa29a40((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

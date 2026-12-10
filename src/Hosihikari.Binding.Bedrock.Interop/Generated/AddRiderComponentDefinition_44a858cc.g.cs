@@ -46,7 +46,7 @@ public sealed unsafe partial class AddRiderComponentDefinition : global::System.
 
     public static AddRiderComponentDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_69da91bd();
+        var handle = NativeMethods.TablePtr->C4.hs_create_69da91bd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class AddRiderComponentDefinition : global::System.
 
     public static AddRiderComponentDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_130.AddRiderComponentDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_48aa597b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_48aa597b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,19 +79,19 @@ public sealed unsafe partial class AddRiderComponentDefinition : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f4481ad6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f4481ad6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRiders_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_21036aca((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_21036aca((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSpawnEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3a1a0262((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3a1a0262((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -100,7 +100,7 @@ public sealed unsafe partial class AddRiderComponentDefinition : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_130.AddRiderComponentDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_130.AddRiderComponentDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_147a4fa3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_147a4fa3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class AddRiderComponentDefinition : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_44a858cc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_44a858cc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

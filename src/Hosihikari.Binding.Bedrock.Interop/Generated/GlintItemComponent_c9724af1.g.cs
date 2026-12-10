@@ -50,7 +50,7 @@ public sealed unsafe partial class GlintItemComponent : global::System.IDisposab
 
     public static GlintItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.GlintItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e8261ea8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e8261ea8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class GlintItemComponent : global::System.IDisposab
 
     public void _initializeComponent(global::Hosihikari.Binding.Bedrock.Interop.ComponentItem owner)
     {
-        NativeMethods.TablePtr->C1.hs_method_0d466f80((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C2.hs_method_0d466f80((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -71,15 +71,15 @@ public sealed unsafe partial class GlintItemComponent : global::System.IDisposab
 
     public bool mIsGlint
     {
-        get => NativeMethods.TablePtr->C1.hs_get_501ac824((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_501ac824((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_501ac824((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_501ac824((void*)__hosihikari_shim_handle, value);
     }
 
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6cb9b4e6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_6cb9b4e6((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6cb9b4e6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_6cb9b4e6((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -88,7 +88,7 @@ public sealed unsafe partial class GlintItemComponent : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_c9724af1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_c9724af1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

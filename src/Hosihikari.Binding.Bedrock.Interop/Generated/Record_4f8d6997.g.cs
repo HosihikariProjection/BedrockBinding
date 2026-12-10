@@ -42,14 +42,14 @@ public sealed unsafe partial class Record : global::System.IDisposable
 
     public byte mTickets
     {
-        get => NativeMethods.TablePtr->C3.hs_get_57e274b1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_57e274b1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_57e274b1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_57e274b1((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_58c24818((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_58c24818((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_58c24818((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_58c24818((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class Record : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4f8d6997((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4f8d6997((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

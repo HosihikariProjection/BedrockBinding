@@ -42,31 +42,31 @@ public sealed unsafe partial class GlobalPauseCommand : global::System.IDisposab
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C1.hs_get_53989b59((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_53989b59((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_53989b59((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_53989b59((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_67308d11((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_67308d11((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C1.hs_get_ab5e2ccc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_ab5e2ccc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_ab5e2ccc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_ab5e2ccc((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0f64bf4c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0f64bf4c((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C1.hs_get_1479f8f1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_1479f8f1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_1479f8f1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_1479f8f1((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class GlobalPauseCommand : global::System.IDisposab
 
     public static GlobalPauseCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.GlobalPauseCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_f6fa3ec5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_f6fa3ec5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,19 +87,19 @@ public sealed unsafe partial class GlobalPauseCommand : global::System.IDisposab
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C1.hs_method_275929d0((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C2.hs_method_275929d0((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     public bool mPause
     {
-        get => NativeMethods.TablePtr->C1.hs_get_3caf4086((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_3caf4086((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_3caf4086((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_3caf4086((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mPauseSet
     {
-        get => NativeMethods.TablePtr->C1.hs_get_06480843((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_06480843((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_06480843((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_06480843((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -109,7 +109,7 @@ public sealed unsafe partial class GlobalPauseCommand : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_707607ee((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_707607ee((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

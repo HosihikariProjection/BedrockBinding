@@ -42,32 +42,32 @@ public sealed unsafe partial class AxisAlignedLinear : global::System.IDisposabl
 
     public byte mAxis
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2bbad09a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2bbad09a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2bbad09a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2bbad09a((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMaxChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3e18a46d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3e18a46d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3e18a46d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3e18a46d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxDist
     {
-        get => NativeMethods.TablePtr->C3.hs_get_93546de0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_93546de0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_93546de0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_93546de0((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMinChance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e4789863((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e4789863((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e4789863((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e4789863((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMinDist
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2488bb96((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2488bb96((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2488bb96((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2488bb96((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -76,7 +76,7 @@ public sealed unsafe partial class AxisAlignedLinear : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6c3e0ef6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6c3e0ef6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

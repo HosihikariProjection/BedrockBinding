@@ -42,7 +42,7 @@ public sealed unsafe partial class RandomBlockMatch : global::System.IDisposable
 
     public static RandomBlockMatch? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_20.JigsawStructure.ProcessorRule.RandomBlockMatch arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e4b7854b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e4b7854b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class RandomBlockMatch : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3a83e9f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3a83e9f2((void*)__hosihikari_shim_handle);
     }
 
     public float mProbability
     {
-        get => NativeMethods.TablePtr->C3.hs_get_54d1e2ca((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_54d1e2ca((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_54d1e2ca((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_54d1e2ca((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class RandomBlockMatch : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_67aa2577((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_67aa2577((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

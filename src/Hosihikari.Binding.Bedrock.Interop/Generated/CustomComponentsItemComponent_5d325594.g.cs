@@ -42,7 +42,7 @@ public sealed unsafe partial class CustomComponentsItemComponent : global::Syste
 
     public static CustomComponentsItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_60.CustomComponentsItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bbc55547((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_bbc55547((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,13 +63,13 @@ public sealed unsafe partial class CustomComponentsItemComponent : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c77fa91d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c77fa91d((void*)__hosihikari_shim_handle);
     }
 
     public bool mCreatedFromJsonDescription
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a980d2c7((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_a980d2c7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a980d2c7((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_a980d2c7((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -83,7 +83,7 @@ public sealed unsafe partial class CustomComponentsItemComponent : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5d325594((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5d325594((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
