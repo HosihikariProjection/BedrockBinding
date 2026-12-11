@@ -50,7 +50,7 @@ public sealed unsafe partial class VoxelShapeDocument : global::System.IDisposab
 
     public static VoxelShapeDocument? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_110.VoxelShapeDocument arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_88e98b44((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_88e98b44((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,13 +67,13 @@ public sealed unsafe partial class VoxelShapeDocument : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1beaa86a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1beaa86a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mShape_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b96148d3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b96148d3((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class VoxelShapeDocument : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d8e1fd67((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d8e1fd67((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

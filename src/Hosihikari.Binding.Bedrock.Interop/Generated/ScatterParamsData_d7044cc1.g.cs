@@ -54,7 +54,7 @@ public sealed unsafe partial class ScatterParamsData : global::System.IDisposabl
 
     public static ScatterParamsData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_afad24ae();
+        var handle = NativeMethods.TablePtr->C4.hs_create_afad24ae();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,38 +78,38 @@ public sealed unsafe partial class ScatterParamsData : global::System.IDisposabl
 
     public int mCoordinateEvalOrder
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5733a255((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5733a255((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5733a255((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5733a255((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIterations_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dd834042((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dd834042((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScatterChance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_55e76408((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_55e76408((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mX_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a33258da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a33258da((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mY_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac81e41c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ac81e41c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mZ_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fda9c21a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fda9c21a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -127,7 +127,7 @@ public sealed unsafe partial class ScatterParamsData : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d7044cc1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d7044cc1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

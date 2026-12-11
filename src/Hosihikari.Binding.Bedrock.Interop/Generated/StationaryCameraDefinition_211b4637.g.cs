@@ -46,7 +46,7 @@ public sealed unsafe partial class StationaryCameraDefinition : global::System.I
 
     public static StationaryCameraDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_100.StationaryCameraDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_370fb5c1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_370fb5c1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,13 +63,13 @@ public sealed unsafe partial class StationaryCameraDefinition : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b65bcb80((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b65bcb80((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRot_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b388ff39((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b388ff39((void*)__hosihikari_shim_handle);
     }
 
 

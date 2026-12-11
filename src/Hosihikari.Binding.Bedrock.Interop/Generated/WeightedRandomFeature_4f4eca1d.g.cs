@@ -42,20 +42,20 @@ public sealed unsafe partial class WeightedRandomFeature : global::System.IDispo
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C4.hs_get_891a3cb0((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_891a3cb0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_891a3cb0((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_891a3cb0((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0b483153((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_0b483153((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0b483153((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_0b483153((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? _place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f1595f6b((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f1595f6b((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class WeightedRandomFeature : global::System.IDispo
 
     public static WeightedRandomFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.WeightedRandomFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_9a9685b0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_9a9685b0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,13 +83,13 @@ public sealed unsafe partial class WeightedRandomFeature : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mFeatureReferences_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6e31e50b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6e31e50b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a4e2fda7((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a4e2fda7((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class WeightedRandomFeature : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_4f4eca1d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_4f4eca1d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

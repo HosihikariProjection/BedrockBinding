@@ -43,42 +43,42 @@ public sealed unsafe partial class SwampSurfaceSettings : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundationMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e582926((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e582926((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMidMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bcc851fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bcc851fe((void*)__hosihikari_shim_handle);
     }
 
     public int mSeaFloorDepth
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6bc1222f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6bc1222f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6bc1222f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6bc1222f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeaFloorMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6e76cc85((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6e76cc85((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeaMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_77214a3a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_77214a3a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTopMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_97400458((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_97400458((void*)__hosihikari_shim_handle);
     }
 
     public static SwampSurfaceSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_100.SurfaceBuilder.SwampSurfaceSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6f77861b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6f77861b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,8 +90,8 @@ public sealed unsafe partial class SwampSurfaceSettings : global::System.IDispos
 
     public int mMaxPuddleDepthBelowSeaLevel
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b9bd1d57((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b9bd1d57((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b9bd1d57((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b9bd1d57((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class SwampSurfaceSettings : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1818bdf3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1818bdf3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

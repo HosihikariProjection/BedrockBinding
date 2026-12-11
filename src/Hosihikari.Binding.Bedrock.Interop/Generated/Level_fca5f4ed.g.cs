@@ -3363,7 +3363,7 @@ public sealed unsafe partial class Level : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.Mob((nint)__hs_handle, false);
     }
 
-    public nint? getMolangPackSettingsCache()
+    public global::Hosihikari.Binding.Bedrock.Interop.MolangPackSettingsCache? getMolangPackSettingsCache()
     {
         var __hs_handle = NativeMethods.TablePtr->C2.hs_method_fd01b95d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -3371,7 +3371,7 @@ public sealed unsafe partial class Level : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.MolangPackSettingsCache((nint)__hs_handle, false);
     }
 
     public bool getMultiplayerGameIntent()

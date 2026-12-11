@@ -42,19 +42,19 @@ public sealed unsafe partial class AquaticChargeAttackGoalDefinition : global::S
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ae66575e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ae66575e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ae66575e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ae66575e((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_408b1668((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_408b1668((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_408b1668((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_408b1668((void*)__hosihikari_shim_handle, value);
     }
 
     public static AquaticChargeAttackGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_120.AquaticChargeAttackGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f9de7769((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f9de7769((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,38 +70,38 @@ public sealed unsafe partial class AquaticChargeAttackGoalDefinition : global::S
 
     public float mAttackReach
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3120c760((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3120c760((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3120c760((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3120c760((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mChargeCooldownTime_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a1910364((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a1910364((void*)__hosihikari_shim_handle);
     }
 
     public float mChargeOvershootDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_30f77e31((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_30f77e31((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_30f77e31((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_30f77e31((void*)__hosihikari_shim_handle, value);
     }
 
     public float mChargeSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4afc82f6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4afc82f6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4afc82f6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4afc82f6((void*)__hosihikari_shim_handle, value);
     }
 
     public float mKnockbackForce
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1ebe4418((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1ebe4418((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1ebe4418((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1ebe4418((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMaxChargeDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_aeaeaa5a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_aeaeaa5a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_aeaeaa5a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_aeaeaa5a((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -111,7 +111,7 @@ public sealed unsafe partial class AquaticChargeAttackGoalDefinition : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4ab917bc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4ab917bc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class CappedSurfaceSettings : global::System.IDispo
 
     public static CappedSurfaceSettings? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_45845861();
+        var handle = NativeMethods.TablePtr->C4.hs_create_45845861();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,31 +75,31 @@ public sealed unsafe partial class CappedSurfaceSettings : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeachMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_121b4153((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_121b4153((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCeilingMaterials_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_83040eb9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_83040eb9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFloorMaterials_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d752bb38((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d752bb38((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFoundationMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c6963f7d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c6963f7d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSeaMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c2607fc3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c2607fc3((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -117,7 +117,7 @@ public sealed unsafe partial class CappedSurfaceSettings : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_aab7cf53((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_aab7cf53((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

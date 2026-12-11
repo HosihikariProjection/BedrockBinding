@@ -42,8 +42,8 @@ public sealed unsafe partial class GhastVariableIndexComponent : global::System.
 
     public ushort mIsCharging
     {
-        get => NativeMethods.TablePtr->C1.hs_get_3ef42da4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_3ef42da4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_3ef42da4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_3ef42da4((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class GhastVariableIndexComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_069c146a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_069c146a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

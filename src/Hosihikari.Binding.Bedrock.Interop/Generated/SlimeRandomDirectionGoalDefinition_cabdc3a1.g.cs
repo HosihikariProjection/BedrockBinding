@@ -42,14 +42,14 @@ public sealed unsafe partial class SlimeRandomDirectionGoalDefinition : global::
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_552219d8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_552219d8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_552219d8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_552219d8((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_35fd2e22((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_35fd2e22((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_35fd2e22((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_35fd2e22((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,20 +58,20 @@ public sealed unsafe partial class SlimeRandomDirectionGoalDefinition : global::
 
     public int mAddRandomTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_cd305112((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_cd305112((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_cd305112((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_cd305112((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMinChangeDirectionTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_db99b040((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_db99b040((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_db99b040((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_db99b040((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTurnRange
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9ad673fb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9ad673fb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9ad673fb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9ad673fb((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -80,7 +80,7 @@ public sealed unsafe partial class SlimeRandomDirectionGoalDefinition : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cabdc3a1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cabdc3a1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

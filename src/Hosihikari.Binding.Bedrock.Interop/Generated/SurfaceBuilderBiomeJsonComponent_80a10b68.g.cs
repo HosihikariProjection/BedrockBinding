@@ -50,7 +50,7 @@ public sealed unsafe partial class SurfaceBuilderBiomeJsonComponent : global::Sy
 
     public static SurfaceBuilderBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_100.SurfaceBuilderBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bda96909((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_bda96909((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class SurfaceBuilderBiomeJsonComponent : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mBuilder_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1b94c8c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1b94c8c2((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class SurfaceBuilderBiomeJsonComponent : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_80a10b68((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_80a10b68((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
