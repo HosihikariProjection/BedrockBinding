@@ -50,7 +50,7 @@ public sealed unsafe partial class EmitterLifetimeEventsComponent : global::Syst
 
     public static EmitterLifetimeEventsComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4a7d7ca9();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4a7d7ca9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class EmitterLifetimeEventsComponent : global::Syst
 
     public static EmitterLifetimeEventsComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.EmitterLifetimeEventsComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_12695745((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_12695745((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class EmitterLifetimeEventsComponent : global::Syst
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a799e9b4((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a799e9b4((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,31 +90,31 @@ public sealed unsafe partial class EmitterLifetimeEventsComponent : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mCreationEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8e5c96d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8e5c96d4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mExpirationEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a8bcdc63((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a8bcdc63((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLoopingTravelDistanceEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_493e1747((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_493e1747((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTimelineEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2cb8d4dd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2cb8d4dd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTravelDistanceEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b12e0c32((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b12e0c32((void*)__hosihikari_shim_handle);
     }
 
 
@@ -124,7 +124,7 @@ public sealed unsafe partial class EmitterLifetimeEventsComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_58626bc5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_58626bc5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
 
     public static IconItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_50.IconItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_009bf2e5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_009bf2e5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mTexture_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_110bc8e1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_110bc8e1((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class IconItemComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c31fddb6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c31fddb6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

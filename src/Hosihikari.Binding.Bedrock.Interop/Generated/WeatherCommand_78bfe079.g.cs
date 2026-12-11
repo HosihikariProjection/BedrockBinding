@@ -42,31 +42,31 @@ public sealed unsafe partial class WeatherCommand : global::System.IDisposable
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C4.hs_get_d1fb04ae((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_d1fb04ae((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_d1fb04ae((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_d1fb04ae((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_203bfd50((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_203bfd50((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C4.hs_get_57d3a431((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_57d3a431((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_57d3a431((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_57d3a431((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_88c290e6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_88c290e6((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4116d13f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_4116d13f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4116d13f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_4116d13f((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class WeatherCommand : global::System.IDisposable
 
     public static WeatherCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.WeatherCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_d3afc76f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_d3afc76f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,30 +87,30 @@ public sealed unsafe partial class WeatherCommand : global::System.IDisposable
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C4.hs_method_1873e962((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C5.hs_method_1873e962((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     public int mDuration
     {
-        get => NativeMethods.TablePtr->C4.hs_get_554151bb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_554151bb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_554151bb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_554151bb((void*)__hosihikari_shim_handle, value);
     }
 
     public int mRequest
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b54a195b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b54a195b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b54a195b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b54a195b((void*)__hosihikari_shim_handle, value);
     }
 
     public int mType
     {
-        get => NativeMethods.TablePtr->C4.hs_get_ad9d642e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_ad9d642e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_ad9d642e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_ad9d642e((void*)__hosihikari_shim_handle, value);
     }
 
     public static void setup(global::Hosihikari.Binding.Bedrock.Interop.CommandRegistry registry)
     {
-        NativeMethods.TablePtr->C4.hs_method_28209afd((void*)registry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_28209afd((void*)registry.Handle);
     }
 
 
@@ -120,7 +120,7 @@ public sealed unsafe partial class WeatherCommand : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_78bfe079((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_78bfe079((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

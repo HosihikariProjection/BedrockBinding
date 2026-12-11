@@ -50,7 +50,7 @@ public sealed unsafe partial class UUIDConstraint
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ConstraintDescription? doDescription(byte arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_cd75970a((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_cd75970a((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -61,7 +61,7 @@ public sealed unsafe partial class UUIDConstraint
 
     public bool mAllowInvalid
     {
-        get => NativeMethods.TablePtr->C3.hs_get_21c7873f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_21c7873f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_21c7873f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_21c7873f((void*)__hosihikari_shim_handle, value);
     }
 }

@@ -42,7 +42,7 @@ public sealed unsafe partial class WaypointGroup : global::System.IDisposable
 
     public static WaypointGroup? Create(global::Hosihikari.Binding.Bedrock.Interop.WaypointGroup arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_5f22a45a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_5f22a45a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class WaypointGroup : global::System.IDisposable
 
     public bool has(global::Hosihikari.Binding.Bedrock.Interop.WaypointGroup_Nested.WaypointHandle handle)
     {
-        return NativeMethods.TablePtr->C4.hs_method_544b06a3((void*)__hosihikari_shim_handle, (void*)handle.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_544b06a3((void*)__hosihikari_shim_handle, (void*)handle.Handle) != 0;
     }
 
     public bool remove(global::Hosihikari.Binding.Bedrock.Interop.WaypointGroup_Nested.WaypointHandle handle)
     {
-        return NativeMethods.TablePtr->C4.hs_method_d0ebd609((void*)__hosihikari_shim_handle, (void*)handle.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_d0ebd609((void*)__hosihikari_shim_handle, (void*)handle.Handle) != 0;
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class WaypointGroup : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_31bd5ea7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_31bd5ea7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

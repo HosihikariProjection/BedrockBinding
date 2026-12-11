@@ -43,25 +43,25 @@ public sealed unsafe partial class UpgradeTo12020 : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk40e0d7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9dd82b3b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9dd82b3b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb0e3c9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9af1caac((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9af1caac((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc96bdc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d06e1a67((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d06e1a67((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd8210b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f2ed7951((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f2ed7951((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class UpgradeTo12020 : global::System.IDisposable
 
     public static UpgradeTo12020? Create(global::Hosihikari.Binding.Bedrock.Interop.WearableItemComponentVersioning.UpgradeTo12020 arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_f8f7189f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_f8f7189f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class UpgradeTo12020 : global::System.IDisposable
 
     public bool previousSchema(nint component)
     {
-        return NativeMethods.TablePtr->C4.hs_method_fe724eb7((void*)__hosihikari_shim_handle, (void*)component) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_fe724eb7((void*)__hosihikari_shim_handle, (void*)component) != 0;
     }
 
 
@@ -92,7 +92,7 @@ public sealed unsafe partial class UpgradeTo12020 : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_fa055e6b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_fa055e6b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class UV : global::System.IDisposable
 
     public static UV? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a093a346();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a093a346();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class UV : global::System.IDisposable
 
     public static UV? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.UV arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_afab1a12((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_afab1a12((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,36 +67,36 @@ public sealed unsafe partial class UV : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlipBook_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d1ee3997((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d1ee3997((void*)__hosihikari_shim_handle);
     }
 
     public int mHeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f36e4d69((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f36e4d69((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f36e4d69((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f36e4d69((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUVExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7b41b304((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7b41b304((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUVSizeExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_55f8cfd6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_55f8cfd6((void*)__hosihikari_shim_handle);
     }
 
     public int mWidth
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7638af71((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7638af71((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7638af71((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7638af71((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.UV? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.UV arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5bd6c228((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5bd6c228((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class UV : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1d0ea8dd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1d0ea8dd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

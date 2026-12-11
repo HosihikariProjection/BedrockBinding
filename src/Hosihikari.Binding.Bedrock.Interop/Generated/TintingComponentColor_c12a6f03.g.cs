@@ -42,7 +42,7 @@ public sealed unsafe partial class TintingComponentColor : global::System.IDispo
 
     public static TintingComponentColor? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a513bf40();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a513bf40();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class TintingComponentColor : global::System.IDispo
 
     public static TintingComponentColor? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.TintingComponentColor arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_99945c28((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_99945c28((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class TintingComponentColor : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8efb75ed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8efb75ed((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInterpolantExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1f448440((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1f448440((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInterpolatedColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0017b93b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0017b93b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.TintingComponentColor? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.TintingComponentColor arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_050f9d1a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_050f9d1a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class TintingComponentColor : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c12a6f03((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c12a6f03((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

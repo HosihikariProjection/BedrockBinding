@@ -42,8 +42,8 @@ public sealed unsafe partial class WearableItemComponent : global::System.IDispo
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3cf3a23b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_3cf3a23b((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3cf3a23b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_3cf3a23b((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -56,7 +56,7 @@ public sealed unsafe partial class WearableItemComponent : global::System.IDispo
 
     public static WearableItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.WearableItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_1ef5402a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_1ef5402a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class WearableItemComponent : global::System.IDispo
 
     public void _initializeComponent(global::Hosihikari.Binding.Bedrock.Interop.ComponentItem owner)
     {
-        NativeMethods.TablePtr->C4.hs_method_eef0a516((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C5.hs_method_eef0a516((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -81,26 +81,26 @@ public sealed unsafe partial class WearableItemComponent : global::System.IDispo
 
     public int mEquipmentSlot
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8c59dd42((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_8c59dd42((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8c59dd42((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_8c59dd42((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mHidesPlayerLocation
     {
-        get => NativeMethods.TablePtr->C4.hs_get_c0c27631((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_c0c27631((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_c0c27631((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_c0c27631((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnUseSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2fd779b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2fd779b5((void*)__hosihikari_shim_handle);
     }
 
     public int mProtection
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4e07ebad((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_4e07ebad((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4e07ebad((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_4e07ebad((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -110,7 +110,7 @@ public sealed unsafe partial class WearableItemComponent : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_a7a0dcbe((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_a7a0dcbe((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

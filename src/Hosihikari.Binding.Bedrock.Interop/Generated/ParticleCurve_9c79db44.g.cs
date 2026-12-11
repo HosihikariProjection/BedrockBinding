@@ -46,7 +46,7 @@ public sealed unsafe partial class ParticleCurve : global::System.IDisposable
 
     public static ParticleCurve? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a320efc0();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a320efc0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class ParticleCurve : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBezier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6de964ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6de964ae((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBezierChain_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_be9654c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_be9654c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCatmullRom_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c9d1dff3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c9d1dff3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLinear_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aef819c4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aef819c4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleCurve? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleCurve arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7a9e5a3e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7a9e5a3e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class ParticleCurve : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9c79db44((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9c79db44((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
 
     public static WeakPtr_Item_? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_efbb046e();
+        var handle = NativeMethods.TablePtr->C5.hs_create_efbb046e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
 
     public static WeakPtr_Item_? Create(global::Hosihikari.Binding.Bedrock.Interop.WeakPtr_Item_ other)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_66b1d17c((void*)other.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_66b1d17c((void*)other.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
 
     public static WeakPtr_Item_? Create_88170740()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_88170740();
+        var handle = NativeMethods.TablePtr->C5.hs_create_88170740();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,18 +82,18 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
 
     public nint counter
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b0a95507((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b0a95507((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b0a95507((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b0a95507((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public bool expired()
     {
-        return NativeMethods.TablePtr->C4.hs_method_fa7fc066((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_fa7fc066((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Item? get()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_10e634a7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_10e634a7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,12 +108,12 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
 
     public bool operator_bool()
     {
-        return NativeMethods.TablePtr->C4.hs_method_1adfa31c((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_1adfa31c((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Item? operator_multiply()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6712708e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6712708e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Item? operator_operator__()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a1d36664((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a1d36664((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -139,7 +139,7 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.WeakPtr_Item_? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WeakPtr_Item_ other)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1dc427bf((void*)__hosihikari_shim_handle, (void*)other.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1dc427bf((void*)__hosihikari_shim_handle, (void*)other.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -150,7 +150,7 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
 
     public int use_count()
     {
-        return NativeMethods.TablePtr->C4.hs_method_d81ea88d((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_d81ea88d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -160,7 +160,7 @@ public sealed unsafe partial class WeakPtr_Item_ : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_e258da6d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_e258da6d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class WebKey : global::System.IDisposable
 
     public static WebKey? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_091c9fa1();
+        var handle = NativeMethods.TablePtr->C5.hs_create_091c9fa1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class WebKey : global::System.IDisposable
 
     public static WebKey? Create(global::Hosihikari.Binding.Bedrock.Interop.WebKey arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_f6cb25ed((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_f6cb25ed((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,18 +75,18 @@ public sealed unsafe partial class WebKey : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk59454e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_43c86767((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_43c86767((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcbf480_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ca8f724c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ca8f724c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WebKey? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WebKey arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2e924ae2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2e924ae2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class WebKey : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_d7caf246((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_d7caf246((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

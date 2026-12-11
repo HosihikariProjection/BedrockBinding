@@ -46,7 +46,7 @@ public sealed unsafe partial class MultinoiseGenerationRulesBiomeJsonComponent :
 
     public static MultinoiseGenerationRulesBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_60.MultinoiseGenerationRulesBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8cc787a4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_8cc787a4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,31 +67,31 @@ public sealed unsafe partial class MultinoiseGenerationRulesBiomeJsonComponent :
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetAltitude_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8ce7bc10((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8ce7bc10((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetHumidity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c0fb0923((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c0fb0923((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetTemperature_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0caed34d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0caed34d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetWeirdness_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f4381827((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f4381827((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWeight_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1128307d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1128307d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class MultinoiseGenerationRulesBiomeJsonComponent :
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_28733749((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_28733749((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

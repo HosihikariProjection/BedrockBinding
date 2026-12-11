@@ -54,7 +54,7 @@ public sealed unsafe partial class ParticleMotionCollisionComponent : global::Sy
 
     public static ParticleMotionCollisionComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleMotionCollisionComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_49acb424((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_49acb424((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ParticleMotionCollisionComponent : global::Sy
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_595bbbd6((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_595bbbd6((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,38 +77,38 @@ public sealed unsafe partial class ParticleMotionCollisionComponent : global::Sy
 
     public float mCoefficientOfRestitution
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5290d828((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5290d828((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5290d828((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5290d828((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCollisionDrag
     {
-        get => NativeMethods.TablePtr->C3.hs_get_11b30752((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_11b30752((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_11b30752((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_11b30752((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCollisionEnabledExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f9de5760((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f9de5760((void*)__hosihikari_shim_handle);
     }
 
     public float mCollisionRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5209fdba((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5209fdba((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5209fdba((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5209fdba((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_81729a30((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_81729a30((void*)__hosihikari_shim_handle);
     }
 
     public bool mExpireOnContact
     {
-        get => NativeMethods.TablePtr->C3.hs_get_75efe845((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_75efe845((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_75efe845((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_75efe845((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -118,7 +118,7 @@ public sealed unsafe partial class ParticleMotionCollisionComponent : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2985595d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2985595d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

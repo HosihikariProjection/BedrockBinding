@@ -54,7 +54,7 @@ public sealed unsafe partial class ParticleMotionDynamicComponent : global::Syst
 
     public static ParticleMotionDynamicComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1fd720af();
+        var handle = NativeMethods.TablePtr->C4.hs_create_1fd720af();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ParticleMotionDynamicComponent : global::Syst
 
     public static ParticleMotionDynamicComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleMotionDynamicComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_0e389461((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_0e389461((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class ParticleMotionDynamicComponent : global::Syst
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4ba000b7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4ba000b7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,30 +90,30 @@ public sealed unsafe partial class ParticleMotionDynamicComponent : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mLinearAccelerationExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c9a1a378((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c9a1a378((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLinearDragCoefficientExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8b4fa4b2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8b4fa4b2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotationAccelerationExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fdaf05eb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fdaf05eb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotationDragCoefficientExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ef8955c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6ef8955c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleMotionDynamicComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleMotionDynamicComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_77296fc9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_77296fc9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class ParticleMotionDynamicComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e6f3da16((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e6f3da16((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

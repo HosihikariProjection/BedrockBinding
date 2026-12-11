@@ -42,7 +42,7 @@ public sealed unsafe partial class WeakStorageEntity : global::System.IDisposabl
 
     public static WeakStorageEntity? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_d10c6967();
+        var handle = NativeMethods.TablePtr->C5.hs_create_d10c6967();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class WeakStorageEntity : global::System.IDisposabl
 
     public static WeakStorageEntity? Create(global::Hosihikari.Binding.Bedrock.Interop.WeakStorageEntity arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_7bc6342e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_7bc6342e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,13 +71,13 @@ public sealed unsafe partial class WeakStorageEntity : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e39b8c75((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e39b8c75((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d72eb904((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d72eb904((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
@@ -86,7 +86,7 @@ public sealed unsafe partial class WeakStorageEntity : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.WeakStorageEntity? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WeakStorageEntity arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e05d2daa((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e05d2daa((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class WeakStorageEntity : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_e08d5ceb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_e08d5ceb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

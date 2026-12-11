@@ -42,7 +42,7 @@ public sealed unsafe partial class CameraAvoidanceDefinition : global::System.ID
 
     public static CameraAvoidanceDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_100.CameraAvoidanceDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a6e52b5d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a6e52b5d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,25 +59,25 @@ public sealed unsafe partial class CameraAvoidanceDefinition : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mAvoidanceRaysHorizontal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_64a6b1e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_64a6b1e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAvoidanceRaysVertical_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5f6a039f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5f6a039f((void*)__hosihikari_shim_handle);
     }
 
     public float mDistanceConstraintMin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6c7ff8d1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6c7ff8d1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6c7ff8d1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6c7ff8d1((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRelaxDistanceSmoothingStiffness
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0e4b49c0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0e4b49c0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0e4b49c0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0e4b49c0((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class CameraAvoidanceDefinition : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_aaa3753e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_aaa3753e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

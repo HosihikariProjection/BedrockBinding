@@ -62,7 +62,7 @@ public sealed unsafe partial class WardenVibrationConfig : global::System.IDispo
 
     public static WardenVibrationConfig? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a54fb1dd();
+        var handle = NativeMethods.TablePtr->C5.hs_create_a54fb1dd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class WardenVibrationConfig : global::System.IDispo
 
     public static WardenVibrationConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.WardenVibrationConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_31e3714a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_31e3714a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,53 +90,53 @@ public sealed unsafe partial class WardenVibrationConfig : global::System.IDispo
 
     public bool isValidVibration(global::Hosihikari.Binding.Bedrock.Interop.GameEvent gameEvent)
     {
-        return NativeMethods.TablePtr->C4.hs_method_e0e62c6f((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_e0e62c6f((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2e94e26c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2e94e26c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastProjectileTick_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_13dc2f0a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_13dc2f0a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastSignalReceivedTick_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3cd6c3d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3cd6c3d2((void*)__hosihikari_shim_handle);
     }
 
     public int mProjectileSuspiciousIntervalTicks
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8fa69e93((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_8fa69e93((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8fa69e93((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_8fa69e93((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mSignalThrottlingTicks
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a7071908((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_a7071908((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_a7071908((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_a7071908((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTargetProjectileOwnerRange
     {
-        get => NativeMethods.TablePtr->C4.hs_get_05bb9f2a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_05bb9f2a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_05bb9f2a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_05bb9f2a((void*)__hosihikari_shim_handle, value);
     }
 
     public void onSignalReceive(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos vibrationSourcePos, global::Hosihikari.Binding.Bedrock.Interop.GameEvent arg2, global::Hosihikari.Binding.Bedrock.Interop.Actor? vibrationSource, float arg4, uint arg5, global::Hosihikari.Binding.Bedrock.Interop.Actor? projectileOwner)
     {
-        NativeMethods.TablePtr->C4.hs_method_78c2b139((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)vibrationSourcePos.Handle, (void*)arg2.Handle, (void*)(vibrationSource?.Handle ?? 0), arg4, arg5, (void*)(projectileOwner?.Handle ?? 0));
+        NativeMethods.TablePtr->C5.hs_method_78c2b139((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)vibrationSourcePos.Handle, (void*)arg2.Handle, (void*)(vibrationSource?.Handle ?? 0), arg4, arg5, (void*)(projectileOwner?.Handle ?? 0));
     }
 
     public bool shouldListen(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.GameEvent arg1, nint gameEventContext)
     {
-        return NativeMethods.TablePtr->C4.hs_method_50dd784c((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)gameEventContext) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_50dd784c((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)gameEventContext) != 0;
     }
 
 
@@ -146,7 +146,7 @@ public sealed unsafe partial class WardenVibrationConfig : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7e37979b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7e37979b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

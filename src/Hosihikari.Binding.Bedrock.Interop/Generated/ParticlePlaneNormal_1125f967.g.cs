@@ -42,7 +42,7 @@ public sealed unsafe partial class ParticlePlaneNormal : global::System.IDisposa
 
     public static ParticlePlaneNormal? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticlePlaneNormal arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f81ef0fe((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f81ef0fe((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class ParticlePlaneNormal : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mNormalExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f665788b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f665788b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNormalString_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cec070d3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cec070d3((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ParticlePlaneNormal : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1125f967((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1125f967((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

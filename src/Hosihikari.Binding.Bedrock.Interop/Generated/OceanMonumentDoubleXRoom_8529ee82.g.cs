@@ -74,30 +74,30 @@ public sealed unsafe partial class OceanMonumentDoubleXRoom : global::System.IDi
     public bool mDoFill
     {
         get => NativeMethods.TablePtr->C2.hs_get_29acd5d7((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_29acd5d7((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C3.hs_set_29acd5d7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRoomDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_af0b9f2c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_af0b9f2c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoundingBox_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_91088c80((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_91088c80((void*)__hosihikari_shim_handle);
     }
 
     public int mGenDepth
     {
-        get => NativeMethods.TablePtr->C2.hs_get_3a809971((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_3a809971((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_3a809971((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_3a809971((void*)__hosihikari_shim_handle, value);
     }
 
     public int mOrientation
     {
-        get => NativeMethods.TablePtr->C2.hs_get_49951493((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_49951493((void*)__hosihikari_shim_handle);
         set => NativeMethods.TablePtr->C3.hs_set_49951493((void*)__hosihikari_shim_handle, value);
     }
 

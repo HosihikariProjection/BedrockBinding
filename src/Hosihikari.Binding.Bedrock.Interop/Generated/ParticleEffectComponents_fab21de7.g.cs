@@ -42,7 +42,7 @@ public sealed unsafe partial class ParticleEffectComponents : global::System.IDi
 
     public static ParticleEffectComponents? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleEffectComponents arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9eaa0505((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9eaa0505((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,7 +60,7 @@ public sealed unsafe partial class ParticleEffectComponents : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_07188818((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_07188818((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -69,7 +69,7 @@ public sealed unsafe partial class ParticleEffectComponents : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_fab21de7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_fab21de7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

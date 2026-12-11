@@ -50,7 +50,7 @@ public sealed unsafe partial class EmitterLifetimeOnceComponent : global::System
 
     public static EmitterLifetimeOnceComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.EmitterLifetimeOnceComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9c91c734((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9c91c734((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class EmitterLifetimeOnceComponent : global::System
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7611dad9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7611dad9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class EmitterLifetimeOnceComponent : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mActivationTimeExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_37d3405c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_37d3405c((void*)__hosihikari_shim_handle);
     }
 
 
@@ -88,7 +88,7 @@ public sealed unsafe partial class EmitterLifetimeOnceComponent : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d5159980((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d5159980((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

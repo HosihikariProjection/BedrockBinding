@@ -46,7 +46,7 @@ public sealed unsafe partial class WebSocketPacketData : global::System.IDisposa
 
     public static WebSocketPacketData? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_1b347efb();
+        var handle = NativeMethods.TablePtr->C5.hs_create_1b347efb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class WebSocketPacketData : global::System.IDisposa
 
     public static WebSocketPacketData? Create(global::Hosihikari.Binding.Bedrock.Interop.WebSocketPacketData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3d2852a3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_3d2852a3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class WebSocketPacketData : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mIP_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5dae93d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5dae93d2((void*)__hosihikari_shim_handle);
     }
 
 
@@ -85,7 +85,7 @@ public sealed unsafe partial class WebSocketPacketData : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0a2973a3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0a2973a3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

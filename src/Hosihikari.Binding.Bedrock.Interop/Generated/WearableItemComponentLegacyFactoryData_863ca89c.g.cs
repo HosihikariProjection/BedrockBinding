@@ -46,7 +46,7 @@ public sealed unsafe partial class WearableItemComponentLegacyFactoryData : glob
 
     public static WearableItemComponentLegacyFactoryData? Create(global::Hosihikari.Binding.Bedrock.Interop.WearableItemComponentLegacyFactoryData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_12454825((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_12454825((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,14 +62,14 @@ public sealed unsafe partial class WearableItemComponentLegacyFactoryData : glob
 
     public int mEquipmentSlot
     {
-        get => NativeMethods.TablePtr->C4.hs_get_81946952((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_81946952((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_81946952((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_81946952((void*)__hosihikari_shim_handle, value);
     }
 
     public int mProtection
     {
-        get => NativeMethods.TablePtr->C4.hs_get_10089e42((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_10089e42((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_10089e42((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_10089e42((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -79,7 +79,7 @@ public sealed unsafe partial class WearableItemComponentLegacyFactoryData : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_863ca89c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_863ca89c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
