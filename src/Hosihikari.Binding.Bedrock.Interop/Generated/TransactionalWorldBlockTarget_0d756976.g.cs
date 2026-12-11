@@ -134,7 +134,7 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public bool _setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block newBlock, int updateFlags)
     {
-        return NativeMethods.TablePtr->C4.hs_method_060df015((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)newBlock.Handle, updateFlags) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_060df015((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)newBlock.Handle, updateFlags) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -155,7 +155,7 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public static TransactionalWorldBlockTarget? Create(global::Hosihikari.Binding.Bedrock.Interop.TransactionalWorldBlockTarget arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ab214a7b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ab214a7b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -167,22 +167,22 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public bool apply()
     {
-        return NativeMethods.TablePtr->C4.hs_method_8ad773b5((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_8ad773b5((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canBeBuiltOver(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_e968b871((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_e968b871((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
     }
 
     public bool canSurvive(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_56833db9((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_56833db9((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
     }
 
     public void disableBlockSimple()
     {
-        NativeMethods.TablePtr->C4.hs_method_c7821b79((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_c7821b79((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: span element type 'const BlockDataFetchResult<Block>' is not supported.", false)]
@@ -191,7 +191,7 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.Biome? getBiome(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1085bc08((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1085bc08((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -202,7 +202,7 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_27c9a243((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_27c9a243((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -213,7 +213,7 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getBlockNoBoundsCheck(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_32ab54b7((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_32ab54b7((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -224,7 +224,7 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.WorldGenContext? getContext()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a800605f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a800605f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -235,7 +235,7 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getExtraBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b88e460e((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b88e460e((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -246,12 +246,12 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public short getHeightmap(int x, int z)
     {
-        return NativeMethods.TablePtr->C4.hs_method_c36ab79b((void*)__hosihikari_shim_handle, x, z);
+        return NativeMethods.TablePtr->C5.hs_method_c36ab79b((void*)__hosihikari_shim_handle, x, z);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.LevelData? getLevelData()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f68a3fde((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f68a3fde((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -262,24 +262,24 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
 
     public short getLocalWaterLevel(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        return NativeMethods.TablePtr->C4.hs_method_3b8b1a23((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_3b8b1a23((void*)__hosihikari_shim_handle, (void*)pos.Handle);
     }
 
     public short getMaxHeight()
     {
-        return NativeMethods.TablePtr->C4.hs_method_2c53fab8((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_2c53fab8((void*)__hosihikari_shim_handle);
     }
 
     public short getMinHeight()
     {
-        return NativeMethods.TablePtr->C4.hs_method_da5e4d74((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_da5e4d74((void*)__hosihikari_shim_handle);
     }
 
     public bool hasAllBiomeTags(ulong[] tagNameHashes, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
         fixed (ulong* __hs_vectorData0 = tagNameHashes)
         {
-            return NativeMethods.TablePtr->C4.hs_method_a604891b((void*)__hosihikari_shim_handle, (void*)pos.Handle, __hs_vectorData0, (nuint)(tagNameHashes?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C5.hs_method_a604891b((void*)__hosihikari_shim_handle, (void*)pos.Handle, __hs_vectorData0, (nuint)(tagNameHashes?.Length ?? 0)) != 0;
         }
     }
 
@@ -287,64 +287,64 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
     {
         fixed (ulong* __hs_vectorData0 = tagNameHashes)
         {
-            return NativeMethods.TablePtr->C4.hs_method_4514a20a((void*)__hosihikari_shim_handle, (void*)pos.Handle, __hs_vectorData0, (nuint)(tagNameHashes?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C5.hs_method_4514a20a((void*)__hosihikari_shim_handle, (void*)pos.Handle, __hs_vectorData0, (nuint)(tagNameHashes?.Length ?? 0)) != 0;
         }
     }
 
     public bool hasBiomeTag(ulong tagNameHash, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        return NativeMethods.TablePtr->C4.hs_method_074b78ab((void*)__hosihikari_shim_handle, tagNameHash, (void*)pos.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_074b78ab((void*)__hosihikari_shim_handle, tagNameHash, (void*)pos.Handle) != 0;
     }
 
     public bool isInBounds(global::Hosihikari.Binding.Bedrock.Interop.Pos pos)
     {
-        return NativeMethods.TablePtr->C4.hs_method_7c34e350((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_7c34e350((void*)__hosihikari_shim_handle, (void*)pos.Handle) != 0;
     }
 
     public bool isLegacyLevel()
     {
-        return NativeMethods.TablePtr->C4.hs_method_88801655((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_88801655((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTransaction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_04195611((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_04195611((void*)__hosihikari_shim_handle);
     }
 
     public bool mayPlace(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_b1b780e6((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_b1b780e6((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
     }
 
     public bool mayPlacePlacementFilterComponent(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_1c0b6b3a((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_1c0b6b3a((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
     }
 
     public bool placeStructure(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.StructureTemplate structure, global::Hosihikari.Binding.Bedrock.Interop.StructureSettings settings)
     {
-        return NativeMethods.TablePtr->C4.hs_method_5dadd46e((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)structure.Handle, (void*)settings.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_5dadd46e((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)structure.Handle, (void*)settings.Handle) != 0;
     }
 
     public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block newBlock, int updateFlags)
     {
-        return NativeMethods.TablePtr->C4.hs_method_6f7eed6a((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)newBlock.Handle, updateFlags) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_6f7eed6a((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)newBlock.Handle, updateFlags) != 0;
     }
 
     public bool setBlockSimple(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_8c66f167((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_8c66f167((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle) != 0;
     }
 
     public bool shimPlaceForOldFeatures(global::Hosihikari.Binding.Bedrock.Interop.Feature arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockPos arg1, global::Hosihikari.Binding.Bedrock.Interop.Random arg2)
     {
-        return NativeMethods.TablePtr->C4.hs_method_71804b23((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_71804b23((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? tryGetLiquidBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_58f818eb((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_58f818eb((void*)__hosihikari_shim_handle, (void*)pos.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -360,7 +360,7 @@ public sealed unsafe partial class TransactionalWorldBlockTarget : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0d756976((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0d756976((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

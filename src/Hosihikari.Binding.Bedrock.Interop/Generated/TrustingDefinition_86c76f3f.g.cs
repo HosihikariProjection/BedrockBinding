@@ -42,7 +42,7 @@ public sealed unsafe partial class TrustingDefinition : global::System.IDisposab
 
     public static TrustingDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_cfce722d();
+        var handle = NativeMethods.TablePtr->C5.hs_create_cfce722d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class TrustingDefinition : global::System.IDisposab
 
     public static TrustingDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.TrustingDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_163d974e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_163d974e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,24 +75,24 @@ public sealed unsafe partial class TrustingDefinition : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk295c75_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_fd5207b9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_fd5207b9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8b60f5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e399a4ea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e399a4ea((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk907038_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f7d80ed0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f7d80ed0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TrustingDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TrustingDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3cc22f40((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3cc22f40((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,7 +107,7 @@ public sealed unsafe partial class TrustingDefinition : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_86c76f3f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_86c76f3f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

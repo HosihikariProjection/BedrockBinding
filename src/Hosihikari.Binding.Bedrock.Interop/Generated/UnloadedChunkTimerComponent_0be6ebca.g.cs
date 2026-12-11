@@ -42,7 +42,7 @@ public sealed unsafe partial class UnloadedChunkTimerComponent : global::System.
 
     public static UnloadedChunkTimerComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.UnloadedChunkTimerComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_27cad09a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_27cad09a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class UnloadedChunkTimerComponent : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mDuration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e9c77224((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e9c77224((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStartTime_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9e4af0f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b9e4af0f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class UnloadedChunkTimerComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0be6ebca((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0be6ebca((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

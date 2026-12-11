@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerParticleManager : global::System.IDispo
 
     public static ServerParticleManager? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerParticleManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_36cf63d9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_36cf63d9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,13 +54,13 @@ public sealed unsafe partial class ServerParticleManager : global::System.IDispo
 
     public bool mIsClientSide
     {
-        get => NativeMethods.TablePtr->C3.hs_get_60f4168a((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C4.hs_get_60f4168a((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPacketSender_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8d7800f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8d7800f5((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -74,7 +74,7 @@ public sealed unsafe partial class ServerParticleManager : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7cb20d54((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7cb20d54((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

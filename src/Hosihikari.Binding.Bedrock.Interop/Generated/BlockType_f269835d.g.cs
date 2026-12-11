@@ -1712,9 +1712,9 @@ public sealed unsafe partial class BlockType : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_89b5f388((void*)__hosihikari_shim_handle, value) != 0;
     }
 
-    public bool isValidSpawn(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Block state, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, nint entityType)
+    public bool isValidSpawn(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Block state, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.br.spawn.EntityType entityType)
     {
-        return NativeMethods.TablePtr->C0.hs_method_5d4cf883((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)state.Handle, (void*)pos.Handle, (void*)entityType) != 0;
+        return NativeMethods.TablePtr->C0.hs_method_5d4cf883((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)state.Handle, (void*)pos.Handle, (void*)entityType.Handle) != 0;
     }
 
     public bool isWallBlock()

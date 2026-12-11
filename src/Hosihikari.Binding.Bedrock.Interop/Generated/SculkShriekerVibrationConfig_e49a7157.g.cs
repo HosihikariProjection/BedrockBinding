@@ -66,7 +66,7 @@ public sealed unsafe partial class SculkShriekerVibrationConfig : global::System
 
     public static SculkShriekerVibrationConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.SculkShriekerVibrationConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2421d1f0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2421d1f0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,33 +78,33 @@ public sealed unsafe partial class SculkShriekerVibrationConfig : global::System
 
     public bool canReceiveOnlyIfAdjacentChunksAreTicking()
     {
-        return NativeMethods.TablePtr->C3.hs_method_30c417e6((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_30c417e6((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isValidVibration(global::Hosihikari.Binding.Bedrock.Interop.GameEvent gameEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_f729198d((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_f729198d((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ab255a9d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ab255a9d((void*)__hosihikari_shim_handle);
     }
 
     public void onSerializableDataChanged(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
     {
-        NativeMethods.TablePtr->C3.hs_method_397f8b4c((void*)__hosihikari_shim_handle, (void*)region.Handle);
+        NativeMethods.TablePtr->C4.hs_method_397f8b4c((void*)__hosihikari_shim_handle, (void*)region.Handle);
     }
 
     public void onSignalReceive(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos arg1, global::Hosihikari.Binding.Bedrock.Interop.GameEvent arg2, global::Hosihikari.Binding.Bedrock.Interop.Actor? source, float arg4, uint arg5, global::Hosihikari.Binding.Bedrock.Interop.Actor? projectileOwner)
     {
-        NativeMethods.TablePtr->C3.hs_method_830b1cce((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)arg2.Handle, (void*)(source?.Handle ?? 0), arg4, arg5, (void*)(projectileOwner?.Handle ?? 0));
+        NativeMethods.TablePtr->C4.hs_method_830b1cce((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)arg2.Handle, (void*)(source?.Handle ?? 0), arg4, arg5, (void*)(projectileOwner?.Handle ?? 0));
     }
 
     public bool shouldListen(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.GameEvent arg1, nint gameEventContext)
     {
-        return NativeMethods.TablePtr->C3.hs_method_e2e784c7((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)gameEventContext) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_e2e784c7((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)gameEventContext) != 0;
     }
 
 
@@ -114,7 +114,7 @@ public sealed unsafe partial class SculkShriekerVibrationConfig : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e49a7157((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e49a7157((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

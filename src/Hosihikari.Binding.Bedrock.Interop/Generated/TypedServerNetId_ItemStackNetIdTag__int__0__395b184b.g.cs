@@ -42,7 +42,7 @@ public sealed unsafe partial class TypedServerNetId_ItemStackNetIdTag__int__0_ :
 
     public static TypedServerNetId_ItemStackNetIdTag__int__0_? Create(nint rawId)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_9beaafba((void*)rawId);
+        var handle = NativeMethods.TablePtr->C5.hs_create_9beaafba((void*)rawId);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,13 +54,13 @@ public sealed unsafe partial class TypedServerNetId_ItemStackNetIdTag__int__0_ :
 
     public int mRawId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_2c9422a3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_2c9422a3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_2c9422a3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_2c9422a3((void*)__hosihikari_shim_handle, value);
     }
 
     public int operator_int()
     {
-        return NativeMethods.TablePtr->C4.hs_method_2ef34f88((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_2ef34f88((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the static field has no symbol in the IR.", false)]
@@ -76,7 +76,7 @@ public sealed unsafe partial class TypedServerNetId_ItemStackNetIdTag__int__0_ :
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_395b184b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_395b184b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

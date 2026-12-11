@@ -42,37 +42,37 @@ public sealed unsafe partial class SequenceBehaviorNode : global::System.IDispos
 
     public nint mComponent
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_459fcac1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_459fcac1((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_459fcac1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_459fcac1((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public nint mNodeDefinition
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_59bdfceb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_59bdfceb((void*)__hosihikari_shim_handle);
     }
 
     public nint mParent
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_35b63920((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_35b63920((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_35b63920((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_35b63920((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public int mStatus
     {
-        get => NativeMethods.TablePtr->C3.hs_get_48c76d9c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_48c76d9c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_48c76d9c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_48c76d9c((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mTreeData
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b756ce12((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b756ce12((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b756ce12((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b756ce12((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6f18af99((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6f18af99((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -89,24 +89,24 @@ public sealed unsafe partial class SequenceBehaviorNode : global::System.IDispos
 
     public void initializeFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.Actor owner)
     {
-        NativeMethods.TablePtr->C3.hs_method_43d9aa1f((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C4.hs_method_43d9aa1f((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActiveChild_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f93c58e1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f93c58e1((void*)__hosihikari_shim_handle);
     }
 
     public ulong mCurrentIndex
     {
-        get => NativeMethods.TablePtr->C3.hs_get_31b27396((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_31b27396((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_31b27396((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_31b27396((void*)__hosihikari_shim_handle, value);
     }
 
     public int tick(global::Hosihikari.Binding.Bedrock.Interop.Actor owner)
     {
-        return NativeMethods.TablePtr->C3.hs_method_9b2e0e7c((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_9b2e0e7c((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
 
@@ -116,7 +116,7 @@ public sealed unsafe partial class SequenceBehaviorNode : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_12495587((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_12495587((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class CreateMinecraftArguments : global::System.IDi
 
     public static CreateMinecraftArguments? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b1f3eece();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b1f3eece();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class CreateMinecraftArguments : global::System.IDi
 
     public static CreateMinecraftArguments? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateMinecraftArguments arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c3538c4f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c3538c4f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class CreateMinecraftArguments : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mEducationOptions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_650e26cc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_650e26cc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRealTimer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a9b05afd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a9b05afd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSimTimer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7768b243((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7768b243((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateMinecraftArguments? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.CreateMinecraftArguments arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_6f2f65a0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6f2f65a0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class CreateMinecraftArguments : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1eb704b8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1eb704b8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

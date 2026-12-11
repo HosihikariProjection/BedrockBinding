@@ -59,17 +59,17 @@ public sealed unsafe partial class UnderWaterSensingSystem : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1b4358ce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1b4358ce((void*)__hosihikari_shim_handle);
     }
 
     public void singleTick(nint context, global::Hosihikari.Binding.Bedrock.Interop.StrictEntityContext entityContext)
     {
-        NativeMethods.TablePtr->C4.hs_method_a6e3e8e0((void*)__hosihikari_shim_handle, (void*)context, (void*)entityContext.Handle);
+        NativeMethods.TablePtr->C5.hs_method_a6e3e8e0((void*)__hosihikari_shim_handle, (void*)context, (void*)entityContext.Handle);
     }
 
     public void tick(nint context)
     {
-        NativeMethods.TablePtr->C4.hs_method_5b4b51c1((void*)__hosihikari_shim_handle, (void*)context);
+        NativeMethods.TablePtr->C5.hs_method_5b4b51c1((void*)__hosihikari_shim_handle, (void*)context);
     }
 
 
@@ -79,7 +79,7 @@ public sealed unsafe partial class UnderWaterSensingSystem : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ba5d06a4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ba5d06a4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

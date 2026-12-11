@@ -46,7 +46,7 @@ public sealed unsafe partial class AttachableDecoration : global::System.IDispos
 
     public static AttachableDecoration? Create(global::Hosihikari.Binding.Bedrock.Interop.TreeHelper.AttachableDecoration arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_40b88758((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_40b88758((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,31 +63,31 @@ public sealed unsafe partial class AttachableDecoration : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mDecorationBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_936de6db((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_936de6db((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDecorationChance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_666ad6d5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_666ad6d5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDecorationSequence_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_57cdd3fb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_57cdd3fb((void*)__hosihikari_shim_handle);
     }
 
     public int mDirection
     {
-        get => NativeMethods.TablePtr->C4.hs_get_eb4e3b88((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_eb4e3b88((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_eb4e3b88((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_eb4e3b88((void*)__hosihikari_shim_handle, value);
     }
 
     public int mNumSteps
     {
-        get => NativeMethods.TablePtr->C4.hs_get_16bfabe2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_16bfabe2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_16bfabe2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_16bfabe2((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -101,7 +101,7 @@ public sealed unsafe partial class AttachableDecoration : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_6f6e4577((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_6f6e4577((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

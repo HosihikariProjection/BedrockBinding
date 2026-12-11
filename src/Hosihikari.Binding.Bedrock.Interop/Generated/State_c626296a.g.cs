@@ -42,7 +42,7 @@ public sealed unsafe partial class State : global::System.IDisposable
 
     public static State? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6c93cfb2();
+        var handle = NativeMethods.TablePtr->C4.hs_create_6c93cfb2();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class State : global::System.IDisposable
 
     public static State? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerCameraStatesComponent_Nested.State arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_65b44bdd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_65b44bdd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class State : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk47f807_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_480962dd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_480962dd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka644d9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bb685435((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bb685435((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbf490f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6041264a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6041264a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerCameraStatesComponent_Nested.State? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerCameraStatesComponent_Nested.State arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_67a9a716((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_67a9a716((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class State : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c626296a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c626296a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

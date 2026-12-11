@@ -43,49 +43,49 @@ public sealed unsafe partial class ServerMapDataManager : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mDeferredLoadData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_716abb16((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_716abb16((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_68f4d517((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_68f4d517((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGetNewUniqueID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b3a64f82((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b3a64f82((void*)__hosihikari_shim_handle);
     }
 
     public nint mLevelStorage
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2912e985((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2912e985((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2912e985((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2912e985((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMapData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_620c14e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_620c14e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMapDataManagerOptions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6a4029be((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6a4029be((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSaveLevelData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f363a07c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f363a07c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPacketSender_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac9d9967((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ac9d9967((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -110,7 +110,7 @@ public sealed unsafe partial class ServerMapDataManager : global::System.IDispos
 
     public static ServerMapDataManager? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerMapDataManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_95d169f9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_95d169f9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class ServerMapDataManager : global::System.IDispos
 
     public void _copyAndLockMap(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID originalMapUuid, global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID newMapUuid)
     {
-        NativeMethods.TablePtr->C3.hs_method_a22e33a4((void*)__hosihikari_shim_handle, (void*)originalMapUuid.Handle, (void*)newMapUuid.Handle);
+        NativeMethods.TablePtr->C4.hs_method_a22e33a4((void*)__hosihikari_shim_handle, (void*)originalMapUuid.Handle, (void*)newMapUuid.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -131,7 +131,7 @@ public sealed unsafe partial class ServerMapDataManager : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.MapItemSavedData? createMapSavedData(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID uuid)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_665bd675((void*)__hosihikari_shim_handle, (void*)uuid.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_665bd675((void*)__hosihikari_shim_handle, (void*)uuid.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -147,23 +147,23 @@ public sealed unsafe partial class ServerMapDataManager : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnCreateMapSavedData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b4fe13f9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b4fe13f9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserAdded_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_814954a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_814954a0((void*)__hosihikari_shim_handle);
     }
 
     public void registerOnGameplayUserAddedSubscription(global::Hosihikari.Binding.Bedrock.Interop.IGameplayUserManagerConnector gameplayUserManagerConnector)
     {
-        NativeMethods.TablePtr->C3.hs_method_a852a52c((void*)__hosihikari_shim_handle, (void*)gameplayUserManagerConnector.Handle);
+        NativeMethods.TablePtr->C4.hs_method_a852a52c((void*)__hosihikari_shim_handle, (void*)gameplayUserManagerConnector.Handle);
     }
 
     public void requestMapInfo(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID uuid, bool forceUpdate)
     {
-        NativeMethods.TablePtr->C3.hs_method_0e1dcbbe((void*)__hosihikari_shim_handle, (void*)uuid.Handle, forceUpdate);
+        NativeMethods.TablePtr->C4.hs_method_0e1dcbbe((void*)__hosihikari_shim_handle, (void*)uuid.Handle, forceUpdate);
     }
 
 
@@ -173,7 +173,7 @@ public sealed unsafe partial class ServerMapDataManager : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_db483b98((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_db483b98((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

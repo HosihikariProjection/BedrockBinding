@@ -42,7 +42,7 @@ public sealed unsafe partial class TrialSpawnerWeightedLootTable : global::Syste
 
     public static TrialSpawnerWeightedLootTable? Create(global::Hosihikari.Binding.Bedrock.Interop.TrialSpawnerWeightedLootTable arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2386d311((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_2386d311((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class TrialSpawnerWeightedLootTable : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint name_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e5f2ab90((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e5f2ab90((void*)__hosihikari_shim_handle);
     }
 
     public int weight
     {
-        get => NativeMethods.TablePtr->C4.hs_get_5c660c2d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_5c660c2d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_5c660c2d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_5c660c2d((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class TrialSpawnerWeightedLootTable : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_b8910147((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_b8910147((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

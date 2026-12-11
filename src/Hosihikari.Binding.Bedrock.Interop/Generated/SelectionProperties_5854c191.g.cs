@@ -42,7 +42,7 @@ public sealed unsafe partial class SelectionProperties : global::System.IDisposa
 
     public static SelectionProperties? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_0fdf2c4a();
+        var handle = NativeMethods.TablePtr->C4.hs_create_0fdf2c4a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class SelectionProperties : global::System.IDisposa
 
     public static SelectionProperties? Create(global::Hosihikari.Binding.Bedrock.Interop.SelectionProperties arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3e4173ce((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3e4173ce((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class SelectionProperties : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk18ed7f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7fdb88bb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7fdb88bb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb9d505_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6dbad385((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6dbad385((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SelectionProperties? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SelectionProperties arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b3c0c519((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b3c0c519((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class SelectionProperties : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5854c191((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5854c191((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

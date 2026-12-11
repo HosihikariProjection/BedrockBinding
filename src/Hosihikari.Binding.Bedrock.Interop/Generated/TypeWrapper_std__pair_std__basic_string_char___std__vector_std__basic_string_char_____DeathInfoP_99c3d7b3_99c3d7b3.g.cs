@@ -42,7 +42,7 @@ public sealed unsafe partial class TypeWrapper_std__pair_std__basic_string_char_
 
     public static TypeWrapper_std__pair_std__basic_string_char___std__vector_std__basic_string_char_____DeathInfoP_99c3d7b3? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6b3af97d();
+        var handle = NativeMethods.TablePtr->C5.hs_create_6b3af97d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class TypeWrapper_std__pair_std__basic_string_char_
 
     public static TypeWrapper_std__pair_std__basic_string_char___std__vector_std__basic_string_char_____DeathInfoP_99c3d7b3? Create(global::Hosihikari.Binding.Bedrock.Interop.TypeWrapper_std__pair_std__basic_string_char___std__vector_std__basic_string_char_____DeathInfoP_99c3d7b3 arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ac3aee18((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ac3aee18((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class TypeWrapper_std__pair_std__basic_string_char_
 
     public static TypeWrapper_std__pair_std__basic_string_char___std__vector_std__basic_string_char_____DeathInfoP_99c3d7b3? Create(nint other)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_41d640b9((void*)other);
+        var handle = NativeMethods.TablePtr->C5.hs_create_41d640b9((void*)other);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,7 +83,7 @@ public sealed unsafe partial class TypeWrapper_std__pair_std__basic_string_char_
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_99c3d7b3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_99c3d7b3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class HostMultiplayerArguments : global::System.IDi
 
     public static HostMultiplayerArguments? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3fef62e3();
+        var handle = NativeMethods.TablePtr->C4.hs_create_3fef62e3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class HostMultiplayerArguments : global::System.IDi
 
     public static HostMultiplayerArguments? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.HostMultiplayerArguments arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ed0db1a7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ed0db1a7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,42 +67,42 @@ public sealed unsafe partial class HostMultiplayerArguments : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mConnectionDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2f81b24e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2f81b24e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c7bbfd2d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c7bbfd2d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackIdToContentKey_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_728415cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_728415cb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackSettingsCache_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_173bfd00((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_173bfd00((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mServerLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_80a1b036((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_80a1b036((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextFilteringProcessor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_901679ba((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_901679ba((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.HostMultiplayerArguments? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceInitArguments_Nested.HostMultiplayerArguments arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_360674be((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_360674be((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class HostMultiplayerArguments : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3144d9a7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3144d9a7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

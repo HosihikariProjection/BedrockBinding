@@ -50,7 +50,7 @@ public sealed unsafe partial class ServerGameplayUserManagerProxy : global::Syst
 
     public static ServerGameplayUserManagerProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerGameplayUserManagerProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b70fdfdc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b70fdfdc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ServerGameplayUserManagerProxy : global::Syst
 
     public bool shouldGeneratePlayerIndex()
     {
-        return NativeMethods.TablePtr->C3.hs_method_466434f1((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_466434f1((void*)__hosihikari_shim_handle) != 0;
     }
 
     public string? validatePlayerName(string playerName, global::Hosihikari.Binding.Bedrock.Interop.GameplayUserManager gameplayUserManager)
@@ -81,7 +81,7 @@ public sealed unsafe partial class ServerGameplayUserManagerProxy : global::Syst
         global::System.Text.Encoding.UTF8.GetBytes(playerName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_view = NativeMethods.TablePtr->C3.hs_method_d22f7ead((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)gameplayUserManager.Handle, &__hs_hasValue);
+            var __hs_view = NativeMethods.TablePtr->C4.hs_method_d22f7ead((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)gameplayUserManager.Handle, &__hs_hasValue);
             return __hs_hasValue ? global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size)) : null;
         }
     }
@@ -93,7 +93,7 @@ public sealed unsafe partial class ServerGameplayUserManagerProxy : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6978aa7b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6978aa7b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

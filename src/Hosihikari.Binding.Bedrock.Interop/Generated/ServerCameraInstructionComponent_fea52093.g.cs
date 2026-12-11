@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerCameraInstructionComponent : global::Sy
 
     public static ServerCameraInstructionComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerCameraInstructionComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d2b3a23d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d2b3a23d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class ServerCameraInstructionComponent : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mEase_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_18b6c7a5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_18b6c7a5((void*)__hosihikari_shim_handle);
     }
 
     public uint mPresetIndex
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a24ba5e6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a24ba5e6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a24ba5e6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a24ba5e6((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ServerCameraInstructionComponent : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_fea52093((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_fea52093((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

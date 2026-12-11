@@ -82,7 +82,7 @@ public sealed unsafe partial class ServerFileChunkUploader : global::System.IDis
 
     public static ServerFileChunkUploader? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ffec9ac8();
+        var handle = NativeMethods.TablePtr->C4.hs_create_ffec9ac8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,7 +94,7 @@ public sealed unsafe partial class ServerFileChunkUploader : global::System.IDis
 
     public static ServerFileChunkUploader? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerFileChunkUploader arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_caceec97((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_caceec97((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,22 +106,22 @@ public sealed unsafe partial class ServerFileChunkUploader : global::System.IDis
 
     public bool canCancelUpload(global::Hosihikari.Binding.Bedrock.Interop.FileInfo file)
     {
-        return NativeMethods.TablePtr->C3.hs_method_a510fd25((void*)__hosihikari_shim_handle, (void*)file.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_a510fd25((void*)__hosihikari_shim_handle, (void*)file.Handle) != 0;
     }
 
     public void cancelUpload(global::Hosihikari.Binding.Bedrock.Interop.FileInfo file)
     {
-        NativeMethods.TablePtr->C3.hs_method_60954ea1((void*)__hosihikari_shim_handle, (void*)file.Handle);
+        NativeMethods.TablePtr->C4.hs_method_60954ea1((void*)__hosihikari_shim_handle, (void*)file.Handle);
     }
 
     public void confirmChunkReceived(global::Hosihikari.Binding.Bedrock.Interop.FileInfo file, global::Hosihikari.Binding.Bedrock.Interop.FileChunkInfo chunk)
     {
-        NativeMethods.TablePtr->C3.hs_method_60230f66((void*)__hosihikari_shim_handle, (void*)file.Handle, (void*)chunk.Handle);
+        NativeMethods.TablePtr->C4.hs_method_60230f66((void*)__hosihikari_shim_handle, (void*)file.Handle, (void*)chunk.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FileChunkInfo? getChunkInfo(global::Hosihikari.Binding.Bedrock.Interop.FileInfo file, int chunkID)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_fb4baac3((void*)__hosihikari_shim_handle, (void*)file.Handle, chunkID);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fb4baac3((void*)__hosihikari_shim_handle, (void*)file.Handle, chunkID);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -132,7 +132,7 @@ public sealed unsafe partial class ServerFileChunkUploader : global::System.IDis
 
     public int getInitErrorCode()
     {
-        return NativeMethods.TablePtr->C3.hs_method_810b3425((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_810b3425((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -141,7 +141,7 @@ public sealed unsafe partial class ServerFileChunkUploader : global::System.IDis
 
     public float getUploadProgress(global::Hosihikari.Binding.Bedrock.Interop.FileInfo file)
     {
-        return NativeMethods.TablePtr->C3.hs_method_0109c1f1((void*)__hosihikari_shim_handle, (void*)file.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_0109c1f1((void*)__hosihikari_shim_handle, (void*)file.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -151,42 +151,42 @@ public sealed unsafe partial class ServerFileChunkUploader : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mChunkManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_61c0035c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_61c0035c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFileHash_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d81cc24f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d81cc24f((void*)__hosihikari_shim_handle);
     }
 
     public bool mInitialized
     {
-        get => NativeMethods.TablePtr->C3.hs_get_12352b98((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_12352b98((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_12352b98((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_12352b98((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ef166ab((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6ef166ab((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPacketSender_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f7cbc5ca((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f7cbc5ca((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2fee26d6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2fee26d6((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerFileChunkUploader? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerFileChunkUploader arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_aa5b1208((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_aa5b1208((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -206,7 +206,7 @@ public sealed unsafe partial class ServerFileChunkUploader : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8998a609((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8998a609((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

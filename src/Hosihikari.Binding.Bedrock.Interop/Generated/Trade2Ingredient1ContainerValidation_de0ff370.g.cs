@@ -46,7 +46,7 @@ public sealed unsafe partial class Trade2Ingredient1ContainerValidation : global
 
     public static Trade2Ingredient1ContainerValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.Trade2Ingredient1ContainerValidation arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_868d24a5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_868d24a5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class Trade2Ingredient1ContainerValidation : global
 
     public int getContainerOffset(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext)
     {
-        return NativeMethods.TablePtr->C4.hs_method_08ca8970((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_08ca8970((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class Trade2Ingredient1ContainerValidation : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_de0ff370((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_de0ff370((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

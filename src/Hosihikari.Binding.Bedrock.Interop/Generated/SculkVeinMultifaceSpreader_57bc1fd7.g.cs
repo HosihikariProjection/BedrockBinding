@@ -43,7 +43,7 @@ public sealed unsafe partial class SculkVeinMultifaceSpreader : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mSpreadTypes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b2572219((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b2572219((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class SculkVeinMultifaceSpreader : global::System.I
 
     public static SculkVeinMultifaceSpreader? Create(global::Hosihikari.Binding.Bedrock.Interop.SculkVeinMultifaceSpreader arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_08c0519c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_08c0519c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,17 +76,17 @@ public sealed unsafe partial class SculkVeinMultifaceSpreader : global::System.I
 
     public bool _canSpreadFrom(global::Hosihikari.Binding.Bedrock.Interop.Block block, byte facing)
     {
-        return NativeMethods.TablePtr->C3.hs_method_9c8cf344((void*)__hosihikari_shim_handle, (void*)block.Handle, facing) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_9c8cf344((void*)__hosihikari_shim_handle, (void*)block.Handle, facing) != 0;
     }
 
     public bool _canSpreadInto(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.Block self, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte placementDirection)
     {
-        return NativeMethods.TablePtr->C3.hs_method_e18b763c((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)self.Handle, (void*)pos.Handle, placementDirection) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_e18b763c((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)self.Handle, (void*)pos.Handle, placementDirection) != 0;
     }
 
     public bool _isOtherBlockValidAsSource(global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C3.hs_method_beef24c2((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_beef24c2((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
     }
 
 
@@ -96,7 +96,7 @@ public sealed unsafe partial class SculkVeinMultifaceSpreader : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_57bc1fd7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_57bc1fd7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class TrimPatternRegistry : global::System.IDisposa
 
     public static TrimPatternRegistry? Create(global::Hosihikari.Binding.Bedrock.Interop.TrimPatternRegistry arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e5840630((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e5840630((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,19 +66,19 @@ public sealed unsafe partial class TrimPatternRegistry : global::System.IDisposa
 
     public void initializeServer(global::Hosihikari.Binding.Bedrock.Interop.ItemRegistryRef itemRegistry)
     {
-        NativeMethods.TablePtr->C4.hs_method_c354458a((void*)__hosihikari_shim_handle, (void*)itemRegistry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_c354458a((void*)__hosihikari_shim_handle, (void*)itemRegistry.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPatternIdToTemplateItemMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b904d555((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b904d555((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTemplateItemToPatternIdMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_fca56e64((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_fca56e64((void*)__hosihikari_shim_handle);
     }
 
 
@@ -88,7 +88,7 @@ public sealed unsafe partial class TrimPatternRegistry : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_edb9e30c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_edb9e30c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

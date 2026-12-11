@@ -43,7 +43,7 @@ public sealed unsafe partial class UnknownBlockTypeRegistry : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f26f462d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f26f462d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class UnknownBlockTypeRegistry : global::System.IDi
 
     public static UnknownBlockTypeRegistry? Create(global::Hosihikari.Binding.Bedrock.Interop.UnknownBlockTypeRegistry arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_f488fc50((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_f488fc50((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class UnknownBlockTypeRegistry : global::System.IDi
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getUnknownBlock(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag serId)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_05b10fc5((void*)__hosihikari_shim_handle, (void*)serId.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_05b10fc5((void*)__hosihikari_shim_handle, (void*)serId.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,13 +76,13 @@ public sealed unsafe partial class UnknownBlockTypeRegistry : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mMutex_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1c6b1365((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1c6b1365((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnknownBlockLookupMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e7255621((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e7255621((void*)__hosihikari_shim_handle);
     }
 
 
@@ -92,7 +92,7 @@ public sealed unsafe partial class UnknownBlockTypeRegistry : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_e1945eee((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_e1945eee((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

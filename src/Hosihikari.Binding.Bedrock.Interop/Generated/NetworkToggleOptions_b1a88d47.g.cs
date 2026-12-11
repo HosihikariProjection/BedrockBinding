@@ -42,7 +42,7 @@ public sealed unsafe partial class NetworkToggleOptions : global::System.IDispos
 
     public static NetworkToggleOptions? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_34bea99e();
+        var handle = NativeMethods.TablePtr->C4.hs_create_34bea99e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NetworkToggleOptions : global::System.IDispos
 
     public static NetworkToggleOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance_Nested.NetworkToggleOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_043ea24e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_043ea24e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,36 +67,36 @@ public sealed unsafe partial class NetworkToggleOptions : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mConnectionDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4a3d1159((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4a3d1159((void*)__hosihikari_shim_handle);
     }
 
     public bool mDisableLanSignaling
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4c3d7325((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_4c3d7325((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4c3d7325((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_4c3d7325((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mEnablePacketRateLimiting
     {
-        get => NativeMethods.TablePtr->C3.hs_get_50e96990((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_50e96990((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_50e96990((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_50e96990((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsServerVisibleToLanDiscovery
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2a80de69((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_2a80de69((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2a80de69((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_2a80de69((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlatform_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_56a118e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_56a118e4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerInstance_Nested.NetworkToggleOptions? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance_Nested.NetworkToggleOptions arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_43498394((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_43498394((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class NetworkToggleOptions : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b1a88d47((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b1a88d47((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

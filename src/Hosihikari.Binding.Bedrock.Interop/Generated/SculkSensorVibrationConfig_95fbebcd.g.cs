@@ -62,7 +62,7 @@ public sealed unsafe partial class SculkSensorVibrationConfig : global::System.I
 
     public static SculkSensorVibrationConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.SculkSensorVibrationConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_cc817e09((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_cc817e09((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,28 +74,28 @@ public sealed unsafe partial class SculkSensorVibrationConfig : global::System.I
 
     public bool canReceiveOnlyIfAdjacentChunksAreTicking()
     {
-        return NativeMethods.TablePtr->C3.hs_method_c35275d3((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_c35275d3((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_55176912((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_55176912((void*)__hosihikari_shim_handle);
     }
 
     public void onSerializableDataChanged(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
     {
-        NativeMethods.TablePtr->C3.hs_method_ff3b4558((void*)__hosihikari_shim_handle, (void*)region.Handle);
+        NativeMethods.TablePtr->C4.hs_method_ff3b4558((void*)__hosihikari_shim_handle, (void*)region.Handle);
     }
 
     public void onSignalReceive(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos arg1, global::Hosihikari.Binding.Bedrock.Interop.GameEvent gameEvent, global::Hosihikari.Binding.Bedrock.Interop.Actor? source, float distance, uint listenerRange, global::Hosihikari.Binding.Bedrock.Interop.Actor? arg6)
     {
-        NativeMethods.TablePtr->C3.hs_method_0629e4f4((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)gameEvent.Handle, (void*)(source?.Handle ?? 0), distance, listenerRange, (void*)(arg6?.Handle ?? 0));
+        NativeMethods.TablePtr->C4.hs_method_0629e4f4((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)arg1.Handle, (void*)gameEvent.Handle, (void*)(source?.Handle ?? 0), distance, listenerRange, (void*)(arg6?.Handle ?? 0));
     }
 
     public bool shouldListen(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.GameEvent gameEvent, nint gameEventContext)
     {
-        return NativeMethods.TablePtr->C3.hs_method_fdb7f3bf((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)gameEvent.Handle, (void*)gameEventContext) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_fdb7f3bf((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)gameEvent.Handle, (void*)gameEventContext) != 0;
     }
 
 
@@ -105,7 +105,7 @@ public sealed unsafe partial class SculkSensorVibrationConfig : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_95fbebcd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_95fbebcd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
