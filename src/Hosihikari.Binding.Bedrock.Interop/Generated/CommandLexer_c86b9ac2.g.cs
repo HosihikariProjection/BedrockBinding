@@ -51,23 +51,23 @@ public sealed unsafe partial class CommandLexer : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mInput_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_3e577833((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_3e577833((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsCodeBuilderEnabled
     {
-        get => NativeMethods.TablePtr->C0.hs_get_15fe9619((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C1.hs_get_15fe9619((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToken_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_8f700434((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_8f700434((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CommandLexer? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CommandLexer arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_bbd49f89((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_bbd49f89((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,7 +87,7 @@ public sealed unsafe partial class CommandLexer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_c86b9ac2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_c86b9ac2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

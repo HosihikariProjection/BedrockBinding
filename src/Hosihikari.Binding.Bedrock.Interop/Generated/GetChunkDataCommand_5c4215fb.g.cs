@@ -42,31 +42,31 @@ public sealed unsafe partial class GetChunkDataCommand : global::System.IDisposa
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C1.hs_get_2e22f6e6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_2e22f6e6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_2e22f6e6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_2e22f6e6((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b6c74889((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b6c74889((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C1.hs_get_8a60923f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_8a60923f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_8a60923f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_8a60923f((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6f5898ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6f5898ae((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C1.hs_get_d1947569((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_d1947569((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_d1947569((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_d1947569((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class GetChunkDataCommand : global::System.IDisposa
 
     public static GetChunkDataCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.GetChunkDataCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d7e7b719((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_d7e7b719((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,31 +87,31 @@ public sealed unsafe partial class GetChunkDataCommand : global::System.IDisposa
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C1.hs_method_c036c0ff((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C2.hs_method_c036c0ff((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     public int mChunkX
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f9e497ee((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f9e497ee((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f9e497ee((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f9e497ee((void*)__hosihikari_shim_handle, value);
     }
 
     public int mChunkZ
     {
-        get => NativeMethods.TablePtr->C1.hs_get_96c14adc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_96c14adc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_96c14adc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_96c14adc((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8b748901((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8b748901((void*)__hosihikari_shim_handle);
     }
 
     public int mHeight
     {
-        get => NativeMethods.TablePtr->C1.hs_get_97619e5d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_97619e5d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_97619e5d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_97619e5d((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -121,7 +121,7 @@ public sealed unsafe partial class GetChunkDataCommand : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_5c4215fb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_5c4215fb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

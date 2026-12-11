@@ -43,13 +43,13 @@ public sealed unsafe partial class ServerPlayerSleepManager : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnAnyGameplayUsersRemovedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cc2bfbd3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cc2bfbd3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerSleepStatus_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_30194fed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_30194fed((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class ServerPlayerSleepManager : global::System.IDi
 
     public static ServerPlayerSleepManager? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerPlayerSleepManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8a1ebeff((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_8a1ebeff((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,73 +90,73 @@ public sealed unsafe partial class ServerPlayerSleepManager : global::System.IDi
 
     public bool mEnoughPlayersAreSleeping
     {
-        get => NativeMethods.TablePtr->C3.hs_get_af08455f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_af08455f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_af08455f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_af08455f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGameplayUserManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e0f2ec00((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e0f2ec00((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelEventManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bbc3c067((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bbc3c067((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnAnyPlayerChangeDimensionPrepareRegionCompleteSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_425b4805((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_425b4805((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserAddedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_55d3fd57((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_55d3fd57((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserRemovedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_41408628((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_41408628((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnPlayerDeathSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dc22997e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dc22997e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnPlayerWakeUpPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_17f45503((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_17f45503((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnWakeUpAllPlayersPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6d687be2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6d687be2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerSleepPercentageGetter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_32c763d6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_32c763d6((void*)__hosihikari_shim_handle);
     }
 
     public bool mShouldSendSleepMessage
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b3470222((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_b3470222((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b3470222((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_b3470222((void*)__hosihikari_shim_handle, value);
     }
 
     public void updateSleepingPlayerList()
     {
-        NativeMethods.TablePtr->C3.hs_method_a4913b21((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_a4913b21((void*)__hosihikari_shim_handle);
     }
 
 
@@ -166,7 +166,7 @@ public sealed unsafe partial class ServerPlayerSleepManager : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7530648c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7530648c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

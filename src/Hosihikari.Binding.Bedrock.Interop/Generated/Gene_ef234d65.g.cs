@@ -42,14 +42,14 @@ public sealed unsafe partial class Gene : global::System.IDisposable
 
     public int hiddenAllele
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a0ffd21b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_a0ffd21b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_a0ffd21b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_a0ffd21b((void*)__hosihikari_shim_handle, value);
     }
 
     public int mainAllele
     {
-        get => NativeMethods.TablePtr->C1.hs_get_25d7deaf((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_25d7deaf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_25d7deaf((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_25d7deaf((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class Gene : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ef234d65((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ef234d65((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

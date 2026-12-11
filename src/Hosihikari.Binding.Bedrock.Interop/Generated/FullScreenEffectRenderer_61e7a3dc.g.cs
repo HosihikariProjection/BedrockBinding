@@ -46,7 +46,7 @@ public sealed unsafe partial class FullScreenEffectRenderer : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_61e7a3dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_61e7a3dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

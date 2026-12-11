@@ -54,7 +54,7 @@ public sealed unsafe partial class GameTestLevelListener : global::System.IDispo
 
     public static GameTestLevelListener? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2cfedd3d();
+        var handle = NativeMethods.TablePtr->C2.hs_create_2cfedd3d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class GameTestLevelListener : global::System.IDispo
 
     public static GameTestLevelListener? Create(global::Hosihikari.Binding.Bedrock.Interop.GameTestLevelListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_642b8a4d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_642b8a4d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,22 +79,22 @@ public sealed unsafe partial class GameTestLevelListener : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk66625a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b710c319((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b710c319((void*)__hosihikari_shim_handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.LevelNotificationEvent @event)
     {
-        return NativeMethods.TablePtr->C1.hs_method_1bc69c7b((void*)__hosihikari_shim_handle, (void*)@event.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_1bc69c7b((void*)__hosihikari_shim_handle, (void*)@event.Handle);
     }
 
     public int onLevelTickEnd(global::Hosihikari.Binding.Bedrock.Interop.Level arg0)
     {
-        return NativeMethods.TablePtr->C1.hs_method_2929b597((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_2929b597((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameTestLevelListener? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.GameTestLevelListener arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_9ac6c2e9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9ac6c2e9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class GameTestLevelListener : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ddd523dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ddd523dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

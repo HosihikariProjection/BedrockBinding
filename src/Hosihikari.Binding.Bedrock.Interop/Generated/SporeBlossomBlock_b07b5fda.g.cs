@@ -405,9 +405,9 @@ public sealed unsafe partial class SporeBlossomBlock : global::System.IDisposabl
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C4.hs_method_e1185700((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C4.hs_method_e1185700((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool canSurvive(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)

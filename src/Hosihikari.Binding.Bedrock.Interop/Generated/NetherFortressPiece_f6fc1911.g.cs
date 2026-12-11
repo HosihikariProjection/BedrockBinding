@@ -54,7 +54,7 @@ public sealed unsafe partial class NetherFortressPiece : global::System.IDisposa
 
     public static NetherFortressPiece? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b3c7bd6a();
+        var handle = NativeMethods.TablePtr->C3.hs_create_b3c7bd6a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class NetherFortressPiece : global::System.IDisposa
 
     public static NetherFortressPiece? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherFortressPiece arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_0d0ce7d8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_0d0ce7d8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class NetherFortressPiece : global::System.IDisposa
 
     public void addHardcodedSpawnAreas(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk chunk)
     {
-        NativeMethods.TablePtr->C2.hs_method_e3174d89((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
+        NativeMethods.TablePtr->C3.hs_method_e3174d89((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -100,37 +100,37 @@ public sealed unsafe partial class NetherFortressPiece : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocalRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a0c6a8e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a0c6a8e4((void*)__hosihikari_shim_handle);
     }
 
     public bool postProcess(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.BoundingBox chunkBB)
     {
-        return NativeMethods.TablePtr->C2.hs_method_3c732be4((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)random.Handle, (void*)chunkBB.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_3c732be4((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)random.Handle, (void*)chunkBB.Handle) != 0;
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoundingBox_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c04a833d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c04a833d((void*)__hosihikari_shim_handle);
     }
 
     public int mGenDepth
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d7bca9e6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d7bca9e6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d7bca9e6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d7bca9e6((void*)__hosihikari_shim_handle, value);
     }
 
     public int mOrientation
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cfed971e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_cfed971e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_cfed971e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_cfed971e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTerrainAdjustmentToken_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a4f03cb9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a4f03cb9((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -139,7 +139,7 @@ public sealed unsafe partial class NetherFortressPiece : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f6fc1911((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f6fc1911((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class FrozenOceanBuilderNoises : global::System.IDi
 
     public static FrozenOceanBuilderNoises? Create(global::Hosihikari.Binding.Bedrock.Interop.FrozenOceanBuilderNoises arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_fefa816f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_fefa816f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,25 +59,25 @@ public sealed unsafe partial class FrozenOceanBuilderNoises : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mIcebergPillarNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_05d7046f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_05d7046f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIcebergPillarRoofNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_67693256((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_67693256((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIcebergSurfaceNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7d65a85d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7d65a85d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandomFactory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bef9a5a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bef9a5a4((void*)__hosihikari_shim_handle);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class FrozenOceanBuilderNoises : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_14ca89fd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_14ca89fd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -474,9 +474,9 @@ public sealed unsafe partial class DetectorRailBlock : global::System.IDisposabl
         return NativeMethods.TablePtr->C1.hs_method_cd849447((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, direction) != 0;
     }
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C1.hs_method_147ab6d1((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C1.hs_method_147ab6d1((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

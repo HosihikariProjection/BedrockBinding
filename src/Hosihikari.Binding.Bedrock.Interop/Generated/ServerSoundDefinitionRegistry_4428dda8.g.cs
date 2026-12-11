@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerSoundDefinitionRegistry : global::Syste
 
     public static ServerSoundDefinitionRegistry? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1ac8fcd2();
+        var handle = NativeMethods.TablePtr->C4.hs_create_1ac8fcd2();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ServerSoundDefinitionRegistry : global::Syste
 
     public static ServerSoundDefinitionRegistry? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundDefinitionRegistry arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3b5e196a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3b5e196a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,18 +79,18 @@ public sealed unsafe partial class ServerSoundDefinitionRegistry : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb92808_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4f467a82((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4f467a82((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc6ff5f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1221266b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1221266b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerSoundDefinitionRegistry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundDefinitionRegistry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_6aa15e8f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6aa15e8f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -117,7 +117,7 @@ public sealed unsafe partial class ServerSoundDefinitionRegistry : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4428dda8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4428dda8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

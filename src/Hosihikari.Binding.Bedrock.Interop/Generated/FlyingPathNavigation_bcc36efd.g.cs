@@ -78,7 +78,7 @@ public sealed unsafe partial class FlyingPathNavigation : global::System.IDispos
 
     public static FlyingPathNavigation? Create(global::Hosihikari.Binding.Bedrock.Interop.FlyingPathNavigation arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_fd4e8db7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_fd4e8db7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class FlyingPathNavigation : global::System.IDispos
 
     public bool canUpdatePath(global::Hosihikari.Binding.Bedrock.Interop.Mob mob)
     {
-        return NativeMethods.TablePtr->C1.hs_method_35c547d2((void*)__hosihikari_shim_handle, (void*)mob.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_35c547d2((void*)__hosihikari_shim_handle, (void*)mob.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'Path' has no accessible destructor.", false)]
@@ -115,7 +115,7 @@ public sealed unsafe partial class FlyingPathNavigation : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec3? getTempMobPos(global::Hosihikari.Binding.Bedrock.Interop.Mob mob)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_654bc69d((void*)__hosihikari_shim_handle, (void*)mob.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_654bc69d((void*)__hosihikari_shim_handle, (void*)mob.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,39 +126,39 @@ public sealed unsafe partial class FlyingPathNavigation : global::System.IDispos
 
     public void initializeInternal(global::Hosihikari.Binding.Bedrock.Interop.Mob mob, global::Hosihikari.Binding.Bedrock.Interop.NavigationDescription? description)
     {
-        NativeMethods.TablePtr->C1.hs_method_bac36105((void*)__hosihikari_shim_handle, (void*)mob.Handle, (void*)(description?.Handle ?? 0));
+        NativeMethods.TablePtr->C2.hs_method_bac36105((void*)__hosihikari_shim_handle, (void*)mob.Handle, (void*)(description?.Handle ?? 0));
     }
 
     public bool mCanPathFromAir
     {
-        get => NativeMethods.TablePtr->C1.hs_get_da5a84bc((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_da5a84bc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_da5a84bc((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_da5a84bc((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mHadGravity
     {
-        get => NativeMethods.TablePtr->C1.hs_get_8d94f181((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_8d94f181((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_8d94f181((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_8d94f181((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMinWaypointRadius
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a6e41bd7((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C2.hs_get_a6e41bd7((void*)__hosihikari_shim_handle);
     }
 
     public void stop(global::Hosihikari.Binding.Bedrock.Interop.NavigationComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob)
     {
-        NativeMethods.TablePtr->C1.hs_method_6699ac1f((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
+        NativeMethods.TablePtr->C2.hs_method_6699ac1f((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
     }
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.NavigationComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob)
     {
-        NativeMethods.TablePtr->C1.hs_method_e7b700bd((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
+        NativeMethods.TablePtr->C2.hs_method_e7b700bd((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
     }
 
     public void updatePath(global::Hosihikari.Binding.Bedrock.Interop.NavigationComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob)
     {
-        NativeMethods.TablePtr->C1.hs_method_74416f49((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
+        NativeMethods.TablePtr->C2.hs_method_74416f49((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
     }
 
 
@@ -168,7 +168,7 @@ public sealed unsafe partial class FlyingPathNavigation : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_bcc36efd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_bcc36efd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

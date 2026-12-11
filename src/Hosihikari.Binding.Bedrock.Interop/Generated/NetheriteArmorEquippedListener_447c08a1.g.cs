@@ -50,7 +50,7 @@ public sealed unsafe partial class NetheriteArmorEquippedListener : global::Syst
 
     public static NetheriteArmorEquippedListener? Create(global::Hosihikari.Binding.Bedrock.Interop.NetheriteArmorEquippedListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_4d25af81((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_4d25af81((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class NetheriteArmorEquippedListener : global::Syst
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.ActorEquippedArmorEvent actorEquippedArmorEvent)
     {
-        return NativeMethods.TablePtr->C2.hs_method_522f3363((void*)__hosihikari_shim_handle, (void*)actorEquippedArmorEvent.Handle);
+        return NativeMethods.TablePtr->C3.hs_method_522f3363((void*)__hosihikari_shim_handle, (void*)actorEquippedArmorEvent.Handle);
     }
 
 
@@ -72,7 +72,7 @@ public sealed unsafe partial class NetheriteArmorEquippedListener : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_447c08a1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_447c08a1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

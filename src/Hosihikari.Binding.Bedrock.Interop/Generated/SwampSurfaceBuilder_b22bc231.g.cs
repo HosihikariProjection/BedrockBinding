@@ -66,7 +66,7 @@ public sealed unsafe partial class SwampSurfaceBuilder : global::System.IDisposa
 
     public static SwampSurfaceBuilder? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_f1f4f881();
+        var handle = NativeMethods.TablePtr->C5.hs_create_f1f4f881();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class SwampSurfaceBuilder : global::System.IDisposa
 
     public static SwampSurfaceBuilder? Create(global::Hosihikari.Binding.Bedrock.Interop.VanillaSurfaceBuilders.SwampSurfaceBuilder arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_c0cb83e3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_c0cb83e3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,44 +90,44 @@ public sealed unsafe partial class SwampSurfaceBuilder : global::System.IDisposa
 
     public void buildSurfaceAt(global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.GlobalParameters globalParams, global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.SurfaceBuilderParameters surfaceBuilderParams, global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.PerColumnParameters columnParams)
     {
-        NativeMethods.TablePtr->C4.hs_method_aa007d0a((void*)__hosihikari_shim_handle, (void*)globalParams.Handle, (void*)surfaceBuilderParams.Handle, (void*)columnParams.Handle);
+        NativeMethods.TablePtr->C5.hs_method_aa007d0a((void*)__hosihikari_shim_handle, (void*)globalParams.Handle, (void*)surfaceBuilderParams.Handle, (void*)columnParams.Handle);
     }
 
     public bool getUsesDepthValue()
     {
-        return NativeMethods.TablePtr->C4.hs_method_e1bd031a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_e1bd031a((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void initBiomeSurface(nint surfaceBuilderData)
     {
-        NativeMethods.TablePtr->C4.hs_method_0c868e66((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
+        NativeMethods.TablePtr->C5.hs_method_0c868e66((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
     }
 
     public void initBuilder(global::Hosihikari.Binding.Bedrock.Interop.LevelSeed64 levelSeed)
     {
-        NativeMethods.TablePtr->C4.hs_method_5dd6a214((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
+        NativeMethods.TablePtr->C5.hs_method_5dd6a214((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
     }
 
     public bool isBestBuilder(nint surfaceBuilderData)
     {
-        return NativeMethods.TablePtr->C4.hs_method_34a523bc((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_34a523bc((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPuddleNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6246a7e1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6246a7e1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWaterBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_08a55c48((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_08a55c48((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.VanillaSurfaceBuilders.SwampSurfaceBuilder? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.VanillaSurfaceBuilders.SwampSurfaceBuilder arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_16116254((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_16116254((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -143,7 +143,7 @@ public sealed unsafe partial class SwampSurfaceBuilder : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_b22bc231((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_b22bc231((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

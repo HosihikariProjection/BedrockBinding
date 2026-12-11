@@ -42,7 +42,7 @@ public sealed unsafe partial class LexicalToken : global::System.IDisposable
 
     public static LexicalToken? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_c47b9efd();
+        var handle = NativeMethods.TablePtr->C1.hs_create_c47b9efd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class LexicalToken : global::System.IDisposable
 
     public static LexicalToken? Create(global::Hosihikari.Binding.Bedrock.Interop.CommandRegistry_Nested.LexicalToken arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_a4030fe1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_a4030fe1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class LexicalToken : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentifierInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_1de102c4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_1de102c4((void*)__hosihikari_shim_handle);
     }
 
     public uint mLength
     {
-        get => NativeMethods.TablePtr->C0.hs_get_b8605edb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_b8605edb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_b8605edb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_b8605edb((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_f4423d20((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_f4423d20((void*)__hosihikari_shim_handle);
     }
 
     public nint mText
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_c5b57404((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_c5b57404((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_2b3aa62e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_2b3aa62e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -99,7 +99,7 @@ public sealed unsafe partial class LexicalToken : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.CommandRegistry_Nested.LexicalToken? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CommandRegistry_Nested.LexicalToken arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_8ba66f09((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_8ba66f09((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class LexicalToken : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_9ca47f8d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_9ca47f8d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

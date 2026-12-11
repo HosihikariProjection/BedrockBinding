@@ -43,7 +43,7 @@ public sealed unsafe partial class SetStewEffectFunction : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mPredicates_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ec8defb0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ec8defb0((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class SetStewEffectFunction : global::System.IDispo
 
     public static SetStewEffectFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.SetStewEffectFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4e07a95b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_4e07a95b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,12 +72,12 @@ public sealed unsafe partial class SetStewEffectFunction : global::System.IDispo
 
     public void apply26U6(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.LootTableContext context)
     {
-        NativeMethods.TablePtr->C3.hs_method_d6fc81a6((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)context.Handle);
+        NativeMethods.TablePtr->C4.hs_method_d6fc81a6((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)context.Handle);
     }
 
     public void applyPreVersion(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.LootTableContext context)
     {
-        NativeMethods.TablePtr->C3.hs_method_cee89a6e((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)context.Handle);
+        NativeMethods.TablePtr->C4.hs_method_cee89a6e((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)context.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -86,13 +86,13 @@ public sealed unsafe partial class SetStewEffectFunction : global::System.IDispo
 
     public int getFunctionType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_b147ebf1((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_b147ebf1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEffectIDs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7b47f9a7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7b47f9a7((void*)__hosihikari_shim_handle);
     }
 
 
@@ -102,7 +102,7 @@ public sealed unsafe partial class SetStewEffectFunction : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d35c478a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d35c478a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class CommandName : global::System.IDisposable
 
     public static CommandName? Create(global::Hosihikari.Binding.Bedrock.Interop.CommandName arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_05bf0384((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_05bf0384((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class CommandName : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint name_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_a7bc9ba5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_a7bc9ba5((void*)__hosihikari_shim_handle);
     }
 
     public bool showInAutoComplete
     {
-        get => NativeMethods.TablePtr->C0.hs_get_ebf1b463((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_ebf1b463((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_ebf1b463((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_ebf1b463((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class CommandName : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_24606eab((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_24606eab((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

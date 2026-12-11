@@ -42,7 +42,7 @@ public sealed unsafe partial class NpcGUIOffset : global::System.IDisposable
 
     public static NpcGUIOffset? Create(global::Hosihikari.Binding.Bedrock.Interop.NpcGUIOffset arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_4ff0eb92((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_4ff0eb92((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,19 +55,19 @@ public sealed unsafe partial class NpcGUIOffset : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5d194abc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5d194abc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScale_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a9f016c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a9f016c3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTranslation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_cb83af29((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb83af29((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class NpcGUIOffset : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_90e21a88((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_90e21a88((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

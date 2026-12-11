@@ -42,31 +42,31 @@ public sealed unsafe partial class GetSpawnPointCommand : global::System.IDispos
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C1.hs_get_e1e80c44((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_e1e80c44((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_e1e80c44((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_e1e80c44((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0d6db16a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0d6db16a((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a945fe4a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_a945fe4a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_a945fe4a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_a945fe4a((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7501e7ed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7501e7ed((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C1.hs_get_71e60b3b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_71e60b3b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_71e60b3b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_71e60b3b((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class GetSpawnPointCommand : global::System.IDispos
 
     public static GetSpawnPointCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.GetSpawnPointCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_dca5062a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_dca5062a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,13 +87,13 @@ public sealed unsafe partial class GetSpawnPointCommand : global::System.IDispos
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C1.hs_method_c8282e39((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C2.hs_method_c8282e39((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargets_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a2f2c59a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a2f2c59a((void*)__hosihikari_shim_handle);
     }
 
 
@@ -103,7 +103,7 @@ public sealed unsafe partial class GetSpawnPointCommand : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_53ec9c43((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_53ec9c43((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

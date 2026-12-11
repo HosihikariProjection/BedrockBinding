@@ -46,7 +46,7 @@ public sealed unsafe partial class INetherNetTransportInterfaceCallbacks : globa
 
     public static INetherNetTransportInterfaceCallbacks? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherNet.INetherNetTransportInterfaceCallbacks arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_4d53ab87((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_4d53ab87((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,17 +62,17 @@ public sealed unsafe partial class INetherNetTransportInterfaceCallbacks : globa
 
     public void OnDiscoveryResponse(global::Hosihikari.Binding.Bedrock.Interop.NetherNet.NetworkID networkID, nint pApplicationData, int size)
     {
-        NativeMethods.TablePtr->C2.hs_method_3182ee9c((void*)__hosihikari_shim_handle, (void*)networkID.Handle, (void*)pApplicationData, size);
+        NativeMethods.TablePtr->C3.hs_method_3182ee9c((void*)__hosihikari_shim_handle, (void*)networkID.Handle, (void*)pApplicationData, size);
     }
 
     public void OnSessionClose(global::Hosihikari.Binding.Bedrock.Interop.NetherNet.NetworkID networkID, ulong sessionId, int sessionError, global::Hosihikari.Binding.Bedrock.Interop.Json.Value summary)
     {
-        NativeMethods.TablePtr->C2.hs_method_0d7e469f((void*)__hosihikari_shim_handle, (void*)networkID.Handle, sessionId, sessionError, (void*)summary.Handle);
+        NativeMethods.TablePtr->C3.hs_method_0d7e469f((void*)__hosihikari_shim_handle, (void*)networkID.Handle, sessionId, sessionError, (void*)summary.Handle);
     }
 
     public void OnSessionGetConnectionFlags(global::Hosihikari.Binding.Bedrock.Interop.NetherNet.NetworkID arg0, nint arg1)
     {
-        NativeMethods.TablePtr->C2.hs_method_e9532fe2((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1);
+        NativeMethods.TablePtr->C3.hs_method_e9532fe2((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1);
     }
 
     public void OnSessionOpen(global::Hosihikari.Binding.Bedrock.Interop.NetherNet.NetworkID networkID, ulong sessionId, string assertion, bool isLan)
@@ -90,7 +90,7 @@ public sealed unsafe partial class INetherNetTransportInterfaceCallbacks : globa
         global::System.Text.Encoding.UTF8.GetBytes(assertion, __hs_stringBytes2);
         fixed (byte* __hs_stringData2 = __hs_stringBytes2)
         {
-            NativeMethods.TablePtr->C2.hs_method_fe411884((void*)__hosihikari_shim_handle, (void*)networkID.Handle, sessionId, __hs_stringData2, (nuint)__hs_stringByteCount2, isLan);
+            NativeMethods.TablePtr->C3.hs_method_fe411884((void*)__hosihikari_shim_handle, (void*)networkID.Handle, sessionId, __hs_stringData2, (nuint)__hs_stringByteCount2, isLan);
         }
     }
 
@@ -104,7 +104,7 @@ public sealed unsafe partial class INetherNetTransportInterfaceCallbacks : globa
 
     public void OnSpopViolation()
     {
-        NativeMethods.TablePtr->C2.hs_method_69fecc8f((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_69fecc8f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -114,7 +114,7 @@ public sealed unsafe partial class INetherNetTransportInterfaceCallbacks : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_1ebd8f8f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_1ebd8f8f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

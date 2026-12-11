@@ -46,7 +46,7 @@ public sealed unsafe partial class CommandPropertyBag : global::System.IDisposab
 
     public static CommandPropertyBag? Create(global::Hosihikari.Binding.Bedrock.Interop.CommandPropertyBag arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_080f95e1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_080f95e1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,14 +67,14 @@ public sealed unsafe partial class CommandPropertyBag : global::System.IDisposab
 
     public int mChangeVersion
     {
-        get => NativeMethods.TablePtr->C0.hs_get_b753c72a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_b753c72a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_b753c72a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_b753c72a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mJsonValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_9aed4c8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_9aed4c8b((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -83,7 +83,7 @@ public sealed unsafe partial class CommandPropertyBag : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_1e42bcba((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_1e42bcba((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

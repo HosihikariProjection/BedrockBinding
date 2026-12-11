@@ -42,7 +42,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.Json.Value value)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_2af7478f((void*)__hosihikari_shim_handle, (void*)value.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2af7478f((void*)__hosihikari_shim_handle, (void*)value.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(str, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_e724ca73((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e724ca73((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
 
     public static NetworkID? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_8de55ef9();
+        var handle = NativeMethods.TablePtr->C3.hs_create_8de55ef9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
 
     public static NetworkID? Create(global::Hosihikari.Binding.Bedrock.Interop.Json.Value value)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b3afd972((void*)value.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_b3afd972((void*)value.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(str, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var handle = NativeMethods.TablePtr->C2.hs_create_09010b49(__hs_stringData0, (nuint)__hs_stringByteCount0);
+            var handle = NativeMethods.TablePtr->C3.hs_create_09010b49(__hs_stringData0, (nuint)__hs_stringByteCount0);
             if (handle == null)
             {
                 NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C2.hs_method_91c65c58((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_91c65c58((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the return type needs a generated C++ type.", false)]
@@ -141,7 +141,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
 
     public string toString()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_8c2db37b((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_8c2db37b((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -151,7 +151,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_5d142161((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_5d142161((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

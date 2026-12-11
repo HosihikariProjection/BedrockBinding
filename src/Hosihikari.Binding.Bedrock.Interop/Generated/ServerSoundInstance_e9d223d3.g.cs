@@ -50,7 +50,7 @@ public sealed unsafe partial class ServerSoundInstance : global::System.IDisposa
 
     public static ServerSoundInstance? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7bd740b5();
+        var handle = NativeMethods.TablePtr->C4.hs_create_7bd740b5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ServerSoundInstance : global::System.IDisposa
 
     public static ServerSoundInstance? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundInstance arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f0b22c5c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f0b22c5c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,43 +83,43 @@ public sealed unsafe partial class ServerSoundInstance : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1ca53f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6a822619((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6a822619((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2dc8a9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f556ce77((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f556ce77((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk337e6c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4ac40511((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4ac40511((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk34c084_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_81cf5fd2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_81cf5fd2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk596b51_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb44bab1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cb44bab1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9cc9d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c75642a6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c75642a6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkabe83e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_51a86c8e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_51a86c8e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -128,7 +128,7 @@ public sealed unsafe partial class ServerSoundInstance : global::System.IDisposa
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerSoundInstance? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundInstance arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7e889c97((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7e889c97((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -168,7 +168,7 @@ public sealed unsafe partial class ServerSoundInstance : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e9d223d3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e9d223d3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

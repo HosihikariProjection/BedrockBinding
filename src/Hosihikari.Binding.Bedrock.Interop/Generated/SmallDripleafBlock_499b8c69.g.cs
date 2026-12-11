@@ -549,9 +549,9 @@ public sealed unsafe partial class SmallDripleafBlock : global::System.IDisposab
     public static void placeUpperBlock(nint region, nint pos, int updateFlags) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C4.hs_method_ea647e87((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C4.hs_method_ea647e87((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

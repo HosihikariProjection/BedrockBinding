@@ -70,7 +70,7 @@ public sealed unsafe partial class DelegatingRandom : global::System.IDisposable
 
     public static DelegatingRandom? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_359a9261();
+        var handle = NativeMethods.TablePtr->C3.hs_create_359a9261();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class DelegatingRandom : global::System.IDisposable
 
     public static DelegatingRandom? Create(global::Hosihikari.Binding.Bedrock.Interop.NoiseUtils.DelegatingRandom arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f6bdebec((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_f6bdebec((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,53 +94,53 @@ public sealed unsafe partial class DelegatingRandom : global::System.IDisposable
 
     public void consumeCount(uint count)
     {
-        NativeMethods.TablePtr->C2.hs_method_f1f54a82((void*)__hosihikari_shim_handle, count);
+        NativeMethods.TablePtr->C3.hs_method_f1f54a82((void*)__hosihikari_shim_handle, count);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandom_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8a59791e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8a59791e((void*)__hosihikari_shim_handle);
     }
 
     public bool nextBoolean()
     {
-        return NativeMethods.TablePtr->C2.hs_method_b19555be((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_b19555be((void*)__hosihikari_shim_handle) != 0;
     }
 
     public double nextDouble()
     {
-        return NativeMethods.TablePtr->C2.hs_method_4490024d((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_4490024d((void*)__hosihikari_shim_handle);
     }
 
     public float nextFloat()
     {
-        return NativeMethods.TablePtr->C2.hs_method_ff548f9a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_ff548f9a((void*)__hosihikari_shim_handle);
     }
 
     public double nextGaussianDouble()
     {
-        return NativeMethods.TablePtr->C2.hs_method_fe16eee2((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_fe16eee2((void*)__hosihikari_shim_handle);
     }
 
     public int nextInt()
     {
-        return NativeMethods.TablePtr->C2.hs_method_1929332a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_1929332a((void*)__hosihikari_shim_handle);
     }
 
     public int nextInt(int bound)
     {
-        return NativeMethods.TablePtr->C2.hs_method_8bb8eb4a((void*)__hosihikari_shim_handle, bound);
+        return NativeMethods.TablePtr->C3.hs_method_8bb8eb4a((void*)__hosihikari_shim_handle, bound);
     }
 
     public long nextLong()
     {
-        return NativeMethods.TablePtr->C2.hs_method_9072a347((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_9072a347((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NoiseUtils.DelegatingRandom? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NoiseUtils.DelegatingRandom arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d212b716((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d212b716((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -156,7 +156,7 @@ public sealed unsafe partial class DelegatingRandom : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_d5a297a2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_d5a297a2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

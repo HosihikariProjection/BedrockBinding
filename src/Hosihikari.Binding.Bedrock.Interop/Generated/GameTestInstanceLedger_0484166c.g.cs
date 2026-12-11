@@ -54,7 +54,7 @@ public sealed unsafe partial class GameTestInstanceLedger : global::System.IDisp
 
     public static GameTestInstanceLedger? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_0eef63d3();
+        var handle = NativeMethods.TablePtr->C2.hs_create_0eef63d3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class GameTestInstanceLedger : global::System.IDisp
 
     public static GameTestInstanceLedger? Create(global::Hosihikari.Binding.Bedrock.Interop.GameTestInstanceLedger arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_4e34d861((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_4e34d861((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,23 +83,23 @@ public sealed unsafe partial class GameTestInstanceLedger : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk275e5b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7a9ab8a2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7a9ab8a2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2c9656_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_abed1934((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_abed1934((void*)__hosihikari_shim_handle);
     }
 
     public void onTestStructureLoaded(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance testInstance)
     {
-        NativeMethods.TablePtr->C1.hs_method_00c9a1c7((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
+        NativeMethods.TablePtr->C2.hs_method_00c9a1c7((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameTestInstanceLedger? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.GameTestInstanceLedger arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b2b6cfbb((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b2b6cfbb((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class GameTestInstanceLedger : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0484166c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0484166c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -427,9 +427,9 @@ public sealed unsafe partial class RedStoneOreBlock : global::System.IDisposable
         NativeMethods.TablePtr->C3.hs_method_445e406e((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C3.hs_method_e5943140((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C3.hs_method_e5943140((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? arg1)

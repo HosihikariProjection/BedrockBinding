@@ -42,7 +42,7 @@ public sealed unsafe partial class BlockRef : global::System.IDisposable
 
     public static BlockRef? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Brain.BlockRef arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b9789bf7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b9789bf7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,19 +54,19 @@ public sealed unsafe partial class BlockRef : global::System.IDisposable
 
     public nint mBlock
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9e70b346((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9e70b346((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_04d555e3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_04d555e3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cca5cdbf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cca5cdbf((void*)__hosihikari_shim_handle);
     }
 
 
@@ -76,7 +76,7 @@ public sealed unsafe partial class BlockRef : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_82b7090f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_82b7090f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

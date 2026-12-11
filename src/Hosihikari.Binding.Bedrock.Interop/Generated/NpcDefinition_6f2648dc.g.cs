@@ -42,7 +42,7 @@ public sealed unsafe partial class NpcDefinition : global::System.IDisposable
 
     public static NpcDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.NpcDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_01666db3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_01666db3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class NpcDefinition : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mNPCData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c4ff4e28((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c4ff4e28((void*)__hosihikari_shim_handle);
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class NpcDefinition : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_6f2648dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_6f2648dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class GameTestResultsPacketPayload : global::System
 
     public static GameTestResultsPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_82e845b6();
+        var handle = NativeMethods.TablePtr->C2.hs_create_82e845b6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class GameTestResultsPacketPayload : global::System
 
     public static GameTestResultsPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.GameTestResultsPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_16f3feba((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_16f3feba((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,19 +75,19 @@ public sealed unsafe partial class GameTestResultsPacketPayload : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mError_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_623d7962((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_623d7962((void*)__hosihikari_shim_handle);
     }
 
     public bool mSucceeded
     {
-        get => NativeMethods.TablePtr->C1.hs_get_416e31be((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_416e31be((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_416e31be((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_416e31be((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTestName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3c488760((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3c488760((void*)__hosihikari_shim_handle);
     }
 
 
@@ -97,7 +97,7 @@ public sealed unsafe partial class GameTestResultsPacketPayload : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_9ee6e222((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_9ee6e222((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

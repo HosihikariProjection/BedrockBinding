@@ -459,9 +459,9 @@ public sealed unsafe partial class RedStoneWireBlock : global::System.IDisposabl
     public static RedStoneWireBlock Create(nint nameId, int id, int connectionUpdateFlags) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _onRedstoneUpdate(nint blockEvent)
+    public void _onRedstoneUpdate(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockRedstoneUpdateEvent blockEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_9efe2748((void*)__hosihikari_shim_handle, (void*)blockEvent);
+        NativeMethods.TablePtr->C3.hs_method_9efe2748((void*)__hosihikari_shim_handle, (void*)blockEvent.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -472,9 +472,9 @@ public sealed unsafe partial class RedStoneWireBlock : global::System.IDisposabl
     public void _updateIndirectConnectionShapes(nint region, nint pos, bool isBeingRemoved) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C3.hs_method_31d1298d((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C3.hs_method_31d1298d((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? arg1)
@@ -568,9 +568,9 @@ public sealed unsafe partial class RedStoneWireBlock : global::System.IDisposabl
         return NativeMethods.TablePtr->C3.hs_method_d118e210((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, direction) != 0;
     }
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_d6f7e459((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C3.hs_method_d6f7e459((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
     public void updateConnectionShape(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)

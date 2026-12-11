@@ -425,9 +425,9 @@ public sealed unsafe partial class RespawnAnchorBlock : global::System.IDisposab
     public static bool addItem(nint item, nint region, nint block, nint pos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C3.hs_method_5b127b45((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C3.hs_method_5b127b45((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool canSpawnAt(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
@@ -475,9 +475,9 @@ public sealed unsafe partial class RespawnAnchorBlock : global::System.IDisposab
     public void onPlace(nint eventData) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void use(nint eventData)
+    public void use(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_695c4c6f((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C3.hs_method_695c4c6f((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

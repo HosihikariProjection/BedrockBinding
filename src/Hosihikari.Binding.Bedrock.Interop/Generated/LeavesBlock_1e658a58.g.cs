@@ -454,9 +454,9 @@ public sealed unsafe partial class LeavesBlock : global::System.IDisposable
     public static LeavesBlock Create(nint nameId, int id, nint sapling, nint particleParams) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTick(nint tickData)
+    public void animateTick(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C2.hs_method_3d41923c((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C2.hs_method_3d41923c((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool breaksFallingBlocks(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion version)

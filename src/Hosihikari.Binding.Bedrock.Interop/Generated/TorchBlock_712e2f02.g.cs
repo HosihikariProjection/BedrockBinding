@@ -430,9 +430,9 @@ public sealed unsafe partial class TorchBlock : global::System.IDisposable
         NativeMethods.TablePtr->C4.hs_method_a365fd68((void*)__hosihikari_shim_handle, (void*)experiments.Handle);
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C4.hs_method_0a56721b((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C4.hs_method_0a56721b((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

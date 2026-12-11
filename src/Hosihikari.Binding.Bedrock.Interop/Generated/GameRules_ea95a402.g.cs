@@ -43,7 +43,7 @@ public sealed unsafe partial class GameRules : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e0f7a4a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e0f7a4a4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -84,7 +84,7 @@ public sealed unsafe partial class GameRules : global::System.IDisposable
 
     public void _registerRules()
     {
-        NativeMethods.TablePtr->C1.hs_method_f83f1429((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_f83f1429((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -101,25 +101,25 @@ public sealed unsafe partial class GameRules : global::System.IDisposable
 
     public bool getBool(global::Hosihikari.Binding.Bedrock.Interop.GameRuleId ruleType, bool defaultValue)
     {
-        return NativeMethods.TablePtr->C1.hs_method_10865c7c((void*)__hosihikari_shim_handle, (void*)ruleType.Handle, defaultValue) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_10865c7c((void*)__hosihikari_shim_handle, (void*)ruleType.Handle, defaultValue) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGameRuleChangePublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7143a73c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7143a73c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGameRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6c5130d0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6c5130d0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWorldPolicies_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_283b92bf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_283b92bf((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -141,7 +141,7 @@ public sealed unsafe partial class GameRules : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_ea95a402((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_ea95a402((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

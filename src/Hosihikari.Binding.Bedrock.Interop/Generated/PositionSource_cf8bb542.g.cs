@@ -42,7 +42,7 @@ public sealed unsafe partial class PositionSource : global::System.IDisposable
 
     public static PositionSource? Create(global::Hosihikari.Binding.Bedrock.Interop.GameEvents.PositionSource arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_f56649ff((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_f56649ff((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class PositionSource : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mVariant_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ff3b7386((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ff3b7386((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -69,7 +69,7 @@ public sealed unsafe partial class PositionSource : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_cf8bb542((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_cf8bb542((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ReplacementResults : global::System.IDisposab
 
     public static ReplacementResults? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_cb0e076f();
+        var handle = NativeMethods.TablePtr->C5.hs_create_cb0e076f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ReplacementResults : global::System.IDisposab
 
     public static ReplacementResults? Create(global::Hosihikari.Binding.Bedrock.Interop.Util.ReplacementResults arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_8325b12e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_8325b12e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class ReplacementResults : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3dbdc9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_bba5c0c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_bba5c0c6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk949692_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8e52686f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8e52686f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkafc55d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_847f424d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_847f424d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkba8f31_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6131dfc3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6131dfc3((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Util.ReplacementResults? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Util.ReplacementResults arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_18d2dc96((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_18d2dc96((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class ReplacementResults : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_815ac03f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_815ac03f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

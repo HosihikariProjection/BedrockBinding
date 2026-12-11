@@ -405,9 +405,9 @@ public sealed unsafe partial class MagmaBlock : global::System.IDisposable
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C2.hs_method_596d2ff8((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C2.hs_method_596d2ff8((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Brightness? getEmissiveBrightness(global::Hosihikari.Binding.Bedrock.Interop.Block arg0)

@@ -42,7 +42,7 @@ public sealed unsafe partial class NpcRequestPacketPayload : global::System.IDis
 
     public static NpcRequestPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_32933e8d();
+        var handle = NativeMethods.TablePtr->C3.hs_create_32933e8d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NpcRequestPacketPayload : global::System.IDis
 
     public static NpcRequestPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.NpcRequestPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_40a025a1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_40a025a1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,32 +66,32 @@ public sealed unsafe partial class NpcRequestPacketPayload : global::System.IDis
 
     public byte mActionIndex
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9f2890d3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_9f2890d3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9f2890d3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_9f2890d3((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b06bff18((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b06bff18((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_cf1d56c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_cf1d56c2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSceneName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d6217ad1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d6217ad1((void*)__hosihikari_shim_handle);
     }
 
     public byte mType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_5fcfb321((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_5fcfb321((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_5fcfb321((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_5fcfb321((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class NpcRequestPacketPayload : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e85a5de4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e85a5de4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class VaultConfig : global::System.IDisposable
 
     public static VaultConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.VaultBlockActor_Nested.VaultConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_28167544((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_28167544((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,32 +54,32 @@ public sealed unsafe partial class VaultConfig : global::System.IDisposable
 
     public float activationRange
     {
-        get => NativeMethods.TablePtr->C4.hs_get_bb6dc1b9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_bb6dc1b9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_bb6dc1b9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_bb6dc1b9((void*)__hosihikari_shim_handle, value);
     }
 
     public float deactivationRange
     {
-        get => NativeMethods.TablePtr->C4.hs_get_193ea813((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_193ea813((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_193ea813((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_193ea813((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint keyItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5c60259d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5c60259d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint lootTable_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_910bfb48((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_910bfb48((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint overrideLootTableToDisplay_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f995e78e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f995e78e((void*)__hosihikari_shim_handle);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class VaultConfig : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_8ab0e4d0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_8ab0e4d0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

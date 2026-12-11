@@ -54,7 +54,7 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.Item? _eatItem(global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Actor actor, global::Hosihikari.Binding.Bedrock.Interop.Level level)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_aaa3ae5f((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)actor.Handle, (void*)level.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_aaa3ae5f((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)actor.Handle, (void*)level.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,12 +73,12 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
 
     public void _use(nint result, global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Player player, byte handSlot)
     {
-        NativeMethods.TablePtr->C1.hs_method_24717896((void*)__hosihikari_shim_handle, (void*)result, (void*)instance.Handle, (void*)player.Handle, handSlot);
+        NativeMethods.TablePtr->C2.hs_method_24717896((void*)__hosihikari_shim_handle, (void*)result, (void*)instance.Handle, (void*)player.Handle, handSlot);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Item? _useTimeDepleted(nint itemUseMethod, global::Hosihikari.Binding.Bedrock.Interop.ItemStack initialInstance, global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.Level level)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_64dcae53((void*)__hosihikari_shim_handle, (void*)itemUseMethod, (void*)initialInstance.Handle, (void*)instance.Handle, (void*)player.Handle, (void*)level.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_64dcae53((void*)__hosihikari_shim_handle, (void*)itemUseMethod, (void*)initialInstance.Handle, (void*)instance.Handle, (void*)player.Handle, (void*)level.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
 
     public static FoodItemComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_df634229();
+        var handle = NativeMethods.TablePtr->C2.hs_create_df634229();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -113,7 +113,7 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
 
     public void _initializeComponent(global::Hosihikari.Binding.Bedrock.Interop.ComponentItem owner)
     {
-        NativeMethods.TablePtr->C1.hs_method_511f56a6((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C2.hs_method_511f56a6((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -122,12 +122,12 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
 
     public bool canAlwaysEat()
     {
-        return NativeMethods.TablePtr->C1.hs_method_fb3fdee0((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_fb3fdee0((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Item? eatItem(global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Actor actor, global::Hosihikari.Binding.Bedrock.Interop.Level level)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_dd9393f9((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)actor.Handle, (void*)level.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_dd9393f9((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)actor.Handle, (void*)level.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,64 +138,64 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
 
     public int getNutrition()
     {
-        return NativeMethods.TablePtr->C1.hs_method_39155e8d((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_39155e8d((void*)__hosihikari_shim_handle);
     }
 
     public float getSaturationModifier()
     {
-        return NativeMethods.TablePtr->C1.hs_method_b4e9a6e4((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_b4e9a6e4((void*)__hosihikari_shim_handle);
     }
 
     public bool mCanAlwaysEat
     {
-        get => NativeMethods.TablePtr->C1.hs_get_ad48f1b0((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_ad48f1b0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_ad48f1b0((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_ad48f1b0((void*)__hosihikari_shim_handle, value);
     }
 
     public int mNutrition
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c469c1a2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_c469c1a2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c469c1a2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_c469c1a2((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnConsumePublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_24ed7228((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_24ed7228((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnUseSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2c3c3b8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2c3c3b8b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnUseTimeDepletedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_520899e8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_520899e8((void*)__hosihikari_shim_handle);
     }
 
     public float mSaturationModifier
     {
-        get => NativeMethods.TablePtr->C1.hs_get_ecd9c5af((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_ecd9c5af((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_ecd9c5af((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_ecd9c5af((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUsingConvertsTo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_19f4be3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_19f4be3c((void*)__hosihikari_shim_handle);
     }
 
     public void use(nint result, global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Player player, byte handSlot)
     {
-        NativeMethods.TablePtr->C1.hs_method_bd025458((void*)__hosihikari_shim_handle, (void*)result, (void*)instance.Handle, (void*)player.Handle, handSlot);
+        NativeMethods.TablePtr->C2.hs_method_bd025458((void*)__hosihikari_shim_handle, (void*)result, (void*)instance.Handle, (void*)player.Handle, handSlot);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Item? useTimeDepleted(nint itemUseMethod, global::Hosihikari.Binding.Bedrock.Interop.ItemStack initialInstance, global::Hosihikari.Binding.Bedrock.Interop.ItemStack instance, global::Hosihikari.Binding.Bedrock.Interop.Player player, global::Hosihikari.Binding.Bedrock.Interop.Level level)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e186403f((void*)__hosihikari_shim_handle, (void*)itemUseMethod, (void*)initialInstance.Handle, (void*)instance.Handle, (void*)player.Handle, (void*)level.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_e186403f((void*)__hosihikari_shim_handle, (void*)itemUseMethod, (void*)initialInstance.Handle, (void*)instance.Handle, (void*)player.Handle, (void*)level.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -207,8 +207,8 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0a8d18d9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_0a8d18d9((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0a8d18d9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_0a8d18d9((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -217,7 +217,7 @@ public sealed unsafe partial class FoodItemComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_00fbbd54((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_00fbbd54((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

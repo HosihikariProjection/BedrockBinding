@@ -533,9 +533,9 @@ public sealed unsafe partial class SeaPickleBlock : global::System.IDisposable
     public void randomTick(nint eventData) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_34f959ad((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C3.hs_method_34f959ad((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

@@ -42,7 +42,7 @@ public sealed unsafe partial class VanillaVillageJigsawStructures : global::Syst
 
     public static void initialize(global::Hosihikari.Binding.Abi.SharedHandle? manager, global::Hosihikari.Binding.Bedrock.Interop.FeatureRegistry featureRegistry, global::Hosihikari.Binding.Bedrock.Interop.JigsawStructureRegistry registry)
     {
-        NativeMethods.TablePtr->C4.hs_method_3cc82b7e(manager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)featureRegistry.Handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_3cc82b7e(manager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)featureRegistry.Handle, (void*)registry.Handle);
     }
 
     public void Dispose()
@@ -51,7 +51,7 @@ public sealed unsafe partial class VanillaVillageJigsawStructures : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_a444fa6b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_a444fa6b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

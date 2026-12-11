@@ -404,9 +404,9 @@ public sealed unsafe partial class CopperTrapDoorBlock : global::System.IDisposa
         NativeMethods.TablePtr->C1.hs_method_c4cf53eb((void*)__hosihikari_shim_handle, (void*)experiments.Handle);
     }
 
-    public void _useTrapDoor(nint eventData)
+    public void _useTrapDoor(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C1.hs_method_65f2390c((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C1.hs_method_65f2390c((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

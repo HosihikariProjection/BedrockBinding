@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerSupportedAuthenticationTypes : global::
 
     public static ServerSupportedAuthenticationTypes? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8d06f4e4();
+        var handle = NativeMethods.TablePtr->C4.hs_create_8d06f4e4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ServerSupportedAuthenticationTypes : global::
 
     public static ServerSupportedAuthenticationTypes? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerSupportedAuthenticationTypes arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f444f38e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f444f38e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class ServerSupportedAuthenticationTypes : global::
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9a6939_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b071c756((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b071c756((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf62aa6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a21e73b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a21e73b4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerSupportedAuthenticationTypes? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerSupportedAuthenticationTypes arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5e7261d9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5e7261d9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class ServerSupportedAuthenticationTypes : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3b6ea409((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3b6ea409((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

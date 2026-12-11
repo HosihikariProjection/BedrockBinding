@@ -42,7 +42,7 @@ public sealed unsafe partial class TextureSelector : global::System.IDisposable
 
     public static TextureSelector? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerWaypoint_Nested.TextureSelector arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fd23589b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_fd23589b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class TextureSelector : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextures_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e9dff63e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e9dff63e((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class TextureSelector : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_af59d5da((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_af59d5da((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

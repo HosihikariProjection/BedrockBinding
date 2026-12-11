@@ -42,7 +42,7 @@ public sealed unsafe partial class UriListener : global::System.IDisposable
 
     public static UriListener? Create(global::Hosihikari.Binding.Bedrock.Interop.UriListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4fb52312((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4fb52312((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,17 +54,17 @@ public sealed unsafe partial class UriListener : global::System.IDisposable
 
     public void executeStartupUris()
     {
-        NativeMethods.TablePtr->C4.hs_method_a4e46c04((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_a4e46c04((void*)__hosihikari_shim_handle);
     }
 
     public void onUri(nint uri)
     {
-        NativeMethods.TablePtr->C4.hs_method_c99bcb97((void*)__hosihikari_shim_handle, (void*)uri);
+        NativeMethods.TablePtr->C5.hs_method_c99bcb97((void*)__hosihikari_shim_handle, (void*)uri);
     }
 
     public void tick()
     {
-        NativeMethods.TablePtr->C4.hs_method_69cb7e52((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_69cb7e52((void*)__hosihikari_shim_handle);
     }
 
 
@@ -74,7 +74,7 @@ public sealed unsafe partial class UriListener : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_08af8968((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_08af8968((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

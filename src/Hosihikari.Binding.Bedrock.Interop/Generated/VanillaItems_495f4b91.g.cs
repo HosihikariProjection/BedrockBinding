@@ -42,17 +42,17 @@ public sealed unsafe partial class VanillaItems : global::System.IDisposable
 
     public static void registerHardCodedItemTags(global::Hosihikari.Binding.Bedrock.Interop.ItemRegistryRef itemRegistry)
     {
-        NativeMethods.TablePtr->C4.hs_method_a5c5de94((void*)itemRegistry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_a5c5de94((void*)itemRegistry.Handle);
     }
 
     public static void registerItems(global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx ctx, global::Hosihikari.Binding.Bedrock.Interop.ItemRegistryRef itemRegistry, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion baseGameVersion, global::Hosihikari.Binding.Bedrock.Interop.Experiments experiments, global::Hosihikari.Binding.Bedrock.Interop.IEducationOptions educationOptions)
     {
-        NativeMethods.TablePtr->C4.hs_method_1dba984d((void*)ctx.Handle, (void*)itemRegistry.Handle, (void*)baseGameVersion.Handle, (void*)experiments.Handle, (void*)educationOptions.Handle);
+        NativeMethods.TablePtr->C5.hs_method_1dba984d((void*)ctx.Handle, (void*)itemRegistry.Handle, (void*)baseGameVersion.Handle, (void*)experiments.Handle, (void*)educationOptions.Handle);
     }
 
     public static void serverInitCreativeItemsCallback(global::Hosihikari.Binding.Bedrock.Interop.ItemRegistryRef itemRegistry, global::Hosihikari.Binding.Bedrock.Interop.BlockDefinitionGroup blockDefinitionGroup, global::Hosihikari.Binding.Bedrock.Interop.CreativeItemRegistry? creativeItemRegistry, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion worldVersion, global::Hosihikari.Binding.Bedrock.Interop.Experiments experiments, global::Hosihikari.Binding.Bedrock.Interop.ResourcePackManager resourcePackManager, global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx ctx, global::Hosihikari.Binding.Abi.SharedHandle? validator, global::Hosihikari.Binding.Bedrock.Interop.IMinecraftEventing eventing, global::Hosihikari.Binding.Bedrock.Interop.IEducationOptions educationOptions)
     {
-        NativeMethods.TablePtr->C4.hs_method_209c4ec0((void*)itemRegistry.Handle, (void*)blockDefinitionGroup.Handle, (void*)(creativeItemRegistry?.Handle ?? 0), (void*)worldVersion.Handle, (void*)experiments.Handle, (void*)resourcePackManager.Handle, (void*)ctx.Handle, validator?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)eventing.Handle, (void*)educationOptions.Handle);
+        NativeMethods.TablePtr->C5.hs_method_209c4ec0((void*)itemRegistry.Handle, (void*)blockDefinitionGroup.Handle, (void*)(creativeItemRegistry?.Handle ?? 0), (void*)worldVersion.Handle, (void*)experiments.Handle, (void*)resourcePackManager.Handle, (void*)ctx.Handle, validator?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)eventing.Handle, (void*)educationOptions.Handle);
     }
 
     public void Dispose()
@@ -61,7 +61,7 @@ public sealed unsafe partial class VanillaItems : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_495f4b91((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_495f4b91((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class NullLogger : global::System.IDisposable
 
     public void Logv(nint format, nint ap)
     {
-        NativeMethods.TablePtr->C2.hs_method_8ce83988((void*)__hosihikari_shim_handle, (void*)format, (void*)ap);
+        NativeMethods.TablePtr->C3.hs_method_8ce83988((void*)__hosihikari_shim_handle, (void*)format, (void*)ap);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class NullLogger : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_dd0d558b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_dd0d558b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

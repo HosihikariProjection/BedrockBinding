@@ -42,7 +42,7 @@ public sealed unsafe partial class RenderDescription : global::System.IDisposabl
 
     public static RenderDescription? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7b9d49bf();
+        var handle = NativeMethods.TablePtr->C4.hs_create_7b9d49bf();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class RenderDescription : global::System.IDisposabl
 
     public static RenderDescription? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Beta.AtomicClientEntity.RenderDescription arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ef51e62f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ef51e62f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,54 +67,54 @@ public sealed unsafe partial class RenderDescription : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mAnimations_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ed08f6a8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ed08f6a8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGeometry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fe73eb9f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fe73eb9f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaterials_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb39ce9e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cb39ce9e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParticleEffects_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d7cd99a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d7cd99a1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRenderControllers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_98731f7a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_98731f7a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScripts_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c29ce80d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c29ce80d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSoundEffects_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b56dfaf8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b56dfaf8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextures_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_232534de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_232534de((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Beta.AtomicClientEntity.RenderDescription? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Beta.AtomicClientEntity.RenderDescription arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_48c13ac8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_48c13ac8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -130,7 +130,7 @@ public sealed unsafe partial class RenderDescription : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2e287b2f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2e287b2f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ThreadData : global::System.IDisposable
 
     public static ThreadData? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherGenerator_Nested.ThreadData arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_2e7f1fa1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_2e7f1fa1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class ThreadData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint blockBuffer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_90edb340((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_90edb340((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint random_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_dd3bc5d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_dd3bc5d4((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ThreadData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_99480ff9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_99480ff9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

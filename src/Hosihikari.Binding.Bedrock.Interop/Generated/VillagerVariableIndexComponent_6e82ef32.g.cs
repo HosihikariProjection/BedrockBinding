@@ -42,8 +42,8 @@ public sealed unsafe partial class VillagerVariableIndexComponent : global::Syst
 
     public ushort mRaiseArms
     {
-        get => NativeMethods.TablePtr->C4.hs_get_aff9c30e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_aff9c30e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_aff9c30e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_aff9c30e((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class VillagerVariableIndexComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_6e82ef32((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_6e82ef32((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

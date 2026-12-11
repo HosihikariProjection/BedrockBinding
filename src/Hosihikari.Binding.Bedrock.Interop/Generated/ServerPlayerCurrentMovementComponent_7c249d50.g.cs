@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerPlayerCurrentMovementComponent : global
 
     public static ServerPlayerCurrentMovementComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerPlayerCurrentMovementComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4d7fe783((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_4d7fe783((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,31 +55,31 @@ public sealed unsafe partial class ServerPlayerCurrentMovementComponent : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mCurrentUpdate_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_252faef1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_252faef1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNewRotation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bfc43537((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bfc43537((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOldPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7cfcf463((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7cfcf463((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPrevRotation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c4b47d8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c4b47d8b((void*)__hosihikari_shim_handle);
     }
 
     public bool mShouldCorrectForSneaking
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d49a94ee((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_d49a94ee((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d49a94ee((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_d49a94ee((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class ServerPlayerCurrentMovementComponent : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7c249d50((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7c249d50((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

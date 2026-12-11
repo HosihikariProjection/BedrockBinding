@@ -42,7 +42,7 @@ public sealed unsafe partial class NetworkStatus : global::System.IDisposable
 
     public static NetworkStatus? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkPeer_Nested.NetworkStatus arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_744696bf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_744696bf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,68 +54,68 @@ public sealed unsafe partial class NetworkStatus : global::System.IDisposable
 
     public int mApproximateMaxBps
     {
-        get => NativeMethods.TablePtr->C2.hs_get_2db6c31f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_2db6c31f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_2db6c31f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_2db6c31f((void*)__hosihikari_shim_handle, value);
     }
 
     public float mAveragePacketLoss
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ccb20cbd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_ccb20cbd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ccb20cbd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_ccb20cbd((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAveragePing_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5c7ab739((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5c7ab739((void*)__hosihikari_shim_handle);
     }
 
     public ulong mCurrentBytesSendBuffer
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e8d6351a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_e8d6351a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_e8d6351a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_e8d6351a((void*)__hosihikari_shim_handle, value);
     }
 
     public float mCurrentPacketLoss
     {
-        get => NativeMethods.TablePtr->C2.hs_get_4f4c3603((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_4f4c3603((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_4f4c3603((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_4f4c3603((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCurrentPing_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_84324a44((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_84324a44((void*)__hosihikari_shim_handle);
     }
 
     public int mICEState
     {
-        get => NativeMethods.TablePtr->C2.hs_get_041ed0f0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_041ed0f0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_041ed0f0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_041ed0f0((void*)__hosihikari_shim_handle, value);
     }
 
     public int mLoad
     {
-        get => NativeMethods.TablePtr->C2.hs_get_f67139ec((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_f67139ec((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_f67139ec((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_f67139ec((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mTotalBytesReceived
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d43cf7cd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d43cf7cd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d43cf7cd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d43cf7cd((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mTotalBytesSent
     {
-        get => NativeMethods.TablePtr->C2.hs_get_0cf6bd3f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_0cf6bd3f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_0cf6bd3f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_0cf6bd3f((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mUsingRelays
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cf0c4629((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_cf0c4629((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_cf0c4629((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_cf0c4629((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -125,7 +125,7 @@ public sealed unsafe partial class NetworkStatus : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_73e7a8ac((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_73e7a8ac((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

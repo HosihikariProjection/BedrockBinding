@@ -43,7 +43,7 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkda9c78_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ff1836b9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ff1836b9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -81,13 +81,13 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
         global::System.Text.Encoding.UTF8.GetBytes(worldId ?? string.Empty, __hs_stringBytes5);
         fixed (byte* __hs_stringData5 = __hs_stringBytes5)
         {
-            NativeMethods.TablePtr->C4.hs_method_5a3c2b7a((void*)__hosihikari_shim_handle, (void*)experiments.Handle, repo?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)stack.Handle, (void*)baseGameVersion.Handle, includeEditorPacks, __hs_stringData5, (nuint)__hs_stringByteCount5, worldId is not null);
+            NativeMethods.TablePtr->C5.hs_method_5a3c2b7a((void*)__hosihikari_shim_handle, (void*)experiments.Handle, repo?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)stack.Handle, (void*)baseGameVersion.Handle, includeEditorPacks, __hs_stringData5, (nuint)__hs_stringByteCount5, worldId is not null);
         }
     }
 
     public void _setupCommands(global::Hosihikari.Binding.Bedrock.Interop.CommandRegistry commandRegistry)
     {
-        NativeMethods.TablePtr->C4.hs_method_8c270da8((void*)__hosihikari_shim_handle, (void*)commandRegistry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_8c270da8((void*)__hosihikari_shim_handle, (void*)commandRegistry.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -100,7 +100,7 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
 
     public static VanillaGameModuleServer? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4c840e90();
+        var handle = NativeMethods.TablePtr->C5.hs_create_4c840e90();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
 
     public static VanillaGameModuleServer? Create(global::Hosihikari.Binding.Bedrock.Interop.VanillaGameModuleServer arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6e041c6b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_6e041c6b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
 
     public void configureDocumentation(nint moduleDocumentation, global::Hosihikari.Binding.Bedrock.Interop.ItemRegistryRef docItemRegistry)
     {
-        NativeMethods.TablePtr->C4.hs_method_dded2f86((void*)__hosihikari_shim_handle, (void*)moduleDocumentation, (void*)docItemRegistry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_dded2f86((void*)__hosihikari_shim_handle, (void*)moduleDocumentation, (void*)docItemRegistry.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: optional record parameter 'std::reference_wrapper<std::unordered_map<std::basic_string<char>, std::unique_ptr<BiomeJsonDocumentGlueResolvedBiomeData>>>' is abstract or not copy-constructible.", false)]
@@ -133,17 +133,17 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
 
     public void configureNewPlayer(global::Hosihikari.Binding.Bedrock.Interop.Player arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_c147720b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_c147720b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void configureServerNetworkHandler(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance server, global::Hosihikari.Binding.Abi.SharedHandle? handler)
     {
-        NativeMethods.TablePtr->C4.hs_method_c618954a((void*)__hosihikari_shim_handle, (void*)server.Handle, handler?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C5.hs_method_c618954a((void*)__hosihikari_shim_handle, (void*)server.Handle, handler?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void init(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance server, global::Hosihikari.Binding.Abi.SharedHandle? level)
     {
-        NativeMethods.TablePtr->C4.hs_method_650043b9((void*)__hosihikari_shim_handle, (void*)server.Handle, level?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C5.hs_method_650043b9((void*)__hosihikari_shim_handle, (void*)server.Handle, level?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void initializeBehaviorStack(global::Hosihikari.Binding.Bedrock.Interop.Experiments experiments, global::Hosihikari.Binding.Abi.SharedHandle? repo, global::Hosihikari.Binding.Bedrock.Interop.ResourcePackStack stack, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion baseGameVersion, bool includeEditorPacks, string? worldId)
@@ -161,37 +161,37 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
         global::System.Text.Encoding.UTF8.GetBytes(worldId ?? string.Empty, __hs_stringBytes5);
         fixed (byte* __hs_stringData5 = __hs_stringBytes5)
         {
-            NativeMethods.TablePtr->C4.hs_method_3c440623((void*)__hosihikari_shim_handle, (void*)experiments.Handle, repo?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)stack.Handle, (void*)baseGameVersion.Handle, includeEditorPacks, __hs_stringData5, (nuint)__hs_stringByteCount5, worldId is not null);
+            NativeMethods.TablePtr->C5.hs_method_3c440623((void*)__hosihikari_shim_handle, (void*)experiments.Handle, repo?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)stack.Handle, (void*)baseGameVersion.Handle, includeEditorPacks, __hs_stringData5, (nuint)__hs_stringByteCount5, worldId is not null);
         }
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3398c6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1b9da27f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1b9da27f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7ee23b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b599b7bf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b599b7bf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf08fc4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_230f3bbe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_230f3bbe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf51e1c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c9a2cc19((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c9a2cc19((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.VanillaGameModuleServer? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.VanillaGameModuleServer arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d1b70b34((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d1b70b34((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -202,12 +202,12 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
 
     public void setupCommands(global::Hosihikari.Binding.Bedrock.Interop.CommandRegistry commandRegistry)
     {
-        NativeMethods.TablePtr->C4.hs_method_97a8d73a((void*)__hosihikari_shim_handle, (void*)commandRegistry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_97a8d73a((void*)__hosihikari_shim_handle, (void*)commandRegistry.Handle);
     }
 
     public void tick()
     {
-        NativeMethods.TablePtr->C4.hs_method_7aace2c2((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_7aace2c2((void*)__hosihikari_shim_handle);
     }
 
 
@@ -217,7 +217,7 @@ public sealed unsafe partial class VanillaGameModuleServer : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7ebbca3a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7ebbca3a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

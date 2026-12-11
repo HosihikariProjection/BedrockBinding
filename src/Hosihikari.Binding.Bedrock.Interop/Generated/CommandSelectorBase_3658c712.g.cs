@@ -42,12 +42,12 @@ public sealed unsafe partial class CommandSelectorBase : global::System.IDisposa
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C0.hs_method_51af72cf((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C1.hs_method_51af72cf((void*)__hosihikari_shim_handle);
     }
 
     public static CommandSelectorBase? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_0d63a469();
+        var handle = NativeMethods.TablePtr->C1.hs_create_0d63a469();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class CommandSelectorBase : global::System.IDisposa
 
     public static CommandSelectorBase? Create(bool forcePlayer)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_3a8321c0(forcePlayer);
+        var handle = NativeMethods.TablePtr->C1.hs_create_3a8321c0(forcePlayer);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class CommandSelectorBase : global::System.IDisposa
 
     public static CommandSelectorBase? Create(global::Hosihikari.Binding.Bedrock.Interop.CommandSelectorBase arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_fe1fbf34((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_fe1fbf34((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,7 +95,7 @@ public sealed unsafe partial class CommandSelectorBase : global::System.IDisposa
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Vec3? getFeetPos(int version, global::Hosihikari.Binding.Bedrock.Interop.Actor entity)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_37fccfbd(version, (void*)entity.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_37fccfbd(version, (void*)entity.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,151 +110,151 @@ public sealed unsafe partial class CommandSelectorBase : global::System.IDisposa
 
     public bool isExpansionAllowed(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin)
     {
-        return NativeMethods.TablePtr->C0.hs_method_516d237c((void*)__hosihikari_shim_handle, (void*)origin.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_516d237c((void*)__hosihikari_shim_handle, (void*)origin.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoxDeltas_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_a33571bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_a33571bd((void*)__hosihikari_shim_handle);
     }
 
     public ulong mCount
     {
-        get => NativeMethods.TablePtr->C0.hs_get_5d8b317a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_5d8b317a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_5d8b317a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_5d8b317a((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mCountFiltered
     {
-        get => NativeMethods.TablePtr->C0.hs_get_20b7d91e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_20b7d91e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_20b7d91e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_20b7d91e((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mDistanceFiltered
     {
-        get => NativeMethods.TablePtr->C0.hs_get_df1599ff((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_df1599ff((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_df1599ff((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_df1599ff((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mExcludeAgents
     {
-        get => NativeMethods.TablePtr->C0.hs_get_73620d26((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_73620d26((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_73620d26((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_73620d26((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFamilyFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_9e5fd515((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_9e5fd515((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilterChain_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_f39d6b0e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_f39d6b0e((void*)__hosihikari_shim_handle);
     }
 
     public bool mForceDimensionFiltering
     {
-        get => NativeMethods.TablePtr->C0.hs_get_a262c521((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_a262c521((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_a262c521((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_a262c521((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mForcePlayer
     {
-        get => NativeMethods.TablePtr->C0.hs_get_0606ceb8((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_0606ceb8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_0606ceb8((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_0606ceb8((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mHaveDeltas
     {
-        get => NativeMethods.TablePtr->C0.hs_get_377ad651((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_377ad651((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_377ad651((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_377ad651((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIncludeDeadPlayers
     {
-        get => NativeMethods.TablePtr->C0.hs_get_377ab3fc((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_377ab3fc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_377ab3fc((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_377ab3fc((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsCodeBuilderEnabled
     {
-        get => NativeMethods.TablePtr->C0.hs_get_1c933789((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_1c933789((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_1c933789((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_1c933789((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsExplicitIdSelector
     {
-        get => NativeMethods.TablePtr->C0.hs_get_5616bfe6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_5616bfe6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_5616bfe6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_5616bfe6((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsPositionBound
     {
-        get => NativeMethods.TablePtr->C0.hs_get_fb4f6f36((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_fb4f6f36((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_fb4f6f36((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_fb4f6f36((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNameFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_13c25c02((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_13c25c02((void*)__hosihikari_shim_handle);
     }
 
     public int mOrder
     {
-        get => NativeMethods.TablePtr->C0.hs_get_cf345325((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_cf345325((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_cf345325((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_cf345325((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_24a9bf34((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_24a9bf34((void*)__hosihikari_shim_handle);
     }
 
     public bool mPositionFiltered
     {
-        get => NativeMethods.TablePtr->C0.hs_get_ec77a966((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_ec77a966((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_ec77a966((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_ec77a966((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRadiusMaxSqr
     {
-        get => NativeMethods.TablePtr->C0.hs_get_b2a8febb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_b2a8febb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_b2a8febb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_b2a8febb((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRadiusMinSqr
     {
-        get => NativeMethods.TablePtr->C0.hs_get_57e8f2d0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_57e8f2d0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_57e8f2d0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_57e8f2d0((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTagFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_c755e8d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_c755e8d4((void*)__hosihikari_shim_handle);
     }
 
     public int mType
     {
-        get => NativeMethods.TablePtr->C0.hs_get_0bebd4c1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_0bebd4c1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_0bebd4c1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_0bebd4c1((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTypeFilters_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_6782fa20((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_6782fa20((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C0.hs_get_297ce5c0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_297ce5c0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_297ce5c0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_297ce5c0((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -284,7 +284,7 @@ public sealed unsafe partial class CommandSelectorBase : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_3658c712((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_3658c712((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

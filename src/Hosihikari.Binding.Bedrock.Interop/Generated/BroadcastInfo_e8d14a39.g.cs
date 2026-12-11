@@ -46,7 +46,7 @@ public sealed unsafe partial class BroadcastInfo : global::System.IDisposable
 
     public static BroadcastInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_69e1cf0f();
+        var handle = NativeMethods.TablePtr->C4.hs_create_69e1cf0f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,49 +63,49 @@ public sealed unsafe partial class BroadcastInfo : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk13b806_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_da6cb2ee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_da6cb2ee((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1ef1a6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6cae044e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6cae044e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2605ff_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f9264c4f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f9264c4f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk75c06d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_591f19f6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_591f19f6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk966773_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_43750c6a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_43750c6a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka491f6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_25cba02d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_25cba02d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka8d368_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_009f7cc8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_009f7cc8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkdc525b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4469ac0b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4469ac0b((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -114,7 +114,7 @@ public sealed unsafe partial class BroadcastInfo : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerSoundInstanceManager_Nested.BroadcastInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundInstanceManager_Nested.BroadcastInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7ede84b7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7ede84b7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class BroadcastInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e8d14a39((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e8d14a39((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

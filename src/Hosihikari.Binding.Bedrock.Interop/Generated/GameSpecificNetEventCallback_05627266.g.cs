@@ -42,7 +42,7 @@ public sealed unsafe partial class GameSpecificNetEventCallback : global::System
 
     public static GameSpecificNetEventCallback? Create(global::Hosihikari.Binding.Bedrock.Interop.GameSpecificNetEventCallback arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9bd8fb35((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_9bd8fb35((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class GameSpecificNetEventCallback : global::System
 
     public void handle(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier source, global::Hosihikari.Binding.Bedrock.Interop.ResourcePackClientResponsePacket packet)
     {
-        NativeMethods.TablePtr->C1.hs_method_8c966665((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
+        NativeMethods.TablePtr->C2.hs_method_8c966665((void*)__hosihikari_shim_handle, (void*)source.Handle, (void*)packet.Handle);
     }
 
 
@@ -64,7 +64,7 @@ public sealed unsafe partial class GameSpecificNetEventCallback : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_05627266((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_05627266((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

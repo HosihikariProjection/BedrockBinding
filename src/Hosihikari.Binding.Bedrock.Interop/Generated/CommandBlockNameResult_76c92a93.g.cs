@@ -46,12 +46,12 @@ public sealed unsafe partial class CommandBlockNameResult : global::System.IDisp
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C0.hs_method_b3651adb((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C1.hs_method_b3651adb((void*)__hosihikari_shim_handle);
     }
 
     public static CommandBlockNameResult? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_ebc3b542();
+        var handle = NativeMethods.TablePtr->C1.hs_create_ebc3b542();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class CommandBlockNameResult : global::System.IDisp
 
     public static CommandBlockNameResult? Create(global::Hosihikari.Binding.Bedrock.Interop.CommandBlockNameResult arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_5fc84902((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_5fc84902((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,31 +83,31 @@ public sealed unsafe partial class CommandBlockNameResult : global::System.IDisp
 
     public nint mBlock
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_4a74ab30((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_4a74ab30((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mComplexAliasPostSplitBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_ceee0ca9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_ceee0ca9((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsComplexAlias
     {
-        get => NativeMethods.TablePtr->C0.hs_get_dadfdc64((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_dadfdc64((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_dadfdc64((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_dadfdc64((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mResult
     {
-        get => NativeMethods.TablePtr->C0.hs_get_da315866((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_da315866((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_da315866((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_da315866((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStatesToCompare_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_6a6c2bbd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_6a6c2bbd((void*)__hosihikari_shim_handle);
     }
 
 
@@ -117,7 +117,7 @@ public sealed unsafe partial class CommandBlockNameResult : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_76c92a93((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_76c92a93((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

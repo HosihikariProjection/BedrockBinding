@@ -115,85 +115,85 @@ public sealed unsafe partial class GameplayUserManager : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mActiveGameplayUsers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_5fea3e13((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_5fea3e13((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGameplayUserEntities_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bc66cfc4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bc66cfc4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGameplayUserManagerProxy_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_447a29ce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_447a29ce((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnAnyGameplayUsersRemovedPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a6df286f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a6df286f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnCanStartGameSaveTimerCheckSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_863d8a24((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_863d8a24((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnCreateMapSavedDataSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2084f95b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2084f95b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserAdded_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_115ead21((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_115ead21((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserRemovedPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9838722d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9838722d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserResumedPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6513f7e6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6513f7e6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserSuspendedPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0076642c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0076642c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnPlayerRenamedPublisher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_648ea627((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_648ea627((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSaveGameDataSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ee282db7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ee282db7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSuspendResumeList_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6fe4c7a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6fe4c7a4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSuspendedGameplayUsers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_54318f3f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_54318f3f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -207,7 +207,7 @@ public sealed unsafe partial class GameplayUserManager : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_fc61695e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_fc61695e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

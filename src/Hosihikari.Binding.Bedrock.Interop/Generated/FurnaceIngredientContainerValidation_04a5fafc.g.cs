@@ -46,7 +46,7 @@ public sealed unsafe partial class FurnaceIngredientContainerValidation : global
 
     public static FurnaceIngredientContainerValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.FurnaceIngredientContainerValidation arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_ff618500((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_ff618500((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class FurnaceIngredientContainerValidation : global
 
     public int getContainerOffset(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext)
     {
-        return NativeMethods.TablePtr->C1.hs_method_977816fa((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_977816fa((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class FurnaceIngredientContainerValidation : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_04a5fafc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_04a5fafc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

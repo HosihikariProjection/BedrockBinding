@@ -43,17 +43,17 @@ public sealed unsafe partial class NetherBrightnessRamp : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mBrightnessRamp_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_348dfaab((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_348dfaab((void*)__hosihikari_shim_handle);
     }
 
     public float _getBaseAmbientValue()
     {
-        return NativeMethods.TablePtr->C2.hs_method_e0681658((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_e0681658((void*)__hosihikari_shim_handle);
     }
 
     public static NetherBrightnessRamp? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherBrightnessRamp arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_1084cf1f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_1084cf1f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class NetherBrightnessRamp : global::System.IDispos
 
     public float getBaseAmbientValue()
     {
-        return NativeMethods.TablePtr->C2.hs_method_b0292b23((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_b0292b23((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class NetherBrightnessRamp : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e1d004a1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e1d004a1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

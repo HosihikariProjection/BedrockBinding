@@ -423,9 +423,9 @@ public sealed unsafe partial class FireBlock : global::System.IDisposable
         return NativeMethods.TablePtr->C1.hs_method_404062bf((void*)region.Handle, (void*)pos.Handle) != 0;
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C1.hs_method_ef8cc7c2((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C1.hs_method_ef8cc7c2((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public void checkBurn(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, int chance, global::Hosihikari.Binding.Bedrock.Interop.IRandom random, int age, global::Hosihikari.Binding.Bedrock.Interop.BlockPos firePos)
@@ -489,14 +489,14 @@ public sealed unsafe partial class FireBlock : global::System.IDisposable
         NativeMethods.TablePtr->C1.hs_method_f420d81c((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)neighborPos.Handle);
     }
 
-    public void onPlace(nint eventData)
+    public void onPlace(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlaceEvent eventData)
     {
-        NativeMethods.TablePtr->C1.hs_method_ae5e7ca0((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C1.hs_method_ae5e7ca0((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C1.hs_method_094ebccc((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C1.hs_method_094ebccc((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

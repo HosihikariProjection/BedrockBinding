@@ -42,7 +42,7 @@ public sealed unsafe partial class Texture : global::System.IDisposable
 
     public static Texture? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerWaypoint_Nested.Texture arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_df6cb8b9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_df6cb8b9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,25 +55,25 @@ public sealed unsafe partial class Texture : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mIconSize_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_01892947((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_01892947((void*)__hosihikari_shim_handle);
     }
 
     public int mLowerBound
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5ced1304((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5ced1304((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5ced1304((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5ced1304((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTexturePath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_69a72aa0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_69a72aa0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUpperBound_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2821054a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2821054a((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class Texture : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ac8d333b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ac8d333b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

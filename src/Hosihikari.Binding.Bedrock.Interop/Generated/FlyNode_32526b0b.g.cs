@@ -42,37 +42,37 @@ public sealed unsafe partial class FlyNode : global::System.IDisposable
 
     public nint mComponent
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0d47e679((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_0d47e679((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0d47e679((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_0d47e679((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public nint mNodeDefinition
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_d3449c92((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d3449c92((void*)__hosihikari_shim_handle);
     }
 
     public nint mParent
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ac333731((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_ac333731((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ac333731((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_ac333731((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public int mStatus
     {
-        get => NativeMethods.TablePtr->C1.hs_get_6255aa04((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_6255aa04((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_6255aa04((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_6255aa04((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mTreeData
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_296e766c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_296e766c((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_296e766c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_296e766c((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_27ef9ba7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_27ef9ba7((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -89,7 +89,7 @@ public sealed unsafe partial class FlyNode : global::System.IDisposable
 
     public static FlyNode? Create(global::Hosihikari.Binding.Bedrock.Interop.FlyNode arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2ce1e17b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_2ce1e17b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,42 +101,42 @@ public sealed unsafe partial class FlyNode : global::System.IDisposable
 
     public void initializeFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.Actor owner)
     {
-        NativeMethods.TablePtr->C1.hs_method_1e03a52b((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C2.hs_method_1e03a52b((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     public bool mHaveCheckedFlightStatus
     {
-        get => NativeMethods.TablePtr->C1.hs_get_b2744421((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_b2744421((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_b2744421((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_b2744421((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mJumpedLastTick
     {
-        get => NativeMethods.TablePtr->C1.hs_get_efab3b22((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_efab3b22((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_efab3b22((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_efab3b22((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mJumpedOnce
     {
-        get => NativeMethods.TablePtr->C1.hs_get_b8791e76((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_b8791e76((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_b8791e76((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_b8791e76((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mShouldBeFlying
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c0bd8981((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_c0bd8981((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c0bd8981((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_c0bd8981((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mShouldThrowEventIfNoStateChangeNecessary
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f601de1f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_f601de1f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f601de1f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_f601de1f((void*)__hosihikari_shim_handle, value);
     }
 
     public int tick(global::Hosihikari.Binding.Bedrock.Interop.Actor owner)
     {
-        return NativeMethods.TablePtr->C1.hs_method_8315a827((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_8315a827((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
 
@@ -146,7 +146,7 @@ public sealed unsafe partial class FlyNode : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_32526b0b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_32526b0b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

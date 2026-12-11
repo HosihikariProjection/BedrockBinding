@@ -972,9 +972,9 @@ public sealed unsafe partial class LevelChunk : global::System.IDisposable
     public void setBiomeStorages(nint biomeStorages) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public global::Hosihikari.Binding.Bedrock.Interop.Block? setBlock(global::Hosihikari.Binding.Bedrock.Interop.ChunkBlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BlockSource? issuingSource, global::Hosihikari.Binding.Abi.SharedHandle? blockEntity, nint changeSourceContext)
+    public global::Hosihikari.Binding.Bedrock.Interop.Block? setBlock(global::Hosihikari.Binding.Bedrock.Interop.ChunkBlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BlockSource? issuingSource, global::Hosihikari.Binding.Abi.SharedHandle? blockEntity, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_fb7ba09d((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, (void*)(issuingSource?.Handle ?? 0), blockEntity?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)changeSourceContext);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_fb7ba09d((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, (void*)(issuingSource?.Handle ?? 0), blockEntity?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)changeSourceContext.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

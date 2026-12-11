@@ -43,7 +43,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fcee4345((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fcee4345((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the return type needs a generated C++ type.", false)]
@@ -56,7 +56,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f4ef8078((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f4ef8078((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

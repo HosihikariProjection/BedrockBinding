@@ -42,7 +42,7 @@ public sealed unsafe partial class ObjectiveCriteria : global::System.IDisposabl
 
     public static ObjectiveCriteria? Create(global::Hosihikari.Binding.Bedrock.Interop.ObjectiveCriteria arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f2cf9423((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_f2cf9423((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,17 +55,17 @@ public sealed unsafe partial class ObjectiveCriteria : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_07ef09a3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_07ef09a3((void*)__hosihikari_shim_handle);
     }
 
     public bool mReadOnly
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e675d0fe((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C3.hs_get_e675d0fe((void*)__hosihikari_shim_handle) != 0;
     }
 
     public byte mRenderType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_57725926((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_57725926((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class ObjectiveCriteria : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e1851ff4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e1851ff4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

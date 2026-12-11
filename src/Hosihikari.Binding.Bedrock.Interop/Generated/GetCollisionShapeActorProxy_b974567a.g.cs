@@ -86,7 +86,7 @@ public sealed unsafe partial class GetCollisionShapeActorProxy : global::System.
 
     public static GetCollisionShapeActorProxy? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b99bfd86();
+        var handle = NativeMethods.TablePtr->C2.hs_create_b99bfd86();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class GetCollisionShapeActorProxy : global::System.
 
     public static GetCollisionShapeActorProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeActorProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_94675964((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_94675964((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,17 +110,17 @@ public sealed unsafe partial class GetCollisionShapeActorProxy : global::System.
 
     public bool canDescendThroughBlock()
     {
-        return NativeMethods.TablePtr->C1.hs_method_038cf302((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_038cf302((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canStandOnPowderSnow()
     {
-        return NativeMethods.TablePtr->C1.hs_method_5314dbc9((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5314dbc9((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.AABB? getAABB()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3483a8e4((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3483a8e4((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,48 +131,48 @@ public sealed unsafe partial class GetCollisionShapeActorProxy : global::System.
 
     public int getEntityTypeId()
     {
-        return NativeMethods.TablePtr->C1.hs_method_dffcf8a7((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_dffcf8a7((void*)__hosihikari_shim_handle);
     }
 
     public float getFallDistance()
     {
-        return NativeMethods.TablePtr->C1.hs_method_ddfd8dea((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_ddfd8dea((void*)__hosihikari_shim_handle);
     }
 
     public float getFeetAttachPosY()
     {
-        return NativeMethods.TablePtr->C1.hs_method_43094df4((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_43094df4((void*)__hosihikari_shim_handle);
     }
 
     public bool hasPassenger()
     {
-        return NativeMethods.TablePtr->C1.hs_method_465fecc7((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_465fecc7((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isRiding()
     {
-        return NativeMethods.TablePtr->C1.hs_method_abb6d5d1((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_abb6d5d1((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWearingLeatherBoots()
     {
-        return NativeMethods.TablePtr->C1.hs_method_9d696034((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_9d696034((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWorldBuilder()
     {
-        return NativeMethods.TablePtr->C1.hs_method_b8705014((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_b8705014((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_68dd2f9e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_68dd2f9e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeActorProxy? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeActorProxy arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_7d7d29ec((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_7d7d29ec((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -188,7 +188,7 @@ public sealed unsafe partial class GetCollisionShapeActorProxy : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b974567a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b974567a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

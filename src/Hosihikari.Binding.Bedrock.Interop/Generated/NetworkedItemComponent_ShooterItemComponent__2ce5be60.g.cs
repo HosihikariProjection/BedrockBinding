@@ -42,13 +42,13 @@ public sealed unsafe partial class NetworkedItemComponent_ShooterItemComponent_ 
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1787dcf1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_1787dcf1((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1787dcf1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_1787dcf1((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public static NetworkedItemComponent_ShooterItemComponent_? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkedItemComponent_ShooterItemComponent_ arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ccb2345e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_ccb2345e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,12 +64,12 @@ public sealed unsafe partial class NetworkedItemComponent_ShooterItemComponent_ 
 
     public bool initializeFromNetwork(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag arg0, global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_d36ca40c((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_d36ca40c((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle) != 0;
     }
 
     public bool isNetworkComponent()
     {
-        return NativeMethods.TablePtr->C2.hs_method_861f2302((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_861f2302((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -79,7 +79,7 @@ public sealed unsafe partial class NetworkedItemComponent_ShooterItemComponent_ 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_2ce5be60((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_2ce5be60((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

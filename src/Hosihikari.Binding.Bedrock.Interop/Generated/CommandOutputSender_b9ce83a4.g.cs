@@ -55,13 +55,13 @@ public sealed unsafe partial class CommandOutputSender : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mCodeBuilderSubject_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_bf1efbb8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_bf1efbb8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEmplaceTestCommandOutputCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_409366b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_409366b5((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class CommandOutputSender : global::System.IDisposa
 
     public void send(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C0.hs_method_094e4701((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C1.hs_method_094e4701((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -88,7 +88,7 @@ public sealed unsafe partial class CommandOutputSender : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_b9ce83a4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_b9ce83a4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

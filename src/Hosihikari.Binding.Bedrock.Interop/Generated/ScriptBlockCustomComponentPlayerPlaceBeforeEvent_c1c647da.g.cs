@@ -128,9 +128,9 @@ public sealed unsafe partial class ScriptBlockCustomComponentPlayerPlaceBeforeEv
     public static nint tryGetComponentsToExecute(nint eventData) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void updateEngineEvent(nint engineEvent)
+    public void updateEngineEvent(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerPlacingEvent engineEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_95e3e807((void*)__hosihikari_shim_handle, (void*)engineEvent);
+        NativeMethods.TablePtr->C3.hs_method_95e3e807((void*)__hosihikari_shim_handle, (void*)engineEvent.Handle);
     }
 
 

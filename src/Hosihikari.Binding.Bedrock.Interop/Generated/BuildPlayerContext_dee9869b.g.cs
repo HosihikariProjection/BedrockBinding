@@ -42,7 +42,7 @@ public sealed unsafe partial class BuildPlayerContext : global::System.IDisposab
 
     public static BuildPlayerContext? Create(global::Hosihikari.Binding.Bedrock.Interop.GameMode_Nested.BuildPlayerContext arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d3f4dea3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_d3f4dea3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class BuildPlayerContext : global::System.IDisposab
 
     public bool mIsSneaking
     {
-        get => NativeMethods.TablePtr->C1.hs_get_9ece2890((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_9ece2890((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_9ece2890((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_9ece2890((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosDelta_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b83339d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b83339d2((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class BuildPlayerContext : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_dee9869b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_dee9869b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

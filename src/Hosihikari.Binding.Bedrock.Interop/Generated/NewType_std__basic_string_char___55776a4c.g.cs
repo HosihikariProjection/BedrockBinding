@@ -42,7 +42,7 @@ public sealed unsafe partial class NewType_std__basic_string_char__ : global::Sy
 
     public static NewType_std__basic_string_char__? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_cbb3cb06();
+        var handle = NativeMethods.TablePtr->C3.hs_create_cbb3cb06();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NewType_std__basic_string_char__ : global::Sy
 
     public static NewType_std__basic_string_char__? Create(global::Hosihikari.Binding.Bedrock.Interop.NewType_std__basic_string_char__ other)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_1a50809f((void*)other.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_1a50809f((void*)other.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,7 +79,7 @@ public sealed unsafe partial class NewType_std__basic_string_char__ : global::Sy
         global::System.Text.Encoding.UTF8.GetBytes(t, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var handle = NativeMethods.TablePtr->C2.hs_create_24a13b1c(__hs_stringData0, (nuint)__hs_stringByteCount0);
+            var handle = NativeMethods.TablePtr->C3.hs_create_24a13b1c(__hs_stringData0, (nuint)__hs_stringByteCount0);
             if (handle == null)
             {
                 NativeMethods.GetLastError();
@@ -93,12 +93,12 @@ public sealed unsafe partial class NewType_std__basic_string_char__ : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_160c92f6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_160c92f6((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NewType_std__basic_string_char__? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NewType_std__basic_string_char__ other)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_8c7386a4((void*)__hosihikari_shim_handle, (void*)other.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8c7386a4((void*)__hosihikari_shim_handle, (void*)other.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class NewType_std__basic_string_char__ : global::Sy
 
     public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.NewType_std__basic_string_char__ other)
     {
-        return NativeMethods.TablePtr->C2.hs_method_6d43d820((void*)__hosihikari_shim_handle, (void*)other.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_6d43d820((void*)__hosihikari_shim_handle, (void*)other.Handle) != 0;
     }
 
     public bool operator_equal(string other)
@@ -127,7 +127,7 @@ public sealed unsafe partial class NewType_std__basic_string_char__ : global::Sy
         global::System.Text.Encoding.UTF8.GetBytes(other, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C2.hs_method_d78d6ee2((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C3.hs_method_d78d6ee2((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -138,7 +138,7 @@ public sealed unsafe partial class NewType_std__basic_string_char__ : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_55776a4c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_55776a4c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

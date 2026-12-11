@@ -42,7 +42,7 @@ public sealed unsafe partial class NpcDialogueButton : global::System.IDisposabl
 
     public static NpcDialogueButton? Create(global::Hosihikari.Binding.Bedrock.Interop.NpcDialogueButton arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_66f7796e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_66f7796e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,19 +55,19 @@ public sealed unsafe partial class NpcDialogueButton : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mButtonName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b802096d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b802096d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCommands_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_44070369((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_44070369((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mURL_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_0322fce6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_0322fce6((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class NpcDialogueButton : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_d75a3e16((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_d75a3e16((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

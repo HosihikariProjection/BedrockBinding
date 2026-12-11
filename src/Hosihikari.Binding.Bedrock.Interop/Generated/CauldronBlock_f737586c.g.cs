@@ -521,9 +521,9 @@ public sealed unsafe partial class CauldronBlock : global::System.IDisposable
         }
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_0adb297a((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_0adb297a((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? arg1)
@@ -627,9 +627,9 @@ public sealed unsafe partial class CauldronBlock : global::System.IDisposable
     public void tick(nint eventData) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void use(nint eventData)
+    public void use(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C0.hs_method_0608feb7((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C0.hs_method_0608feb7((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

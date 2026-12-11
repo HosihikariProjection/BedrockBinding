@@ -42,7 +42,7 @@ public sealed unsafe partial class ClientBiomeJsonObject : global::System.IDispo
 
     public static ClientBiomeJsonObject? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c5664a80();
+        var handle = NativeMethods.TablePtr->C4.hs_create_c5664a80();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ClientBiomeJsonObject : global::System.IDispo
 
     public static ClientBiomeJsonObject? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Beta.ClientBiomeJsonDocument_Nested.ClientBiomeJsonObject arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_58e6ae1b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_58e6ae1b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,19 +67,19 @@ public sealed unsafe partial class ClientBiomeJsonObject : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_706daf52((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_706daf52((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2e1a48d5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2e1a48d5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEnvironmentAttributes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bc4d1da9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bc4d1da9((void*)__hosihikari_shim_handle);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class ClientBiomeJsonObject : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_aa8b81ff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_aa8b81ff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

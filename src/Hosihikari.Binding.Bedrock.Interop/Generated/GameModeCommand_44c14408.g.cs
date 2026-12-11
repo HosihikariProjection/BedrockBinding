@@ -42,31 +42,31 @@ public sealed unsafe partial class GameModeCommand : global::System.IDisposable
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C1.hs_get_86bd2cbb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_86bd2cbb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_86bd2cbb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_86bd2cbb((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ebd77ea3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ebd77ea3((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C1.hs_get_fc671f05((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_fc671f05((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_fc671f05((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_fc671f05((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6f6c8f29((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6f6c8f29((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a5d6e91e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_a5d6e91e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_a5d6e91e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_a5d6e91e((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class GameModeCommand : global::System.IDisposable
 
     public static GameModeCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.GameModeCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_97c27cdf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_97c27cdf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,30 +87,30 @@ public sealed unsafe partial class GameModeCommand : global::System.IDisposable
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C1.hs_method_f478500a((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C2.hs_method_f478500a((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     public int mGameMode
     {
-        get => NativeMethods.TablePtr->C1.hs_get_005abc59((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_005abc59((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_005abc59((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_005abc59((void*)__hosihikari_shim_handle, value);
     }
 
     public int mGameModeNumber
     {
-        get => NativeMethods.TablePtr->C1.hs_get_7ad7fe08((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_7ad7fe08((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_7ad7fe08((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_7ad7fe08((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_dc53ea85((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_dc53ea85((void*)__hosihikari_shim_handle);
     }
 
     public static void setup(global::Hosihikari.Binding.Bedrock.Interop.CommandRegistry registry)
     {
-        NativeMethods.TablePtr->C1.hs_method_bac46939((void*)registry.Handle);
+        NativeMethods.TablePtr->C2.hs_method_bac46939((void*)registry.Handle);
     }
 
 
@@ -120,7 +120,7 @@ public sealed unsafe partial class GameModeCommand : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_44c14408((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_44c14408((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

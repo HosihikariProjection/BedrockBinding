@@ -42,7 +42,7 @@ public sealed unsafe partial class GeneDefinition : global::System.IDisposable
 
     public static GeneDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.GeneDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_ab5dbcc5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_ab5dbcc5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,31 +59,31 @@ public sealed unsafe partial class GeneDefinition : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mAlleleRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ba0d5423((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ba0d5423((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGeneticVariants_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_fd3833c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_fd3833c9((void*)__hosihikari_shim_handle);
     }
 
     public float mMutationRateOverride
     {
-        get => NativeMethods.TablePtr->C1.hs_get_eafd7758((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_eafd7758((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_eafd7758((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_eafd7758((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_47c96ffd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_47c96ffd((void*)__hosihikari_shim_handle);
     }
 
     public bool mUseSimplifiedBreeding
     {
-        get => NativeMethods.TablePtr->C1.hs_get_dea86251((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_dea86251((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_dea86251((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_dea86251((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -93,7 +93,7 @@ public sealed unsafe partial class GeneDefinition : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_6c88e900((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_6c88e900((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

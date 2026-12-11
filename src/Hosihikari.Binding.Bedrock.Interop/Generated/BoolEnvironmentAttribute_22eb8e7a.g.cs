@@ -42,14 +42,14 @@ public sealed unsafe partial class BoolEnvironmentAttribute : global::System.IDi
 
     public int mOperation
     {
-        get => NativeMethods.TablePtr->C3.hs_get_22a20012((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_22a20012((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_22a20012((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_22a20012((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mValue
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5b1e9ec4((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_5b1e9ec4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5b1e9ec4((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_5b1e9ec4((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class BoolEnvironmentAttribute : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_22eb8e7a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_22eb8e7a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

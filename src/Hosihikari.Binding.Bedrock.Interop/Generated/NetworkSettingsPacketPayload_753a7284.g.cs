@@ -42,32 +42,32 @@ public sealed unsafe partial class NetworkSettingsPacketPayload : global::System
 
     public bool mClientThrottleEnabled
     {
-        get => NativeMethods.TablePtr->C2.hs_get_aa5058de((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_aa5058de((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_aa5058de((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_aa5058de((void*)__hosihikari_shim_handle, value);
     }
 
     public float mClientThrottleScalar
     {
-        get => NativeMethods.TablePtr->C2.hs_get_19b46544((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_19b46544((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_19b46544((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_19b46544((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mClientThrottleThreshold
     {
-        get => NativeMethods.TablePtr->C2.hs_get_2c0c192a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_2c0c192a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_2c0c192a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_2c0c192a((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mCompressionAlgorithm
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c4711cc2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_c4711cc2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_c4711cc2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_c4711cc2((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mCompressionThreshold
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c4d1fd61((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_c4d1fd61((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_c4d1fd61((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_c4d1fd61((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -76,7 +76,7 @@ public sealed unsafe partial class NetworkSettingsPacketPayload : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_753a7284((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_753a7284((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

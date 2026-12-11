@@ -42,8 +42,8 @@ public sealed unsafe partial class ServerboundCursorItemDragPacketPayload : glob
 
     public byte mState
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8fe1a7f1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8fe1a7f1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8fe1a7f1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8fe1a7f1((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class ServerboundCursorItemDragPacketPayload : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7e7bcf4c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7e7bcf4c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

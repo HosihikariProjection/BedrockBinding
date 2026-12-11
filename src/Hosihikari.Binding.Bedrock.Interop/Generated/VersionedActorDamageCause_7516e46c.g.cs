@@ -46,7 +46,7 @@ public sealed unsafe partial class VersionedActorDamageCause : global::System.ID
 
     public static VersionedActorDamageCause? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_32040b5b();
+        var handle = NativeMethods.TablePtr->C5.hs_create_32040b5b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class VersionedActorDamageCause : global::System.ID
 
     public static VersionedActorDamageCause? Create(global::Hosihikari.Binding.Bedrock.Interop.VersionedActorDamageCause arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4d31eb57((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4d31eb57((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,25 +78,25 @@ public sealed unsafe partial class VersionedActorDamageCause : global::System.ID
 
     public int mCause
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0ef24396((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C5.hs_get_0ef24396((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDeprecatedMajorVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_477b81e2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_477b81e2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f55f2b89((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f55f2b89((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ed4d0c04((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ed4d0c04((void*)__hosihikari_shim_handle);
     }
 
 
@@ -106,7 +106,7 @@ public sealed unsafe partial class VersionedActorDamageCause : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7516e46c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7516e46c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

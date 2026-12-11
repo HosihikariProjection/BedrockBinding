@@ -43,7 +43,7 @@ public sealed unsafe partial class VolumeEntityManager : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f03aba22((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f03aba22((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class VolumeEntityManager : global::System.IDisposa
 
     public static VolumeEntityManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e3283bef();
+        var handle = NativeMethods.TablePtr->C5.hs_create_e3283bef();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class VolumeEntityManager : global::System.IDisposa
 
     public static VolumeEntityManager? Create(global::Hosihikari.Binding.Bedrock.Interop.VolumeEntityManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_56febb31((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_56febb31((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,30 +77,30 @@ public sealed unsafe partial class VolumeEntityManager : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2b84c0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6c994795((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6c994795((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk401f77_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b5e16a68((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b5e16a68((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4d91e3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_47fe8bd3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_47fe8bd3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk75b10e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_bae63e47((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_bae63e47((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.VolumeEntityManager? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.VolumeEntityManager arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_47a2b2b6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_47a2b2b6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class VolumeEntityManager : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_c71a3fe4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_c71a3fe4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

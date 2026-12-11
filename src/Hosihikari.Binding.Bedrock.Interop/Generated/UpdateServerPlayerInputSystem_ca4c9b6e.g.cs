@@ -46,7 +46,7 @@ public sealed unsafe partial class UpdateServerPlayerInputSystem : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ca4c9b6e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ca4c9b6e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

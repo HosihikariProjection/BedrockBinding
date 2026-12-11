@@ -92,9 +92,9 @@ public sealed unsafe partial class BlockDefinitionGroup : global::System.IDispos
     public static bool _validatePrereleaseRequirements(nint logArea, nint jsonType, nint jsonIdentifier, nint releaseVersion, nint requirements, nint packLoadContext) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: vector parameter type 'ServerBlockProperty' is not supported.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.", false)]
     public void digestServerBlockProperties(nint blocks) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: vector parameter type 'ServerBlockProperty' is not supported.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the vector element type is not supported by symbol dispatch.");
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public nint generateBlockDefinition(nint resource, nint packLoadContext) =>

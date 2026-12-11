@@ -386,9 +386,9 @@ public sealed unsafe partial class EditorStructureBlockSource : global::System.I
         NativeMethods.TablePtr->C1.hs_method_d5c8a52c((void*)__hosihikari_shim_handle, (void*)l.Handle);
     }
 
-    public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, nint changeSourceContext)
+    public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        return NativeMethods.TablePtr->C1.hs_method_50cde4f3((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_50cde4f3((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext.Handle) != 0;
     }
 
 

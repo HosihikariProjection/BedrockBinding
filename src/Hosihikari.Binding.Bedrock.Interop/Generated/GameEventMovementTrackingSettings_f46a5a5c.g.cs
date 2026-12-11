@@ -42,19 +42,19 @@ public sealed unsafe partial class GameEventMovementTrackingSettings
 
     public bool mEmitFlap
     {
-        get => NativeMethods.TablePtr->C1.hs_get_df09e43f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_df09e43f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_df09e43f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_df09e43f((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mEmitMove
     {
-        get => NativeMethods.TablePtr->C1.hs_get_4fbf07ac((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_4fbf07ac((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_4fbf07ac((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_4fbf07ac((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mEmitSwim
     {
-        get => NativeMethods.TablePtr->C1.hs_get_b7b74e03((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_b7b74e03((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_b7b74e03((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_b7b74e03((void*)__hosihikari_shim_handle, value);
     }
 }

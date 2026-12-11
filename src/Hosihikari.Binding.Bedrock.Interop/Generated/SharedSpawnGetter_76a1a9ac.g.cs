@@ -50,7 +50,7 @@ public sealed unsafe partial class SharedSpawnGetter : global::System.IDisposabl
 
     public static SharedSpawnGetter? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedSpawnGetter arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_382ee9c1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_382ee9c1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class SharedSpawnGetter : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getSharedSpawnPosition()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_901b3d0d((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_901b3d0d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class SharedSpawnGetter : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_39fc0a36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_39fc0a36((void*)__hosihikari_shim_handle);
     }
 
 
@@ -84,7 +84,7 @@ public sealed unsafe partial class SharedSpawnGetter : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_76a1a9ac((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_76a1a9ac((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

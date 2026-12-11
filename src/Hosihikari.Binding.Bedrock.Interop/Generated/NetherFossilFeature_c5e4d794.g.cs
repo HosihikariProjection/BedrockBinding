@@ -43,25 +43,25 @@ public sealed unsafe partial class NetherFossilFeature : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlacerID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_dc063c71((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_dc063c71((void*)__hosihikari_shim_handle);
     }
 
     public nint mTransaction
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_309ac123((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_309ac123((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_309ac123((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_309ac123((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C2.hs_get_78388ab4((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_78388ab4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_78388ab4((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_78388ab4((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C2.hs_get_db497d3a((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_db497d3a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_db497d3a((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_db497d3a((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -74,7 +74,7 @@ public sealed unsafe partial class NetherFossilFeature : global::System.IDisposa
 
     public static NetherFossilFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherFossilFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fe763f47((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_fe763f47((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,19 +90,19 @@ public sealed unsafe partial class NetherFossilFeature : global::System.IDisposa
 
     public bool mMayPlaceInLava
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9bdec8ad((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_9bdec8ad((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9bdec8ad((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_9bdec8ad((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValidGroundBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_4e969691((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_4e969691((void*)__hosihikari_shim_handle);
     }
 
     public bool place(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos origin, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        return NativeMethods.TablePtr->C2.hs_method_d86b4651((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)origin.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_d86b4651((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)origin.Handle, (void*)random.Handle) != 0;
     }
 
 
@@ -112,7 +112,7 @@ public sealed unsafe partial class NetherFossilFeature : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_c5e4d794((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_c5e4d794((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

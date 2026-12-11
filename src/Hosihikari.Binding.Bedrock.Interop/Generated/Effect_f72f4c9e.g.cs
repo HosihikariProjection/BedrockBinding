@@ -42,7 +42,7 @@ public sealed unsafe partial class Effect : global::System.IDisposable
 
     public static Effect? Create(global::Hosihikari.Binding.Bedrock.Interop.FoodItemComponentLegacy_Nested.Effect arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_655167af((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_655167af((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,38 +54,38 @@ public sealed unsafe partial class Effect : global::System.IDisposable
 
     public int amplifier
     {
-        get => NativeMethods.TablePtr->C1.hs_get_1f39571b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_1f39571b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_1f39571b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_1f39571b((void*)__hosihikari_shim_handle, value);
     }
 
     public float chance
     {
-        get => NativeMethods.TablePtr->C1.hs_get_bc45e860((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_bc45e860((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_bc45e860((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_bc45e860((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint descriptionId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_818ce75b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_818ce75b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint duration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_024b27b7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_024b27b7((void*)__hosihikari_shim_handle);
     }
 
     public int id
     {
-        get => NativeMethods.TablePtr->C1.hs_get_d3f17eff((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_d3f17eff((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_d3f17eff((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_d3f17eff((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint name_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_265be6f8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_265be6f8((void*)__hosihikari_shim_handle);
     }
 
 
@@ -95,7 +95,7 @@ public sealed unsafe partial class Effect : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_f72f4c9e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_f72f4c9e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

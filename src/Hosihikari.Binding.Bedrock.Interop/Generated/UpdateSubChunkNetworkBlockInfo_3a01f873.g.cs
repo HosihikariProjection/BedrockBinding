@@ -42,7 +42,7 @@ public sealed unsafe partial class UpdateSubChunkNetworkBlockInfo : global::Syst
 
     public static UpdateSubChunkNetworkBlockInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateSubChunkNetworkBlockInfo arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6103e6c9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_6103e6c9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,25 +55,25 @@ public sealed unsafe partial class UpdateSubChunkNetworkBlockInfo : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_806627c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_806627c6((void*)__hosihikari_shim_handle);
     }
 
     public uint mRuntimeId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_523bc905((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_523bc905((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_523bc905((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_523bc905((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSyncMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_99222c3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_99222c3c((void*)__hosihikari_shim_handle);
     }
 
     public byte mUpdateFlags
     {
-        get => NativeMethods.TablePtr->C4.hs_get_2389bf94((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_2389bf94((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_2389bf94((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_2389bf94((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class UpdateSubChunkNetworkBlockInfo : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_3a01f873((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_3a01f873((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

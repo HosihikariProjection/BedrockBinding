@@ -42,22 +42,22 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public bool _attack(global::Hosihikari.Binding.Bedrock.Interop.Actor entity, global::Hosihikari.Binding.Bedrock.Interop.Vec3 hitPosition)
     {
-        return NativeMethods.TablePtr->C1.hs_method_08378482((void*)__hosihikari_shim_handle, (void*)entity.Handle, (void*)hitPosition.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_08378482((void*)__hosihikari_shim_handle, (void*)entity.Handle, (void*)hitPosition.Handle) != 0;
     }
 
     public bool _buildBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot, bool isSimTick)
     {
-        return NativeMethods.TablePtr->C1.hs_method_a60b05c4((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot, isSimTick) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_a60b05c4((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot, isSimTick) != 0;
     }
 
     public void _continueBuildBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot, float buildDelayScale)
     {
-        NativeMethods.TablePtr->C1.hs_method_3f9ea6ea((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot, buildDelayScale);
+        NativeMethods.TablePtr->C2.hs_method_3f9ea6ea((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot, buildDelayScale);
     }
 
     public bool _continueDestroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, global::Hosihikari.Binding.Bedrock.Interop.Vec3 playerPos, nint hasDestroyedBlock)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5a595a95((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, (void*)playerPos.Handle, (void*)hasDestroyedBlock) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5a595a95((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, (void*)playerPos.Handle, (void*)hasDestroyedBlock) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public bool _destroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5e1c3c57((void*)__hosihikari_shim_handle, (void*)pos.Handle, face) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5e1c3c57((void*)__hosihikari_shim_handle, (void*)pos.Handle, face) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -79,7 +79,7 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public bool _interact(global::Hosihikari.Binding.Bedrock.Interop.Actor entity, global::Hosihikari.Binding.Bedrock.Interop.Vec3 location, byte handSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_083df6ce((void*)__hosihikari_shim_handle, (void*)entity.Handle, (void*)location.Handle, handSlot) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_083df6ce((void*)__hosihikari_shim_handle, (void*)entity.Handle, (void*)location.Handle, handSlot) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -92,7 +92,7 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public void _releaseUsingItem()
     {
-        NativeMethods.TablePtr->C1.hs_method_c5c03bb4((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_c5c03bb4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -101,22 +101,22 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public void _startBuildBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot)
     {
-        NativeMethods.TablePtr->C1.hs_method_deff2e12((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot);
+        NativeMethods.TablePtr->C2.hs_method_deff2e12((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot);
     }
 
     public bool _startDestroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, nint hasDestroyedBlock)
     {
-        return NativeMethods.TablePtr->C1.hs_method_abf678bc((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, (void*)hasDestroyedBlock) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_abf678bc((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, (void*)hasDestroyedBlock) != 0;
     }
 
     public void _stopBuildBlock()
     {
-        NativeMethods.TablePtr->C1.hs_method_0fe73050((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_0fe73050((void*)__hosihikari_shim_handle);
     }
 
     public void _stopDestroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        NativeMethods.TablePtr->C1.hs_method_1d265c00((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        NativeMethods.TablePtr->C2.hs_method_1d265c00((void*)__hosihikari_shim_handle, (void*)pos.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -125,17 +125,17 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public bool _useItem(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, byte handSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_1ef1578a((void*)__hosihikari_shim_handle, (void*)item.Handle, handSlot) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_1ef1578a((void*)__hosihikari_shim_handle, (void*)item.Handle, handSlot) != 0;
     }
 
     public bool _useItemAsAttack(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.Vec3 aimDirection, byte handSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_673e2cbe((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)aimDirection.Handle, handSlot) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_673e2cbe((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)aimDirection.Handle, handSlot) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.InteractionResult? _useItemOn(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.BlockPos at, byte face, global::Hosihikari.Binding.Bedrock.Interop.Vec3 hit, byte handSlot, global::Hosihikari.Binding.Bedrock.Interop.Block? targetBlock, bool isFirstEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c6e30378((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)at.Handle, face, (void*)hit.Handle, handSlot, (void*)(targetBlock?.Handle ?? 0), isFirstEvent);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c6e30378((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)at.Handle, face, (void*)hit.Handle, handSlot, (void*)(targetBlock?.Handle ?? 0), isFirstEvent);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -150,7 +150,7 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public static GameMode? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_30fdd54a();
+        var handle = NativeMethods.TablePtr->C2.hs_create_30fdd54a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -166,7 +166,7 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public static GameMode? Create(global::Hosihikari.Binding.Bedrock.Interop.GameMode arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b5a8d3eb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b5a8d3eb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -182,12 +182,12 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public bool _creativeDestroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face)
     {
-        return NativeMethods.TablePtr->C1.hs_method_8989d1a3((void*)__hosihikari_shim_handle, (void*)pos.Handle, face) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_8989d1a3((void*)__hosihikari_shim_handle, (void*)pos.Handle, face) != 0;
     }
 
     public bool _enableBlockBreakDelay()
     {
-        return NativeMethods.TablePtr->C1.hs_method_1de9d3cd((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_1de9d3cd((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -196,33 +196,33 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public bool attack(global::Hosihikari.Binding.Bedrock.Interop.Actor entity, global::Hosihikari.Binding.Bedrock.Interop.Vec3 hitPosition)
     {
-        return NativeMethods.TablePtr->C1.hs_method_750b36ac((void*)__hosihikari_shim_handle, (void*)entity.Handle, (void*)hitPosition.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_750b36ac((void*)__hosihikari_shim_handle, (void*)entity.Handle, (void*)hitPosition.Handle) != 0;
     }
 
     public bool baseUseItem(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, byte handSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_7a18ab85((void*)__hosihikari_shim_handle, (void*)item.Handle, handSlot) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_7a18ab85((void*)__hosihikari_shim_handle, (void*)item.Handle, handSlot) != 0;
     }
 
     public bool baseUseItemAsAttack(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.Vec3 aimDirection, byte handSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_40cd0dd9((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)aimDirection.Handle, handSlot) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_40cd0dd9((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)aimDirection.Handle, handSlot) != 0;
     }
 
     public bool buildBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot, bool isSimTick)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5269f5a8((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot, isSimTick) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5269f5a8((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot, isSimTick) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint buildingTickDelay_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0ba0fc10((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0ba0fc10((void*)__hosihikari_shim_handle);
     }
 
     public void continueBuildBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot, float buildDelayScale)
     {
-        NativeMethods.TablePtr->C1.hs_method_0b9fc833((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot, buildDelayScale);
+        NativeMethods.TablePtr->C2.hs_method_0b9fc833((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot, buildDelayScale);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -231,34 +231,34 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public bool continueDestroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, global::Hosihikari.Binding.Bedrock.Interop.Vec3 playerPos, nint hasDestroyedBlock)
     {
-        return NativeMethods.TablePtr->C1.hs_method_a26fe2c9((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, (void*)playerPos.Handle, (void*)hasDestroyedBlock) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_a26fe2c9((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, (void*)playerPos.Handle, (void*)hasDestroyedBlock) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint creativeDestructionTickDelay_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2b30ad63((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2b30ad63((void*)__hosihikari_shim_handle);
     }
 
     public bool destroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face)
     {
-        return NativeMethods.TablePtr->C1.hs_method_3042fae0((void*)__hosihikari_shim_handle, (void*)pos.Handle, face) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_3042fae0((void*)__hosihikari_shim_handle, (void*)pos.Handle, face) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint destroySoundDelay_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_882a0985((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_882a0985((void*)__hosihikari_shim_handle);
     }
 
     public sbyte getDestroyBlockFace()
     {
-        return NativeMethods.TablePtr->C1.hs_method_0d64025f((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_0d64025f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? getDestroyBlockPos()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_46a9a3d7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_46a9a3d7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -273,123 +273,123 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public float getMaxPickRange()
     {
-        return NativeMethods.TablePtr->C1.hs_method_58789d73((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_58789d73((void*)__hosihikari_shim_handle);
     }
 
     public float getPickRange(nint currentInputMode)
     {
-        return NativeMethods.TablePtr->C1.hs_method_ac994aec((void*)__hosihikari_shim_handle, (void*)currentInputMode);
+        return NativeMethods.TablePtr->C2.hs_method_ac994aec((void*)__hosihikari_shim_handle, (void*)currentInputMode);
     }
 
     public bool interact(global::Hosihikari.Binding.Bedrock.Interop.Actor entity, global::Hosihikari.Binding.Bedrock.Interop.Vec3 location, byte handSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_ccd7832e((void*)__hosihikari_shim_handle, (void*)entity.Handle, (void*)location.Handle, handSlot) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_ccd7832e((void*)__hosihikari_shim_handle, (void*)entity.Handle, (void*)location.Handle, handSlot) != 0;
     }
 
     public bool isInTrialMode()
     {
-        return NativeMethods.TablePtr->C1.hs_method_33a0b273((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_33a0b273((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBuildContext_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4da577e0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4da577e0((void*)__hosihikari_shim_handle);
     }
 
     public int mContinueBreakBlockCount
     {
-        get => NativeMethods.TablePtr->C1.hs_get_b397ca7d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_b397ca7d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_b397ca7d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_b397ca7d((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mDestroyBlockFace
     {
-        get => NativeMethods.TablePtr->C1.hs_get_97159ec3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_97159ec3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_97159ec3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_97159ec3((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDestroyBlockPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_37472974((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_37472974((void*)__hosihikari_shim_handle);
     }
 
     public float mDestroyProgress
     {
-        get => NativeMethods.TablePtr->C1.hs_get_34bfd5af((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_34bfd5af((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_34bfd5af((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_34bfd5af((void*)__hosihikari_shim_handle, value);
     }
 
     public float mDistanceTravelled
     {
-        get => NativeMethods.TablePtr->C1.hs_get_4a682534((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_4a682534((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_4a682534((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_4a682534((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastBuildTime_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_808b8c48((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_808b8c48((void*)__hosihikari_shim_handle);
     }
 
     public double mLastDestroyTime
     {
-        get => NativeMethods.TablePtr->C1.hs_get_2cbe06b0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_2cbe06b0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_2cbe06b0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_2cbe06b0((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMessenger_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c711addf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c711addf((void*)__hosihikari_shim_handle);
     }
 
     public float mMinPlayerSpeed
     {
-        get => NativeMethods.TablePtr->C1.hs_get_156b1eac((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_156b1eac((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_156b1eac((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_156b1eac((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoDestroySoundUntil_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_98261156((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_98261156((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoDestroyUntil_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_718999f3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_718999f3((void*)__hosihikari_shim_handle);
     }
 
     public float mOldDestroyProgress
     {
-        get => NativeMethods.TablePtr->C1.hs_get_ffd9829e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_ffd9829e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_ffd9829e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_ffd9829e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6f9e0946((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6f9e0946((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerLastPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b4fbd63f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b4fbd63f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTimer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_09cd3d06((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_09cd3d06((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameMode? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.GameMode arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_dc69c87e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_dc69c87e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -404,52 +404,52 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
 
     public void releaseUsingItem()
     {
-        NativeMethods.TablePtr->C1.hs_method_600f2a40((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_600f2a40((void*)__hosihikari_shim_handle);
     }
 
     public void setTrialMode(bool isEnabled)
     {
-        NativeMethods.TablePtr->C1.hs_method_f0f2d1fe((void*)__hosihikari_shim_handle, isEnabled);
+        NativeMethods.TablePtr->C2.hs_method_f0f2d1fe((void*)__hosihikari_shim_handle, isEnabled);
     }
 
     public void startBuildBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, byte handSlot)
     {
-        NativeMethods.TablePtr->C1.hs_method_35d0a187((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot);
+        NativeMethods.TablePtr->C2.hs_method_35d0a187((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, handSlot);
     }
 
     public bool startDestroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, nint hasDestroyedBlock)
     {
-        return NativeMethods.TablePtr->C1.hs_method_9a973916((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, (void*)hasDestroyedBlock) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_9a973916((void*)__hosihikari_shim_handle, (void*)pos.Handle, face, (void*)hasDestroyedBlock) != 0;
     }
 
     public void stopBuildBlock()
     {
-        NativeMethods.TablePtr->C1.hs_method_a26dea77((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_a26dea77((void*)__hosihikari_shim_handle);
     }
 
     public void stopDestroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        NativeMethods.TablePtr->C1.hs_method_ee2e3974((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        NativeMethods.TablePtr->C2.hs_method_ee2e3974((void*)__hosihikari_shim_handle, (void*)pos.Handle);
     }
 
     public void tick()
     {
-        NativeMethods.TablePtr->C1.hs_method_4e7313e9((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_4e7313e9((void*)__hosihikari_shim_handle);
     }
 
     public bool useItem(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, byte handSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_c9b39a94((void*)__hosihikari_shim_handle, (void*)item.Handle, handSlot) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_c9b39a94((void*)__hosihikari_shim_handle, (void*)item.Handle, handSlot) != 0;
     }
 
     public bool useItemAsAttack(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.Vec3 aimDirection, byte handSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_56a3bbe9((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)aimDirection.Handle, handSlot) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_56a3bbe9((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)aimDirection.Handle, handSlot) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.InteractionResult? useItemOn(global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.BlockPos at, byte face, global::Hosihikari.Binding.Bedrock.Interop.Vec3 hit, byte handSlot, global::Hosihikari.Binding.Bedrock.Interop.Block? targetBlock, bool isFirstEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_6443b157((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)at.Handle, face, (void*)hit.Handle, handSlot, (void*)(targetBlock?.Handle ?? 0), isFirstEvent);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_6443b157((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)at.Handle, face, (void*)hit.Handle, handSlot, (void*)(targetBlock?.Handle ?? 0), isFirstEvent);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -465,7 +465,7 @@ public sealed unsafe partial class GameMode : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_cb5a7756((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_cb5a7756((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ApplyKnockbackRulesPreset : global::System.ID
 
     public static ApplyKnockbackRulesPreset? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Legacy.ApplyKnockbackRulesComponentDefinition_Nested.ApplyKnockbackRulesPreset arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2ddca199((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2ddca199((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,32 +58,32 @@ public sealed unsafe partial class ApplyKnockbackRulesPreset : global::System.ID
 
     public bool mCheckIfTargetIsImmersedInWater
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1abf84e6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_1abf84e6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1abf84e6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_1abf84e6((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_88c7d888((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_88c7d888((void*)__hosihikari_shim_handle);
     }
 
     public float mHorizontalPower
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c29cf813((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c29cf813((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c29cf813((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c29cf813((void*)__hosihikari_shim_handle, value);
     }
 
     public float mVerticalPower
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1d8d9304((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1d8d9304((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1d8d9304((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1d8d9304((void*)__hosihikari_shim_handle, value);
     }
 
     public float mVerticalVelocityCap
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3664ac04((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3664ac04((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3664ac04((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3664ac04((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -97,7 +97,7 @@ public sealed unsafe partial class ApplyKnockbackRulesPreset : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7e8afbda((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7e8afbda((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

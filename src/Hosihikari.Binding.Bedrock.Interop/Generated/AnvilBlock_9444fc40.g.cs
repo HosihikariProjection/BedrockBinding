@@ -112,9 +112,9 @@ public sealed unsafe partial class AnvilBlock : global::System.IDisposable
     public static nint _getShape(nint pos, nint block, nint bufferValue) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTick(nint arg0)
+    public void animateTick(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData arg0)
     {
-        NativeMethods.TablePtr->C0.hs_method_ed32015a((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C0.hs_method_ed32015a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public bool breaksFallingBlocks(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion version)

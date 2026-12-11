@@ -43,19 +43,19 @@ public sealed unsafe partial class FollowOwnerGoal : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8b942c89((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8b942c89((void*)__hosihikari_shim_handle);
     }
 
     public int mRequiredControlFlags
     {
-        get => NativeMethods.TablePtr->C1.hs_get_00111199((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_00111199((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_00111199((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_00111199((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mTypeId
     {
-        get => NativeMethods.TablePtr->C1.hs_get_fbfdcedd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_fbfdcedd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_fbfdcedd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_fbfdcedd((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -96,7 +96,7 @@ public sealed unsafe partial class FollowOwnerGoal : global::System.IDisposable
 
     public static FollowOwnerGoal? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_811e7170();
+        var handle = NativeMethods.TablePtr->C2.hs_create_811e7170();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class FollowOwnerGoal : global::System.IDisposable
 
     public static FollowOwnerGoal? Create(global::Hosihikari.Binding.Bedrock.Interop.FollowOwnerGoal arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_04307fe3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_04307fe3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -145,113 +145,113 @@ public sealed unsafe partial class FollowOwnerGoal : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(str, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_view = NativeMethods.TablePtr->C1.hs_method_5c83fd8a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_view = NativeMethods.TablePtr->C2.hs_method_5c83fd8a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
         }
     }
 
     public bool canContinueToUse()
     {
-        return NativeMethods.TablePtr->C1.hs_method_6fd7acae((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_6fd7acae((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canUse()
     {
-        return NativeMethods.TablePtr->C1.hs_method_5c16636c((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5c16636c((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool mCanTeleport
     {
-        get => NativeMethods.TablePtr->C1.hs_get_3c41714c((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_3c41714c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_3c41714c((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_3c41714c((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIgnoreVibrations
     {
-        get => NativeMethods.TablePtr->C1.hs_get_44514d4b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_44514d4b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_44514d4b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_44514d4b((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mKeepFollowingAfterTeleporting
     {
-        get => NativeMethods.TablePtr->C1.hs_get_efa5f0bf((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_efa5f0bf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_efa5f0bf((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_efa5f0bf((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMaxDistance
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c5fc014b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_c5fc014b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c5fc014b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_c5fc014b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMob_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_31a2d18b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_31a2d18b((void*)__hosihikari_shim_handle);
     }
 
     public bool mOldAvoidPortals
     {
-        get => NativeMethods.TablePtr->C1.hs_get_43339b79((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_43339b79((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_43339b79((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_43339b79((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mOldAvoidWater
     {
-        get => NativeMethods.TablePtr->C1.hs_get_dc0c2605((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_dc0c2605((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_dc0c2605((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_dc0c2605((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOwner_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9427555d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9427555d((void*)__hosihikari_shim_handle);
     }
 
     public int mPostTeleportDistance
     {
-        get => NativeMethods.TablePtr->C1.hs_get_260bb77c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_260bb77c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_260bb77c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_260bb77c((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mRandomizeAndCheckForClearanceWhenTeleporting
     {
-        get => NativeMethods.TablePtr->C1.hs_get_2b6335c6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_2b6335c6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_2b6335c6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_2b6335c6((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeed
     {
-        get => NativeMethods.TablePtr->C1.hs_get_d1e524d1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_d1e524d1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_d1e524d1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_d1e524d1((void*)__hosihikari_shim_handle, value);
     }
 
     public float mStartDistance
     {
-        get => NativeMethods.TablePtr->C1.hs_get_daba8d5a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_daba8d5a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_daba8d5a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_daba8d5a((void*)__hosihikari_shim_handle, value);
     }
 
     public float mStopDistance
     {
-        get => NativeMethods.TablePtr->C1.hs_get_8285a55b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_8285a55b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_8285a55b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_8285a55b((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTimeToRecalculatePath
     {
-        get => NativeMethods.TablePtr->C1.hs_get_ae3b7d5d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_ae3b7d5d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_ae3b7d5d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_ae3b7d5d((void*)__hosihikari_shim_handle, value);
     }
 
     public void onPlayerDimensionChanged(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.DimensionType fromDimension, global::Hosihikari.Binding.Bedrock.Interop.DimensionType toDimension)
     {
-        NativeMethods.TablePtr->C1.hs_method_d6961cbf((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)fromDimension.Handle, (void*)toDimension.Handle);
+        NativeMethods.TablePtr->C2.hs_method_d6961cbf((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)fromDimension.Handle, (void*)toDimension.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FollowOwnerGoal? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FollowOwnerGoal arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_c412ed72((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c412ed72((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -262,17 +262,17 @@ public sealed unsafe partial class FollowOwnerGoal : global::System.IDisposable
 
     public void start()
     {
-        NativeMethods.TablePtr->C1.hs_method_6ad77740((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_6ad77740((void*)__hosihikari_shim_handle);
     }
 
     public void stop()
     {
-        NativeMethods.TablePtr->C1.hs_method_01f8374f((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_01f8374f((void*)__hosihikari_shim_handle);
     }
 
     public void tick()
     {
-        NativeMethods.TablePtr->C1.hs_method_d5b8a114((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_d5b8a114((void*)__hosihikari_shim_handle);
     }
 
 
@@ -282,7 +282,7 @@ public sealed unsafe partial class FollowOwnerGoal : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_61eed464((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_61eed464((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

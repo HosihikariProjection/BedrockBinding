@@ -42,7 +42,7 @@ public sealed unsafe partial class QueuedCommand : global::System.IDisposable
 
     public static QueuedCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.FunctionManager_Nested.QueuedCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_ba7a9753((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_ba7a9753((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class QueuedCommand : global::System.IDisposable
 
     public nint mFunction
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_985835ba((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_985835ba((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_985835ba((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_985835ba((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOrigin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a030f4f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a030f4f5((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -70,7 +70,7 @@ public sealed unsafe partial class QueuedCommand : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_8e46a639((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_8e46a639((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

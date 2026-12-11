@@ -46,8 +46,8 @@ public sealed unsafe partial class FreezingComponent : global::System.IDisposabl
 
     public float mFreezingEffectStrength
     {
-        get => NativeMethods.TablePtr->C1.hs_get_2e984b23((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_2e984b23((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_2e984b23((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_2e984b23((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class FreezingComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_8b3a8f91((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_8b3a8f91((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

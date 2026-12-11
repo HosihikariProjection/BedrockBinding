@@ -43,31 +43,31 @@ public sealed unsafe partial class VanillaAppConfigs : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mCanAccessWorldCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d4b5eee4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d4b5eee4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDependencies_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ae9c0b21((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ae9c0b21((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLeaveGameCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6f9a92a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6f9a92a0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScreenCapabilities_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f9b4a4a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f9b4a4a4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3d749c0a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3d749c0a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -81,7 +81,7 @@ public sealed unsafe partial class VanillaAppConfigs : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_4a0d2ff7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_4a0d2ff7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class EnvironmentAttributesStorage : global::System
 
     public static EnvironmentAttributesStorage? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Beta.EnvironmentAttributesStorage arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_915a5e60((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_915a5e60((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,7 +60,7 @@ public sealed unsafe partial class EnvironmentAttributesStorage : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_beb27b2c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_beb27b2c((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -69,7 +69,7 @@ public sealed unsafe partial class EnvironmentAttributesStorage : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_24a51e72((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_24a51e72((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

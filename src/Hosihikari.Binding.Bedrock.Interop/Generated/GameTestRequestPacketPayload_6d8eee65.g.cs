@@ -46,7 +46,7 @@ public sealed unsafe partial class GameTestRequestPacketPayload : global::System
 
     public static GameTestRequestPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.GameTestRequestPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9e20bb71((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_9e20bb71((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class GameTestRequestPacketPayload : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mParams_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_fe9d39b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_fe9d39b5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTestName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_51e571ac((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_51e571ac((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class GameTestRequestPacketPayload : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_6d8eee65((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_6d8eee65((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

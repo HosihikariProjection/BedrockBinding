@@ -450,14 +450,14 @@ public sealed unsafe partial class RedstoneTorchBlock : global::System.IDisposab
         NativeMethods.TablePtr->C3.hs_method_dfb6159c((void*)__hosihikari_shim_handle, (void*)experiments.Handle);
     }
 
-    public void _onRedstoneUpdate(nint blockEvent)
+    public void _onRedstoneUpdate(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockRedstoneUpdateEvent blockEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_09aeacc5((void*)__hosihikari_shim_handle, (void*)blockEvent);
+        NativeMethods.TablePtr->C3.hs_method_09aeacc5((void*)__hosihikari_shim_handle, (void*)blockEvent.Handle);
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C3.hs_method_970d3b6f((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C3.hs_method_970d3b6f((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? arg1)

@@ -50,7 +50,7 @@ public sealed unsafe partial class BiomeJsonObject : global::System.IDisposable
 
     public static BiomeJsonObject? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bc539ac0();
+        var handle = NativeMethods.TablePtr->C4.hs_create_bc539ac0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,19 +71,19 @@ public sealed unsafe partial class BiomeJsonObject : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f6e7b271((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f6e7b271((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDescription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_23e5fb06((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_23e5fb06((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEnvironmentAttributes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ef788b2b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ef788b2b((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -92,7 +92,7 @@ public sealed unsafe partial class BiomeJsonObject : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Beta.BiomeJsonDocument_Nested.BiomeJsonObject? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Beta.BiomeJsonDocument_Nested.BiomeJsonObject arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_615551ca((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_615551ca((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class BiomeJsonObject : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4b4bf3dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4b4bf3dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

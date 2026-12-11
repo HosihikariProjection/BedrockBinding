@@ -561,9 +561,9 @@ public sealed unsafe partial class SignBlock : global::System.IDisposable
     public void tick(nint eventData) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void use(nint eventData)
+    public void use(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C4.hs_method_38b504fb((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C4.hs_method_38b504fb((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

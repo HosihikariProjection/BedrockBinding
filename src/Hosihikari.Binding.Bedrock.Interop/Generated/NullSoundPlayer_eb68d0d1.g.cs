@@ -43,7 +43,7 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b61afd79((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b61afd79((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -200,7 +200,7 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
 
     public static NullSoundPlayer? Create(global::Hosihikari.Binding.Bedrock.Interop.NullSoundPlayer arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_8a098ba3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_8a098ba3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -212,22 +212,22 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
 
     public void fade(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0, float arg1, float arg2)
     {
-        NativeMethods.TablePtr->C2.hs_method_65047672((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2);
+        NativeMethods.TablePtr->C3.hs_method_65047672((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2);
     }
 
     public void fadeOut(ulong arg0, float arg1)
     {
-        NativeMethods.TablePtr->C2.hs_method_83100377((void*)__hosihikari_shim_handle, arg0, arg1);
+        NativeMethods.TablePtr->C3.hs_method_83100377((void*)__hosihikari_shim_handle, arg0, arg1);
     }
 
     public void fadeToStopMusic(float arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_4ac7e84a((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C3.hs_method_4ac7e84a((void*)__hosihikari_shim_handle, arg0);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Core.PathView? getCurrentlyPlayingMusicPath()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0f1d45c8((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0f1d45c8((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -251,7 +251,7 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C2.hs_method_2a452a2b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)arg1.Handle, (void*)arg2) != 0;
+            return NativeMethods.TablePtr->C3.hs_method_2a452a2b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)arg1.Handle, (void*)arg2) != 0;
         }
     }
 
@@ -271,19 +271,19 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_view = NativeMethods.TablePtr->C2.hs_method_2723f6b7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, &__hs_hasValue);
+            var __hs_view = NativeMethods.TablePtr->C3.hs_method_2723f6b7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, &__hs_hasValue);
             return __hs_hasValue ? global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size)) : null;
         }
     }
 
     public bool isLoadingMusic()
     {
-        return NativeMethods.TablePtr->C2.hs_method_c811ecf5((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_c811ecf5((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isPlayingMusic(global::Hosihikari.Binding.Bedrock.Interop.Core.PathView arg0)
     {
-        return NativeMethods.TablePtr->C2.hs_method_0bdace9e((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_0bdace9e((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public bool isPlayingMusicEvent(string arg0)
@@ -301,38 +301,38 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C2.hs_method_97c3251f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C3.hs_method_97c3251f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
     public bool isPlayingSound(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0)
     {
-        return NativeMethods.TablePtr->C2.hs_method_ec9abfa8((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_ec9abfa8((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public bool isPlayingSound(global::Hosihikari.Binding.Bedrock.Interop.Core.Path arg0)
     {
-        return NativeMethods.TablePtr->C2.hs_method_23a6fe58((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_23a6fe58((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public bool isPlayingSound(ulong arg0)
     {
-        return NativeMethods.TablePtr->C2.hs_method_c10a0377((void*)__hosihikari_shim_handle, arg0) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_c10a0377((void*)__hosihikari_shim_handle, arg0) != 0;
     }
 
     public void pause(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0, byte arg1)
     {
-        NativeMethods.TablePtr->C2.hs_method_b9d41b18((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
+        NativeMethods.TablePtr->C3.hs_method_b9d41b18((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
     }
 
     public void pauseAllPlayingSounds(byte arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_335cd4bf((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C3.hs_method_335cd4bf((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void pauseMusic(bool arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_5e501c40((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C3.hs_method_5e501c40((void*)__hosihikari_shim_handle, arg0);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'PlaySoundOptions' is not a known bindable declaration.", false)]
@@ -370,7 +370,7 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C2.hs_method_9be28310((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, arg1, arg2);
+            return NativeMethods.TablePtr->C3.hs_method_9be28310((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, arg1, arg2);
         }
     }
 
@@ -380,37 +380,37 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
 
     public void resume(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0, byte arg1)
     {
-        NativeMethods.TablePtr->C2.hs_method_d74f48a6((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
+        NativeMethods.TablePtr->C3.hs_method_d74f48a6((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
     }
 
     public void resumeAllPreviouslyPlayingSounds(byte arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_8697097b((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C3.hs_method_8697097b((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void setMusicCommandVolumeMultiplier(float arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_8febfdb7((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C3.hs_method_8febfdb7((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void setPitch(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0, float arg1)
     {
-        NativeMethods.TablePtr->C2.hs_method_724b2048((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
+        NativeMethods.TablePtr->C3.hs_method_724b2048((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
     }
 
     public void setPlaybackPosition(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0, float arg1)
     {
-        NativeMethods.TablePtr->C2.hs_method_9f5f5c8a((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
+        NativeMethods.TablePtr->C3.hs_method_9f5f5c8a((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
     }
 
     public void setVolume(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0, float arg1)
     {
-        NativeMethods.TablePtr->C2.hs_method_218f7015((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
+        NativeMethods.TablePtr->C3.hs_method_218f7015((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
     }
 
     public void stop(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_296aaf9e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C3.hs_method_296aaf9e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void stop(string arg0)
@@ -428,23 +428,23 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C2.hs_method_b3f36cb0((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C3.hs_method_b3f36cb0((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void stop(ulong arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_b814148d((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C3.hs_method_b814148d((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void stopAllSounds()
     {
-        NativeMethods.TablePtr->C2.hs_method_ed297b07((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_ed297b07((void*)__hosihikari_shim_handle);
     }
 
     public void stopMusic()
     {
-        NativeMethods.TablePtr->C2.hs_method_73e7c563((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_73e7c563((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: optional return type 'LoopingSoundAttributes' is not supported.", false)]
@@ -461,12 +461,12 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
 
     public void unregisterLoop(ulong arg0, bool arg1)
     {
-        NativeMethods.TablePtr->C2.hs_method_d96cafd8((void*)__hosihikari_shim_handle, arg0, arg1);
+        NativeMethods.TablePtr->C3.hs_method_d96cafd8((void*)__hosihikari_shim_handle, arg0, arg1);
     }
 
     public bool wasSoundStoppedExplicitly(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundHandle arg0)
     {
-        return NativeMethods.TablePtr->C2.hs_method_eb51ffd4((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_eb51ffd4((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
 
@@ -476,7 +476,7 @@ public sealed unsafe partial class NullSoundPlayer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_eb68d0d1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_eb68d0d1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

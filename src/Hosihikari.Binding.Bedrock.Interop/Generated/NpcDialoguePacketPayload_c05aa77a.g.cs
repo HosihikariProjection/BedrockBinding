@@ -54,7 +54,7 @@ public sealed unsafe partial class NpcDialoguePacketPayload : global::System.IDi
 
     public static NpcDialoguePacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_567eff1d();
+        var handle = NativeMethods.TablePtr->C3.hs_create_567eff1d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class NpcDialoguePacketPayload : global::System.IDi
 
     public static NpcDialoguePacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.NpcDialoguePacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c9bb1345((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c9bb1345((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,37 +91,37 @@ public sealed unsafe partial class NpcDialoguePacketPayload : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mActionJSON_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_95065b36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_95065b36((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDialogue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5e2da766((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5e2da766((void*)__hosihikari_shim_handle);
     }
 
     public int mNpcDialogueActionType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ac3144de((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_ac3144de((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ac3144de((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_ac3144de((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNpcId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e9100d8a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e9100d8a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNpcName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7660cafd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7660cafd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSceneName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_86a247f9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_86a247f9((void*)__hosihikari_shim_handle);
     }
 
 
@@ -131,7 +131,7 @@ public sealed unsafe partial class NpcDialoguePacketPayload : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_c05aa77a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_c05aa77a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

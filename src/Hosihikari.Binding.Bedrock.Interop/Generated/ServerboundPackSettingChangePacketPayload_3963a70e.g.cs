@@ -46,7 +46,7 @@ public sealed unsafe partial class ServerboundPackSettingChangePacketPayload : g
 
     public static ServerboundPackSettingChangePacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerboundPackSettingChangePacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e75fe116((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e75fe116((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,19 +59,19 @@ public sealed unsafe partial class ServerboundPackSettingChangePacketPayload : g
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_70249090((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_70249090((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSettingName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bbd80115((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bbd80115((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSettingValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_108a530f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_108a530f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -81,7 +81,7 @@ public sealed unsafe partial class ServerboundPackSettingChangePacketPayload : g
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3963a70e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3963a70e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

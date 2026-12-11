@@ -42,7 +42,7 @@ public sealed unsafe partial class HttpProbeImpl : global::System.IDisposable
 
     public static HttpProbeImpl? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherNetServerLocator_Nested.HttpProbeImpl arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b344b5d5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_b344b5d5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,25 +55,25 @@ public sealed unsafe partial class HttpProbeImpl : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mExternalServers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c9d28c30((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c9d28c30((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHttpProbePermissions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_0610a05f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_0610a05f((void*)__hosihikari_shim_handle);
     }
 
     public ulong mInFlightExternalServerRequests
     {
-        get => NativeMethods.TablePtr->C2.hs_get_b2b34207((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_b2b34207((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_b2b34207((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_b2b34207((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPendingExternalServerPings_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e65906da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e65906da((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class HttpProbeImpl : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_cdb10e5a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_cdb10e5a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

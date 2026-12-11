@@ -485,9 +485,9 @@ public sealed unsafe partial class PumpkinBlock : global::System.IDisposable
         return NativeMethods.TablePtr->C3.hs_method_349ca7a1((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle) != 0;
     }
 
-    public void onPlace(nint eventData)
+    public void onPlace(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlaceEvent eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_78933842((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C3.hs_method_78933842((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

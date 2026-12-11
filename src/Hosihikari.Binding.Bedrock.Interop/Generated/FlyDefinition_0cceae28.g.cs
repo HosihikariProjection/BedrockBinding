@@ -43,13 +43,13 @@ public sealed unsafe partial class FlyDefinition : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_43d6d909((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_43d6d909((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_27af02b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_27af02b4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class FlyDefinition : global::System.IDisposable
 
     public static FlyDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.FlyDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_51317166((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_51317166((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,31 +70,31 @@ public sealed unsafe partial class FlyDefinition : global::System.IDisposable
 
     public void load(global::Hosihikari.Binding.Bedrock.Interop.Json.Value value, global::Hosihikari.Binding.Bedrock.Interop.BehaviorFactory factory)
     {
-        NativeMethods.TablePtr->C1.hs_method_ef28e952((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
+        NativeMethods.TablePtr->C2.hs_method_ef28e952((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
     }
 
     public bool mShouldBeFlying
     {
-        get => NativeMethods.TablePtr->C1.hs_get_4d4bb7a9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_4d4bb7a9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_4d4bb7a9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_4d4bb7a9((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mShouldBeFlyingId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a496969c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a496969c((void*)__hosihikari_shim_handle);
     }
 
     public bool mShouldThrowEventIfNoStateChangeNecessary
     {
-        get => NativeMethods.TablePtr->C1.hs_get_de9b0e5b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_de9b0e5b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_de9b0e5b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_de9b0e5b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mShouldThrowEventIfNoStateChangeNecessaryId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_90743d17((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_90743d17((void*)__hosihikari_shim_handle);
     }
 
 
@@ -104,7 +104,7 @@ public sealed unsafe partial class FlyDefinition : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0cceae28((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0cceae28((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class UpdateBlockSyncedPacketPayload : global::Syst
 
     public static UpdateBlockSyncedPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateBlockSyncedPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_f375323a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_f375323a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,31 +55,31 @@ public sealed unsafe partial class UpdateBlockSyncedPacketPayload : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityBlockSyncMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ab3a8036((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ab3a8036((void*)__hosihikari_shim_handle);
     }
 
     public uint mLayer
     {
-        get => NativeMethods.TablePtr->C4.hs_get_c21f2020((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_c21f2020((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_c21f2020((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_c21f2020((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_bec2500b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_bec2500b((void*)__hosihikari_shim_handle);
     }
 
     public uint mRuntimeId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b3b47f0d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b3b47f0d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b3b47f0d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b3b47f0d((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mUpdateFlags
     {
-        get => NativeMethods.TablePtr->C4.hs_get_e6248773((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_e6248773((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_e6248773((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_e6248773((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class UpdateBlockSyncedPacketPayload : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_225bc8e1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_225bc8e1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

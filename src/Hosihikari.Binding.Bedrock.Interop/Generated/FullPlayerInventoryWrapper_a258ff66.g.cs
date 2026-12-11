@@ -54,7 +54,7 @@ public sealed unsafe partial class FullPlayerInventoryWrapper : global::System.I
 
     public int clearAllItems()
     {
-        return NativeMethods.TablePtr->C1.hs_method_c9d375fb((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_c9d375fb((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -64,31 +64,31 @@ public sealed unsafe partial class FullPlayerInventoryWrapper : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mArmorInventory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_fb297284((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_fb297284((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHandInventory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b72533a9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b72533a9((void*)__hosihikari_shim_handle);
     }
 
     public nint mPlayer
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_49ef0553((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_49ef0553((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_49ef0553((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_49ef0553((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerInventory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3fd812cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3fd812cb((void*)__hosihikari_shim_handle);
     }
 
     public nint mTransactionManager
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ea893833((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_ea893833((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ea893833((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_ea893833((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -101,7 +101,7 @@ public sealed unsafe partial class FullPlayerInventoryWrapper : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_a258ff66((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_a258ff66((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

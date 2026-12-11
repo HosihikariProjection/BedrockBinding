@@ -42,7 +42,7 @@ public sealed unsafe partial class UserEntityIdentifierComponent : global::Syste
 
     public static UserEntityIdentifierComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.UserEntityIdentifierComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4120289b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4120289b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,32 +74,32 @@ public sealed unsafe partial class UserEntityIdentifierComponent : global::Syste
 
     public int mAuthenticationType
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0bbc4d52((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0bbc4d52((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0bbc4d52((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0bbc4d52((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mClientSubId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4fb994dd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_4fb994dd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4fb994dd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_4fb994dd((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mClientUUID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e6773878((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e6773878((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNetworkId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c4686691((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c4686691((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTrustedPlayerInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5bac9d0a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5bac9d0a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -113,7 +113,7 @@ public sealed unsafe partial class UserEntityIdentifierComponent : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_928e1aaa((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_928e1aaa((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

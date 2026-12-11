@@ -42,7 +42,7 @@ public sealed unsafe partial class VibrationInfo : global::System.IDisposable
 
     public static VibrationInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.VibrationInfo arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_7c2303c7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_7c2303c7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,32 +58,32 @@ public sealed unsafe partial class VibrationInfo : global::System.IDisposable
 
     public float mDistance
     {
-        get => NativeMethods.TablePtr->C4.hs_get_416eb82e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_416eb82e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_416eb82e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_416eb82e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_97c64083((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_97c64083((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProjectileOwnerID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_32b6d610((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_32b6d610((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSourceID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f36cc9a9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f36cc9a9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVibration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_dd49f8fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_dd49f8fe((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -97,7 +97,7 @@ public sealed unsafe partial class VibrationInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_943aba57((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_943aba57((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

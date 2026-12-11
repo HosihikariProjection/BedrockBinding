@@ -46,7 +46,7 @@ public sealed unsafe partial class NetworkEnableDisableListener : global::System
 
     public static NetworkEnableDisableListener? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b8899b8a();
+        var handle = NativeMethods.TablePtr->C3.hs_create_b8899b8a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class NetworkEnableDisableListener : global::System
 
     public static NetworkEnableDisableListener? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkEnableDisableListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_6226c789((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_6226c789((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,29 +70,29 @@ public sealed unsafe partial class NetworkEnableDisableListener : global::System
 
     public void _onDisable()
     {
-        NativeMethods.TablePtr->C2.hs_method_4b6c076e((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_4b6c076e((void*)__hosihikari_shim_handle);
     }
 
     public void _onEnable()
     {
-        NativeMethods.TablePtr->C2.hs_method_4ca51d4c((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_4ca51d4c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9364d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b8bbad85((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b8bbad85((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaf3b65_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_52778164((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_52778164((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NetworkEnableDisableListener? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NetworkEnableDisableListener arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_374e33c1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_374e33c1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class NetworkEnableDisableListener : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_db7ee568((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_db7ee568((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

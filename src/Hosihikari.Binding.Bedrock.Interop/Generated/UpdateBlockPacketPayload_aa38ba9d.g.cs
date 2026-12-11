@@ -42,7 +42,7 @@ public sealed unsafe partial class UpdateBlockPacketPayload : global::System.IDi
 
     public static UpdateBlockPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateBlockPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4cb39c88((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4cb39c88((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,26 +54,26 @@ public sealed unsafe partial class UpdateBlockPacketPayload : global::System.IDi
 
     public uint mLayer
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a1b70ca8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_a1b70ca8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_a1b70ca8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_a1b70ca8((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_43f77c3d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_43f77c3d((void*)__hosihikari_shim_handle);
     }
 
     public uint mRuntimeId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b4bf51eb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b4bf51eb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b4bf51eb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b4bf51eb((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mUpdateFlags
     {
-        get => NativeMethods.TablePtr->C4.hs_get_e6f5288f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_e6f5288f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_e6f5288f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_e6f5288f((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class UpdateBlockPacketPayload : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_aa38ba9d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_aa38ba9d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

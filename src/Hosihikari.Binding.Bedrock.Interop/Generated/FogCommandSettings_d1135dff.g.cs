@@ -42,7 +42,7 @@ public sealed unsafe partial class FogCommandSettings : global::System.IDisposab
 
     public static FogCommandSettings? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_aa2332ab();
+        var handle = NativeMethods.TablePtr->C2.hs_create_aa2332ab();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class FogCommandSettings : global::System.IDisposab
 
     public static FogCommandSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.FogCommandSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_cd874195((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_cd874195((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class FogCommandSettings : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8ee9a7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e379eeb3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e379eeb3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfc971f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_70affb3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_70affb3c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FogCommandSettings? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FogCommandSettings arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ab937a68((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ab937a68((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class FogCommandSettings : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_d1135dff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_d1135dff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

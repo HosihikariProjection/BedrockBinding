@@ -66,7 +66,7 @@ public sealed unsafe partial class VanillaBlockStateTransformUtils : global::Sys
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Block? transformBlock(global::Hosihikari.Binding.Bedrock.Interop.Block block, byte rotation, byte mirror)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ef633792((void*)block.Handle, rotation, mirror);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ef633792((void*)block.Handle, rotation, mirror);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class VanillaBlockStateTransformUtils : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9e89191f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9e89191f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

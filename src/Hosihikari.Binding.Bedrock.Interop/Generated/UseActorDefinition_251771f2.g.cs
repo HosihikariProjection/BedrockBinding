@@ -43,18 +43,18 @@ public sealed unsafe partial class UseActorDefinition : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4c7cb7dc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4c7cb7dc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_fc332214((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_fc332214((void*)__hosihikari_shim_handle);
     }
 
     public static UseActorDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.UseActorDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_5a73a309((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_5a73a309((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class UseActorDefinition : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_251771f2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_251771f2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

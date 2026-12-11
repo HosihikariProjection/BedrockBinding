@@ -42,7 +42,7 @@ public sealed unsafe partial class NetworkPeer : global::System.IDisposable
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C2.hs_method_57469143((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_57469143((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -51,22 +51,22 @@ public sealed unsafe partial class NetworkPeer : global::System.IDisposable
 
     public bool _isEncrypted()
     {
-        return NativeMethods.TablePtr->C2.hs_method_dea30abd((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_dea30abd((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool _isLan()
     {
-        return NativeMethods.TablePtr->C2.hs_method_3a403b8d((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_3a403b8d((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool _isLocal()
     {
-        return NativeMethods.TablePtr->C2.hs_method_40f56a74((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_40f56a74((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void _update()
     {
-        NativeMethods.TablePtr->C2.hs_method_2ee55058((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_2ee55058((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class NetworkPeer : global::System.IDisposable
 
     public static NetworkPeer? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkPeer arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c6062611((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c6062611((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class NetworkPeer : global::System.IDisposable
         {
             try
             {
-                return NativeMethods.TablePtr->C2.hs_method_ab795960((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, timepointPtr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), &__hs_strOut0);
+                return NativeMethods.TablePtr->C3.hs_method_ab795960((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, timepointPtr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), &__hs_strOut0);
             }
             finally
             {
@@ -118,7 +118,7 @@ public sealed unsafe partial class NetworkPeer : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.NetworkPeer_Nested.NetworkStatus? getNetworkStatus()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a88e5f01((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a88e5f01((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,23 +129,23 @@ public sealed unsafe partial class NetworkPeer : global::System.IDisposable
 
     public bool isEncrypted()
     {
-        return NativeMethods.TablePtr->C2.hs_method_dbae6762((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_dbae6762((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isLan()
     {
-        return NativeMethods.TablePtr->C2.hs_method_9845ee2c((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_9845ee2c((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isLocal()
     {
-        return NativeMethods.TablePtr->C2.hs_method_51263d6a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_51263d6a((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPeer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1c409c34((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1c409c34((void*)__hosihikari_shim_handle);
     }
 
     public void sendPacket(string data, int reliability, int compressible)
@@ -163,13 +163,13 @@ public sealed unsafe partial class NetworkPeer : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(data, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C2.hs_method_e192ab6b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, reliability, compressible);
+            NativeMethods.TablePtr->C3.hs_method_e192ab6b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, reliability, compressible);
         }
     }
 
     public void update()
     {
-        NativeMethods.TablePtr->C2.hs_method_5750a913((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_5750a913((void*)__hosihikari_shim_handle);
     }
 
 
@@ -179,7 +179,7 @@ public sealed unsafe partial class NetworkPeer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_5c09c9f5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_5c09c9f5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

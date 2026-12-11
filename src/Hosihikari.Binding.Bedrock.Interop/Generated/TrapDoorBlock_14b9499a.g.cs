@@ -475,9 +475,9 @@ public sealed unsafe partial class TrapDoorBlock : global::System.IDisposable
     public static void _onSetupRedstoneComponent(nint region, nint pos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _useTrapDoor(nint eventData)
+    public void _useTrapDoor(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C4.hs_method_dd689509((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C4.hs_method_dd689509((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? arg1)

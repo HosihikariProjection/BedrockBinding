@@ -43,7 +43,7 @@ public sealed unsafe partial class NetworkSessionOwner : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_0332fa13((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_0332fa13((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class NetworkSessionOwner : global::System.IDisposa
 
     public static NetworkSessionOwner? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f2433854();
+        var handle = NativeMethods.TablePtr->C3.hs_create_f2433854();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class NetworkSessionOwner : global::System.IDisposa
 
     public static NetworkSessionOwner? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkSessionOwner arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_e5a26883((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_e5a26883((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,18 +76,18 @@ public sealed unsafe partial class NetworkSessionOwner : global::System.IDisposa
 
     public void createNetworkSession(int transportLayer)
     {
-        NativeMethods.TablePtr->C2.hs_method_e15627ad((void*)__hosihikari_shim_handle, transportLayer);
+        NativeMethods.TablePtr->C3.hs_method_e15627ad((void*)__hosihikari_shim_handle, transportLayer);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka4b08c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_de4ba664((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_de4ba664((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NetworkSessionOwner? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NetworkSessionOwner arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_8620a0a4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8620a0a4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class NetworkSessionOwner : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_0c2779fc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_0c2779fc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

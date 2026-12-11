@@ -42,7 +42,7 @@ public sealed unsafe partial class RenderOffsetsItemComponent : global::System.I
 
     public static RenderOffsetsItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Legacy.RenderOffsetsItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4245df0b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_4245df0b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class RenderOffsetsItemComponent : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mMainHand_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_640fe25c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_640fe25c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOffhand_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_766f9e2d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_766f9e2d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -79,7 +79,7 @@ public sealed unsafe partial class RenderOffsetsItemComponent : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c056171d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c056171d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

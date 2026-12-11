@@ -42,7 +42,7 @@ public sealed unsafe partial class ContainerReplacementParams : global::System.I
 
     public static ContainerReplacementParams? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_cb69a56f();
+        var handle = NativeMethods.TablePtr->C5.hs_create_cb69a56f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ContainerReplacementParams : global::System.I
 
     public static ContainerReplacementParams? Create(global::Hosihikari.Binding.Bedrock.Interop.Util.ContainerReplacementParams arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2f7fa1f2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_2f7fa1f2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,12 +67,12 @@ public sealed unsafe partial class ContainerReplacementParams : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaf6b8a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d8df4374((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d8df4374((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Util.ContainerReplacementParams? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Util.ContainerReplacementParams arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d1dcff65((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d1dcff65((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,25 +84,25 @@ public sealed unsafe partial class ContainerReplacementParams : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk14e016_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d6d99ee2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d6d99ee2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk386168_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5fc79b57((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5fc79b57((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc5544c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_33fcfc48((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_33fcfc48((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkdc3075_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_79a81d61((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_79a81d61((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -111,7 +111,7 @@ public sealed unsafe partial class ContainerReplacementParams : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_24c5ce18((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_24c5ce18((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

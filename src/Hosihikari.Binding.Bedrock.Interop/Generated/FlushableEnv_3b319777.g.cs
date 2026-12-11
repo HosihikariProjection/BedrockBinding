@@ -42,7 +42,7 @@ public sealed unsafe partial class FlushableEnv : global::System.IDisposable
 
     public void flushToPermanentStorage()
     {
-        NativeMethods.TablePtr->C1.hs_method_a1590644((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_a1590644((void*)__hosihikari_shim_handle);
     }
 
 
@@ -52,7 +52,7 @@ public sealed unsafe partial class FlushableEnv : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_3b319777((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_3b319777((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

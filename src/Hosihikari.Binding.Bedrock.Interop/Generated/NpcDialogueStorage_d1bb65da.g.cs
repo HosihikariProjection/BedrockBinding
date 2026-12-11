@@ -42,7 +42,7 @@ public sealed unsafe partial class NpcDialogueStorage : global::System.IDisposab
 
     public static NpcDialogueStorage? Create(global::Hosihikari.Binding.Bedrock.Interop.NpcDialogueStorage arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_428d53da((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_428d53da((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class NpcDialogueStorage : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mScenes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8e956834((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8e956834((void*)__hosihikari_shim_handle);
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class NpcDialogueStorage : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_d1bb65da((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_d1bb65da((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class VoxelShapesPacketPayload : global::System.IDi
 
     public static VoxelShapesPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_281f931b();
+        var handle = NativeMethods.TablePtr->C5.hs_create_281f931b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class VoxelShapesPacketPayload : global::System.IDi
 
     public static VoxelShapesPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.VoxelShapesPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_f991b03b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_f991b03b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,20 +78,20 @@ public sealed unsafe partial class VoxelShapesPacketPayload : global::System.IDi
 
     public ushort mCustomShapeCount
     {
-        get => NativeMethods.TablePtr->C4.hs_get_c652ccd3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_c652ccd3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_c652ccd3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_c652ccd3((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNameMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_48e604df((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_48e604df((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mShapes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_35f100f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_35f100f2((void*)__hosihikari_shim_handle);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class VoxelShapesPacketPayload : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_5c61ea49((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_5c61ea49((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -395,9 +395,9 @@ public sealed unsafe partial class Block : global::System.IDisposable
     public void onRemove(nint region, nint pos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void onStateChange(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block previousBlock, nint changeSourceContext)
+    public void onStateChange(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block previousBlock, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        NativeMethods.TablePtr->C0.hs_method_e5d0be5f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)previousBlock.Handle, (void*)changeSourceContext);
+        NativeMethods.TablePtr->C0.hs_method_e5d0be5f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)previousBlock.Handle, (void*)changeSourceContext.Handle);
     }
 
     public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.Block other)

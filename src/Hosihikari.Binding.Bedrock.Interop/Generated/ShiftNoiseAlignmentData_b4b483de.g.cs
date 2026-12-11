@@ -42,14 +42,14 @@ public sealed unsafe partial class ShiftNoiseAlignmentData : global::System.IDis
 
     public int mType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f61eebfe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f61eebfe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f61eebfe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f61eebfe((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mValue
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2b2fd3a6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2b2fd3a6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2b2fd3a6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2b2fd3a6((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class ShiftNoiseAlignmentData : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b4b483de((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b4b483de((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class FlushableStorageAreaEnv : global::System.IDis
 
     public static FlushableStorageAreaEnv? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_75bd10a7();
+        var handle = NativeMethods.TablePtr->C2.hs_create_75bd10a7();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class FlushableStorageAreaEnv : global::System.IDis
 
     public static FlushableStorageAreaEnv? Create(global::Hosihikari.Binding.Bedrock.Interop.FlushableStorageAreaEnv arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_deb01e80((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_deb01e80((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,18 +70,18 @@ public sealed unsafe partial class FlushableStorageAreaEnv : global::System.IDis
 
     public void flushToPermanentStorage()
     {
-        NativeMethods.TablePtr->C1.hs_method_6baf98fb((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_6baf98fb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk35823d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ea42abdd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ea42abdd((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FlushableStorageAreaEnv? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FlushableStorageAreaEnv arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_237af682((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_237af682((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class FlushableStorageAreaEnv : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_776099d3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_776099d3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -78,7 +78,7 @@ public sealed unsafe partial class VanillaBiomes : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_cb1c309b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_cb1c309b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

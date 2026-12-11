@@ -540,14 +540,14 @@ public sealed unsafe partial class StairBlock : global::System.IDisposable
         }
     }
 
-    public void animateTick(nint tickData)
+    public void animateTick(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C4.hs_method_81ba29ba((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C4.hs_method_81ba29ba((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C4.hs_method_4438e7ab((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C4.hs_method_4438e7ab((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool attack(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
