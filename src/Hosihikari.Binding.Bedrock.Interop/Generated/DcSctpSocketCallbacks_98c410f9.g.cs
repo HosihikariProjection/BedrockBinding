@@ -100,13 +100,13 @@ public sealed unsafe partial class DcSctpSocketCallbacks : global::System.IDispo
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'dcsctp::Timeout' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'dcsctp::Timeout' has no accessible destructor.", false)]
     public nint CreateTimeout() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'dcsctp::Timeout' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'dcsctp::Timeout' has no accessible destructor.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'dcsctp::Timeout' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'dcsctp::Timeout' has no accessible destructor.", false)]
     public nint CreateTimeout(nint precision) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'dcsctp::Timeout' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'dcsctp::Timeout' has no accessible destructor.");
 
     public static DcSctpSocketCallbacks? Create(global::Hosihikari.Binding.Bedrock.Interop.dcsctp.DcSctpSocketCallbacks arg0)
     {
@@ -202,30 +202,35 @@ public sealed unsafe partial class DcSctpSocketCallbacks : global::System.IDispo
     public void OnIncomingStreamsReset(nint incoming_streams) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::ArrayView<const webrtc::StrongAlias<dcsctp::StreamIDTag, unsigned short>>' is not a known bindable declaration.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'dcsctp::LifecycleId' is not a known bindable declaration.", false)]
-    public void OnLifecycleEnd(nint lifecycle_id) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'dcsctp::LifecycleId' is not a known bindable declaration.");
+    public void OnLifecycleEnd(global::Hosihikari.Binding.Bedrock.Interop.dcsctp.LifecycleId lifecycle_id)
+    {
+        NativeMethods.TablePtr->C5.hs_method_ac2bb30c((void*)__hosihikari_shim_handle, (void*)lifecycle_id.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'dcsctp::LifecycleId' is not a known bindable declaration.", false)]
-    public void OnLifecycleMessageDelivered(nint lifecycle_id) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'dcsctp::LifecycleId' is not a known bindable declaration.");
+    public void OnLifecycleMessageDelivered(global::Hosihikari.Binding.Bedrock.Interop.dcsctp.LifecycleId lifecycle_id)
+    {
+        NativeMethods.TablePtr->C5.hs_method_30114fbc((void*)__hosihikari_shim_handle, (void*)lifecycle_id.Handle);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'dcsctp::LifecycleId' is not a known bindable declaration.", false)]
-    public void OnLifecycleMessageExpired(nint lifecycle_id, bool maybe_delivered) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'dcsctp::LifecycleId' is not a known bindable declaration.");
+    public void OnLifecycleMessageExpired(global::Hosihikari.Binding.Bedrock.Interop.dcsctp.LifecycleId lifecycle_id, bool maybe_delivered)
+    {
+        NativeMethods.TablePtr->C5.hs_method_0a95deaf((void*)__hosihikari_shim_handle, (void*)lifecycle_id.Handle, maybe_delivered);
+    }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'dcsctp::LifecycleId' is not a known bindable declaration.", false)]
-    public void OnLifecycleMessageFullySent(nint lifecycle_id) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'dcsctp::LifecycleId' is not a known bindable declaration.");
+    public void OnLifecycleMessageFullySent(global::Hosihikari.Binding.Bedrock.Interop.dcsctp.LifecycleId lifecycle_id)
+    {
+        NativeMethods.TablePtr->C5.hs_method_520e52b5((void*)__hosihikari_shim_handle, (void*)lifecycle_id.Handle);
+    }
 
     public void OnMessageReady()
     {
         NativeMethods.TablePtr->C5.hs_method_d6c2f770((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'dcsctp::DcSctpMessage' is not a known bindable declaration.", false)]
-    public void OnMessageReceived(nint message) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'dcsctp::DcSctpMessage' is not a known bindable declaration.");
+    public void OnMessageReceived(global::Hosihikari.Binding.Bedrock.Interop.dcsctp.DcSctpMessage message)
+    {
+        NativeMethods.TablePtr->C5.hs_method_0e23511f((void*)__hosihikari_shim_handle, (void*)message.Handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::ArrayView<const webrtc::StrongAlias<dcsctp::StreamIDTag, unsigned short>>' is not a known bindable declaration.", false)]
     public void OnStreamsResetFailed(nint outgoing_streams, nint reason) =>
@@ -248,9 +253,16 @@ public sealed unsafe partial class DcSctpSocketCallbacks : global::System.IDispo
     public nint SendPacketWithStatus(nint data) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'webrtc::ArrayView<const unsigned char>' is not a known bindable declaration.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'dcsctp::TimeMs' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint TimeMillis() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'dcsctp::TimeMs' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.dcsctp.TimeMs? TimeMillis()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_175e3d8e((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.dcsctp.TimeMs((nint)__hs_handle);
+    }
 
 
     public void Dispose()

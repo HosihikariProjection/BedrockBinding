@@ -15,11 +15,11 @@ Hosihikari 绑定项目的 **Bedrock / MCAPI** 互操作面：生成的、贴近
 
 ## 当前状态
 
-- Interop：`src/Hosihikari.Binding.Bedrock.Interop/Generated/` 下 14,502 个生成的 C# 文件。
-- 绑定垫片：`native/BindingShim/generated/win-x64-server/bedrock/` 下 170,956 个函数。
-- 覆盖：`win-x64-server` 配置绑定 18,666 个声明与 138,830 个成员。
-- 载体标注为 `MCNAPI`（已知但不导出）的成员保留为带原因的 stub：对 pin 的 `bedrockdata v26.60.6-server.21` 实测，37,563 个名称中 64 个可解析（0.17%），而 5,497 个 `MCAPI` 名称中有 5,184 个可解析（94.31%）。`v26.60.8` 大规模重写了注解，26.60 线延续了这一过程，两个数字随每个载具变化。
-- `scripts/headers-26.60.txt` 列出解析的 12,236 个头文件。从这些头文件可达的声明都会发射；布局与字段偏移来自前端的 AST record layout，只要头文件能证明，record 就保留字段。
+- Interop：`src/Hosihikari.Binding.Bedrock.Interop/Generated/` 下 14,754 个生成的 C# 文件。
+- 绑定垫片：`native/BindingShim/generated/win-x64-server/bedrock/` 下 172,088 个函数。
+- 覆盖：`win-x64-server` 配置绑定 18,933 个声明与 140,453 个成员。
+- 载体标注为 `MCNAPI`（已知但不导出）的成员保留为带原因的 stub：对 pin 的 `bedrockdata v26.60.6-server.21` 实测，38,095 个名称中 64 个可解析（0.17%），而 5,497 个 `MCAPI` 名称中有 5,184 个可解析（94.31%）。`v26.60.8` 大规模重写了注解，26.60 线延续了这一过程，两个数字随每个载具变化。
+- `scripts/headers-26.60.txt` 列出解析的 12,408 个头文件。从这些头文件可达的声明都会发射；布局与字段偏移来自前端的 AST record layout，只要头文件能证明，record 就保留字段。
 
 shim 以 `--symbol-dispatch --resolve-by-name` 模式发射。支持的 ABI：
 
