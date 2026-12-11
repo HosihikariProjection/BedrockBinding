@@ -42,7 +42,7 @@ public sealed unsafe partial class NewIncomingConnectionEvent : global::System.I
 
     public static NewIncomingConnectionEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_56b37085();
+        var handle = NativeMethods.TablePtr->C3.hs_create_56b37085();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NewIncomingConnectionEvent : global::System.I
 
     public static NewIncomingConnectionEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherNetConnector_Nested.NewIncomingConnectionEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c1f1effc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c1f1effc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class NewIncomingConnectionEvent : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7e0875_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a93efb36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a93efb36((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd149c4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fb4544a5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fb4544a5((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NetherNetConnector_Nested.NewIncomingConnectionEvent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NetherNetConnector_Nested.NewIncomingConnectionEvent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4f027969((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4f027969((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class NewIncomingConnectionEvent : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a9ca198d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a9ca198d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

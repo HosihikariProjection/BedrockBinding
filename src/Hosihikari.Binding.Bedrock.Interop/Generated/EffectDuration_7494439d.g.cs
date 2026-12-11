@@ -42,8 +42,8 @@ public sealed unsafe partial class EffectDuration : global::System.IDisposable
 
     public int mTicks
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e5296f6e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e5296f6e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e5296f6e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e5296f6e((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class EffectDuration : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7494439d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7494439d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

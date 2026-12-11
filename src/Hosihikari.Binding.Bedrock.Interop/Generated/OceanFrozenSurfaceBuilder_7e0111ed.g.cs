@@ -74,7 +74,7 @@ public sealed unsafe partial class OceanFrozenSurfaceBuilder : global::System.ID
 
     public static OceanFrozenSurfaceBuilder? Create(global::Hosihikari.Binding.Bedrock.Interop.VanillaSurfaceBuilders.OceanFrozenSurfaceBuilder arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e6454076((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e6454076((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,50 +86,50 @@ public sealed unsafe partial class OceanFrozenSurfaceBuilder : global::System.ID
 
     public void buildSurfaceAt(global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.GlobalParameters globalParams, global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.SurfaceBuilderParameters surfaceBuilderParams, global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.PerColumnParameters columnParams)
     {
-        NativeMethods.TablePtr->C4.hs_method_8fe49780((void*)__hosihikari_shim_handle, (void*)globalParams.Handle, (void*)surfaceBuilderParams.Handle, (void*)columnParams.Handle);
+        NativeMethods.TablePtr->C5.hs_method_8fe49780((void*)__hosihikari_shim_handle, (void*)globalParams.Handle, (void*)surfaceBuilderParams.Handle, (void*)columnParams.Handle);
     }
 
     public bool getUsesDepthValue()
     {
-        return NativeMethods.TablePtr->C4.hs_method_fb427a68((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_fb427a68((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void initBiomeSurface(nint surfaceBuilderData)
     {
-        NativeMethods.TablePtr->C4.hs_method_6fff3f88((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
+        NativeMethods.TablePtr->C5.hs_method_6fff3f88((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
     }
 
     public void initBuilder(global::Hosihikari.Binding.Bedrock.Interop.LevelSeed64 levelSeed)
     {
-        NativeMethods.TablePtr->C4.hs_method_3eb2a859((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
+        NativeMethods.TablePtr->C5.hs_method_3eb2a859((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
     }
 
     public bool isBestBuilder(nint surfaceBuilderData)
     {
-        return NativeMethods.TablePtr->C4.hs_method_61773db3((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_61773db3((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoises_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_91e10631((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_91e10631((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackedIceBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7cd419a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7cd419a1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSnowBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a8bfe239((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a8bfe239((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.VanillaSurfaceBuilders.OceanFrozenSurfaceBuilder? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.VanillaSurfaceBuilders.OceanFrozenSurfaceBuilder arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_db4cde67((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_db4cde67((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -145,7 +145,7 @@ public sealed unsafe partial class OceanFrozenSurfaceBuilder : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7e0111ed((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7e0111ed((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

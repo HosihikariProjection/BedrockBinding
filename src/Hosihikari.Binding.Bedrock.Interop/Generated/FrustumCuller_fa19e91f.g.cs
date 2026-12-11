@@ -46,7 +46,7 @@ public sealed unsafe partial class FrustumCuller : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_fa19e91f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_fa19e91f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

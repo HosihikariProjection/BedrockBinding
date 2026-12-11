@@ -417,9 +417,9 @@ public sealed unsafe partial class ColoredTorchBlock : global::System.IDisposabl
     public static ColoredTorchBlock Create(nint nameId, int id, nint baseColor) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_ffdd550f((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_ffdd550f((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool canBeUsedInCommands(global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion requiredBaseGameVersion)

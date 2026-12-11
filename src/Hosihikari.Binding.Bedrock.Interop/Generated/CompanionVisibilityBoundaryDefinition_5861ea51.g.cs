@@ -58,20 +58,20 @@ public sealed unsafe partial class CompanionVisibilityBoundaryDefinition : globa
 
     public float mLookaheadMax
     {
-        get => NativeMethods.TablePtr->C3.hs_get_85420ad5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_85420ad5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_85420ad5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_85420ad5((void*)__hosihikari_shim_handle, value);
     }
 
     public float mLookaheadPerSpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b2b49d4a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b2b49d4a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b2b49d4a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b2b49d4a((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMargin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6a17f1c3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6a17f1c3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6a17f1c3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6a17f1c3((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -80,7 +80,7 @@ public sealed unsafe partial class CompanionVisibilityBoundaryDefinition : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5861ea51((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5861ea51((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

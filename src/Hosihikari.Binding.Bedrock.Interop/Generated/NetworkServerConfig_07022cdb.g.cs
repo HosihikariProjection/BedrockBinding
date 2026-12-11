@@ -42,7 +42,7 @@ public sealed unsafe partial class NetworkServerConfig : global::System.IDisposa
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.NetworkServerConfig arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_90e881e6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_90e881e6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,12 +53,12 @@ public sealed unsafe partial class NetworkServerConfig : global::System.IDisposa
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C2.hs_method_da9a869b((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_da9a869b((void*)__hosihikari_shim_handle);
     }
 
     public static NetworkServerConfig? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_14718fb1();
+        var handle = NativeMethods.TablePtr->C3.hs_create_14718fb1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class NetworkServerConfig : global::System.IDisposa
 
     public static NetworkServerConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkServerConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_e9b79f2a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_e9b79f2a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,37 +82,37 @@ public sealed unsafe partial class NetworkServerConfig : global::System.IDisposa
 
     public bool allowSubclientLogin
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ca15ec98((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_ca15ec98((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ca15ec98((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_ca15ec98((void*)__hosihikari_shim_handle, value);
     }
 
     public int defaultJoinBehavior
     {
-        get => NativeMethods.TablePtr->C2.hs_get_657c70c9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_657c70c9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_657c70c9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_657c70c9((void*)__hosihikari_shim_handle, value);
     }
 
     public bool enablePacketReceiptEventing
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e286c0f5((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_e286c0f5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_e286c0f5((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_e286c0f5((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint extraTrustedKeys_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_85edec6a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_85edec6a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint networkPermissions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_040c5158((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_040c5158((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NetworkServerConfig? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NetworkServerConfig arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c254b0ce((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_c254b0ce((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,20 +123,20 @@ public sealed unsafe partial class NetworkServerConfig : global::System.IDisposa
 
     public bool requireNonce
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a3cfb3ce((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_a3cfb3ce((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a3cfb3ce((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_a3cfb3ce((void*)__hosihikari_shim_handle, value);
     }
 
     public bool requireTrustedAuthentication
     {
-        get => NativeMethods.TablePtr->C2.hs_get_f82545dc((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_f82545dc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_f82545dc((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_f82545dc((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint serverType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8a6c00e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8a6c00e4((void*)__hosihikari_shim_handle);
     }
 
 
@@ -146,7 +146,7 @@ public sealed unsafe partial class NetworkServerConfig : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_07022cdb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_07022cdb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class FoodItemComponentData_v1_20_30 : global::Syst
 
     public static FoodItemComponentData_v1_20_30? Create(global::Hosihikari.Binding.Bedrock.Interop.FoodItemComponentData_v1_20_30 arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_30d35b1e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_30d35b1e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,26 +54,26 @@ public sealed unsafe partial class FoodItemComponentData_v1_20_30 : global::Syst
 
     public bool mCanAlwaysEat
     {
-        get => NativeMethods.TablePtr->C1.hs_get_9ef0b994((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_9ef0b994((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_9ef0b994((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_9ef0b994((void*)__hosihikari_shim_handle, value);
     }
 
     public int mNutrition
     {
-        get => NativeMethods.TablePtr->C1.hs_get_9e23eb02((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_9e23eb02((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_9e23eb02((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_9e23eb02((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSaturationModifier
     {
-        get => NativeMethods.TablePtr->C1.hs_get_9d48f78e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_9d48f78e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_9d48f78e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_9d48f78e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUsingConvertsTo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4cd55296((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4cd55296((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class FoodItemComponentData_v1_20_30 : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_29746f3c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_29746f3c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

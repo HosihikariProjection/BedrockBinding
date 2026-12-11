@@ -246,9 +246,9 @@ public sealed unsafe partial class BedBlock : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_3a058d54((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle);
     }
 
-    public void use(nint eventData)
+    public void use(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C0.hs_method_9e5afc74((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C0.hs_method_9e5afc74((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

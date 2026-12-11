@@ -68,7 +68,7 @@ public sealed unsafe partial class SetTitlePacketPayload : global::System.IDispo
         {
             fixed (byte* __hs_stringData2 = __hs_stringBytes2)
             {
-                var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1c37b2cd((void*)__hosihikari_shim_handle, type, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2, filteredTitleText is not null);
+                var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1c37b2cd((void*)__hosihikari_shim_handle, type, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2, filteredTitleText is not null);
                 if (__hs_handle == null)
                 {
                     NativeMethods.GetLastError();
@@ -81,7 +81,7 @@ public sealed unsafe partial class SetTitlePacketPayload : global::System.IDispo
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.SetTitlePacketPayload arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1f26e93d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1f26e93d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,12 +92,12 @@ public sealed unsafe partial class SetTitlePacketPayload : global::System.IDispo
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C3.hs_method_db98c2a6((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_db98c2a6((void*)__hosihikari_shim_handle);
     }
 
     public static SetTitlePacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_feaf269a();
+        var handle = NativeMethods.TablePtr->C4.hs_create_feaf269a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -135,7 +135,7 @@ public sealed unsafe partial class SetTitlePacketPayload : global::System.IDispo
         {
             fixed (byte* __hs_stringData2 = __hs_stringBytes2)
             {
-                var handle = NativeMethods.TablePtr->C3.hs_create_9cf6bb3a(type, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2, filteredTitleText is not null);
+                var handle = NativeMethods.TablePtr->C4.hs_create_9cf6bb3a(type, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2, filteredTitleText is not null);
                 if (handle == null)
                 {
                     NativeMethods.GetLastError();
@@ -149,7 +149,7 @@ public sealed unsafe partial class SetTitlePacketPayload : global::System.IDispo
 
     public static SetTitlePacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.SetTitlePacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_0d0d16e4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_0d0d16e4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -161,50 +161,50 @@ public sealed unsafe partial class SetTitlePacketPayload : global::System.IDispo
 
     public int mFadeInTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d9497543((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d9497543((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d9497543((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d9497543((void*)__hosihikari_shim_handle, value);
     }
 
     public int mFadeOutTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8f7bbc38((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8f7bbc38((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8f7bbc38((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8f7bbc38((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilteredTitleText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b3ecd8da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b3ecd8da((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlatformOnlineId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8daf2f51((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8daf2f51((void*)__hosihikari_shim_handle);
     }
 
     public int mStayTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_97ad2ed6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_97ad2ed6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_97ad2ed6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_97ad2ed6((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTitleText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c46973f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c46973f5((void*)__hosihikari_shim_handle);
     }
 
     public int mType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_78047470((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_78047470((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_78047470((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_78047470((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mXuid_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_07541dcb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_07541dcb((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -213,7 +213,7 @@ public sealed unsafe partial class SetTitlePacketPayload : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.SetTitlePacketPayload? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SetTitlePacketPayload arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_cdda38fd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_cdda38fd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -229,7 +229,7 @@ public sealed unsafe partial class SetTitlePacketPayload : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9e08143c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9e08143c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

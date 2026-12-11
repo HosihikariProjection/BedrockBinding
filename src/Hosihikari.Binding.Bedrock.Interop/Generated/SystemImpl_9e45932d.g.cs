@@ -54,7 +54,7 @@ public sealed unsafe partial class SystemImpl : global::System.IDisposable
 
     public static SystemImpl? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateBoundingBox.SystemImpl arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2a90546a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_2a90546a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,28 +66,28 @@ public sealed unsafe partial class SystemImpl : global::System.IDisposable
 
     public bool mIsClientSide
     {
-        get => NativeMethods.TablePtr->C4.hs_get_7ce0b5ef((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C5.hs_get_7ce0b5ef((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParams_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_980f2d0a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_980f2d0a((void*)__hosihikari_shim_handle);
     }
 
     public float mSneakHeight
     {
-        get => NativeMethods.TablePtr->C4.hs_get_f03601dc((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C5.hs_get_f03601dc((void*)__hosihikari_shim_handle);
     }
 
     public void singleTick(nint executionContext, global::Hosihikari.Binding.Bedrock.Interop.StrictEntityContext entityContext)
     {
-        NativeMethods.TablePtr->C4.hs_method_a6c303f0((void*)__hosihikari_shim_handle, (void*)executionContext, (void*)entityContext.Handle);
+        NativeMethods.TablePtr->C5.hs_method_a6c303f0((void*)__hosihikari_shim_handle, (void*)executionContext, (void*)entityContext.Handle);
     }
 
     public void tick(nint executionContext)
     {
-        NativeMethods.TablePtr->C4.hs_method_800e1519((void*)__hosihikari_shim_handle, (void*)executionContext);
+        NativeMethods.TablePtr->C5.hs_method_800e1519((void*)__hosihikari_shim_handle, (void*)executionContext);
     }
 
 
@@ -97,7 +97,7 @@ public sealed unsafe partial class SystemImpl : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9e45932d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9e45932d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

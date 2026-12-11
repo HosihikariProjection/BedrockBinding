@@ -42,7 +42,7 @@ public sealed unsafe partial class VolumeStorageDefinition : global::System.IDis
 
     public static VolumeStorageDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a1dc0f3f();
+        var handle = NativeMethods.TablePtr->C5.hs_create_a1dc0f3f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class VolumeStorageDefinition : global::System.IDis
 
     public static VolumeStorageDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.VolumeInstanceData.VolumeStorageDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2e553488((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_2e553488((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,36 +67,36 @@ public sealed unsafe partial class VolumeStorageDefinition : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk526e8a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e3d30db7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e3d30db7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk531db0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_668192e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_668192e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5328d3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a04f6b08((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a04f6b08((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk71dbde_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_19dd4934((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_19dd4934((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9c727e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e3617bfd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e3617bfd((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.VolumeInstanceData.VolumeStorageDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.VolumeInstanceData.VolumeStorageDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4d415b1c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4d415b1c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class VolumeStorageDefinition : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ee768060((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ee768060((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

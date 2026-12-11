@@ -42,7 +42,7 @@ public sealed unsafe partial class VolumeBoundsComponent : global::System.IDispo
 
     public static VolumeBoundsComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.VolumeBoundsComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_66a45d71((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_66a45d71((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,19 +55,19 @@ public sealed unsafe partial class VolumeBoundsComponent : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4aae655c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4aae655c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMax_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_da26af44((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_da26af44((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_36c30b45((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_36c30b45((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class VolumeBoundsComponent : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7116d8b7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7116d8b7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

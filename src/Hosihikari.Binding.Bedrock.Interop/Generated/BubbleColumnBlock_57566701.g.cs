@@ -475,9 +475,9 @@ public sealed unsafe partial class BubbleColumnBlock : global::System.IDisposabl
         }
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_d405bcb8((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_d405bcb8((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool canSurvive(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)

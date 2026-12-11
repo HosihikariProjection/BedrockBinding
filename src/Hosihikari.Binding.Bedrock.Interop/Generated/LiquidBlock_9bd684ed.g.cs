@@ -448,9 +448,9 @@ public sealed unsafe partial class LiquidBlock : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_8b559789((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C2.hs_method_d5b72311((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C2.hs_method_d5b72311((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

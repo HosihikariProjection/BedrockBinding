@@ -50,7 +50,7 @@ public sealed unsafe partial class NetherFortressStart : global::System.IDisposa
 
     public static NetherFortressStart? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherFortressStart arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7fc69435((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_7fc69435((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,44 +62,44 @@ public sealed unsafe partial class NetherFortressStart : global::System.IDisposa
 
     public string getStructureName()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_7d8fa1a4((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_7d8fa1a4((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public bool requiresNeighborAwareBlockUpgrade()
     {
-        return NativeMethods.TablePtr->C2.hs_method_8e193da4((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_8e193da4((void*)__hosihikari_shim_handle) != 0;
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint boundingBox_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_71063f6c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_71063f6c((void*)__hosihikari_shim_handle);
     }
 
     public int chunkX
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cc552a2a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_cc552a2a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_cc552a2a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_cc552a2a((void*)__hosihikari_shim_handle, value);
     }
 
     public int chunkZ
     {
-        get => NativeMethods.TablePtr->C2.hs_get_54536068((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_54536068((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_54536068((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_54536068((void*)__hosihikari_shim_handle, value);
     }
 
     public int maxYSpawnOffset
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9f87a50b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_9f87a50b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9f87a50b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_9f87a50b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint pieces_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_114e9eaa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_114e9eaa((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -108,7 +108,7 @@ public sealed unsafe partial class NetherFortressStart : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e62c791b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e62c791b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

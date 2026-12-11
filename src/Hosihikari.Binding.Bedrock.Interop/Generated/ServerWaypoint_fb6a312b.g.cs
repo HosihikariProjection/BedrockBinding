@@ -74,7 +74,7 @@ public sealed unsafe partial class ServerWaypoint : global::System.IDisposable
 
     public void _update(global::Hosihikari.Binding.Bedrock.Interop.Player viewingPlayer)
     {
-        NativeMethods.TablePtr->C3.hs_method_93ee76cd((void*)__hosihikari_shim_handle, (void*)viewingPlayer.Handle);
+        NativeMethods.TablePtr->C4.hs_method_93ee76cd((void*)__hosihikari_shim_handle, (void*)viewingPlayer.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -83,7 +83,7 @@ public sealed unsafe partial class ServerWaypoint : global::System.IDisposable
 
     public static ServerWaypoint? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerWaypoint arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ce86975b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ce86975b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,7 +95,7 @@ public sealed unsafe partial class ServerWaypoint : global::System.IDisposable
 
     public bool calculateIsVisible(global::Hosihikari.Binding.Bedrock.Interop.Player viewingPlayer)
     {
-        return NativeMethods.TablePtr->C3.hs_method_c515e997((void*)__hosihikari_shim_handle, (void*)viewingPlayer.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_c515e997((void*)__hosihikari_shim_handle, (void*)viewingPlayer.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -104,45 +104,45 @@ public sealed unsafe partial class ServerWaypoint : global::System.IDisposable
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C3.hs_method_a8086f42((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_a8086f42((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool mIsEnabled
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ebe29bdf((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_ebe29bdf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ebe29bdf((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_ebe29bdf((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextureSelector_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aa64a5f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aa64a5f1((void*)__hosihikari_shim_handle);
     }
 
     public uint mUpdateFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d49ec934((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d49ec934((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d49ec934((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d49ec934((void*)__hosihikari_shim_handle, value);
     }
 
     public void setClientPositionAuthority(bool clientPositionAuthority)
     {
-        NativeMethods.TablePtr->C3.hs_method_629bb78d((void*)__hosihikari_shim_handle, clientPositionAuthority);
+        NativeMethods.TablePtr->C4.hs_method_629bb78d((void*)__hosihikari_shim_handle, clientPositionAuthority);
     }
 
     public void setColor(global::Hosihikari.Binding.Bedrock.Interop.mce.Color? color)
     {
-        NativeMethods.TablePtr->C3.hs_method_441ed28f((void*)__hosihikari_shim_handle, (void*)(color?.Handle ?? 0), color is not null);
+        NativeMethods.TablePtr->C4.hs_method_441ed28f((void*)__hosihikari_shim_handle, (void*)(color?.Handle ?? 0), color is not null);
     }
 
     public void setIconSize(global::Hosihikari.Binding.Bedrock.Interop.Vec2 iconSize)
     {
-        NativeMethods.TablePtr->C3.hs_method_c08c978f((void*)__hosihikari_shim_handle, (void*)iconSize.Handle);
+        NativeMethods.TablePtr->C4.hs_method_c08c978f((void*)__hosihikari_shim_handle, (void*)iconSize.Handle);
     }
 
     public void setIsVisible(bool isVisible)
     {
-        NativeMethods.TablePtr->C3.hs_method_c8f55a2b((void*)__hosihikari_shim_handle, isVisible);
+        NativeMethods.TablePtr->C4.hs_method_c8f55a2b((void*)__hosihikari_shim_handle, isVisible);
     }
 
     public void setTexturePath(string? texturePath)
@@ -160,55 +160,55 @@ public sealed unsafe partial class ServerWaypoint : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(texturePath ?? string.Empty, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C3.hs_method_0f3cc7ec((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, texturePath is not null);
+            NativeMethods.TablePtr->C4.hs_method_0f3cc7ec((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, texturePath is not null);
         }
     }
 
     public void setWorldPosition(global::Hosihikari.Binding.Bedrock.Interop.WorldPosition worldPosition)
     {
-        NativeMethods.TablePtr->C3.hs_method_9f2ef96b((void*)__hosihikari_shim_handle, (void*)worldPosition.Handle);
+        NativeMethods.TablePtr->C4.hs_method_9f2ef96b((void*)__hosihikari_shim_handle, (void*)worldPosition.Handle);
     }
 
     public void update(global::Hosihikari.Binding.Bedrock.Interop.Player viewingPlayer)
     {
-        NativeMethods.TablePtr->C3.hs_method_c5cfc991((void*)__hosihikari_shim_handle, (void*)viewingPlayer.Handle);
+        NativeMethods.TablePtr->C4.hs_method_c5cfc991((void*)__hosihikari_shim_handle, (void*)viewingPlayer.Handle);
     }
 
 
     public bool mClientPositionAuthority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c5827ffc((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c5827ffc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c5827ffc((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c5827ffc((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c4dc77a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c4dc77a0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIconSize_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8c448107((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8c448107((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsVisible
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a5a44c58((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_a5a44c58((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a5a44c58((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_a5a44c58((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTexturePath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f17264c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f17264c6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWorldPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_751bb875((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_751bb875((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -217,7 +217,7 @@ public sealed unsafe partial class ServerWaypoint : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_fb6a312b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_fb6a312b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

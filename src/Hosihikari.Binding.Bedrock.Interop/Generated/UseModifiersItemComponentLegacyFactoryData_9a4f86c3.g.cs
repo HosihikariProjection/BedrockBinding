@@ -46,7 +46,7 @@ public sealed unsafe partial class UseModifiersItemComponentLegacyFactoryData : 
 
     public static UseModifiersItemComponentLegacyFactoryData? Create(global::Hosihikari.Binding.Bedrock.Interop.UseModifiersItemComponentLegacyFactoryData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4effbfd4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4effbfd4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,8 +62,8 @@ public sealed unsafe partial class UseModifiersItemComponentLegacyFactoryData : 
 
     public float mUseDuration
     {
-        get => NativeMethods.TablePtr->C4.hs_get_326fff45((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_326fff45((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_326fff45((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_326fff45((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class UseModifiersItemComponentLegacyFactoryData : 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9a4f86c3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9a4f86c3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

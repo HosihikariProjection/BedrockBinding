@@ -42,14 +42,14 @@ public sealed unsafe partial class WalkDistComponent : global::System.IDisposabl
 
     public float mCurrent
     {
-        get => NativeMethods.TablePtr->C4.hs_get_90eb422c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_90eb422c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_90eb422c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_90eb422c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mPrevious
     {
-        get => NativeMethods.TablePtr->C4.hs_get_ec0d3488((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_ec0d3488((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_ec0d3488((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_ec0d3488((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class WalkDistComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_8af3a5e0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_8af3a5e0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

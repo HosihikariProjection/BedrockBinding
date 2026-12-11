@@ -63,55 +63,55 @@ public sealed unsafe partial class AtomicClientEntityDescription : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mAnimations_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d54a8530((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d54a8530((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGeometry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b0310cb7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b0310cb7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9df43336((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9df43336((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaterials_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a78447cf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a78447cf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParticleEffects_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3990498d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3990498d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRenderControllers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_74ecec61((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_74ecec61((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScripts_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e3b1aa47((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e3b1aa47((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSoundEffects_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_98e1786e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_98e1786e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextures_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9f76b11d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9f76b11d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -133,7 +133,7 @@ public sealed unsafe partial class AtomicClientEntityDescription : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0279bcd0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0279bcd0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class NetworkAddress : global::System.IDisposable
 
     public static NetworkAddress? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkAddress arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_07de310d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_07de310d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class NetworkAddress : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint host_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9467e5a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9467e5a0((void*)__hosihikari_shim_handle);
     }
 
     public ushort port
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9237c6dc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_9237c6dc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9237c6dc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_9237c6dc((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class NetworkAddress : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_4d5a7048((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_4d5a7048((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

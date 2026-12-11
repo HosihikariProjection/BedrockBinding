@@ -401,9 +401,9 @@ public sealed unsafe partial class ILevel : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_802b8fa9((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle);
     }
 
-    public bool destroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, bool dropResources, nint changeSourceContext, byte destroySound)
+    public bool destroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, bool dropResources, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext, byte destroySound)
     {
-        return NativeMethods.TablePtr->C2.hs_method_bb78932c((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, dropResources, (void*)changeSourceContext, destroySound) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_bb78932c((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, dropResources, (void*)changeSourceContext.Handle, destroySound) != 0;
     }
 
     public void digestServerBlockProperties(global::Hosihikari.Binding.Bedrock.Interop.StartGamePacket packet)

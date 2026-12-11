@@ -46,7 +46,7 @@ public sealed unsafe partial class GameDataSaveTimer : global::System.IDisposabl
 
     public static GameDataSaveTimer? Create(global::Hosihikari.Binding.Bedrock.Interop.GameDataSaveTimer arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_01353f23((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_01353f23((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,31 +59,31 @@ public sealed unsafe partial class GameDataSaveTimer : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mDeferStorageActionsRefCount_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b69b5f1e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b69b5f1e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNextSaveDataTime_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9de08d24((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9de08d24((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNextStorageCheckTime_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_558e0396((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_558e0396((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSaveTimeInterval_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_af414f23((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_af414f23((void*)__hosihikari_shim_handle);
     }
 
     public bool mWasStoragePreviouslyDeferred
     {
-        get => NativeMethods.TablePtr->C1.hs_get_7178cc89((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_7178cc89((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_7178cc89((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_7178cc89((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -93,7 +93,7 @@ public sealed unsafe partial class GameDataSaveTimer : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_1596b8a1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_1596b8a1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

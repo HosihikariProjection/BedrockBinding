@@ -395,9 +395,9 @@ public sealed unsafe partial class CopperDoorBlock : global::System.IDisposable
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _useDoor(nint eventData)
+    public void _useDoor(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C1.hs_method_1b3c248f((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C1.hs_method_1b3c248f((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

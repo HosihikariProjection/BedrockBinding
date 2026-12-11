@@ -42,7 +42,7 @@ public sealed unsafe partial class SetActorDataPacketPayload : global::System.ID
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.ActorRuntimeID id, global::Hosihikari.Binding.Bedrock.Interop.SynchedActorDataEntityWrapper entityData, global::Hosihikari.Binding.Bedrock.Interop.PropertyComponent? propertyComponent, ulong tick, bool packAll)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0918aa78((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)entityData.Handle, (void*)(propertyComponent?.Handle ?? 0), tick, packAll);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0918aa78((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)entityData.Handle, (void*)(propertyComponent?.Handle ?? 0), tick, packAll);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,12 +53,12 @@ public sealed unsafe partial class SetActorDataPacketPayload : global::System.ID
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C3.hs_method_8e884df2((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_8e884df2((void*)__hosihikari_shim_handle);
     }
 
     public static SetActorDataPacketPayload? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4317ff48();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4317ff48();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class SetActorDataPacketPayload : global::System.ID
 
     public static SetActorDataPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.ActorRuntimeID id, global::Hosihikari.Binding.Bedrock.Interop.SynchedActorDataEntityWrapper entityData, global::Hosihikari.Binding.Bedrock.Interop.PropertyComponent? propertyComponent, ulong tick, bool packAll)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_669d990a((void*)id.Handle, (void*)entityData.Handle, (void*)(propertyComponent?.Handle ?? 0), tick, packAll);
+        var handle = NativeMethods.TablePtr->C4.hs_create_669d990a((void*)id.Handle, (void*)entityData.Handle, (void*)(propertyComponent?.Handle ?? 0), tick, packAll);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class SetActorDataPacketPayload : global::System.ID
 
     public static SetActorDataPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.SetActorDataPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ecd5b7dd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ecd5b7dd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,25 +95,25 @@ public sealed unsafe partial class SetActorDataPacketPayload : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9588213((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9588213((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackedItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_07cbb308((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_07cbb308((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSynchedProperties_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cf7021b6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cf7021b6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTick_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_024749ba((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_024749ba((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -122,7 +122,7 @@ public sealed unsafe partial class SetActorDataPacketPayload : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.SetActorDataPacketPayload? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SetActorDataPacketPayload arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_18c1d708((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_18c1d708((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,7 +138,7 @@ public sealed unsafe partial class SetActorDataPacketPayload : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_75591d3d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_75591d3d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

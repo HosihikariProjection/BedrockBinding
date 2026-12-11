@@ -58,7 +58,7 @@ public sealed unsafe partial class UnlockedRecipesServerComponent : global::Syst
 
     public static UnlockedRecipesServerComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.UnlockedRecipesServerComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_fbd5d61a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_fbd5d61a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,37 +83,37 @@ public sealed unsafe partial class UnlockedRecipesServerComponent : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mChangedInventorySlots_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_78a6f595((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_78a6f595((void*)__hosihikari_shim_handle);
     }
 
     public bool mInitialDataSent
     {
-        get => NativeMethods.TablePtr->C4.hs_get_3fb234f2((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_3fb234f2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_3fb234f2((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_3fb234f2((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInventoryHasChanged
     {
-        get => NativeMethods.TablePtr->C4.hs_get_858ec37e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_858ec37e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_858ec37e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_858ec37e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnlockedRecipes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_64e4e097((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_64e4e097((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnlockingInstructions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ead7b0ee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ead7b0ee((void*)__hosihikari_shim_handle);
     }
 
     public uint mUsedContexts
     {
-        get => NativeMethods.TablePtr->C4.hs_get_145eb0c4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_145eb0c4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_145eb0c4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_145eb0c4((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -127,7 +127,7 @@ public sealed unsafe partial class UnlockedRecipesServerComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0e9c7953((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0e9c7953((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

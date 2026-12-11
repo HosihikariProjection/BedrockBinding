@@ -385,9 +385,9 @@ public sealed unsafe partial class CherryLeavesBlock : global::System.IDisposabl
     public void _animateTick(nint tickData) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTick(nint tickData)
+    public void animateTick(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_afd3c413((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_afd3c413((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
 

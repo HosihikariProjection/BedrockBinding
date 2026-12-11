@@ -62,7 +62,7 @@ public sealed unsafe partial class MaterialHelper : global::System.IDisposable
 
     public static MaterialHelper? Create(global::Hosihikari.Binding.Bedrock.Interop.VanillaSurfaceBuilders.CappedSurfaceBuilder_Nested.MaterialHelper arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6e490953((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_6e490953((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,22 +74,22 @@ public sealed unsafe partial class MaterialHelper : global::System.IDisposable
 
     public bool isFoundationBlock(global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_c76293fa((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_c76293fa((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
     }
 
     public bool isLavaBlock(global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_afd241c4((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_afd241c4((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
     }
 
     public bool isSolidBlock(global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_90c0afef((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_90c0afef((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
     }
 
     public bool isWaterBlock(global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_f647d695((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_f647d695((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class MaterialHelper : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_6423f189((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_6423f189((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

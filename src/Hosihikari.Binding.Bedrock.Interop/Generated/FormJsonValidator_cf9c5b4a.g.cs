@@ -54,7 +54,7 @@ public sealed unsafe partial class FormJsonValidator : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_cf9c5b4a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_cf9c5b4a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

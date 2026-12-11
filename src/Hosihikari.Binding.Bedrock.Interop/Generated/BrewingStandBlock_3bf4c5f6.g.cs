@@ -475,9 +475,9 @@ public sealed unsafe partial class BrewingStandBlock : global::System.IDisposabl
         }
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_330931bf((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_330931bf((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? arg1)

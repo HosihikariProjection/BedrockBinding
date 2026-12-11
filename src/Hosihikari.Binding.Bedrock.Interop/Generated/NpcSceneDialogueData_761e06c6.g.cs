@@ -86,7 +86,7 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
 
     public static NpcSceneDialogueData? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5b0c20f1();
+        var handle = NativeMethods.TablePtr->C3.hs_create_5b0c20f1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
 
     public static NpcSceneDialogueData? Create(global::Hosihikari.Binding.Bedrock.Interop.NpcSceneDialogueData arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5d436f53((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_5d436f53((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.npc.ActionContainer? getActionsContainer_c33f58f3()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c33f58f3((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_c33f58f3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,7 +125,7 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.npc.ActionContainer? getActionsContainer_029be905()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_029be905((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_029be905((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,7 +136,7 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? getActor_06bc1799()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_06bc1799((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_06bc1799((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -147,7 +147,7 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.Actor? getActor_a6cd6f3a()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a6cd6f3a((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a6cd6f3a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -158,7 +158,7 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID? getActorUniqueID()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_8caa148f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8caa148f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -169,38 +169,38 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
 
     public string getDialogueText()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_07c73dbb((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_07c73dbb((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string getNameRawText()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_5de5640d((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_5de5640d((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string getNameText()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_c12372d7((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_c12372d7((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string getSceneName()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_b2f82baf((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_b2f82baf((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOwner_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f7d264c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f7d264c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSceneName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7a1bcb1f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7a1bcb1f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -210,7 +210,7 @@ public sealed unsafe partial class NpcSceneDialogueData : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_761e06c6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_761e06c6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

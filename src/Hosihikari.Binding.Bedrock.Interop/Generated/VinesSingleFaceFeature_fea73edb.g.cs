@@ -42,14 +42,14 @@ public sealed unsafe partial class VinesSingleFaceFeature : global::System.IDisp
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C4.hs_get_349069ad((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_349069ad((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_349069ad((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_349069ad((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a2632a44((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_a2632a44((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_a2632a44((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_a2632a44((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class VinesSingleFaceFeature : global::System.IDisp
 
     public static VinesSingleFaceFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.VinesSingleFaceFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ec9b7595((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ec9b7595((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class VinesSingleFaceFeature : global::System.IDisp
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_84917b8d((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_84917b8d((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,7 +87,7 @@ public sealed unsafe partial class VinesSingleFaceFeature : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_fea73edb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_fea73edb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

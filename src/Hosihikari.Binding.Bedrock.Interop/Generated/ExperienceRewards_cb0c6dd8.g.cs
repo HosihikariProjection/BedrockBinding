@@ -42,8 +42,8 @@ public sealed unsafe partial class ExperienceRewards : global::System.IDisposabl
 
     public int mLastItemRemovedExperienceReward
     {
-        get => NativeMethods.TablePtr->C1.hs_get_73a42c0f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_73a42c0f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_73a42c0f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_73a42c0f((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class ExperienceRewards : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_cb0c6dd8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_cb0c6dd8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

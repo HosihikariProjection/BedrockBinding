@@ -42,7 +42,7 @@ public sealed unsafe partial class VanillaOffsetSystem : global::System.IDisposa
 
     public void _tick(nint context)
     {
-        NativeMethods.TablePtr->C4.hs_method_c21ee6ce((void*)__hosihikari_shim_handle, (void*)context);
+        NativeMethods.TablePtr->C5.hs_method_c21ee6ce((void*)__hosihikari_shim_handle, (void*)context);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -51,7 +51,7 @@ public sealed unsafe partial class VanillaOffsetSystem : global::System.IDisposa
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Vec3? getCameraPosition(global::Hosihikari.Binding.Bedrock.Interop.Actor actor, float alpha)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fa3cf48a((void*)actor.Handle, alpha);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_fa3cf48a((void*)actor.Handle, alpha);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,18 +62,18 @@ public sealed unsafe partial class VanillaOffsetSystem : global::System.IDisposa
 
     public bool mIsClientSide
     {
-        get => NativeMethods.TablePtr->C4.hs_get_3808ac8b((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C5.hs_get_3808ac8b((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4c7e9ca6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4c7e9ca6((void*)__hosihikari_shim_handle);
     }
 
     public void tick(nint context)
     {
-        NativeMethods.TablePtr->C4.hs_method_a55be045((void*)__hosihikari_shim_handle, (void*)context);
+        NativeMethods.TablePtr->C5.hs_method_a55be045((void*)__hosihikari_shim_handle, (void*)context);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class VanillaOffsetSystem : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_4d3209e6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_4d3209e6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

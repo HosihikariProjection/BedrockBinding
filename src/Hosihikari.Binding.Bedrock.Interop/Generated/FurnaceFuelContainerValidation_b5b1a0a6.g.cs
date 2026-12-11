@@ -58,7 +58,7 @@ public sealed unsafe partial class FurnaceFuelContainerValidation : global::Syst
 
     public static FurnaceFuelContainerValidation? Create(global::Hosihikari.Binding.Bedrock.Interop.FurnaceFuelContainerValidation arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_ef81a5d1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_ef81a5d1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,22 +70,22 @@ public sealed unsafe partial class FurnaceFuelContainerValidation : global::Syst
 
     public int getAllowedAddCount(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext arg0, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase itemInSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_c41d3cd0((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)itemInSlot.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_c41d3cd0((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)itemInSlot.Handle);
     }
 
     public int getAvailableSetCount(int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item)
     {
-        return NativeMethods.TablePtr->C1.hs_method_7c6ddcb8((void*)__hosihikari_shim_handle, slot, (void*)item.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_7c6ddcb8((void*)__hosihikari_shim_handle, slot, (void*)item.Handle);
     }
 
     public int getContainerOffset(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext)
     {
-        return NativeMethods.TablePtr->C1.hs_method_80158c63((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_80158c63((void*)__hosihikari_shim_handle, (void*)screenContext.Handle);
     }
 
     public bool isItemAllowedInSlot(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenContext screenContext, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int amount, bool arg4)
     {
-        return NativeMethods.TablePtr->C1.hs_method_3d5be117((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_3d5be117((void*)__hosihikari_shim_handle, (void*)screenContext.Handle, slot, (void*)item.Handle, amount, arg4) != 0;
     }
 
 
@@ -95,7 +95,7 @@ public sealed unsafe partial class FurnaceFuelContainerValidation : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b5b1a0a6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b5b1a0a6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

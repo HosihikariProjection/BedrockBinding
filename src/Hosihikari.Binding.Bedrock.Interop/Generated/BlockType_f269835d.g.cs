@@ -85,14 +85,14 @@ public sealed unsafe partial class BlockType : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_e559bfc4((void*)__hosihikari_shim_handle, (void*)clientTarget.Handle, (void*)serverTarget.Handle) != 0;
     }
 
-    public void _animateTick(nint tickData)
+    public void _animateTick(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_c1b54015((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_c1b54015((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
-    public void _animateTickBedrockLegacy(nint tickData)
+    public void _animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_2696946e((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_2696946e((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? _asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? blockActor)
@@ -1047,14 +1047,14 @@ public sealed unsafe partial class BlockType : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_800ae303((void*)__hosihikari_shim_handle, (void*)clientTarget.Handle, (void*)serverTarget.Handle) != 0;
     }
 
-    public void animateTick(nint tickData)
+    public void animateTick(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_cd6f1671((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_cd6f1671((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_def14486((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C0.hs_method_def14486((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? blockActor)
@@ -2121,9 +2121,9 @@ public sealed unsafe partial class BlockType : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_06039fe6((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)(entitySource?.Handle ?? 0));
     }
 
-    public void onFallOnBase(nint eventData)
+    public void onFallOnBase(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockEntityFallOnEvent eventData)
     {
-        NativeMethods.TablePtr->C0.hs_method_6a2b01b0((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C0.hs_method_6a2b01b0((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
     public bool onFertilized(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Actor? actor, byte fType)

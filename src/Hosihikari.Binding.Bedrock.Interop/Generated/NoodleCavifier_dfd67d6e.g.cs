@@ -42,7 +42,7 @@ public sealed unsafe partial class NoodleCavifier : global::System.IDisposable
 
     public static NoodleCavifier? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_8014e39e();
+        var handle = NativeMethods.TablePtr->C3.hs_create_8014e39e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NoodleCavifier : global::System.IDisposable
 
     public static NoodleCavifier? Create(global::Hosihikari.Binding.Bedrock.Interop.NoodleCavifier arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_0d28e2e1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_0d28e2e1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,65 +67,65 @@ public sealed unsafe partial class NoodleCavifier : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoises_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9852f9aa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9852f9aa((void*)__hosihikari_shim_handle);
     }
 
     public short mNoodlesMinHeight
     {
-        get => NativeMethods.TablePtr->C2.hs_get_3d7cc02a((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_3d7cc02a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRidgeAInterpolator_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5d436e2d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5d436e2d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRidgeANoiseBuffer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_21f09b04((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_21f09b04((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRidgeBInterpolator_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_82cfc522((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_82cfc522((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRidgeBNoiseBuffer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2a041021((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2a041021((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mThicknessInterpolator_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1ce70b87((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1ce70b87((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mThicknessNoiseBuffer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7b45c7c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7b45c7c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToggleInterpolator_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c62a24df((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c62a24df((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToggleNoiseBuffer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9e670bc1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9e670bc1((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NoodleCavifier? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NoodleCavifier arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c9a13415((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_c9a13415((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -141,7 +141,7 @@ public sealed unsafe partial class NoodleCavifier : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_dfd67d6e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_dfd67d6e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

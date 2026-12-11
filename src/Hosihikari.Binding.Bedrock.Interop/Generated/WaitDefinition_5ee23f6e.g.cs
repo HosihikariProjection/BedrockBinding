@@ -43,13 +43,13 @@ public sealed unsafe partial class WaitDefinition : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5a0d0ee7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5a0d0ee7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7d6203f3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7d6203f3((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class WaitDefinition : global::System.IDisposable
 
     public static WaitDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.WaitDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_91d1f216((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_91d1f216((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,19 +70,19 @@ public sealed unsafe partial class WaitDefinition : global::System.IDisposable
 
     public void load(global::Hosihikari.Binding.Bedrock.Interop.Json.Value value, global::Hosihikari.Binding.Bedrock.Interop.BehaviorFactory factory)
     {
-        NativeMethods.TablePtr->C4.hs_method_90f68b26((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
+        NativeMethods.TablePtr->C5.hs_method_90f68b26((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
     }
 
     public int mDuration
     {
-        get => NativeMethods.TablePtr->C4.hs_get_07dd3099((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_07dd3099((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_07dd3099((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_07dd3099((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b1e90fa9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b1e90fa9((void*)__hosihikari_shim_handle);
     }
 
 
@@ -92,7 +92,7 @@ public sealed unsafe partial class WaitDefinition : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_5ee23f6e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_5ee23f6e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

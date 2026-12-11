@@ -42,7 +42,7 @@ public sealed unsafe partial class UserStorageChecker : global::System.IDisposab
 
     public static UserStorageChecker? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_5e3e8fc4();
+        var handle = NativeMethods.TablePtr->C5.hs_create_5e3e8fc4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class UserStorageChecker : global::System.IDisposab
 
     public static UserStorageChecker? Create(global::Hosihikari.Binding.Bedrock.Interop.UserStorageChecker arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_30ec6fb9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_30ec6fb9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class UserStorageChecker : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6cf0ff_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_da6c3c49((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_da6c3c49((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb0f536_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_88ed3871((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_88ed3871((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.UserStorageChecker? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.UserStorageChecker arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0532129f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0532129f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class UserStorageChecker : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_d9f610c6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_d9f610c6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

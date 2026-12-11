@@ -457,9 +457,9 @@ public sealed unsafe partial class ScaffoldingBlock : global::System.IDisposable
     public static bool _updateBlockStability(nint region, nint pos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C3.hs_method_864e8e29((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C3.hs_method_864e8e29((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool breaksFallingBlocks(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion version)

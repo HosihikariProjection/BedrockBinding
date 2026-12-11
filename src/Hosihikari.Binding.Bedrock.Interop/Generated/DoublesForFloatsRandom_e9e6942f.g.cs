@@ -43,7 +43,7 @@ public sealed unsafe partial class DoublesForFloatsRandom : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandom_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ac03cd37((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac03cd37((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -56,7 +56,7 @@ public sealed unsafe partial class DoublesForFloatsRandom : global::System.IDisp
 
     public static DoublesForFloatsRandom? Create(global::Hosihikari.Binding.Bedrock.Interop.NoiseUtils.DoublesForFloatsRandom arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b0a1edeb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_b0a1edeb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class DoublesForFloatsRandom : global::System.IDisp
 
     public float nextFloat()
     {
-        return NativeMethods.TablePtr->C2.hs_method_85dafc34((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_85dafc34((void*)__hosihikari_shim_handle);
     }
 
 
@@ -78,7 +78,7 @@ public sealed unsafe partial class DoublesForFloatsRandom : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e9e6942f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e9e6942f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

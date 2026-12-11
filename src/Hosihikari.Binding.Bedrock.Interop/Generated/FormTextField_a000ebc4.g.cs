@@ -42,7 +42,7 @@ public sealed unsafe partial class FormTextField : global::System.IDisposable
 
     public static FormTextField? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Beta.DataDrivenUI.Styling.FormTextField arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b94765e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b94765e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,55 +59,55 @@ public sealed unsafe partial class FormTextField : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mCaretColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ffb27477((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ffb27477((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e96262a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e96262a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColorDisabled_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d5ca5c1f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d5ca5c1f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefaultImage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac516e6f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ac516e6f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDisabledImage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6f0e8d06((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6f0e8d06((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFocusedImage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3949b950((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3949b950((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHoveredImage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b804c14b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b804c14b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPanelImage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_44266eb6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_44266eb6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSelectionBackgroundColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_90463bcd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_90463bcd((void*)__hosihikari_shim_handle);
     }
 
 
@@ -117,7 +117,7 @@ public sealed unsafe partial class FormTextField : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a000ebc4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a000ebc4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

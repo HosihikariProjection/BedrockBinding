@@ -42,7 +42,7 @@ public sealed unsafe partial class BuildDelay : global::System.IDisposable
 
     public static BuildDelay? Create(global::Hosihikari.Binding.Bedrock.Interop.GameMode_Nested.BuildDelay arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2afd51cc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_2afd51cc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class BuildDelay : global::System.IDisposable
 
     public bool mHasDelayElapsed
     {
-        get => NativeMethods.TablePtr->C1.hs_get_11decd74((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_11decd74((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_11decd74((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_11decd74((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNewLastBuildTimeIfBlockIsBuilt_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a278b93e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a278b93e((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class BuildDelay : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_cb8cee20((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_cb8cee20((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

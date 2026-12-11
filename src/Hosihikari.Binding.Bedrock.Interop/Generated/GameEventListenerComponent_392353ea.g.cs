@@ -46,7 +46,7 @@ public sealed unsafe partial class GameEventListenerComponent : global::System.I
 
     public static GameEventListenerComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_17080c03();
+        var handle = NativeMethods.TablePtr->C2.hs_create_17080c03();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class GameEventListenerComponent : global::System.I
 
     public static GameEventListenerComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.GameEventListenerComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_59f54ef9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_59f54ef9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class GameEventListenerComponent : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mListenerRegistration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2b68f950((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2b68f950((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -84,7 +84,7 @@ public sealed unsafe partial class GameEventListenerComponent : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameEventListenerComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.GameEventListenerComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_cbb81c7e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_cbb81c7e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class GameEventListenerComponent : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_392353ea((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_392353ea((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

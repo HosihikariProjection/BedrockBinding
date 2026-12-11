@@ -42,19 +42,19 @@ public sealed unsafe partial class ObjectLike : global::System.IDisposable
 
     public short mMolangVersion
     {
-        get => NativeMethods.TablePtr->C3.hs_get_85acc3fb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_85acc3fb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_85acc3fb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_85acc3fb((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_50a14806((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_50a14806((void*)__hosihikari_shim_handle);
     }
 
     public static ObjectLike? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Legacy.ExpressionNodeSerializer.ObjectLike arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_921d595c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_921d595c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class ObjectLike : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0c00f7b3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0c00f7b3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

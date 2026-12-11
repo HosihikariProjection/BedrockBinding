@@ -42,7 +42,7 @@ public sealed unsafe partial class FrozenNoiseBasedTemperatureFlag : global::Sys
 
     public static FrozenNoiseBasedTemperatureFlag? Create(global::Hosihikari.Binding.Bedrock.Interop.FrozenNoiseBasedTemperatureFlag arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_592b9c05((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_592b9c05((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class FrozenNoiseBasedTemperatureFlag : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_659cee48((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_659cee48((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

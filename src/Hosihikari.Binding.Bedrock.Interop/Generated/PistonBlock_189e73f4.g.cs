@@ -546,9 +546,9 @@ public sealed unsafe partial class PistonBlock : global::System.IDisposable
         return NativeMethods.TablePtr->C3.hs_method_84cbef9f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, direction) != 0;
     }
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_386435a8((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C3.hs_method_386435a8((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

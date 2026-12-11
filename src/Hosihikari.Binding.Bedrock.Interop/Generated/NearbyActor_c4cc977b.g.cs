@@ -42,20 +42,20 @@ public sealed unsafe partial class NearbyActor : global::System.IDisposable
 
     public bool isAutonomous
     {
-        get => NativeMethods.TablePtr->C3.hs_get_567f381a((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_567f381a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_567f381a((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_567f381a((void*)__hosihikari_shim_handle, value);
     }
 
     public int state
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d8d17c39((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d8d17c39((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d8d17c39((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d8d17c39((void*)__hosihikari_shim_handle, value);
     }
 
     public nint tempActor
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9a0e24d0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9a0e24d0((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9a0e24d0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9a0e24d0((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -64,7 +64,7 @@ public sealed unsafe partial class NearbyActor : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c4cc977b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c4cc977b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

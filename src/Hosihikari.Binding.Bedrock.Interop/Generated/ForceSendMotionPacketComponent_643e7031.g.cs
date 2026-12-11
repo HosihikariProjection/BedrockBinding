@@ -42,8 +42,8 @@ public sealed unsafe partial class ForceSendMotionPacketComponent : global::Syst
 
     public bool mForceCompletion
     {
-        get => NativeMethods.TablePtr->C1.hs_get_66f05e36((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_66f05e36((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_66f05e36((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_66f05e36((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class ForceSendMotionPacketComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_643e7031((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_643e7031((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

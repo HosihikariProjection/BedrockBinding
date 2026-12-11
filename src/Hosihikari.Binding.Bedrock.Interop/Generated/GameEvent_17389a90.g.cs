@@ -42,12 +42,12 @@ public sealed unsafe partial class GameEvent : global::System.IDisposable
 
     public byte mCategories
     {
-        get => NativeMethods.TablePtr->C1.hs_get_6fa36f91((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C2.hs_get_6fa36f91((void*)__hosihikari_shim_handle);
     }
 
     public int mType
     {
-        get => NativeMethods.TablePtr->C1.hs_get_612300d9((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C2.hs_get_612300d9((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -56,7 +56,7 @@ public sealed unsafe partial class GameEvent : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_17389a90((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_17389a90((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

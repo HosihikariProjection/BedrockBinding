@@ -43,13 +43,13 @@ public sealed unsafe partial class OriginMapping : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mOrigin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_d9b42e18((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d9b42e18((void*)__hosihikari_shim_handle);
     }
 
     public uint mRefCount
     {
-        get => NativeMethods.TablePtr->C1.hs_get_73b49348((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_73b49348((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_73b49348((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_73b49348((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -59,7 +59,7 @@ public sealed unsafe partial class OriginMapping : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b6152029((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b6152029((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

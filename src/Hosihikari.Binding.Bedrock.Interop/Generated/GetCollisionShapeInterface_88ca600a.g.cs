@@ -42,7 +42,7 @@ public sealed unsafe partial class GetCollisionShapeInterface : global::System.I
 
     public static GetCollisionShapeInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_29f0535d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_29f0535d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,17 +54,17 @@ public sealed unsafe partial class GetCollisionShapeInterface : global::System.I
 
     public bool canDescendThroughBlock()
     {
-        return NativeMethods.TablePtr->C1.hs_method_0cd2b74a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_0cd2b74a((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canStandOnPowderSnow()
     {
-        return NativeMethods.TablePtr->C1.hs_method_74e104b5((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_74e104b5((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.AABB? getAABB()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d1811cd2((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d1811cd2((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,37 +75,37 @@ public sealed unsafe partial class GetCollisionShapeInterface : global::System.I
 
     public int getEntityTypeId()
     {
-        return NativeMethods.TablePtr->C1.hs_method_f2694709((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_f2694709((void*)__hosihikari_shim_handle);
     }
 
     public float getFallDistance()
     {
-        return NativeMethods.TablePtr->C1.hs_method_733b4edf((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_733b4edf((void*)__hosihikari_shim_handle);
     }
 
     public float getFeetAttachPosY()
     {
-        return NativeMethods.TablePtr->C1.hs_method_c94d2c9f((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_c94d2c9f((void*)__hosihikari_shim_handle);
     }
 
     public bool hasPassenger()
     {
-        return NativeMethods.TablePtr->C1.hs_method_185bdacf((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_185bdacf((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isRiding()
     {
-        return NativeMethods.TablePtr->C1.hs_method_84c4ff00((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_84c4ff00((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWearingLeatherBoots()
     {
-        return NativeMethods.TablePtr->C1.hs_method_2b5f9423((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_2b5f9423((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWorldBuilder()
     {
-        return NativeMethods.TablePtr->C1.hs_method_d849502a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_d849502a((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -115,7 +115,7 @@ public sealed unsafe partial class GetCollisionShapeInterface : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_88ca600a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_88ca600a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

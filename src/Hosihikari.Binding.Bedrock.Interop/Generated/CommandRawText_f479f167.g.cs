@@ -42,7 +42,7 @@ public sealed unsafe partial class CommandRawText : global::System.IDisposable
 
     public static CommandRawText? Create(global::Hosihikari.Binding.Bedrock.Interop.CommandRawText arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_70c1aab0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_70c1aab0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class CommandRawText : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mText_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_daf20fc3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_daf20fc3((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class CommandRawText : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_f479f167((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_f479f167((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

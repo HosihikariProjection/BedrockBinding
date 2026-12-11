@@ -42,7 +42,7 @@ public sealed unsafe partial class UpdateAdventureSettingsPacketPayload : global
 
     public static UpdateAdventureSettingsPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateAdventureSettingsPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_1b6a87ed((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_1b6a87ed((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class UpdateAdventureSettingsPacketPayload : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mAdventureSettings_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e9653f1c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e9653f1c((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class UpdateAdventureSettingsPacketPayload : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_1b34857a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_1b34857a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

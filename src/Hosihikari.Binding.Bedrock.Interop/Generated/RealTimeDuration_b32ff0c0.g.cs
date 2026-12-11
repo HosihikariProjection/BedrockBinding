@@ -42,7 +42,7 @@ public sealed unsafe partial class RealTimeDuration : global::System.IDisposable
 
     public static RealTimeDuration? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fd70f5a6();
+        var handle = NativeMethods.TablePtr->C4.hs_create_fd70f5a6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class RealTimeDuration : global::System.IDisposable
 
     public static RealTimeDuration? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundInstanceManager_Nested.RealTimeDuration arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b2f4de0f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b2f4de0f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class RealTimeDuration : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1040cf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f2e270ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f2e270ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfde2e6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9dd4c5b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9dd4c5b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerSoundInstanceManager_Nested.RealTimeDuration? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerSoundInstanceManager_Nested.RealTimeDuration arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_852a914b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_852a914b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class RealTimeDuration : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b32ff0c0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b32ff0c0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

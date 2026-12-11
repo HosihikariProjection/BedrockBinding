@@ -54,7 +54,7 @@ public sealed unsafe partial class OceanMixerOperationNode : global::System.IDis
 
     public static OceanMixerOperationNode? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_1d38892e();
+        var handle = NativeMethods.TablePtr->C3.hs_create_1d38892e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class OceanMixerOperationNode : global::System.IDis
 
     public static OceanMixerOperationNode? Create(global::Hosihikari.Binding.Bedrock.Interop.OceanMixerOperationNode arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_261d3e21((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_261d3e21((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,23 +91,23 @@ public sealed unsafe partial class OceanMixerOperationNode : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mDeepOceanBiomes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8d163f7f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8d163f7f((void*)__hosihikari_shim_handle);
     }
 
     public nint mGenericDeepOcean
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f66aee30((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f66aee30((void*)__hosihikari_shim_handle);
     }
 
     public nint mGenericShallowOcean
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a051812f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a051812f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mShallowOceanBiomes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3b19740c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3b19740c((void*)__hosihikari_shim_handle);
     }
 
 
@@ -117,7 +117,7 @@ public sealed unsafe partial class OceanMixerOperationNode : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_d19e5f4e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_d19e5f4e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

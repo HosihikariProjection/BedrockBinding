@@ -50,7 +50,7 @@ public sealed unsafe partial class FlyMoveControl : global::System.IDisposable
 
     public static FlyMoveControl? Create(global::Hosihikari.Binding.Bedrock.Interop.FlyMoveControl arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_6fa41140((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_6fa41140((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class FlyMoveControl : global::System.IDisposable
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.MoveControlComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob)
     {
-        NativeMethods.TablePtr->C1.hs_method_e32600e7((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
+        NativeMethods.TablePtr->C2.hs_method_e32600e7((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
     }
 
 
@@ -72,7 +72,7 @@ public sealed unsafe partial class FlyMoveControl : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_d671e906((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_d671e906((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

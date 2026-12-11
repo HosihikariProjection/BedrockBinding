@@ -58,7 +58,7 @@ public sealed unsafe partial class NullSecureStorage : global::System.IDisposabl
 
     public static NullSecureStorage? Create(global::Hosihikari.Binding.Bedrock.Interop.NullSecureStorage arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_aebb1607((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_aebb1607((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class NullSecureStorage : global::System.IDisposabl
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                return NativeMethods.TablePtr->C2.hs_method_635a15a1((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1) != 0;
+                return NativeMethods.TablePtr->C3.hs_method_635a15a1((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1) != 0;
             }
         }
     }
@@ -129,7 +129,7 @@ public sealed unsafe partial class NullSecureStorage : global::System.IDisposabl
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                return NativeMethods.TablePtr->C2.hs_method_7568222b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1) != 0;
+                return NativeMethods.TablePtr->C3.hs_method_7568222b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1) != 0;
             }
         }
     }
@@ -165,7 +165,7 @@ public sealed unsafe partial class NullSecureStorage : global::System.IDisposabl
             {
                 try
                 {
-                    return NativeMethods.TablePtr->C2.hs_method_8fdeea64((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, &__hs_strOut0) != 0;
+                    return NativeMethods.TablePtr->C3.hs_method_8fdeea64((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, &__hs_strOut0) != 0;
                 }
                 finally
                 {
@@ -190,7 +190,7 @@ public sealed unsafe partial class NullSecureStorage : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C2.hs_method_07b6fa50((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C3.hs_method_07b6fa50((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -198,7 +198,7 @@ public sealed unsafe partial class NullSecureStorage : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9a5d0b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a44b5bc2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a44b5bc2((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -207,7 +207,7 @@ public sealed unsafe partial class NullSecureStorage : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_376984e7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_376984e7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

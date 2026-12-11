@@ -43,61 +43,61 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mCriteria_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_06da9b58((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_06da9b58((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDisplayObjectives_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c21539b2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c21539b2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentityDict_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1d1b1b8e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1d1b1b8e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentityRefs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_143829ce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_143829ce((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mObjectives_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e0f279d8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e0f279d8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mObjectivesHashLookup_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e1e943f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e1e943f1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerListener_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e8023f29((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e8023f29((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_76eb6e3e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_76eb6e3e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScoreboardEventCoordinator_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_91d24ef8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_91d24ef8((void*)__hosihikari_shim_handle);
     }
 
     public bool mShouldUpdateUI
     {
-        get => NativeMethods.TablePtr->C3.hs_get_15940e24((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_15940e24((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_15940e24((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_15940e24((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -118,7 +118,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.CommandSoftEnumRegistry registry, global::Hosihikari.Binding.Bedrock.Interop.LevelStorage? levelStorage, global::Hosihikari.Binding.Abi.SharedHandle? gameplayUserManager)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_967ae465((void*)__hosihikari_shim_handle, (void*)registry.Handle, (void*)(levelStorage?.Handle ?? 0), gameplayUserManager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_967ae465((void*)__hosihikari_shim_handle, (void*)registry.Handle, (void*)(levelStorage?.Handle ?? 0), gameplayUserManager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,7 +153,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
 
     public void _onScoreChanged(global::Hosihikari.Binding.Bedrock.Interop.ScoreboardId id, global::Hosihikari.Binding.Bedrock.Interop.Objective obj)
     {
-        NativeMethods.TablePtr->C3.hs_method_70169d13((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)obj.Handle);
+        NativeMethods.TablePtr->C4.hs_method_70169d13((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)obj.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -174,7 +174,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
 
     public static ServerScoreboard? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_29e09385();
+        var handle = NativeMethods.TablePtr->C4.hs_create_29e09385();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -186,7 +186,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
 
     public static ServerScoreboard? Create(global::Hosihikari.Binding.Bedrock.Interop.CommandSoftEnumRegistry registry, global::Hosihikari.Binding.Bedrock.Interop.LevelStorage? levelStorage, global::Hosihikari.Binding.Abi.SharedHandle? gameplayUserManager)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_900e3c84((void*)registry.Handle, (void*)(levelStorage?.Handle ?? 0), gameplayUserManager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        var handle = NativeMethods.TablePtr->C4.hs_create_900e3c84((void*)registry.Handle, (void*)(levelStorage?.Handle ?? 0), gameplayUserManager?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -235,7 +235,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(displaySlotName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9f723c4f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_9f723c4f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -247,7 +247,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScoreboardId? createScoreboardId(global::Hosihikari.Binding.Bedrock.Interop.Actor entity)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2bb5ad1b((void*)__hosihikari_shim_handle, (void*)entity.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2bb5ad1b((void*)__hosihikari_shim_handle, (void*)entity.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -258,7 +258,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScoreboardId? createScoreboardId(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d489d285((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d489d285((void*)__hosihikari_shim_handle, (void*)player.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -282,7 +282,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f6f817ab((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f6f817ab((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -302,103 +302,103 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
 
     public bool isClientSide()
     {
-        return NativeMethods.TablePtr->C3.hs_method_ea4c7ddf((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_ea4c7ddf((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGameplayUserManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c5b85f71((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c5b85f71((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsDirty
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d0a357cb((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_d0a357cb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d0a357cb((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_d0a357cb((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastUniqueSBID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f88e41c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f88e41c3((void*)__hosihikari_shim_handle);
     }
 
     public nint mLevelStorage
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7f8b643f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7f8b643f((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7f8b643f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7f8b643f((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnGameplayUserRemovedSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f0527819((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f0527819((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnLevelStorageManagerStartLeaveGameSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_59851a22((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_59851a22((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRemoveActorEntityReferencesSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4caf0fea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4caf0fea((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSaveSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_403df798((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_403df798((void*)__hosihikari_shim_handle);
     }
 
     public nint mPacketSender
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_14ccad6c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_14ccad6c((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_14ccad6c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_14ccad6c((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSaveTimer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4358a29a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4358a29a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTrackedObjectives_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_722ed925((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_722ed925((void*)__hosihikari_shim_handle);
     }
 
     public void onObjectiveAdded(global::Hosihikari.Binding.Bedrock.Interop.Objective objective)
     {
-        NativeMethods.TablePtr->C3.hs_method_529b06c3((void*)__hosihikari_shim_handle, (void*)objective.Handle);
+        NativeMethods.TablePtr->C4.hs_method_529b06c3((void*)__hosihikari_shim_handle, (void*)objective.Handle);
     }
 
     public void onObjectiveRemoved(global::Hosihikari.Binding.Bedrock.Interop.Objective objective)
     {
-        NativeMethods.TablePtr->C3.hs_method_c6d411f1((void*)__hosihikari_shim_handle, (void*)objective.Handle);
+        NativeMethods.TablePtr->C4.hs_method_c6d411f1((void*)__hosihikari_shim_handle, (void*)objective.Handle);
     }
 
     public void onPlayerIdentityUpdated(global::Hosihikari.Binding.Bedrock.Interop.PlayerScoreboardId playerId)
     {
-        NativeMethods.TablePtr->C3.hs_method_2161c2ae((void*)__hosihikari_shim_handle, (void*)playerId.Handle);
+        NativeMethods.TablePtr->C4.hs_method_2161c2ae((void*)__hosihikari_shim_handle, (void*)playerId.Handle);
     }
 
     public void onPlayerJoined(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        NativeMethods.TablePtr->C3.hs_method_9a136a6e((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        NativeMethods.TablePtr->C4.hs_method_9a136a6e((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     public void onPlayerScoreRemoved(global::Hosihikari.Binding.Bedrock.Interop.ScoreboardId id, global::Hosihikari.Binding.Bedrock.Interop.Objective objective)
     {
-        NativeMethods.TablePtr->C3.hs_method_54be7253((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)objective.Handle);
+        NativeMethods.TablePtr->C4.hs_method_54be7253((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)objective.Handle);
     }
 
     public void onScoreChanged(global::Hosihikari.Binding.Bedrock.Interop.ScoreboardId id, global::Hosihikari.Binding.Bedrock.Interop.Objective obj)
     {
-        NativeMethods.TablePtr->C3.hs_method_158124d9((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)obj.Handle);
+        NativeMethods.TablePtr->C4.hs_method_158124d9((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)obj.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.DisplayObjective? setDisplayObjective(string displaySlotName, global::Hosihikari.Binding.Bedrock.Interop.Objective objective, byte order)
@@ -416,7 +416,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(displaySlotName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_079f55fa((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)objective.Handle, order);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_079f55fa((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)objective.Handle, order);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -428,17 +428,17 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
 
     public void setPacketSender(global::Hosihikari.Binding.Bedrock.Interop.PacketSender? sender)
     {
-        NativeMethods.TablePtr->C3.hs_method_22c7414a((void*)__hosihikari_shim_handle, (void*)(sender?.Handle ?? 0));
+        NativeMethods.TablePtr->C4.hs_method_22c7414a((void*)__hosihikari_shim_handle, (void*)(sender?.Handle ?? 0));
     }
 
     public void tick()
     {
-        NativeMethods.TablePtr->C3.hs_method_707e3ffe((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_707e3ffe((void*)__hosihikari_shim_handle);
     }
 
     public void writeToLevelStorage()
     {
-        NativeMethods.TablePtr->C3.hs_method_31f6b79b((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_31f6b79b((void*)__hosihikari_shim_handle);
     }
 
 
@@ -448,7 +448,7 @@ public sealed unsafe partial class ServerScoreboard : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_01028367((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_01028367((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

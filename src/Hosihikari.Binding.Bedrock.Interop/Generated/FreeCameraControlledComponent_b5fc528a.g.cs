@@ -42,14 +42,14 @@ public sealed unsafe partial class FreeCameraControlledComponent : global::Syste
 
     public float mBackwardsSpeedModifier
     {
-        get => NativeMethods.TablePtr->C1.hs_get_e2715fb2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_e2715fb2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_e2715fb2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_e2715fb2((void*)__hosihikari_shim_handle, value);
     }
 
     public float mStrafeSpeedModifier
     {
-        get => NativeMethods.TablePtr->C1.hs_get_4c810f2f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_4c810f2f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_4c810f2f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_4c810f2f((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class FreeCameraControlledComponent : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b5fc528a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b5fc528a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

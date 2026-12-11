@@ -43,7 +43,7 @@ public sealed unsafe partial class SetItemCountFunction : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mPredicates_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d8b5bec1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d8b5bec1((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class SetItemCountFunction : global::System.IDispos
 
     public static SetItemCountFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.SetItemCountFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d967d9d5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d967d9d5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,12 +76,12 @@ public sealed unsafe partial class SetItemCountFunction : global::System.IDispos
 
     public void apply26U6(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.LootTableContext context)
     {
-        NativeMethods.TablePtr->C3.hs_method_07d6d590((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)context.Handle);
+        NativeMethods.TablePtr->C4.hs_method_07d6d590((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)context.Handle);
     }
 
     public void applyPreVersion(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.LootTableContext arg2)
     {
-        NativeMethods.TablePtr->C3.hs_method_e50982d4((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)arg2.Handle);
+        NativeMethods.TablePtr->C4.hs_method_e50982d4((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)arg2.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -90,13 +90,13 @@ public sealed unsafe partial class SetItemCountFunction : global::System.IDispos
 
     public int getFunctionType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_396bdec0((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_396bdec0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8dd646cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8dd646cb((void*)__hosihikari_shim_handle);
     }
 
 
@@ -106,7 +106,7 @@ public sealed unsafe partial class SetItemCountFunction : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8391e547((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8391e547((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class GeneticsDefinition : global::System.IDisposab
 
     public static GeneticsDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.GeneticsDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e7f7d8a6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e7f7d8a6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,13 +67,13 @@ public sealed unsafe partial class GeneticsDefinition : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mGeneDefinitions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6dca2838((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6dca2838((void*)__hosihikari_shim_handle);
     }
 
     public float mMutationRate
     {
-        get => NativeMethods.TablePtr->C1.hs_get_225e07ec((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_225e07ec((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_225e07ec((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_225e07ec((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class GeneticsDefinition : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_5e4ccb03((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_5e4ccb03((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

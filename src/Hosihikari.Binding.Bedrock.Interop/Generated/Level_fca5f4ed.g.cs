@@ -225,9 +225,9 @@ public sealed unsafe partial class Level : global::System.IDisposable
     public void _denyEffect(nint region, nint pos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public bool _destroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, bool dropResources, nint changeSourceContext, byte destroySound)
+    public bool _destroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, bool dropResources, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext, byte destroySound)
     {
-        return NativeMethods.TablePtr->C2.hs_method_5d22a640((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, dropResources, (void*)changeSourceContext, destroySound) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5d22a640((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, dropResources, (void*)changeSourceContext.Handle, destroySound) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -2133,9 +2133,9 @@ public sealed unsafe partial class Level : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_cf38a803((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle);
     }
 
-    public bool destroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, bool dropResources, nint changeSourceContext, byte destroySound)
+    public bool destroyBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, bool dropResources, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext, byte destroySound)
     {
-        return NativeMethods.TablePtr->C2.hs_method_b6a489d5((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, dropResources, (void*)changeSourceContext, destroySound) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_b6a489d5((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, dropResources, (void*)changeSourceContext.Handle, destroySound) != 0;
     }
 
     public void digestServerBlockProperties(global::Hosihikari.Binding.Bedrock.Interop.StartGamePacket packet)

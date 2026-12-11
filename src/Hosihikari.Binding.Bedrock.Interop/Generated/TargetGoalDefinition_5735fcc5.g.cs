@@ -42,14 +42,14 @@ public sealed unsafe partial class TargetGoalDefinition : global::System.IDispos
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_436fcd8e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_436fcd8e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_436fcd8e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_436fcd8e((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9331a6e6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9331a6e6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9331a6e6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9331a6e6((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class TargetGoalDefinition : global::System.IDispos
 
     public static TargetGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.TargetGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bc4d06c7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_bc4d06c7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,8 +74,8 @@ public sealed unsafe partial class TargetGoalDefinition : global::System.IDispos
 
     public bool mAttackOwner
     {
-        get => NativeMethods.TablePtr->C3.hs_get_32be09b8((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_32be09b8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_32be09b8((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_32be09b8((void*)__hosihikari_shim_handle, value);
     }
 
     public float mDefaultFollowDistance
@@ -121,7 +121,7 @@ public sealed unsafe partial class TargetGoalDefinition : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5735fcc5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5735fcc5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

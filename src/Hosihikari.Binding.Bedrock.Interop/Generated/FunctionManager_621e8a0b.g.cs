@@ -50,7 +50,7 @@ public sealed unsafe partial class FunctionManager : global::System.IDisposable
 
     public static FunctionManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_3144c668();
+        var handle = NativeMethods.TablePtr->C2.hs_create_3144c668();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,60 +87,60 @@ public sealed unsafe partial class FunctionManager : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mCommandDispatcher_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8188a751((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8188a751((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCommandList_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9932f443((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9932f443((void*)__hosihikari_shim_handle);
     }
 
     public int mExecutionCount
     {
-        get => NativeMethods.TablePtr->C1.hs_get_1183c004((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_1183c004((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_1183c004((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_1183c004((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunctions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c12ae7df((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c12ae7df((void*)__hosihikari_shim_handle);
     }
 
     public nint mGameRule
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bcf01935((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bcf01935((void*)__hosihikari_shim_handle);
     }
 
     public ulong mInsertPoint
     {
-        get => NativeMethods.TablePtr->C1.hs_get_3c6110a6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_3c6110a6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_3c6110a6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_3c6110a6((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsProcessingStack
     {
-        get => NativeMethods.TablePtr->C1.hs_get_22263e48((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_22263e48((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_22263e48((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_22263e48((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOriginMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0e03cc60((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0e03cc60((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTickFunctions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_04a27c12((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_04a27c12((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTickOrigin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ce7828be((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ce7828be((void*)__hosihikari_shim_handle);
     }
 
 
@@ -150,7 +150,7 @@ public sealed unsafe partial class FunctionManager : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_621e8a0b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_621e8a0b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

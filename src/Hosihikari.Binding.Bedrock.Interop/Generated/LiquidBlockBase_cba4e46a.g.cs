@@ -417,9 +417,9 @@ public sealed unsafe partial class LiquidBlockBase : global::System.IDisposable
     public void _solidify(nint region, nint pos, nint changedNeighbor) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C2.hs_method_a9c80ef1((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C2.hs_method_a9c80ef1((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool checkIsPathable(global::Hosihikari.Binding.Bedrock.Interop.Actor entity, global::Hosihikari.Binding.Bedrock.Interop.BlockPos lastPathPos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pathPos)

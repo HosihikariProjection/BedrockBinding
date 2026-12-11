@@ -124,9 +124,9 @@ public sealed unsafe partial class BaseRailBlock : global::System.IDisposable
     public static void _createCircuitComponent(nint region, nint pos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _onRedstoneUpdate(nint blockEvent)
+    public void _onRedstoneUpdate(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockRedstoneUpdateEvent blockEvent)
     {
-        NativeMethods.TablePtr->C0.hs_method_04fe5bac((void*)__hosihikari_shim_handle, (void*)blockEvent);
+        NativeMethods.TablePtr->C0.hs_method_04fe5bac((void*)__hosihikari_shim_handle, (void*)blockEvent.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -238,9 +238,9 @@ public sealed unsafe partial class BaseRailBlock : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_840fc6f6((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle);
     }
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C0.hs_method_170fc73c((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C0.hs_method_170fc73c((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

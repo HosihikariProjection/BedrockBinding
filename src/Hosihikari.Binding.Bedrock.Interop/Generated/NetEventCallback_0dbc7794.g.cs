@@ -2433,7 +2433,7 @@ public sealed unsafe partial class NetEventCallback : global::System.IDisposable
             {
                 fixed (byte* __hs_stringData6 = __hs_stringBytes6)
                 {
-                    NativeMethods.TablePtr->C2.hs_method_cd3bb390((void*)__hosihikari_shim_handle, (void*)id.Handle, discoReason, disconnectStage, __hs_stringData3, (nuint)__hs_stringByteCount3, __hs_stringData4, (nuint)__hs_stringByteCount4, skipMessage, __hs_stringData6, (nuint)__hs_stringByteCount6);
+                    NativeMethods.TablePtr->C3.hs_method_cd3bb390((void*)__hosihikari_shim_handle, (void*)id.Handle, discoReason, disconnectStage, __hs_stringData3, (nuint)__hs_stringByteCount3, __hs_stringData4, (nuint)__hs_stringByteCount4, skipMessage, __hs_stringData6, (nuint)__hs_stringByteCount6);
                 }
             }
         }
@@ -2441,12 +2441,12 @@ public sealed unsafe partial class NetEventCallback : global::System.IDisposable
 
     public void onOutgoingPacket(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier arg0, int arg1, byte arg2, byte arg3)
     {
-        NativeMethods.TablePtr->C2.hs_method_fed2d5b4((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2, arg3);
+        NativeMethods.TablePtr->C3.hs_method_fed2d5b4((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2, arg3);
     }
 
     public void onPlayerReady(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        NativeMethods.TablePtr->C2.hs_method_e2f2448b((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        NativeMethods.TablePtr->C3.hs_method_e2f2448b((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     public void onStoreOfferReceive(byte redirectType, string offerID)
@@ -2464,18 +2464,18 @@ public sealed unsafe partial class NetEventCallback : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(offerID, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C2.hs_method_0aaedd9a((void*)__hosihikari_shim_handle, redirectType, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            NativeMethods.TablePtr->C3.hs_method_0aaedd9a((void*)__hosihikari_shim_handle, redirectType, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public void onTick()
     {
-        NativeMethods.TablePtr->C2.hs_method_c5df167e((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_c5df167e((void*)__hosihikari_shim_handle);
     }
 
     public void onTransferRequest(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier id, global::Hosihikari.Binding.Bedrock.Interop.Social.GameConnectionInfo destination)
     {
-        NativeMethods.TablePtr->C2.hs_method_2dd1c1c1((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)destination.Handle);
+        NativeMethods.TablePtr->C3.hs_method_2dd1c1c1((void*)__hosihikari_shim_handle, (void*)id.Handle, (void*)destination.Handle);
     }
 
     public void onUnableToConnect(int discoReason, string messageFromServer, string messageBodyOverride)
@@ -2506,14 +2506,14 @@ public sealed unsafe partial class NetEventCallback : global::System.IDisposable
         {
             fixed (byte* __hs_stringData2 = __hs_stringBytes2)
             {
-                NativeMethods.TablePtr->C2.hs_method_af1d5302((void*)__hosihikari_shim_handle, discoReason, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2);
+                NativeMethods.TablePtr->C3.hs_method_af1d5302((void*)__hosihikari_shim_handle, discoReason, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2);
             }
         }
     }
 
     public void onValidPacketReceived(global::Hosihikari.Binding.Bedrock.Interop.NetworkIdentifier arg0, int arg1, byte arg2, byte arg3)
     {
-        NativeMethods.TablePtr->C2.hs_method_a6ea8f57((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2, arg3);
+        NativeMethods.TablePtr->C3.hs_method_a6ea8f57((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2, arg3);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -2535,7 +2535,7 @@ public sealed unsafe partial class NetEventCallback : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(context, __hs_stringBytes3);
         fixed (byte* __hs_stringData3 = __hs_stringBytes3)
         {
-            NativeMethods.TablePtr->C2.hs_method_ad727682((void*)__hosihikari_shim_handle, (void*)errorCode, violationResponse, violatingPacketId, __hs_stringData3, (nuint)__hs_stringByteCount3, (void*)netId.Handle, clientSubId);
+            NativeMethods.TablePtr->C3.hs_method_ad727682((void*)__hosihikari_shim_handle, (void*)errorCode, violationResponse, violatingPacketId, __hs_stringData3, (nuint)__hs_stringByteCount3, (void*)netId.Handle, clientSubId);
         }
     }
 

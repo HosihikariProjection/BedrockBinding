@@ -492,9 +492,9 @@ public sealed unsafe partial class BlockSource : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_b0c1b7c5((void*)__hosihikari_shim_handle, (void*)(source?.Handle ?? 0), (void*)gameEvent.Handle, (void*)originPos.Handle, (void*)(affectedBlock?.Handle ?? 0));
     }
 
-    public bool _removeBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, nint changeSourceContext)
+    public bool _removeBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        return NativeMethods.TablePtr->C0.hs_method_ef454a07((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)changeSourceContext) != 0;
+        return NativeMethods.TablePtr->C0.hs_method_ef454a07((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)changeSourceContext.Handle) != 0;
     }
 
     public void _removeListener(global::Hosihikari.Binding.Bedrock.Interop.BlockSourceListener l)
@@ -502,9 +502,9 @@ public sealed unsafe partial class BlockSource : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_4fdb4de9((void*)__hosihikari_shim_handle, (void*)l.Handle);
     }
 
-    public bool _setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, nint changeSourceContext)
+    public bool _setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        return NativeMethods.TablePtr->C0.hs_method_0fb9aca7((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext) != 0;
+        return NativeMethods.TablePtr->C0.hs_method_0fb9aca7((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext.Handle) != 0;
     }
 
     public bool _setExtraBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags)
@@ -1369,9 +1369,9 @@ public sealed unsafe partial class BlockSource : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_e3c550bf((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)pos.Handle, face, (void*)(placer?.Handle ?? 0), ignoreEntities, (void*)clickPos.Handle) != 0;
     }
 
-    public void neighborChanged(global::Hosihikari.Binding.Bedrock.Interop.BlockPos neighPos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos myPos, nint history)
+    public void neighborChanged(global::Hosihikari.Binding.Bedrock.Interop.BlockPos neighPos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos myPos, global::Hosihikari.Binding.Bedrock.Interop.NeighborChangeHistory history)
     {
-        NativeMethods.TablePtr->C0.hs_method_1d437272((void*)__hosihikari_shim_handle, (void*)neighPos.Handle, (void*)myPos.Handle, (void*)history);
+        NativeMethods.TablePtr->C0.hs_method_1d437272((void*)__hosihikari_shim_handle, (void*)neighPos.Handle, (void*)myPos.Handle, (void*)history.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockSource? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.BlockSource arg0)
@@ -1390,9 +1390,9 @@ public sealed unsafe partial class BlockSource : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_8a6f20c2((void*)__hosihikari_shim_handle, (void*)(source?.Handle ?? 0), (void*)gameEvent.Handle, (void*)originPos.Handle, (void*)(affectedBlock?.Handle ?? 0));
     }
 
-    public bool removeBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, nint changeSourceContext)
+    public bool removeBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        return NativeMethods.TablePtr->C0.hs_method_fd3ea08c((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)changeSourceContext) != 0;
+        return NativeMethods.TablePtr->C0.hs_method_fd3ea08c((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)changeSourceContext.Handle) != 0;
     }
 
     public void removeListener(global::Hosihikari.Binding.Bedrock.Interop.BlockSourceListener l)
@@ -1400,14 +1400,14 @@ public sealed unsafe partial class BlockSource : global::System.IDisposable
         NativeMethods.TablePtr->C0.hs_method_e7962e55((void*)__hosihikari_shim_handle, (void*)l.Handle);
     }
 
-    public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, nint changeSourceContext)
+    public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        return NativeMethods.TablePtr->C0.hs_method_1a852bb3((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext) != 0;
+        return NativeMethods.TablePtr->C0.hs_method_1a852bb3((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext.Handle) != 0;
     }
 
-    public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Abi.SharedHandle? blockEntity, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, nint changeSourceContext)
+    public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Abi.SharedHandle? blockEntity, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        return NativeMethods.TablePtr->C0.hs_method_876a7cad((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, blockEntity?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext) != 0;
+        return NativeMethods.TablePtr->C0.hs_method_876a7cad((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, blockEntity?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext.Handle) != 0;
     }
 
     public bool setBlockAndRetainCompatibleBlockActor(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags)
@@ -1457,14 +1457,14 @@ public sealed unsafe partial class BlockSource : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.Container((nint)__hs_handle, false);
     }
 
-    public void updateNeighborsAt(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, nint history)
+    public void updateNeighborsAt(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.NeighborChangeHistory history)
     {
-        NativeMethods.TablePtr->C0.hs_method_8f4f46dd((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)history);
+        NativeMethods.TablePtr->C0.hs_method_8f4f46dd((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)history.Handle);
     }
 
-    public void updateNeighborsAtExceptFromFacing(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, int skipFacing, nint history)
+    public void updateNeighborsAtExceptFromFacing(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, int skipFacing, global::Hosihikari.Binding.Bedrock.Interop.NeighborChangeHistory history)
     {
-        NativeMethods.TablePtr->C0.hs_method_771b846e((void*)__hosihikari_shim_handle, (void*)pos.Handle, skipFacing, (void*)history);
+        NativeMethods.TablePtr->C0.hs_method_771b846e((void*)__hosihikari_shim_handle, (void*)pos.Handle, skipFacing, (void*)history.Handle);
     }
 
 

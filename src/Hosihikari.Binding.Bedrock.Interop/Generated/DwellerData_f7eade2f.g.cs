@@ -42,7 +42,7 @@ public sealed unsafe partial class DwellerData : global::System.IDisposable
 
     public static DwellerData? Create(global::Hosihikari.Binding.Bedrock.Interop.Village_Nested.DwellerData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6048160d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_6048160d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class DwellerData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastSavedPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_30627ac4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_30627ac4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastTicked_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ea47e224((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ea47e224((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class DwellerData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_f7eade2f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_f7eade2f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

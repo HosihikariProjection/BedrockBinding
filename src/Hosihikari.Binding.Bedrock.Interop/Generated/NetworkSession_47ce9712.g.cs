@@ -43,7 +43,7 @@ public sealed unsafe partial class NetworkSession : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_93a54907((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_93a54907((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class NetworkSession : global::System.IDisposable
 
     public static NetworkSession? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_38c3dde9();
+        var handle = NativeMethods.TablePtr->C3.hs_create_38c3dde9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class NetworkSession : global::System.IDisposable
 
     public static NetworkSession? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkSession arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_1de9d1d7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_1de9d1d7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,12 +77,12 @@ public sealed unsafe partial class NetworkSession : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk280309_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8c0797ad((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8c0797ad((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NetworkSession? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NetworkSession arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f4b22a4d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f4b22a4d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class NetworkSession : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_47ce9712((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_47ce9712((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

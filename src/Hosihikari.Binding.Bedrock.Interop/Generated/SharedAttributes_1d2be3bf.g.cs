@@ -42,7 +42,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? ABSORPTION()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5b491390();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5b491390();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -57,7 +57,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? ATTACK_DAMAGE()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_766ef6b9();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_766ef6b9();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,7 +72,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? FOLLOW_RANGE()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_11b7e62c();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_11b7e62c();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,7 +87,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? HEALTH()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_da4ccab4();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_da4ccab4();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? JUMP_STRENGTH()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8e258dab();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8e258dab();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? KNOCKBACK_RESISTANCE()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1e9846c4();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1e9846c4();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? LAVA_MOVEMENT_SPEED()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f4ee3e75();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f4ee3e75();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? LUCK()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a32df52e();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a32df52e();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,7 +142,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? MOVEMENT_SPEED()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_769b9e64();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_769b9e64();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -153,7 +153,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Attribute? UNDERWATER_MOVEMENT_SPEED()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_172d5e3e();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_172d5e3e();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -192,7 +192,7 @@ public sealed unsafe partial class SharedAttributes : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1d2be3bf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1d2be3bf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

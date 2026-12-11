@@ -42,8 +42,8 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
 
     public ulong mValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_579e6f45((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_579e6f45((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_579e6f45((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_579e6f45((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the return type needs a generated C++ type.", false)]
@@ -56,7 +56,7 @@ public sealed unsafe partial class NetworkID : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8f817b66((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8f817b66((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

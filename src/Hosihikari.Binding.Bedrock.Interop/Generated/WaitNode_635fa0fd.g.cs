@@ -42,37 +42,37 @@ public sealed unsafe partial class WaitNode : global::System.IDisposable
 
     public nint mComponent
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b2453f94((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b2453f94((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b2453f94((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b2453f94((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public nint mNodeDefinition
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_79c0dc51((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_79c0dc51((void*)__hosihikari_shim_handle);
     }
 
     public nint mParent
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ba6ebbdd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_ba6ebbdd((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ba6ebbdd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_ba6ebbdd((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public int mStatus
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8470551d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_8470551d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8470551d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_8470551d((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mTreeData
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a84e6dab((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_a84e6dab((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a84e6dab((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_a84e6dab((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_124b52b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_124b52b5((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -89,7 +89,7 @@ public sealed unsafe partial class WaitNode : global::System.IDisposable
 
     public static WaitNode? Create(global::Hosihikari.Binding.Bedrock.Interop.WaitNode arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_152162e5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_152162e5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,24 +101,24 @@ public sealed unsafe partial class WaitNode : global::System.IDisposable
 
     public void initializeFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.Actor owner)
     {
-        NativeMethods.TablePtr->C4.hs_method_0dc0f7ea((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C5.hs_method_0dc0f7ea((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDuration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_26bc1723((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_26bc1723((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStart_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7c80a459((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7c80a459((void*)__hosihikari_shim_handle);
     }
 
     public int tick(global::Hosihikari.Binding.Bedrock.Interop.Actor owner)
     {
-        return NativeMethods.TablePtr->C4.hs_method_dea65a5e((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_dea65a5e((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
 
@@ -128,7 +128,7 @@ public sealed unsafe partial class WaitNode : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_635fa0fd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_635fa0fd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

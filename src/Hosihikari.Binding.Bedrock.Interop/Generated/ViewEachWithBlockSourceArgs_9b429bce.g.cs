@@ -42,7 +42,7 @@ public sealed unsafe partial class ViewEachWithBlockSourceArgs : global::System.
 
     public static ViewEachWithBlockSourceArgs? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e0763f63();
+        var handle = NativeMethods.TablePtr->C5.hs_create_e0763f63();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ViewEachWithBlockSourceArgs : global::System.
 
     public static ViewEachWithBlockSourceArgs? Create(global::Hosihikari.Binding.Bedrock.Interop.ViewEachWithBlockSourceArgs arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_490df61a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_490df61a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class ViewEachWithBlockSourceArgs : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1187c0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9f00a2a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9f00a2a4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk666da0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_46852ee7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_46852ee7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ViewEachWithBlockSourceArgs? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ViewEachWithBlockSourceArgs arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_31d3e030((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_31d3e030((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class ViewEachWithBlockSourceArgs : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9b429bce((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9b429bce((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

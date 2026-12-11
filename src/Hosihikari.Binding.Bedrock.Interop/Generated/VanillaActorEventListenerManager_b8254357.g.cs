@@ -51,19 +51,19 @@ public sealed unsafe partial class VanillaActorEventListenerManager : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorHeldItemUpdater_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ac545edd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ac545edd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mKnockbackArmorUpdater_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_db540d54((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_db540d54((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNetheriteArmorEquippedListener_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a73dd62((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7a73dd62((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -77,7 +77,7 @@ public sealed unsafe partial class VanillaActorEventListenerManager : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_b8254357((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_b8254357((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

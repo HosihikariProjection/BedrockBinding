@@ -42,7 +42,7 @@ public sealed unsafe partial class NewType_int_ : global::System.IDisposable
 
     public static NewType_int_? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_db993af2();
+        var handle = NativeMethods.TablePtr->C3.hs_create_db993af2();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NewType_int_ : global::System.IDisposable
 
     public static NewType_int_? Create(global::Hosihikari.Binding.Bedrock.Interop.NewType_int_ other)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_98185ce6((void*)other.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_98185ce6((void*)other.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class NewType_int_ : global::System.IDisposable
 
     public static NewType_int_? Create(nint t)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_05e317b6((void*)t);
+        var handle = NativeMethods.TablePtr->C3.hs_create_05e317b6((void*)t);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,13 +78,13 @@ public sealed unsafe partial class NewType_int_ : global::System.IDisposable
 
     public int mValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ed0c82ad((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_ed0c82ad((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ed0c82ad((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_ed0c82ad((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NewType_int_? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NewType_int_ other)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9e22bd5b((void*)__hosihikari_shim_handle, (void*)other.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9e22bd5b((void*)__hosihikari_shim_handle, (void*)other.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,12 +95,12 @@ public sealed unsafe partial class NewType_int_ : global::System.IDisposable
 
     public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.NewType_int_ other)
     {
-        return NativeMethods.TablePtr->C2.hs_method_0d7bff70((void*)__hosihikari_shim_handle, (void*)other.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_0d7bff70((void*)__hosihikari_shim_handle, (void*)other.Handle) != 0;
     }
 
     public bool operator_equal(nint other)
     {
-        return NativeMethods.TablePtr->C2.hs_method_182b1280((void*)__hosihikari_shim_handle, (void*)other) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_182b1280((void*)__hosihikari_shim_handle, (void*)other) != 0;
     }
 
     public void Dispose()
@@ -109,7 +109,7 @@ public sealed unsafe partial class NewType_int_ : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a1a307fe((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a1a307fe((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

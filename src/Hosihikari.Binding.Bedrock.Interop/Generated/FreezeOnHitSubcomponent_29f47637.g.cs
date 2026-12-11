@@ -58,7 +58,7 @@ public sealed unsafe partial class FreezeOnHitSubcomponent : global::System.IDis
 
     public static FreezeOnHitSubcomponent? Create(global::Hosihikari.Binding.Bedrock.Interop.FreezeOnHitSubcomponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b8540b74((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b8540b74((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,12 +70,12 @@ public sealed unsafe partial class FreezeOnHitSubcomponent : global::System.IDis
 
     public void doOnHitEffect(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.ProjectileComponent component)
     {
-        NativeMethods.TablePtr->C1.hs_method_8d598dc5((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C2.hs_method_8d598dc5((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)component.Handle);
     }
 
     public nint? getName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0ac839b4((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0ac839b4((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,30 +86,30 @@ public sealed unsafe partial class FreezeOnHitSubcomponent : global::System.IDis
 
     public void initFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_50.ProjectileOnHitSubcomponent component)
     {
-        NativeMethods.TablePtr->C1.hs_method_1d4e4643((void*)__hosihikari_shim_handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C2.hs_method_1d4e4643((void*)__hosihikari_shim_handle, (void*)component.Handle);
     }
 
     public byte mShape
     {
-        get => NativeMethods.TablePtr->C1.hs_get_fed24013((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_fed24013((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_fed24013((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_fed24013((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSize
     {
-        get => NativeMethods.TablePtr->C1.hs_get_e5146fc4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_e5146fc4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_e5146fc4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_e5146fc4((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mSnapToBlock
     {
-        get => NativeMethods.TablePtr->C1.hs_get_16582138((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_16582138((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_16582138((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_16582138((void*)__hosihikari_shim_handle, value);
     }
 
     public void writetoJSON(global::Hosihikari.Binding.Bedrock.Interop.Json.Value component)
     {
-        NativeMethods.TablePtr->C1.hs_method_9ae5953f((void*)__hosihikari_shim_handle, (void*)component.Handle);
+        NativeMethods.TablePtr->C2.hs_method_9ae5953f((void*)__hosihikari_shim_handle, (void*)component.Handle);
     }
 
 
@@ -119,7 +119,7 @@ public sealed unsafe partial class FreezeOnHitSubcomponent : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_29f47637((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_29f47637((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

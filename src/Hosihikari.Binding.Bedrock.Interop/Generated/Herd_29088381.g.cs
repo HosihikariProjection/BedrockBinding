@@ -46,7 +46,7 @@ public sealed unsafe partial class Herd : global::System.IDisposable
 
     public static Herd? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_62be2bda();
+        var handle = NativeMethods.TablePtr->C4.hs_create_62be2bda();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,42 +63,42 @@ public sealed unsafe partial class Herd : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7e1a3f0a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7e1a3f0a((void*)__hosihikari_shim_handle);
     }
 
     public int mEventSkipCount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d6e8a0c0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d6e8a0c0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d6e8a0c0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d6e8a0c0((void*)__hosihikari_shim_handle, value);
     }
 
     public int mInitEventCount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_85cee280((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_85cee280((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_85cee280((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_85cee280((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInitialEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_64bb1448((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_64bb1448((void*)__hosihikari_shim_handle);
     }
 
     public int mMax
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2f7c3235((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2f7c3235((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2f7c3235((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2f7c3235((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_159ac710((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_159ac710((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_159ac710((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_159ac710((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Legacy.Spawn.Herd? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.Legacy.Spawn.Herd arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a6b3b193((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a6b3b193((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class Herd : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_29088381((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_29088381((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

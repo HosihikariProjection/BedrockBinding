@@ -43,13 +43,13 @@ public sealed unsafe partial class WaitTicksDefinition : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2c25f5a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2c25f5a0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_ab246bc8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_ab246bc8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class WaitTicksDefinition : global::System.IDisposa
 
     public static WaitTicksDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.WaitTicksDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e5274f84((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e5274f84((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,19 +70,19 @@ public sealed unsafe partial class WaitTicksDefinition : global::System.IDisposa
 
     public void load(global::Hosihikari.Binding.Bedrock.Interop.Json.Value value, global::Hosihikari.Binding.Bedrock.Interop.BehaviorFactory factory)
     {
-        NativeMethods.TablePtr->C4.hs_method_399568c4((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
+        NativeMethods.TablePtr->C5.hs_method_399568c4((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
     }
 
     public int mTicks
     {
-        get => NativeMethods.TablePtr->C4.hs_get_e97696a1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_e97696a1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_e97696a1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_e97696a1((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTicksId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e088ef47((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e088ef47((void*)__hosihikari_shim_handle);
     }
 
 
@@ -92,7 +92,7 @@ public sealed unsafe partial class WaitTicksDefinition : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_4cf81363((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_4cf81363((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

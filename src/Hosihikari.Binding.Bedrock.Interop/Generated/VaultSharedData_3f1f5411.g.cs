@@ -42,7 +42,7 @@ public sealed unsafe partial class VaultSharedData : global::System.IDisposable
 
     public static VaultSharedData? Create(global::Hosihikari.Binding.Bedrock.Interop.VaultBlockActor_Nested.VaultSharedData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_1667bec6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_1667bec6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,26 +54,26 @@ public sealed unsafe partial class VaultSharedData : global::System.IDisposable
 
     public float connectedParticlesRange
     {
-        get => NativeMethods.TablePtr->C4.hs_get_54bf451e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_54bf451e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_54bf451e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_54bf451e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint connectedPlayers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b5402e13((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b5402e13((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint displayItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9453d3ca((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9453d3ca((void*)__hosihikari_shim_handle);
     }
 
     public bool isSharedDataDirty
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4df9369d((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_4df9369d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4df9369d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_4df9369d((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class VaultSharedData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_3f1f5411((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_3f1f5411((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

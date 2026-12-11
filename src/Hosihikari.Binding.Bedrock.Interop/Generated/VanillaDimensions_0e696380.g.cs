@@ -42,7 +42,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
 
     public static nint? DimensionMap()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d32f5d1a();
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d32f5d1a();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
 
     public static global::Hosihikari.Binding.Bedrock.Interop.DimensionType? Nether()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e7379ce2();
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e7379ce2();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
 
     public static global::Hosihikari.Binding.Bedrock.Interop.DimensionType? Overworld()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d548ade6();
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d548ade6();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
 
     public static global::Hosihikari.Binding.Bedrock.Interop.DimensionType? TheEnd()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_be32882b();
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_be32882b();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
 
     public static global::Hosihikari.Binding.Bedrock.Interop.DimensionType? Undefined()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_546a7ff3();
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_546a7ff3();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
 
     public static bool convertPointBetweenDimensions(global::Hosihikari.Binding.Bedrock.Interop.Vec3 startingPosition, global::Hosihikari.Binding.Bedrock.Interop.Vec3 outputPosition, global::Hosihikari.Binding.Bedrock.Interop.DimensionType fromID, global::Hosihikari.Binding.Bedrock.Interop.DimensionType toID, global::Hosihikari.Binding.Bedrock.Interop.DimensionConversionData data)
     {
-        return NativeMethods.TablePtr->C4.hs_method_20d08a32((void*)startingPosition.Handle, (void*)outputPosition.Handle, (void*)fromID.Handle, (void*)toID.Handle, (void*)data.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_20d08a32((void*)startingPosition.Handle, (void*)outputPosition.Handle, (void*)fromID.Handle, (void*)toID.Handle, (void*)data.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
@@ -123,7 +123,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e0ce4a41(__hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e0ce4a41(__hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -135,7 +135,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
 
     public static string toString(global::Hosihikari.Binding.Bedrock.Interop.DimensionType dimension)
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_7a68521f((void*)dimension.Handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_7a68521f((void*)dimension.Handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -145,7 +145,7 @@ public sealed unsafe partial class VanillaDimensions : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0e696380((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0e696380((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

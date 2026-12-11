@@ -416,9 +416,9 @@ public sealed unsafe partial class FallingBlock : global::System.IDisposable
         NativeMethods.TablePtr->C1.hs_method_92fcb04e((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)oldBlock.Handle);
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C1.hs_method_0fa1370c((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C1.hs_method_0fa1370c((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

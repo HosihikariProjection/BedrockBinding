@@ -42,8 +42,8 @@ public sealed unsafe partial class NoActionTimeComponent : global::System.IDispo
 
     public int mValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_617b2051((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_617b2051((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_617b2051((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_617b2051((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class NoActionTimeComponent : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8b8edd86((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8b8edd86((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class GeneticVariant : global::System.IDisposable
 
     public static GeneticVariant? Create(global::Hosihikari.Binding.Bedrock.Interop.GeneticVariant arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b6170442((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b6170442((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,31 +55,31 @@ public sealed unsafe partial class GeneticVariant : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint bothAllele_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_44a485b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_44a485b8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint eitherAllele_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3480bd45((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3480bd45((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint hiddenAllele_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e6dabfef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e6dabfef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mainAllele_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_37f6dd11((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_37f6dd11((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint onBorn_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4c6c87aa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4c6c87aa((void*)__hosihikari_shim_handle);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class GeneticVariant : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_fbb240c8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_fbb240c8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

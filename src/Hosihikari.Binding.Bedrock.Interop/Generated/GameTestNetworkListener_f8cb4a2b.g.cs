@@ -50,7 +50,7 @@ public sealed unsafe partial class GameTestNetworkListener : global::System.IDis
 
     public static GameTestNetworkListener? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_14b0ef04();
+        var handle = NativeMethods.TablePtr->C2.hs_create_14b0ef04();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class GameTestNetworkListener : global::System.IDis
 
     public static GameTestNetworkListener? Create(global::Hosihikari.Binding.Bedrock.Interop.GameTestNetworkAdapter_Nested.GameTestNetworkListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_5baa2870((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_5baa2870((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,22 +75,22 @@ public sealed unsafe partial class GameTestNetworkListener : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk84f3b7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2f07e0c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2f07e0c3((void*)__hosihikari_shim_handle);
     }
 
     public void onTestFailed(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance testInstance)
     {
-        NativeMethods.TablePtr->C1.hs_method_cceebbab((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
+        NativeMethods.TablePtr->C2.hs_method_cceebbab((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
     }
 
     public void onTestPassed(global::Hosihikari.Binding.Bedrock.Interop.gametest.BaseGameTestInstance testInstance)
     {
-        NativeMethods.TablePtr->C1.hs_method_65a101fd((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
+        NativeMethods.TablePtr->C2.hs_method_65a101fd((void*)__hosihikari_shim_handle, (void*)testInstance.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameTestNetworkAdapter_Nested.GameTestNetworkListener? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.GameTestNetworkAdapter_Nested.GameTestNetworkListener arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_5cc26825((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5cc26825((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class GameTestNetworkListener : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_f8cb4a2b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_f8cb4a2b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

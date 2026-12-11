@@ -42,7 +42,7 @@ public sealed unsafe partial class DisconnectEvent : global::System.IDisposable
 
     public static DisconnectEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f5f54e1c();
+        var handle = NativeMethods.TablePtr->C3.hs_create_f5f54e1c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class DisconnectEvent : global::System.IDisposable
 
     public static DisconnectEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherNetConnector_Nested.DisconnectEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_68b6a493((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_68b6a493((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class DisconnectEvent : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3ff588_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_cc2f1fc2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_cc2f1fc2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7dfb60_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5ef80c31((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5ef80c31((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkabfbdc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8e98507d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8e98507d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb65022_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1d79f3b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1d79f3b8((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NetherNetConnector_Nested.DisconnectEvent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NetherNetConnector_Nested.DisconnectEvent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a75759ee((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a75759ee((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class DisconnectEvent : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_07442b7c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_07442b7c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

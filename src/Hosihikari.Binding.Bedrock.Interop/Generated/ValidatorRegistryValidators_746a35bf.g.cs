@@ -42,7 +42,7 @@ public sealed unsafe partial class ValidatorRegistryValidators : global::System.
 
     public static ValidatorRegistryValidators? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_c8419a43();
+        var handle = NativeMethods.TablePtr->C5.hs_create_c8419a43();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ValidatorRegistryValidators : global::System.
 
     public static ValidatorRegistryValidators? Create(global::Hosihikari.Binding.Bedrock.Interop.ValidatorRegistry_Nested.ValidatorRegistryValidators arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_409b9cbd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_409b9cbd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class ValidatorRegistryValidators : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk25ba02_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6490b713((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6490b713((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk317db0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3406410a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3406410a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ValidatorRegistry_Nested.ValidatorRegistryValidators? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ValidatorRegistry_Nested.ValidatorRegistryValidators arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3bd3581d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3bd3581d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class ValidatorRegistryValidators : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_746a35bf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_746a35bf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

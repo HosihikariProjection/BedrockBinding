@@ -42,14 +42,14 @@ public sealed unsafe partial class WorldAgeFilter : global::System.IDisposable
 
     public ulong mMax
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e97aaf79((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e97aaf79((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e97aaf79((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e97aaf79((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mMin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2a8bb397((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2a8bb397((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2a8bb397((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2a8bb397((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class WorldAgeFilter : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6461616d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6461616d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

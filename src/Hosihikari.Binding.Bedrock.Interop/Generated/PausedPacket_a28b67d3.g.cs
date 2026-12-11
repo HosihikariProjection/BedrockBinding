@@ -42,7 +42,7 @@ public sealed unsafe partial class PausedPacket : global::System.IDisposable
 
     public static PausedPacket? Create(global::Hosihikari.Binding.Bedrock.Interop.NetworkConnection_Nested.PausedPacket arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_3da8f442((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_3da8f442((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class PausedPacket : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a146bebf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a146bebf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTimepoint_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e3f11289((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e3f11289((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class PausedPacket : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a28b67d3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a28b67d3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

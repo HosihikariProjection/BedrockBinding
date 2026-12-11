@@ -42,7 +42,7 @@ public sealed unsafe partial class UpdateWaterStateRequestComponent : global::Sy
 
     public static UpdateWaterStateRequestComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateWaterStateRequestComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a5795425((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_a5795425((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,31 +55,31 @@ public sealed unsafe partial class UpdateWaterStateRequestComponent : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mAccumulatedFlow_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4ac2c443((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4ac2c443((void*)__hosihikari_shim_handle);
     }
 
     public bool mHasAdjacentFlowingBlocks
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8262aa23((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_8262aa23((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8262aa23((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_8262aa23((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsAnyWaterInBB
     {
-        get => NativeMethods.TablePtr->C4.hs_get_49fc3cdd((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_49fc3cdd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_49fc3cdd((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_49fc3cdd((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mMaterialType
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a8f3b88e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_a8f3b88e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_a8f3b88e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_a8f3b88e((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mShouldApplyFlow
     {
-        get => NativeMethods.TablePtr->C4.hs_get_d03ce08e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_d03ce08e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_d03ce08e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_d03ce08e((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class UpdateWaterStateRequestComponent : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_8d1c8710((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_8d1c8710((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

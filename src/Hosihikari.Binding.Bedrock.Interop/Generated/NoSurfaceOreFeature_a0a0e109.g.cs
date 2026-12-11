@@ -42,20 +42,20 @@ public sealed unsafe partial class NoSurfaceOreFeature : global::System.IDisposa
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cec99cff((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_cec99cff((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_cec99cff((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_cec99cff((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1c845bc3((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_1c845bc3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1c845bc3((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_1c845bc3((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? _place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_501b0ab1((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_501b0ab1((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class NoSurfaceOreFeature : global::System.IDisposa
 
     public static NoSurfaceOreFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.NoSurfaceOreFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_955b742e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_955b742e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,31 +83,31 @@ public sealed unsafe partial class NoSurfaceOreFeature : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mAvoidsBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a09ef2f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a09ef2f0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCount_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_892ddb38((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_892ddb38((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlaceBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7f888afd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7f888afd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mReplaceBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_667a3974((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_667a3974((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_af617911((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_af617911((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,7 +123,7 @@ public sealed unsafe partial class NoSurfaceOreFeature : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a0a0e109((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a0a0e109((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

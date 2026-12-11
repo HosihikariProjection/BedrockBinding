@@ -43,7 +43,7 @@ public sealed unsafe partial class Objective : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7a1bf3e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7a1bf3e4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class Objective : global::System.IDisposable
 
     public static Objective? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ce50e7ac();
+        var handle = NativeMethods.TablePtr->C3.hs_create_ce50e7ac();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class Objective : global::System.IDisposable
 
     public static Objective? Create(global::Hosihikari.Binding.Bedrock.Interop.Objective arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_07aa1842((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_07aa1842((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,7 +80,7 @@ public sealed unsafe partial class Objective : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScoreInfo? getPlayerScore(global::Hosihikari.Binding.Bedrock.Interop.ScoreboardId id)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_de22c28a((void*)__hosihikari_shim_handle, (void*)id.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_de22c28a((void*)__hosihikari_shim_handle, (void*)id.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,30 +92,30 @@ public sealed unsafe partial class Objective : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mCriteria_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_38612a53((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_38612a53((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDisplayName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_092e91c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_092e91c3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6c4ec074((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6c4ec074((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScores_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_87e5f4f6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_87e5f4f6((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Objective? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Objective arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f5f7f284((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f5f7f284((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class Objective : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_760978f0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_760978f0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,7 +43,7 @@ public sealed unsafe partial class FurnaceContainerScreenValidator : global::Sys
     // The native field type is not projected; this is the address of the field storage.
     public nint mValidContainerEnumNames_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_797118fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_797118fd((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -69,12 +69,12 @@ public sealed unsafe partial class FurnaceContainerScreenValidator : global::Sys
     // The native field type is not projected; this is the address of the field storage.
     public nint mExperienceRewards_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_fabec0ab((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_fabec0ab((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Abi.SharedHandle? postCommitItemRemoved(byte containerEnumName, int slot, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item)
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_c4d8371d((void*)__hosihikari_shim_handle, containerEnumName, slot, (void*)item.Handle);
+        var __hs_shared = NativeMethods.TablePtr->C2.hs_method_c4d8371d((void*)__hosihikari_shim_handle, containerEnumName, slot, (void*)item.Handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
@@ -85,7 +85,7 @@ public sealed unsafe partial class FurnaceContainerScreenValidator : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_28e4e541((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_28e4e541((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

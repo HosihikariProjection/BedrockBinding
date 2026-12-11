@@ -42,7 +42,7 @@ public sealed unsafe partial class VibrationDataComponent : global::System.IDisp
 
     public static VibrationDataComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.VibrationDataComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_88ee5d35((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_88ee5d35((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class VibrationDataComponent : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastVibrationPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_84707982((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_84707982((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastVibrationTick_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6425e7fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6425e7fe((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class VibrationDataComponent : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_f4fa9d39((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_f4fa9d39((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -86,7 +86,7 @@ public sealed unsafe partial class GetCollisionShapeEntityProxy : global::System
 
     public static GetCollisionShapeEntityProxy? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_fae02b1a();
+        var handle = NativeMethods.TablePtr->C2.hs_create_fae02b1a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class GetCollisionShapeEntityProxy : global::System
 
     public static GetCollisionShapeEntityProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeEntityProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_8c6fb66f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_8c6fb66f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,17 +110,17 @@ public sealed unsafe partial class GetCollisionShapeEntityProxy : global::System
 
     public bool canDescendThroughBlock()
     {
-        return NativeMethods.TablePtr->C1.hs_method_2cb2045f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_2cb2045f((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canStandOnPowderSnow()
     {
-        return NativeMethods.TablePtr->C1.hs_method_98500b29((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_98500b29((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.AABB? getAABB()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_5c37f154((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5c37f154((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,54 +131,54 @@ public sealed unsafe partial class GetCollisionShapeEntityProxy : global::System
 
     public int getEntityTypeId()
     {
-        return NativeMethods.TablePtr->C1.hs_method_270330d4((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_270330d4((void*)__hosihikari_shim_handle);
     }
 
     public float getFallDistance()
     {
-        return NativeMethods.TablePtr->C1.hs_method_3c8dd63c((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_3c8dd63c((void*)__hosihikari_shim_handle);
     }
 
     public float getFeetAttachPosY()
     {
-        return NativeMethods.TablePtr->C1.hs_method_8e460c29((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_8e460c29((void*)__hosihikari_shim_handle);
     }
 
     public bool hasPassenger()
     {
-        return NativeMethods.TablePtr->C1.hs_method_b5fbd084((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_b5fbd084((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isRiding()
     {
-        return NativeMethods.TablePtr->C1.hs_method_40e99499((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_40e99499((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWearingLeatherBoots()
     {
-        return NativeMethods.TablePtr->C1.hs_method_eaf53004((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_eaf53004((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isWorldBuilder()
     {
-        return NativeMethods.TablePtr->C1.hs_method_12a8cac9((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_12a8cac9((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka19660_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c4ec1342((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c4ec1342((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkeeb197_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4a9182ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4a9182ae((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeEntityProxy? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeEntityProxy arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_24fac7e7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_24fac7e7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -194,7 +194,7 @@ public sealed unsafe partial class GetCollisionShapeEntityProxy : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_17ceb4eb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_17ceb4eb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,14 +42,14 @@ public sealed unsafe partial class ServerboundStonecutterSetRecipePacketPayload 
 
     public sbyte mContainerId
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f1ef33eb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f1ef33eb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f1ef33eb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f1ef33eb((void*)__hosihikari_shim_handle, value);
     }
 
     public int mRecipeIndex
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3f6e70d0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3f6e70d0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3f6e70d0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3f6e70d0((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class ServerboundStonecutterSetRecipePacketPayload 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_70c8ebe6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_70c8ebe6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

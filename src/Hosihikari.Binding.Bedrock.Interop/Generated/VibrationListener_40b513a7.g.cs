@@ -50,7 +50,7 @@ public sealed unsafe partial class VibrationListener : global::System.IDisposabl
 
     public void _handleGameEvent(global::Hosihikari.Binding.Bedrock.Interop.GameEvent gameEvent, nint gameEventContext, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
     {
-        NativeMethods.TablePtr->C4.hs_method_7558014c((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle, (void*)gameEventContext, (void*)region.Handle);
+        NativeMethods.TablePtr->C5.hs_method_7558014c((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle, (void*)gameEventContext, (void*)region.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -71,7 +71,7 @@ public sealed unsafe partial class VibrationListener : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameEvents.PositionSource? getPositionSource()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5536409f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5536409f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,12 +82,12 @@ public sealed unsafe partial class VibrationListener : global::System.IDisposabl
 
     public uint getRange()
     {
-        return NativeMethods.TablePtr->C4.hs_method_8ab7b43e((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_8ab7b43e((void*)__hosihikari_shim_handle);
     }
 
     public void handleGameEvent(global::Hosihikari.Binding.Bedrock.Interop.GameEvent gameEvent, nint gameEventContext, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
     {
-        NativeMethods.TablePtr->C4.hs_method_612d7eed((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle, (void*)gameEventContext, (void*)region.Handle);
+        NativeMethods.TablePtr->C5.hs_method_612d7eed((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle, (void*)gameEventContext, (void*)region.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -97,49 +97,49 @@ public sealed unsafe partial class VibrationListener : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mConfig_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_16cdc439((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_16cdc439((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInFlightVibrationInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b30b36a3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b30b36a3((void*)__hosihikari_shim_handle);
     }
 
     public int mInFlightVibrationTicks
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4c291d24((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_4c291d24((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4c291d24((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_4c291d24((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLatestReceivedVibration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7da40c13((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7da40c13((void*)__hosihikari_shim_handle);
     }
 
     public int mOwnerType
     {
-        get => NativeMethods.TablePtr->C4.hs_get_2f241ddc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_2f241ddc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_2f241ddc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_2f241ddc((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPositionSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_eacd5345((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_eacd5345((void*)__hosihikari_shim_handle);
     }
 
     public uint mRange
     {
-        get => NativeMethods.TablePtr->C4.hs_get_f2c70101((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_f2c70101((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_f2c70101((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_f2c70101((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVibrationSelector_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3f64f469((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3f64f469((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -157,7 +157,7 @@ public sealed unsafe partial class VibrationListener : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_40b513a7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_40b513a7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

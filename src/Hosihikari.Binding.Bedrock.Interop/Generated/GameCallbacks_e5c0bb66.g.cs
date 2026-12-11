@@ -46,7 +46,7 @@ public sealed unsafe partial class GameCallbacks : global::System.IDisposable
 
     public static GameCallbacks? Create(global::Hosihikari.Binding.Bedrock.Interop.GameCallbacks arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_478cf077((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_478cf077((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,47 +58,47 @@ public sealed unsafe partial class GameCallbacks : global::System.IDisposable
 
     public void onBeforeSimTick()
     {
-        NativeMethods.TablePtr->C1.hs_method_17f65e06((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_17f65e06((void*)__hosihikari_shim_handle);
     }
 
     public void onGameModeChanged()
     {
-        NativeMethods.TablePtr->C1.hs_method_bc52eecb((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_bc52eecb((void*)__hosihikari_shim_handle);
     }
 
     public void onGameSessionReset()
     {
-        NativeMethods.TablePtr->C1.hs_method_62f74995((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_62f74995((void*)__hosihikari_shim_handle);
     }
 
     public void onInternetUpdate()
     {
-        NativeMethods.TablePtr->C1.hs_method_0b0c06ac((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_0b0c06ac((void*)__hosihikari_shim_handle);
     }
 
     public void onLevelCorrupt()
     {
-        NativeMethods.TablePtr->C1.hs_method_f20a77a3((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_f20a77a3((void*)__hosihikari_shim_handle);
     }
 
     public void onLevelExit()
     {
-        NativeMethods.TablePtr->C1.hs_method_7c2f4508((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_7c2f4508((void*)__hosihikari_shim_handle);
     }
 
     public void onRequestResourceReload()
     {
-        NativeMethods.TablePtr->C1.hs_method_872a5dfc((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_872a5dfc((void*)__hosihikari_shim_handle);
     }
 
     public void onTick(int nTick, int maxTick)
     {
-        NativeMethods.TablePtr->C1.hs_method_9cbe2c1c((void*)__hosihikari_shim_handle, nTick, maxTick);
+        NativeMethods.TablePtr->C2.hs_method_9cbe2c1c((void*)__hosihikari_shim_handle, nTick, maxTick);
     }
 
     public void updateScreens()
     {
-        NativeMethods.TablePtr->C1.hs_method_aa0c4c29((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_aa0c4c29((void*)__hosihikari_shim_handle);
     }
 
 
@@ -108,7 +108,7 @@ public sealed unsafe partial class GameCallbacks : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_e5c0bb66((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_e5c0bb66((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

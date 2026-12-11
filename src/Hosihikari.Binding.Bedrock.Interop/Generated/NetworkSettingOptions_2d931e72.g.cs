@@ -42,50 +42,50 @@ public sealed unsafe partial class NetworkSettingOptions : global::System.IDispo
 
     public bool mClientThrottleEnabled
     {
-        get => NativeMethods.TablePtr->C2.hs_get_86676a4f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_86676a4f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_86676a4f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_86676a4f((void*)__hosihikari_shim_handle, value);
     }
 
     public float mClientThrottleScalar
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cb6d45a8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_cb6d45a8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_cb6d45a8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_cb6d45a8((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mClientThrottleThreshold
     {
-        get => NativeMethods.TablePtr->C2.hs_get_57724d8e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_57724d8e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_57724d8e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_57724d8e((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mCompressionAlgorithm
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c15aceaa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_c15aceaa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_c15aceaa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_c15aceaa((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mCompressionThreshold
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e0daca1f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_e0daca1f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_e0daca1f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_e0daca1f((void*)__hosihikari_shim_handle, value);
     }
 
     public int mDevConnectionQuality
     {
-        get => NativeMethods.TablePtr->C2.hs_get_48f70c90((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_48f70c90((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_48f70c90((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_48f70c90((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mEncryptionDisabled
     {
-        get => NativeMethods.TablePtr->C2.hs_get_096a2628((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_096a2628((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_096a2628((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_096a2628((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mRaknetJoinFloodProtectionEnabled
     {
-        get => NativeMethods.TablePtr->C2.hs_get_30415cf9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_30415cf9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_30415cf9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_30415cf9((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -94,7 +94,7 @@ public sealed unsafe partial class NetworkSettingOptions : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_2d931e72((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_2d931e72((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

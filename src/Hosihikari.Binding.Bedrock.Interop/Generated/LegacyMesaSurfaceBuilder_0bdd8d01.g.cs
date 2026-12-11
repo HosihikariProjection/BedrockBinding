@@ -62,7 +62,7 @@ public sealed unsafe partial class LegacyMesaSurfaceBuilder : global::System.IDi
 
     public void buildSurfaceAt(global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.GlobalParameters globalParams, global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.SurfaceBuilderParameters surfaceBuilderParams, global::Hosihikari.Binding.Bedrock.Interop.ISurfaceBuilder_Nested.PerColumnParameters columnParams)
     {
-        NativeMethods.TablePtr->C4.hs_method_e314d258((void*)__hosihikari_shim_handle, (void*)globalParams.Handle, (void*)surfaceBuilderParams.Handle, (void*)columnParams.Handle);
+        NativeMethods.TablePtr->C5.hs_method_e314d258((void*)__hosihikari_shim_handle, (void*)globalParams.Handle, (void*)surfaceBuilderParams.Handle, (void*)columnParams.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -71,46 +71,46 @@ public sealed unsafe partial class LegacyMesaSurfaceBuilder : global::System.IDi
 
     public bool getUsesDepthValue()
     {
-        return NativeMethods.TablePtr->C4.hs_method_5e8cc964((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_5e8cc964((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void initBiomeSurface(nint surfaceBuilderData)
     {
-        NativeMethods.TablePtr->C4.hs_method_71fdcac2((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
+        NativeMethods.TablePtr->C5.hs_method_71fdcac2((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
     }
 
     public void initBuilder(global::Hosihikari.Binding.Bedrock.Interop.LevelSeed64 levelSeed)
     {
-        NativeMethods.TablePtr->C4.hs_method_cdd990cc((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
+        NativeMethods.TablePtr->C5.hs_method_cdd990cc((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
     }
 
     public bool isBestBuilder(nint surfaceBuilderData)
     {
-        return NativeMethods.TablePtr->C4.hs_method_22968280((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_22968280((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBandsNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c3619331((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c3619331((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColorBands_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0956956e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0956956e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPillarNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_efb09e6a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_efb09e6a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPillarRoofNoise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b55f5aa6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b55f5aa6((void*)__hosihikari_shim_handle);
     }
 
 
@@ -120,7 +120,7 @@ public sealed unsafe partial class LegacyMesaSurfaceBuilder : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0bdd8d01((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0bdd8d01((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class GetCollisionShapeViews : global::System.IDisp
 
     public static GetCollisionShapeViews? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_6c2388bf();
+        var handle = NativeMethods.TablePtr->C2.hs_create_6c2388bf();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class GetCollisionShapeViews : global::System.IDisp
 
     public static GetCollisionShapeViews? Create(global::Hosihikari.Binding.Bedrock.Interop.GetCollisionShapeViews arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_11db6922((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_11db6922((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,73 +75,73 @@ public sealed unsafe partial class GetCollisionShapeViews : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mAABBShape_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_74da5c53((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_74da5c53((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorDataFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c80da79f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c80da79f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorGameType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b39ee270((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b39ee270((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9c4cdfad((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9c4cdfad((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttachViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_332640a9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_332640a9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEquipment_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b434f991((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b434f991((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mExternalData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_56170ee5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_56170ee5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFallDistance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a5a9cf68((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a5a9cf68((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMovementAbilities_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b8ad6f16((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b8ad6f16((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPassengers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_82b0d08d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_82b0d08d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPowderSnow_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a2dacdcc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a2dacdcc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVehicles_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_efc31cff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_efc31cff((void*)__hosihikari_shim_handle);
     }
 
 
@@ -151,7 +151,7 @@ public sealed unsafe partial class GetCollisionShapeViews : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_9b2bc2b7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_9b2bc2b7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

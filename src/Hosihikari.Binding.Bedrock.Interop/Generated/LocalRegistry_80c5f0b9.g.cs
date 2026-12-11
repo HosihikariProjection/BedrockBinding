@@ -42,7 +42,7 @@ public sealed unsafe partial class LocalRegistry : global::System.IDisposable
 
     public static LocalRegistry? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fbad990e();
+        var handle = NativeMethods.TablePtr->C3.hs_create_fbad990e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class LocalRegistry : global::System.IDisposable
 
     public static LocalRegistry? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherFortressPiece_Nested.LocalRegistry arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_e75f2f22((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_e75f2f22((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,42 +67,42 @@ public sealed unsafe partial class LocalRegistry : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mAirBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_65285547((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_65285547((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGlowstone_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f202ce38((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f202ce38((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNetherBrick_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ef853392((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ef853392((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNetherBrickFence_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_94ad935a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_94ad935a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNetherWart_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_01438ece((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_01438ece((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSoulSand_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_10befe81((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_10befe81((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NetherFortressPiece_Nested.LocalRegistry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NetherFortressPiece_Nested.LocalRegistry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d166916b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d166916b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -117,7 +117,7 @@ public sealed unsafe partial class LocalRegistry : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_80c5f0b9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_80c5f0b9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

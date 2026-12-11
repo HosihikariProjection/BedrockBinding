@@ -42,14 +42,14 @@ public sealed unsafe partial class UpdateAndRenderThrottleComponent : global::Sy
 
     public bool mCanUpdateAndRender
     {
-        get => NativeMethods.TablePtr->C4.hs_get_24c9fe61((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_24c9fe61((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_24c9fe61((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_24c9fe61((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mWasVisibleLastRender
     {
-        get => NativeMethods.TablePtr->C4.hs_get_df59fab3((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_df59fab3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_df59fab3((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_df59fab3((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class UpdateAndRenderThrottleComponent : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_25a816ff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_25a816ff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

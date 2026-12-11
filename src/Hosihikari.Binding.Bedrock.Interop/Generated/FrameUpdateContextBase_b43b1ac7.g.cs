@@ -46,7 +46,7 @@ public sealed unsafe partial class FrameUpdateContextBase : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b43b1ac7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b43b1ac7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

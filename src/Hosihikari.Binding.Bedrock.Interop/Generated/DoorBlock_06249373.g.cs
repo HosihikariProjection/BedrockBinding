@@ -495,9 +495,9 @@ public sealed unsafe partial class DoorBlock : global::System.IDisposable
     public static void _onSetupRedstoneComponent(nint region, nint pos) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _useDoor(nint eventData)
+    public void _useDoor(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C1.hs_method_fa94f511((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C1.hs_method_fa94f511((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? arg1)

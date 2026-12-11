@@ -416,9 +416,9 @@ public sealed unsafe partial class EndGatewayBlock : global::System.IDisposable
         }
     }
 
-    public void animateTickBedrockLegacy(nint tickData)
+    public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C1.hs_method_3cfcfcb3((void*)__hosihikari_shim_handle, (void*)tickData);
+        NativeMethods.TablePtr->C1.hs_method_3cfcfcb3((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemInstance? asItemInstance(global::Hosihikari.Binding.Bedrock.Interop.Block arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockActor? arg1)

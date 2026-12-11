@@ -54,7 +54,7 @@ public sealed unsafe partial class GameplayUserManagerProxy : global::System.IDi
 
     public static GameplayUserManagerProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.GameplayUserManagerProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_55129e6e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_55129e6e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,12 +66,12 @@ public sealed unsafe partial class GameplayUserManagerProxy : global::System.IDi
 
     public void reloadActor(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        NativeMethods.TablePtr->C1.hs_method_b967e756((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        NativeMethods.TablePtr->C2.hs_method_b967e756((void*)__hosihikari_shim_handle, (void*)actor.Handle);
     }
 
     public bool shouldGeneratePlayerIndex()
     {
-        return NativeMethods.TablePtr->C1.hs_method_8a8d881e((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_8a8d881e((void*)__hosihikari_shim_handle) != 0;
     }
 
     public string? validatePlayerName(string playerName, global::Hosihikari.Binding.Bedrock.Interop.GameplayUserManager gameplayUserManager)
@@ -90,7 +90,7 @@ public sealed unsafe partial class GameplayUserManagerProxy : global::System.IDi
         global::System.Text.Encoding.UTF8.GetBytes(playerName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_view = NativeMethods.TablePtr->C1.hs_method_f7e38c21((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)gameplayUserManager.Handle, &__hs_hasValue);
+            var __hs_view = NativeMethods.TablePtr->C2.hs_method_f7e38c21((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)gameplayUserManager.Handle, &__hs_hasValue);
             return __hs_hasValue ? global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size)) : null;
         }
     }
@@ -102,7 +102,7 @@ public sealed unsafe partial class GameplayUserManagerProxy : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_3b652fc1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_3b652fc1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

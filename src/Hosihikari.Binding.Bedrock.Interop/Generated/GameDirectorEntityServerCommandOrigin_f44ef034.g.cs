@@ -43,25 +43,25 @@ public sealed unsafe partial class GameDirectorEntityServerCommandOrigin : globa
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a6b3231c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a6b3231c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ac6d4e70((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ac6d4e70((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetOther_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bcc96ec9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bcc96ec9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUUID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0d8b6fe4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0d8b6fe4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -90,7 +90,7 @@ public sealed unsafe partial class GameDirectorEntityServerCommandOrigin : globa
 
     public static GameDirectorEntityServerCommandOrigin? Create(global::Hosihikari.Binding.Bedrock.Interop.GameDirectorEntityServerCommandOrigin arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e95e9fd3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e95e9fd3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class GameDirectorEntityServerCommandOrigin : globa
 
     public bool canUseCommandsWithoutCheatsEnabled()
     {
-        return NativeMethods.TablePtr->C1.hs_method_e06e43d7((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_e06e43d7((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'CommandOrigin' has no accessible destructor.", false)]
@@ -111,17 +111,17 @@ public sealed unsafe partial class GameDirectorEntityServerCommandOrigin : globa
 
     public byte getOriginType()
     {
-        return NativeMethods.TablePtr->C1.hs_method_03928ff6((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_03928ff6((void*)__hosihikari_shim_handle);
     }
 
     public byte getPermissionsLevel()
     {
-        return NativeMethods.TablePtr->C1.hs_method_9f99e325((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_9f99e325((void*)__hosihikari_shim_handle);
     }
 
     public bool isSelectorExpansionAllowed()
     {
-        return NativeMethods.TablePtr->C1.hs_method_f6653783((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_f6653783((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -131,7 +131,7 @@ public sealed unsafe partial class GameDirectorEntityServerCommandOrigin : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_f44ef034((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_f44ef034((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

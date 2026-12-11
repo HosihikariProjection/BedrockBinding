@@ -42,7 +42,7 @@ public sealed unsafe partial class VolumeDefinitionGroup : global::System.IDispo
 
     public static VolumeDefinitionGroup? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e84e182e();
+        var handle = NativeMethods.TablePtr->C5.hs_create_e84e182e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class VolumeDefinitionGroup : global::System.IDispo
 
     public static VolumeDefinitionGroup? Create(global::Hosihikari.Binding.Bedrock.Interop.VolumeDefinitionGroup arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_c9a3b720((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_c9a3b720((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class VolumeDefinitionGroup : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk13b3e3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_939c0eef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_939c0eef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk66e645_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1122bd16((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1122bd16((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.VolumeDefinitionGroup? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.VolumeDefinitionGroup arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ea5bfb5e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ea5bfb5e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class VolumeDefinitionGroup : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_355e8edf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_355e8edf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

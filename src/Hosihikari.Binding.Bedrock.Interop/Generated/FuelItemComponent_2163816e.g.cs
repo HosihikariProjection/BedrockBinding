@@ -46,7 +46,7 @@ public sealed unsafe partial class FuelItemComponent : global::System.IDisposabl
 
     public static FuelItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.FuelItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_1f04d7e5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_1f04d7e5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,15 +62,15 @@ public sealed unsafe partial class FuelItemComponent : global::System.IDisposabl
 
     public float mFuelDuration
     {
-        get => NativeMethods.TablePtr->C1.hs_get_349dfd3b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_349dfd3b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_349dfd3b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_349dfd3b((void*)__hosihikari_shim_handle, value);
     }
 
 
     public nint mOwner
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_46c2490c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_46c2490c((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_46c2490c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_46c2490c((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -79,7 +79,7 @@ public sealed unsafe partial class FuelItemComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_2163816e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_2163816e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

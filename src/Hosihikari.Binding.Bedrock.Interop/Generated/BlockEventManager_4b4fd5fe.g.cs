@@ -52,7 +52,7 @@ public sealed unsafe partial class BlockEventManager : global::System.IDisposabl
         return new BlockEventManager((nint)handle);
     }
 
-    public nint? _tryGetExecutor(byte type)
+    public global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.IBlockEventExecutor? _tryGetExecutor(byte type)
     {
         var __hs_handle = NativeMethods.TablePtr->C0.hs_method_10669fec((void*)__hosihikari_shim_handle, type);
         if (__hs_handle == null)
@@ -60,7 +60,7 @@ public sealed unsafe partial class BlockEventManager : global::System.IDisposabl
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.IBlockEventExecutor((nint)__hs_handle, false);
     }
 
     public bool hasExecutor(byte type)

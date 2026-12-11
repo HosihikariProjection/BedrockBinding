@@ -500,9 +500,9 @@ public sealed unsafe partial class CrafterBlock : global::System.IDisposable
         NativeMethods.TablePtr->C1.hs_method_463b6376((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle);
     }
 
-    public void tick(nint eventData)
+    public void tick(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockQueuedTickEvent eventData)
     {
-        NativeMethods.TablePtr->C1.hs_method_f2c6fb6a((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C1.hs_method_f2c6fb6a((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

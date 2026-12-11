@@ -50,7 +50,7 @@ public sealed unsafe partial class DynamicValueComplexityConstraint : global::Sy
 
     public static DynamicValueComplexityConstraint? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.DynamicValueComplexityConstraint arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d79985c4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d79985c4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class DynamicValueComplexityConstraint : global::Sy
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ConstraintDescription? doDescription(byte arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b5655f0f((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b5655f0f((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,13 +74,13 @@ public sealed unsafe partial class DynamicValueComplexityConstraint : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaxDepth_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4726a7bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4726a7bd((void*)__hosihikari_shim_handle);
     }
 
     public bool mRejectNull
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4f0e39a9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_4f0e39a9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4f0e39a9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_4f0e39a9((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -90,7 +90,7 @@ public sealed unsafe partial class DynamicValueComplexityConstraint : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_bccdcf32((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_bccdcf32((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

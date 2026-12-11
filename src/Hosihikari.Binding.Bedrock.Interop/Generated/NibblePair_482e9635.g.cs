@@ -42,7 +42,7 @@ public sealed unsafe partial class NibblePair : global::System.IDisposable
 
     public static NibblePair? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f5a688e0();
+        var handle = NativeMethods.TablePtr->C3.hs_create_f5a688e0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NibblePair : global::System.IDisposable
 
     public static NibblePair? Create(global::Hosihikari.Binding.Bedrock.Interop.NibblePair arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d9275764((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_d9275764((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,19 +66,19 @@ public sealed unsafe partial class NibblePair : global::System.IDisposable
 
     public byte mUnk2857c7
     {
-        get => NativeMethods.TablePtr->C2.hs_get_531aedb3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_531aedb3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_531aedb3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_531aedb3((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mUnkd644da
     {
-        get => NativeMethods.TablePtr->C2.hs_get_56a5ad76((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_56a5ad76((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_56a5ad76((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_56a5ad76((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NibblePair? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NibblePair arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_187a72c4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_187a72c4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class NibblePair : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_482e9635((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_482e9635((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

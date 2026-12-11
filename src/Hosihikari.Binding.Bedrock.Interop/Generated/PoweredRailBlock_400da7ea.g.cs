@@ -398,9 +398,9 @@ public sealed unsafe partial class PoweredRailBlock : global::System.IDisposable
     public static nint _vftable() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void _onRedstoneUpdate(nint blockEvent)
+    public void _onRedstoneUpdate(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockRedstoneUpdateEvent blockEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_c6b79f96((void*)__hosihikari_shim_handle, (void*)blockEvent);
+        NativeMethods.TablePtr->C3.hs_method_c6b79f96((void*)__hosihikari_shim_handle, (void*)blockEvent.Handle);
     }
 
     public int getVariant(global::Hosihikari.Binding.Bedrock.Interop.Block block)

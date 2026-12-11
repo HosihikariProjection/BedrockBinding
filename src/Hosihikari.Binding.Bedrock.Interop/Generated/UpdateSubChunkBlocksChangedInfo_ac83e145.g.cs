@@ -42,7 +42,7 @@ public sealed unsafe partial class UpdateSubChunkBlocksChangedInfo : global::Sys
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.UpdateSubChunkBlocksChangedInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b84b2636((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b84b2636((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -57,12 +57,12 @@ public sealed unsafe partial class UpdateSubChunkBlocksChangedInfo : global::Sys
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C4.hs_method_24ec5a38((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_24ec5a38((void*)__hosihikari_shim_handle);
     }
 
     public static UpdateSubChunkBlocksChangedInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_c9e25e0c();
+        var handle = NativeMethods.TablePtr->C5.hs_create_c9e25e0c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class UpdateSubChunkBlocksChangedInfo : global::Sys
 
     public static UpdateSubChunkBlocksChangedInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.UpdateSubChunkBlocksChangedInfo arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_c8888d99((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_c8888d99((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,18 +95,18 @@ public sealed unsafe partial class UpdateSubChunkBlocksChangedInfo : global::Sys
     // The native field type is not projected; this is the address of the field storage.
     public nint mExtras_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2afe47cd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2afe47cd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStandards_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_21a752b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_21a752b8((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.UpdateSubChunkBlocksChangedInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.UpdateSubChunkBlocksChangedInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ec873417((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ec873417((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class UpdateSubChunkBlocksChangedInfo : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ac83e145((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ac83e145((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

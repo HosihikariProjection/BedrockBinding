@@ -42,12 +42,12 @@ public sealed unsafe partial class GameRulesChangedPacketData : global::System.I
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C1.hs_method_8834b2e8((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_8834b2e8((void*)__hosihikari_shim_handle);
     }
 
     public static GameRulesChangedPacketData? Create(global::Hosihikari.Binding.Bedrock.Interop.GameRulesChangedPacketData arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_fe7e0beb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_fe7e0beb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,7 +60,7 @@ public sealed unsafe partial class GameRulesChangedPacketData : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a36e75e8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a36e75e8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -74,7 +74,7 @@ public sealed unsafe partial class GameRulesChangedPacketData : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_68c84fd3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_68c84fd3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

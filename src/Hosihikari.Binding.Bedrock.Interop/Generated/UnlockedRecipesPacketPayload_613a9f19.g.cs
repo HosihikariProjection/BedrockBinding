@@ -42,7 +42,7 @@ public sealed unsafe partial class UnlockedRecipesPacketPayload : global::System
 
     public static UnlockedRecipesPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.UnlockedRecipesPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a458626b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_a458626b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class UnlockedRecipesPacketPayload : global::System
 
     public uint mPacketType
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0baab704((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0baab704((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0baab704((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0baab704((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnlockedRecipes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b92d5ed1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b92d5ed1((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class UnlockedRecipesPacketPayload : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_613a9f19((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_613a9f19((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -300,9 +300,9 @@ public sealed unsafe partial class IBlockSource : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_00304e14((void*)__hosihikari_shim_handle, (void*)(source?.Handle ?? 0), (void*)gameEvent.Handle, (void*)originPos.Handle, (void*)(affectedBlock?.Handle ?? 0));
     }
 
-    public bool removeBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, nint changeSourceContext)
+    public bool removeBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        return NativeMethods.TablePtr->C2.hs_method_b646232e((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)changeSourceContext) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_b646232e((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)changeSourceContext.Handle) != 0;
     }
 
     public void removeListener(global::Hosihikari.Binding.Bedrock.Interop.BlockSourceListener l)
@@ -310,9 +310,9 @@ public sealed unsafe partial class IBlockSource : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_4681dd95((void*)__hosihikari_shim_handle, (void*)l.Handle);
     }
 
-    public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, nint changeSourceContext)
+    public bool setBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags, global::Hosihikari.Binding.Bedrock.Interop.ActorBlockSyncMessage? syncMsg, global::Hosihikari.Binding.Bedrock.Interop.BlockChangeContext changeSourceContext)
     {
-        return NativeMethods.TablePtr->C2.hs_method_02417dbd((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_02417dbd((void*)__hosihikari_shim_handle, (void*)pos.Handle, (void*)block.Handle, updateFlags, (void*)(syncMsg?.Handle ?? 0), (void*)changeSourceContext.Handle) != 0;
     }
 
     public bool setExtraBlock(global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int updateFlags)

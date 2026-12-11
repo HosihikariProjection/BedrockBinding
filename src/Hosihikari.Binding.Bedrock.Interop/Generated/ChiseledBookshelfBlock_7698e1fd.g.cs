@@ -446,9 +446,9 @@ public sealed unsafe partial class ChiseledBookshelfBlock : global::System.IDisp
         NativeMethods.TablePtr->C0.hs_method_2faa67c5((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle);
     }
 
-    public void use(nint eventData)
+    public void use(global::Hosihikari.Binding.Bedrock.Interop.BlockEvents.BlockPlayerInteractEvent eventData)
     {
-        NativeMethods.TablePtr->C0.hs_method_b7ec0f41((void*)__hosihikari_shim_handle, (void*)eventData);
+        NativeMethods.TablePtr->C0.hs_method_b7ec0f41((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
 

@@ -42,7 +42,7 @@ public sealed unsafe partial class UniformInt : global::System.IDisposable
 
     public static UniformInt? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_775d42b9();
+        var handle = NativeMethods.TablePtr->C5.hs_create_775d42b9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class UniformInt : global::System.IDisposable
 
     public static UniformInt? Create(global::Hosihikari.Binding.Bedrock.Interop.ValueProviders.UniformInt arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_64eb5321((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_64eb5321((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class UniformInt : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk46db93_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e4f28e66((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e4f28e66((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk769dc1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0987e31a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0987e31a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ValueProviders.UniformInt? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ValueProviders.UniformInt arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e6ba7c78((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e6ba7c78((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class UniformInt : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_84bae580((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_84bae580((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerData : global::System.IDisposable
 
     public static ServerData? Create(global::Hosihikari.Binding.Bedrock.Interop.NetherNetServerLocator_Nested.ServerData arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d7d4ddb6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_d7d4ddb6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,79 +59,79 @@ public sealed unsafe partial class ServerData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mAppVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d48ec427((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d48ec427((void*)__hosihikari_shim_handle);
     }
 
     public short mConnectionType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_0f432414((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_0f432414((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_0f432414((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_0f432414((void*)__hosihikari_shim_handle, value);
     }
 
     public int mGameType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d14f8bf4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d14f8bf4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d14f8bf4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d14f8bf4((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsEditorWorld
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9f7be160((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_9f7be160((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9f7be160((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_9f7be160((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsHardcore
     {
-        get => NativeMethods.TablePtr->C2.hs_get_074db93e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_074db93e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_074db93e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_074db93e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_dcf350e3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_dcf350e3((void*)__hosihikari_shim_handle);
     }
 
     public int mMaxNumPlayers
     {
-        get => NativeMethods.TablePtr->C2.hs_get_b774ab0e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_b774ab0e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_b774ab0e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_b774ab0e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNonce_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_030f4dcf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_030f4dcf((void*)__hosihikari_shim_handle);
     }
 
     public int mNumPlayers
     {
-        get => NativeMethods.TablePtr->C2.hs_get_55357c56((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_55357c56((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_55357c56((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_55357c56((void*)__hosihikari_shim_handle, value);
     }
 
     public int mProtocolVersion
     {
-        get => NativeMethods.TablePtr->C2.hs_get_3c8b0cc5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_3c8b0cc5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_3c8b0cc5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_3c8b0cc5((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mServerName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_376e9449((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_376e9449((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSupportedAuth_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_09832e4e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_09832e4e((void*)__hosihikari_shim_handle);
     }
 
     public byte mVersion
     {
-        get => NativeMethods.TablePtr->C2.hs_get_7a7037cc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_7a7037cc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_7a7037cc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_7a7037cc((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -141,7 +141,7 @@ public sealed unsafe partial class ServerData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_bed93e9c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_bed93e9c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

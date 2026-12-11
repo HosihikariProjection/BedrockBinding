@@ -42,7 +42,7 @@ public sealed unsafe partial class NoodleCavifierNoises : global::System.IDispos
 
     public static NoodleCavifierNoises? Create(global::Hosihikari.Binding.Bedrock.Interop.NoodleCavifierNoises arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_54a41ba2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_54a41ba2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,25 +55,25 @@ public sealed unsafe partial class NoodleCavifierNoises : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mRidgeANoiseSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b027663d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b027663d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRidgeBNoiseSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_db148166((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_db148166((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mThicknessNoiseSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_498552c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_498552c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToggleNoiseSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d81f4b62((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d81f4b62((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class NoodleCavifierNoises : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_798d82f2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_798d82f2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

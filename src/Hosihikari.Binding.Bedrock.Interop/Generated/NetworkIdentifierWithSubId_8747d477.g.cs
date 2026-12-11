@@ -43,13 +43,13 @@ public sealed unsafe partial class NetworkIdentifierWithSubId : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint id_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_18872faa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_18872faa((void*)__hosihikari_shim_handle);
     }
 
     public byte subClientId
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9937565e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_9937565e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9937565e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_9937565e((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class NetworkIdentifierWithSubId : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8747d477((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8747d477((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

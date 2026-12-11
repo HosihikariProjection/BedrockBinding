@@ -54,7 +54,7 @@ public sealed unsafe partial class VibrationListenerConfig : global::System.IDis
 
     public static VibrationListenerConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.VibrationListenerConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_5240a094((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_5240a094((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,27 +66,27 @@ public sealed unsafe partial class VibrationListenerConfig : global::System.IDis
 
     public bool canReceiveOnlyIfAdjacentChunksAreTicking()
     {
-        return NativeMethods.TablePtr->C4.hs_method_dfbb04ad((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_dfbb04ad((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isValidVibration(global::Hosihikari.Binding.Bedrock.Interop.GameEvent gameEvent)
     {
-        return NativeMethods.TablePtr->C4.hs_method_ef4b9810((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_ef4b9810((void*)__hosihikari_shim_handle, (void*)gameEvent.Handle) != 0;
     }
 
     public void onSerializableDataChanged(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
     {
-        NativeMethods.TablePtr->C4.hs_method_57538065((void*)__hosihikari_shim_handle, (void*)region.Handle);
+        NativeMethods.TablePtr->C5.hs_method_57538065((void*)__hosihikari_shim_handle, (void*)region.Handle);
     }
 
     public void onSignalReceive(global::Hosihikari.Binding.Bedrock.Interop.BlockSource arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockPos arg1, global::Hosihikari.Binding.Bedrock.Interop.GameEvent arg2, global::Hosihikari.Binding.Bedrock.Interop.Actor? arg3, float arg4, uint arg5, global::Hosihikari.Binding.Bedrock.Interop.Actor? arg6)
     {
-        NativeMethods.TablePtr->C4.hs_method_e224e74f((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle, (void*)(arg3?.Handle ?? 0), arg4, arg5, (void*)(arg6?.Handle ?? 0));
+        NativeMethods.TablePtr->C5.hs_method_e224e74f((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle, (void*)(arg3?.Handle ?? 0), arg4, arg5, (void*)(arg6?.Handle ?? 0));
     }
 
     public bool shouldListen(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.GameEvent gameEvent, nint gameEventContext)
     {
-        return NativeMethods.TablePtr->C4.hs_method_9e19ae93((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)gameEvent.Handle, (void*)gameEventContext) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_9e19ae93((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)gameEvent.Handle, (void*)gameEventContext) != 0;
     }
 
 
@@ -96,7 +96,7 @@ public sealed unsafe partial class VibrationListenerConfig : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_3ecdc25e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_3ecdc25e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class WanderingTraderScheduler : global::System.IDi
 
     public static WanderingTraderScheduler? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_18b149e8();
+        var handle = NativeMethods.TablePtr->C5.hs_create_18b149e8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class WanderingTraderScheduler : global::System.IDi
 
     public static WanderingTraderScheduler? Create(global::Hosihikari.Binding.Bedrock.Interop.WanderingTraderScheduler arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_353bc259((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_353bc259((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,37 +74,37 @@ public sealed unsafe partial class WanderingTraderScheduler : global::System.IDi
 
     public int mDaysSinceLastSpawn
     {
-        get => NativeMethods.TablePtr->C4.hs_get_29cb6f3c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_29cb6f3c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_29cb6f3c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_29cb6f3c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0ae21964((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0ae21964((void*)__hosihikari_shim_handle);
     }
 
     public bool mSpawnWanderingTrader
     {
-        get => NativeMethods.TablePtr->C4.hs_get_eb8a27f4((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_eb8a27f4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_eb8a27f4((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_eb8a27f4((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mTickToCheckIfSpawning
     {
-        get => NativeMethods.TablePtr->C4.hs_get_3ff0193a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_3ff0193a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_3ff0193a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_3ff0193a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWanderingTraderUUID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f2ae7512((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f2ae7512((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WanderingTraderScheduler? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WanderingTraderScheduler arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_352eed6a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_352eed6a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class WanderingTraderScheduler : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_59ce1df7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_59ce1df7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

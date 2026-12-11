@@ -46,7 +46,7 @@ public sealed unsafe partial class GameEventDynamicRegistration : global::System
 
     public static GameEventDynamicRegistration? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b42136cb();
+        var handle = NativeMethods.TablePtr->C2.hs_create_b42136cb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class GameEventDynamicRegistration : global::System
 
     public static GameEventDynamicRegistration? Create(global::Hosihikari.Binding.Bedrock.Interop.GameEventDynamicRegistration arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_c3c5d613((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_c3c5d613((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,19 +79,19 @@ public sealed unsafe partial class GameEventDynamicRegistration : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mListener_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_af1507c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_af1507c3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_feebbbfc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_feebbbfc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistrationLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_fd7d926d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_fd7d926d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -105,7 +105,7 @@ public sealed unsafe partial class GameEventDynamicRegistration : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_747dc32f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_747dc32f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

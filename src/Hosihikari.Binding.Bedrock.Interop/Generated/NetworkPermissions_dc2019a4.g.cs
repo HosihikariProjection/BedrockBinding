@@ -42,8 +42,8 @@ public sealed unsafe partial class NetworkPermissions : global::System.IDisposab
 
     public bool serverAuthSoundEnabled
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c4cc0cbc((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_c4cc0cbc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_c4cc0cbc((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_c4cc0cbc((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class NetworkPermissions : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_dc2019a4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_dc2019a4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
