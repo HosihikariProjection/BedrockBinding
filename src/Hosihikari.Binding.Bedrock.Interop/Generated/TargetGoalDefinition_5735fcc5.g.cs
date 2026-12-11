@@ -80,13 +80,13 @@ public sealed unsafe partial class TargetGoalDefinition : global::System.IDispos
 
     public float mDefaultFollowDistance
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f53409ca((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f53409ca((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f53409ca((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f53409ca((void*)__hosihikari_shim_handle, value);
     }
 
     public float mForgetTargetTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_72936199((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_72936199((void*)__hosihikari_shim_handle);
         set => NativeMethods.TablePtr->C4.hs_set_72936199((void*)__hosihikari_shim_handle, value);
     }
 

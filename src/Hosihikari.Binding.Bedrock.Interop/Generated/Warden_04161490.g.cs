@@ -588,14 +588,14 @@ public sealed unsafe partial class Warden : global::System.IDisposable
 
     public float mAttackAnim
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b7a2981a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b7a2981a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b7a2981a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b7a2981a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoundOrigin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5a9af5d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5a9af5d4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
