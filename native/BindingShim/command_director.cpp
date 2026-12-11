@@ -951,6 +951,17 @@ HOSIHIKARI_SHIM_EXPORT void* hosihikari_bedrock_command_sender_player(::CommandO
     }
 }
 
+HOSIHIKARI_SHIM_EXPORT int hosihikari_bedrock_command_sender_permission(::CommandOrigin const* origin) noexcept
+{
+    try {
+        // The numbering matches the managed contract one-to-one (Any = 0).
+        return static_cast<int>(origin->getPermissionsLevel());
+    }
+    catch (...) {
+        return 0;
+    }
+}
+
 HOSIHIKARI_SHIM_EXPORT void hosihikari_bedrock_command_output_success(::CommandOutput* output,
                                                                      HosihikariStringView line) noexcept
 {
