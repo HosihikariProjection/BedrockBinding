@@ -42,14 +42,14 @@ public sealed unsafe partial class ControlledByPlayerGoalDefinition : global::Sy
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0d667b28((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0d667b28((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0d667b28((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0d667b28((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1366436f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1366436f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1366436f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1366436f((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,20 +58,20 @@ public sealed unsafe partial class ControlledByPlayerGoalDefinition : global::Sy
 
     public float mFractionalRotation
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8a63b10a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_8a63b10a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8a63b10a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_8a63b10a((void*)__hosihikari_shim_handle, value);
     }
 
     public float mFractionalRotationLimit
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e24e4ba7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e24e4ba7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e24e4ba7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e24e4ba7((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d17db823((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d17db823((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d17db823((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d17db823((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -80,7 +80,7 @@ public sealed unsafe partial class ControlledByPlayerGoalDefinition : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_49784ccd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_49784ccd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

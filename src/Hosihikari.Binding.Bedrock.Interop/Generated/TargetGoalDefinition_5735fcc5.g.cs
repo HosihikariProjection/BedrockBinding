@@ -87,31 +87,31 @@ public sealed unsafe partial class TargetGoalDefinition : global::System.IDispos
     public float mForgetTargetTime
     {
         get => NativeMethods.TablePtr->C3.hs_get_72936199((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_72936199((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C4.hs_set_72936199((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mMustReach
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6993e9de((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_6993e9de((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6993e9de((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_6993e9de((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mMustSee
     {
-        get => NativeMethods.TablePtr->C3.hs_get_aab6bba3((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_aab6bba3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_aab6bba3((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_aab6bba3((void*)__hosihikari_shim_handle, value);
     }
 
     public float mPersistTargetTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_bc74c055((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_bc74c055((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_bc74c055((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_bc74c055((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetTypes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_66606548((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_66606548((void*)__hosihikari_shim_handle);
     }
 
 

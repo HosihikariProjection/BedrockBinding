@@ -42,7 +42,7 @@ public sealed unsafe partial class ColorGradient : global::System.IDisposable
 
     public static ColorGradient? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ColorGradient arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3428291f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3428291f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class ColorGradient : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mColorArray_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f5e76366((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f5e76366((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColorMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_506556a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_506556a1((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ColorGradient : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4d90fa8e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4d90fa8e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

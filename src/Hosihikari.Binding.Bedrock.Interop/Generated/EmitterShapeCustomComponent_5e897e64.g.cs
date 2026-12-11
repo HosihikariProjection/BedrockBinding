@@ -50,7 +50,7 @@ public sealed unsafe partial class EmitterShapeCustomComponent : global::System.
 
     public static EmitterShapeCustomComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_082d6fb1();
+        var handle = NativeMethods.TablePtr->C4.hs_create_082d6fb1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class EmitterShapeCustomComponent : global::System.
 
     public static EmitterShapeCustomComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.EmitterShapeCustomComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_31a3018c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_31a3018c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class EmitterShapeCustomComponent : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bda942e7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_bda942e7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,18 +90,18 @@ public sealed unsafe partial class EmitterShapeCustomComponent : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mDirectionExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6de8318c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6de8318c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOffsetExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_302fabaa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_302fabaa((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.EmitterShapeCustomComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.EmitterShapeCustomComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_74155f80((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_74155f80((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -117,7 +117,7 @@ public sealed unsafe partial class EmitterShapeCustomComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5e897e64((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5e897e64((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

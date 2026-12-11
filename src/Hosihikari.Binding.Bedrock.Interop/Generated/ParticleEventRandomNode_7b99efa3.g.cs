@@ -43,42 +43,42 @@ public sealed unsafe partial class ParticleEventRandomNode : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mEventExpression_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9d2914c4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9d2914c4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLogMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d70dfb78((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d70dfb78((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRandomNodes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cca033bc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cca033bc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSequenceNodes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ebef9ba6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ebef9ba6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSoundEffect_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c15a3393((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c15a3393((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVisualEffect_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_97b33a4f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_97b33a4f((void*)__hosihikari_shim_handle);
     }
 
     public static ParticleEventRandomNode? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleEventRandomNode arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_61182fbb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_61182fbb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,8 +90,8 @@ public sealed unsafe partial class ParticleEventRandomNode : global::System.IDis
 
     public float mWeight
     {
-        get => NativeMethods.TablePtr->C3.hs_get_411985ac((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_411985ac((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_411985ac((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_411985ac((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -105,7 +105,7 @@ public sealed unsafe partial class ParticleEventRandomNode : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7b99efa3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7b99efa3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

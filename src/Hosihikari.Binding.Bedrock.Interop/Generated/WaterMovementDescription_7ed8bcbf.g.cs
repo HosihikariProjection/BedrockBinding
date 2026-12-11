@@ -54,7 +54,7 @@ public sealed unsafe partial class WaterMovementDescription : global::System.IDi
 
     public static WaterMovementDescription? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_0ed0a355();
+        var handle = NativeMethods.TablePtr->C5.hs_create_0ed0a355();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class WaterMovementDescription : global::System.IDi
 
     public static WaterMovementDescription? Create(global::Hosihikari.Binding.Bedrock.Interop.WaterMovementDescription arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e9f2ac81((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e9f2ac81((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,12 +78,12 @@ public sealed unsafe partial class WaterMovementDescription : global::System.IDi
 
     public void deserializeData(global::Hosihikari.Binding.Bedrock.Interop.DeserializeDataParams deserializeDataParams)
     {
-        NativeMethods.TablePtr->C4.hs_method_9a70bb78((void*)__hosihikari_shim_handle, (void*)deserializeDataParams.Handle);
+        NativeMethods.TablePtr->C5.hs_method_9a70bb78((void*)__hosihikari_shim_handle, (void*)deserializeDataParams.Handle);
     }
 
     public nint? getJsonName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e6402933((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e6402933((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,12 +95,12 @@ public sealed unsafe partial class WaterMovementDescription : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk23a354_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_41d42481((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_41d42481((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.WaterMovementDescription? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WaterMovementDescription arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_75ad8bb8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_75ad8bb8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class WaterMovementDescription : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7ed8bcbf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7ed8bcbf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

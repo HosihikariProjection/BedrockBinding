@@ -50,20 +50,20 @@ public sealed unsafe partial class WardenSpawnTrackerComponent : global::System.
 
     public int mThreatLevel
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0112a64a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0112a64a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0112a64a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0112a64a((void*)__hosihikari_shim_handle, value);
     }
 
     public int mThreatLevelDecreaseTimer
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b6d93be4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_b6d93be4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b6d93be4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_b6d93be4((void*)__hosihikari_shim_handle, value);
     }
 
     public int mThreatLevelIncreaseCooldown
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4d56c742((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_4d56c742((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4d56c742((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_4d56c742((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -76,7 +76,7 @@ public sealed unsafe partial class WardenSpawnTrackerComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_2c53487e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_2c53487e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

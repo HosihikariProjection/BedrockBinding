@@ -42,7 +42,7 @@ public sealed unsafe partial class WeightedBiomeNameVector : global::System.IDis
 
     public static WeightedBiomeNameVector? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_60.OverworldGenerationRulesBiomeJsonComponent_Nested.WeightedBiomeNameVector arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_651084cd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_651084cd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class WeightedBiomeNameVector : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mWeightedBiomeNames_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1622751d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1622751d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class WeightedBiomeNameVector : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_433b746f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_433b746f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

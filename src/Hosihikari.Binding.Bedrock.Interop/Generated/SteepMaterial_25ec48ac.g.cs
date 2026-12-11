@@ -42,7 +42,7 @@ public sealed unsafe partial class SteepMaterial : global::System.IDisposable
 
     public static SteepMaterial? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_60.MountainParametersBiomeJsonComponent_Nested.SteepMaterial arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c9083ea8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c9083ea8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,31 +55,31 @@ public sealed unsafe partial class SteepMaterial : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mEastSlopes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ffbb38e0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ffbb38e0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaterial_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4af474b6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4af474b6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNorthSlopes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_198a262d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_198a262d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSouthSlopes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb4b9f68((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cb4b9f68((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWestSlopes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e7f8c295((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e7f8c295((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -93,7 +93,7 @@ public sealed unsafe partial class SteepMaterial : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_25ec48ac((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_25ec48ac((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

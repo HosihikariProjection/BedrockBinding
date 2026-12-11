@@ -50,7 +50,7 @@ public sealed unsafe partial class EmitterShapeSphereComponent : global::System.
 
     public static EmitterShapeSphereComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fd1c6504();
+        var handle = NativeMethods.TablePtr->C4.hs_create_fd1c6504();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class EmitterShapeSphereComponent : global::System.
 
     public static EmitterShapeSphereComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.EmitterShapeSphereComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b5752208((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b5752208((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class EmitterShapeSphereComponent : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f8f8e1e5((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f8f8e1e5((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,25 +90,25 @@ public sealed unsafe partial class EmitterShapeSphereComponent : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mDirection_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_89d8519d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_89d8519d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOffsetExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2915439b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2915439b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRadiusExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_08d533fb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_08d533fb((void*)__hosihikari_shim_handle);
     }
 
     public bool mSurfaceOnly
     {
-        get => NativeMethods.TablePtr->C3.hs_get_90ebb31e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_90ebb31e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_90ebb31e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_90ebb31e((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -122,7 +122,7 @@ public sealed unsafe partial class EmitterShapeSphereComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cfc4f9b6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cfc4f9b6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

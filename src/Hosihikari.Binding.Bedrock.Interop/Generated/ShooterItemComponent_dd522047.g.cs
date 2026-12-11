@@ -46,7 +46,7 @@ public sealed unsafe partial class ShooterItemComponent : global::System.IDispos
 
     public static ShooterItemComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_50.ShooterItemComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6b35555f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6b35555f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,25 +63,25 @@ public sealed unsafe partial class ShooterItemComponent : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mAmmunition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b6c5c5cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b6c5c5cb((void*)__hosihikari_shim_handle);
     }
 
     public bool mChargeOnDraw
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0b43b0aa((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_0b43b0aa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0b43b0aa((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_0b43b0aa((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMaxDrawDuration
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0c9ca75d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0c9ca75d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0c9ca75d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0c9ca75d((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mScalePowerByDrawDuration
     {
-        get => NativeMethods.TablePtr->C3.hs_get_882c8a69((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_882c8a69((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_882c8a69((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_882c8a69((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -95,7 +95,7 @@ public sealed unsafe partial class ShooterItemComponent : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_dd522047((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_dd522047((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,8 +42,8 @@ public sealed unsafe partial class WaterWalkSpeedEnchantComponent : global::Syst
 
     public int mValue
     {
-        get => NativeMethods.TablePtr->C4.hs_get_df418b3e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_df418b3e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_df418b3e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_df418b3e((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class WaterWalkSpeedEnchantComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0d7049a6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0d7049a6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

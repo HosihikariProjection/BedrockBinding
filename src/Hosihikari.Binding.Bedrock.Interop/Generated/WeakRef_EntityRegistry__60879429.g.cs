@@ -42,7 +42,7 @@ public sealed unsafe partial class WeakRef_EntityRegistry_ : global::System.IDis
 
     public static WeakRef_EntityRegistry_? Create_c106b94c(global::Hosihikari.Binding.Abi.SharedHandle? arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_c106b94c(arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        var handle = NativeMethods.TablePtr->C5.hs_create_c106b94c(arg0?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class WeakRef_EntityRegistry_ : global::System.IDis
 
     public static WeakRef_EntityRegistry_? Create_a2247688(global::Hosihikari.Binding.Abi.SharedHandle? ptr)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a2247688(ptr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        var handle = NativeMethods.TablePtr->C5.hs_create_a2247688(ptr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class WeakRef_EntityRegistry_ : global::System.IDis
 
     public static WeakRef_EntityRegistry_? Create_da957b9c(global::Hosihikari.Binding.Abi.SharedHandle? ptr)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_da957b9c(ptr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        var handle = NativeMethods.TablePtr->C5.hs_create_da957b9c(ptr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class WeakRef_EntityRegistry_ : global::System.IDis
 
     public static WeakRef_EntityRegistry_? Create_2156dfc2(global::Hosihikari.Binding.Abi.SharedHandle? ptr)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2156dfc2(ptr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        var handle = NativeMethods.TablePtr->C5.hs_create_2156dfc2(ptr?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class WeakRef_EntityRegistry_ : global::System.IDis
 
     public global::Hosihikari.Binding.Abi.SharedHandle? @lock()
     {
-        var __hs_shared = NativeMethods.TablePtr->C4.hs_method_11545a74((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C5.hs_method_11545a74((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class WeakRef_EntityRegistry_ : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_60879429((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_60879429((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

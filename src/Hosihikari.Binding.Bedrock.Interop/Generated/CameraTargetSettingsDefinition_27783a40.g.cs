@@ -42,7 +42,7 @@ public sealed unsafe partial class CameraTargetSettingsDefinition : global::Syst
 
     public static CameraTargetSettingsDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_100.CameraTargetSettingsDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_26603a2f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_26603a2f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,38 +58,38 @@ public sealed unsafe partial class CameraTargetSettingsDefinition : global::Syst
 
     public bool mContinueTargeting
     {
-        get => NativeMethods.TablePtr->C3.hs_get_83967081((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_83967081((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_83967081((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_83967081((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHorizontalRotationLimit_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9e628e2d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9e628e2d((void*)__hosihikari_shim_handle);
     }
 
     public float mRotationSpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b786a3d3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b786a3d3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b786a3d3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b786a3d3((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mSnapToTarget
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e4110289((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_e4110289((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e4110289((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_e4110289((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTrackingRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c6a2d932((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c6a2d932((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c6a2d932((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c6a2d932((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVerticalRotationLimit_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f13b35a2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f13b35a2((void*)__hosihikari_shim_handle);
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class CameraTargetSettingsDefinition : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_27783a40((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_27783a40((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

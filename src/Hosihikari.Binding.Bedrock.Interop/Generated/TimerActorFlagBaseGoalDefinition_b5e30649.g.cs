@@ -42,14 +42,14 @@ public sealed unsafe partial class TimerActorFlagBaseGoalDefinition : global::Sy
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_62067f27((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_62067f27((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_62067f27((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_62067f27((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2a1c1865((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2a1c1865((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2a1c1865((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2a1c1865((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class TimerActorFlagBaseGoalDefinition : global::Sy
 
     public static TimerActorFlagBaseGoalDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5b82c771();
+        var handle = NativeMethods.TablePtr->C4.hs_create_5b82c771();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class TimerActorFlagBaseGoalDefinition : global::Sy
 
     public static TimerActorFlagBaseGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.TimerActorFlagBaseGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3bfdde46((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3bfdde46((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,25 +95,25 @@ public sealed unsafe partial class TimerActorFlagBaseGoalDefinition : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mCooldownRangeSeconds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f03257d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f03257d2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationRangeSeconds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4285d83f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4285d83f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnEndEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9d9a56a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9d9a56a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnStartEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_19603122((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_19603122((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -131,7 +131,7 @@ public sealed unsafe partial class TimerActorFlagBaseGoalDefinition : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b5e30649((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b5e30649((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

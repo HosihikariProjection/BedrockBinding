@@ -54,7 +54,7 @@ public sealed unsafe partial class OverworldGenerationRulesBiomeJsonComponent : 
 
     public static OverworldGenerationRulesBiomeJsonComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6a7dff87();
+        var handle = NativeMethods.TablePtr->C4.hs_create_6a7dff87();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,31 +79,31 @@ public sealed unsafe partial class OverworldGenerationRulesBiomeJsonComponent : 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGenerateForClimates_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7f87550b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7f87550b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHillsTransformation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8d460fc7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8d460fc7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMutateTransformation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a39aa8ea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a39aa8ea((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRiverTransformation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_169e5454((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_169e5454((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mShoreTransformation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4f719c2e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4f719c2e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -121,7 +121,7 @@ public sealed unsafe partial class OverworldGenerationRulesBiomeJsonComponent : 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cae9d982((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cae9d982((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

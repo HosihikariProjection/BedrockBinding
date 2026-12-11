@@ -42,8 +42,8 @@ public sealed unsafe partial class WebviewObserver : global::System.IDisposable
 
     public nint mpSubject
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6bd89fc1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_6bd89fc1((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6bd89fc1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_6bd89fc1((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -96,37 +96,37 @@ public sealed unsafe partial class WebviewObserver : global::System.IDisposable
 
     public void onDownloadBegin(nint downloadInfo)
     {
-        NativeMethods.TablePtr->C4.hs_method_3d3c0d91((void*)__hosihikari_shim_handle, (void*)downloadInfo);
+        NativeMethods.TablePtr->C5.hs_method_3d3c0d91((void*)__hosihikari_shim_handle, (void*)downloadInfo);
     }
 
     public void onDownloadCanceled(nint downloadInfo)
     {
-        NativeMethods.TablePtr->C4.hs_method_0f9fac1c((void*)__hosihikari_shim_handle, (void*)downloadInfo);
+        NativeMethods.TablePtr->C5.hs_method_0f9fac1c((void*)__hosihikari_shim_handle, (void*)downloadInfo);
     }
 
     public void onDownloadComplete(nint downloadInfo)
     {
-        NativeMethods.TablePtr->C4.hs_method_df396a66((void*)__hosihikari_shim_handle, (void*)downloadInfo);
+        NativeMethods.TablePtr->C5.hs_method_df396a66((void*)__hosihikari_shim_handle, (void*)downloadInfo);
     }
 
     public void onDownloadUpdate(nint arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_68078599((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_68078599((void*)__hosihikari_shim_handle, (void*)arg0);
     }
 
     public void onError(nint error)
     {
-        NativeMethods.TablePtr->C4.hs_method_621e0b7b((void*)__hosihikari_shim_handle, (void*)error);
+        NativeMethods.TablePtr->C5.hs_method_621e0b7b((void*)__hosihikari_shim_handle, (void*)error);
     }
 
     public void onLoadingBegin()
     {
-        NativeMethods.TablePtr->C4.hs_method_c6b6faf4((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_c6b6faf4((void*)__hosihikari_shim_handle);
     }
 
     public void onLoadingEnd()
     {
-        NativeMethods.TablePtr->C4.hs_method_feb00d36((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_feb00d36((void*)__hosihikari_shim_handle);
     }
 
     public void onMessageRecieved(string message)
@@ -144,13 +144,13 @@ public sealed unsafe partial class WebviewObserver : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(message, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C4.hs_method_01e20ddd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C5.hs_method_01e20ddd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void onWebviewChanged()
     {
-        NativeMethods.TablePtr->C4.hs_method_52d7dbb9((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_52d7dbb9((void*)__hosihikari_shim_handle);
     }
 
 
@@ -160,7 +160,7 @@ public sealed unsafe partial class WebviewObserver : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ad1d83d9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ad1d83d9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

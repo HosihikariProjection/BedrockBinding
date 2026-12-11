@@ -50,7 +50,7 @@ public sealed unsafe partial class Vec2TotalConstraint
 
     public global::Hosihikari.Binding.Bedrock.Interop.cereal.@internal.ConstraintDescription? doDescription(byte arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_610c4c67((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_610c4c67((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -61,7 +61,7 @@ public sealed unsafe partial class Vec2TotalConstraint
 
     public float mTotal
     {
-        get => NativeMethods.TablePtr->C3.hs_get_58e4a3b4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_58e4a3b4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_58e4a3b4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_58e4a3b4((void*)__hosihikari_shim_handle, value);
     }
 }

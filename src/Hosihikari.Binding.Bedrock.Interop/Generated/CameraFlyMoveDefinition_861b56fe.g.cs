@@ -42,7 +42,7 @@ public sealed unsafe partial class CameraFlyMoveDefinition : global::System.IDis
 
     public static CameraFlyMoveDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_100.CameraFlyMoveDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_67d0607e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_67d0607e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,14 +58,14 @@ public sealed unsafe partial class CameraFlyMoveDefinition : global::System.IDis
 
     public float mSpeed
     {
-        get => NativeMethods.TablePtr->C3.hs_get_46bc3b6a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_46bc3b6a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_46bc3b6a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_46bc3b6a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSprintSpeed_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_15fc0e67((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_15fc0e67((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class CameraFlyMoveDefinition : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_861b56fe((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_861b56fe((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

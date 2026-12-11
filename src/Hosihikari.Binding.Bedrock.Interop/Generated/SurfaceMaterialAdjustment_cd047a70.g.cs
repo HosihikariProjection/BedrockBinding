@@ -42,7 +42,7 @@ public sealed unsafe partial class SurfaceMaterialAdjustment : global::System.ID
 
     public static SurfaceMaterialAdjustment? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_60.SurfaceMaterialAdjustmentsBiomeJsonComponent_Nested.SurfaceMaterialAdjustment arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fb46566e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_fb46566e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,25 +55,25 @@ public sealed unsafe partial class SurfaceMaterialAdjustment : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mHeightRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aa97ca98((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aa97ca98((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaterials_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_31ed1d8d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_31ed1d8d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoiseFrequencyScale_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ad956abb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ad956abb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoiseRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8157e21c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8157e21c((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class SurfaceMaterialAdjustment : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cd047a70((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cd047a70((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

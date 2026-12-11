@@ -54,7 +54,7 @@ public sealed unsafe partial class ParticleAppearanceBillboardComponent : global
 
     public static ParticleAppearanceBillboardComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_61825e39();
+        var handle = NativeMethods.TablePtr->C4.hs_create_61825e39();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ParticleAppearanceBillboardComponent : global
 
     public static ParticleAppearanceBillboardComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleAppearanceBillboardComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_920f3489((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_920f3489((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class ParticleAppearanceBillboardComponent : global
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9b71c631((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_9b71c631((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,25 +94,25 @@ public sealed unsafe partial class ParticleAppearanceBillboardComponent : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mDirection_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c8335c05((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c8335c05((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFacing_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_97c83040((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_97c83040((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSizeExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1ec44ea6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1ec44ea6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUV_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_39da9eef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_39da9eef((void*)__hosihikari_shim_handle);
     }
 
 
@@ -122,7 +122,7 @@ public sealed unsafe partial class ParticleAppearanceBillboardComponent : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_15fdc73f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_15fdc73f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

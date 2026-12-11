@@ -46,62 +46,62 @@ public sealed unsafe partial class CameraOrbitDefinition : global::System.IDispo
 
     public float mAzimuthSmoothingStiffness
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ca52877c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ca52877c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ca52877c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ca52877c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mDistanceSmoothingStiffness
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4755caed((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4755caed((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4755caed((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4755caed((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInvertXInput
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ae014bf9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_ae014bf9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ae014bf9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_ae014bf9((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInvertYInput
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a62d724b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_a62d724b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a62d724b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_a62d724b((void*)__hosihikari_shim_handle, value);
     }
 
     public float mPolarAngleMax
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7bff0b05((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7bff0b05((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7bff0b05((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7bff0b05((void*)__hosihikari_shim_handle, value);
     }
 
     public float mPolarAngleMin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_07b607f5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_07b607f5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_07b607f5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_07b607f5((void*)__hosihikari_shim_handle, value);
     }
 
     public float mPolarAngleSmoothingStiffness
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b09770a3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b09770a3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b09770a3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b09770a3((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c90edafe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c90edafe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c90edafe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c90edafe((void*)__hosihikari_shim_handle, value);
     }
 
     public float mYawAngleMax
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0daea566((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0daea566((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0daea566((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0daea566((void*)__hosihikari_shim_handle, value);
     }
 
     public float mYawAngleMin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6d2c9567((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6d2c9567((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6d2c9567((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6d2c9567((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -110,7 +110,7 @@ public sealed unsafe partial class CameraOrbitDefinition : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_28484e3a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_28484e3a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

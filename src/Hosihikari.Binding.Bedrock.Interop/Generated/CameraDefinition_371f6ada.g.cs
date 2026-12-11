@@ -46,20 +46,20 @@ public sealed unsafe partial class CameraDefinition : global::System.IDisposable
 
     public float mFarPlane
     {
-        get => NativeMethods.TablePtr->C3.hs_get_198d6f25((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_198d6f25((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_198d6f25((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_198d6f25((void*)__hosihikari_shim_handle, value);
     }
 
     public float mFieldOfViewDegrees
     {
-        get => NativeMethods.TablePtr->C3.hs_get_46ece873((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_46ece873((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_46ece873((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_46ece873((void*)__hosihikari_shim_handle, value);
     }
 
     public float mNearPlane
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b0978cbe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b0978cbe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b0978cbe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b0978cbe((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -68,7 +68,7 @@ public sealed unsafe partial class CameraDefinition : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_371f6ada((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_371f6ada((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

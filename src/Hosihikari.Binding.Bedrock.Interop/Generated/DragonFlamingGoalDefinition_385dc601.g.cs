@@ -42,19 +42,19 @@ public sealed unsafe partial class DragonFlamingGoalDefinition : global::System.
 
     public int mControlFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_69a043e3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_69a043e3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_69a043e3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_69a043e3((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C3.hs_get_aec5ff99((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_aec5ff99((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_aec5ff99((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_aec5ff99((void*)__hosihikari_shim_handle, value);
     }
 
     public static DragonFlamingGoalDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_21_100.DragonFlamingGoalDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_589abc00((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_589abc00((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,44 +70,44 @@ public sealed unsafe partial class DragonFlamingGoalDefinition : global::System.
 
     public float mCooldownTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d4aeea4f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d4aeea4f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d4aeea4f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d4aeea4f((void*)__hosihikari_shim_handle, value);
     }
 
     public float mFlameTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_81274b46((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_81274b46((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_81274b46((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_81274b46((void*)__hosihikari_shim_handle, value);
     }
 
     public int mGroundFlameAttackCount
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f40938ee((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f40938ee((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f40938ee((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f40938ee((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRoarTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_12e392d8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_12e392d8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_12e392d8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_12e392d8((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSmokeColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_86f0e55d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_86f0e55d((void*)__hosihikari_shim_handle);
     }
 
     public float mSmokeRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_629c57da((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_629c57da((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_629c57da((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_629c57da((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSmokeTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_65b5e6d5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_65b5e6d5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_65b5e6d5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_65b5e6d5((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -117,7 +117,7 @@ public sealed unsafe partial class DragonFlamingGoalDefinition : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_385dc601((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_385dc601((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

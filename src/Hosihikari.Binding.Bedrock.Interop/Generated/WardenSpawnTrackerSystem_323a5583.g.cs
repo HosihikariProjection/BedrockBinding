@@ -50,7 +50,7 @@ public sealed unsafe partial class WardenSpawnTrackerSystem : global::System.IDi
 
     public static WardenSpawnTrackerSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.WardenSpawnTrackerSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_d7c60947((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_d7c60947((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,12 +62,12 @@ public sealed unsafe partial class WardenSpawnTrackerSystem : global::System.IDi
 
     public int onLevelAddedPlayer(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        return NativeMethods.TablePtr->C4.hs_method_4cb7969a((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_4cb7969a((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C4.hs_method_a690b875((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_a690b875((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class WardenSpawnTrackerSystem : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_323a5583((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_323a5583((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

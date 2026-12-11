@@ -46,14 +46,14 @@ public sealed unsafe partial class CameraDirectLookDefinition : global::System.I
 
     public float mPitchMax
     {
-        get => NativeMethods.TablePtr->C3.hs_get_57484bf5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_57484bf5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_57484bf5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_57484bf5((void*)__hosihikari_shim_handle, value);
     }
 
     public float mPitchMin
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ffb4e489((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ffb4e489((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ffb4e489((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ffb4e489((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -62,7 +62,7 @@ public sealed unsafe partial class CameraDirectLookDefinition : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_76ca466b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_76ca466b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

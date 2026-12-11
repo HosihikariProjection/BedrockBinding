@@ -54,7 +54,7 @@ public sealed unsafe partial class ParticleCurveCatmullRom : global::System.IDis
 
     public static ParticleCurveCatmullRom? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleCurveCatmullRom arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e48bc88f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e48bc88f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,37 +66,37 @@ public sealed unsafe partial class ParticleCurveCatmullRom : global::System.IDis
 
     public ulong _getMaxCurveNodesAllowed()
     {
-        return NativeMethods.TablePtr->C3.hs_method_23a15968((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_23a15968((void*)__hosihikari_shim_handle);
     }
 
     public ulong _getMinCurveNodesAllowed()
     {
-        return NativeMethods.TablePtr->C3.hs_method_fc02f00d((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_fc02f00d((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCurveNodes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fd4cb166((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fd4cb166((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCurveType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bcaab11d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bcaab11d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHorizontalRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2477e108((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2477e108((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInputExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e0eea9d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e0eea9d((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -105,7 +105,7 @@ public sealed unsafe partial class ParticleCurveCatmullRom : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6b8dce5d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6b8dce5d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

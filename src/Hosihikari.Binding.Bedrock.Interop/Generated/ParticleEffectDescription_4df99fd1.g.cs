@@ -50,7 +50,7 @@ public sealed unsafe partial class ParticleEffectDescription : global::System.ID
 
     public static ParticleEffectDescription? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_afa0ec68();
+        var handle = NativeMethods.TablePtr->C4.hs_create_afa0ec68();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,13 +67,13 @@ public sealed unsafe partial class ParticleEffectDescription : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mBasicRenderParams_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_390d23c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_390d23c3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aee9be89((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aee9be89((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -82,7 +82,7 @@ public sealed unsafe partial class ParticleEffectDescription : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleEffectDescription? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleEffectDescription arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2780186e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2780186e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class ParticleEffectDescription : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4df99fd1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4df99fd1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

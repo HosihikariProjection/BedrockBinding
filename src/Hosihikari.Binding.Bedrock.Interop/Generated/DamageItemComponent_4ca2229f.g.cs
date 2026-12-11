@@ -46,8 +46,8 @@ public sealed unsafe partial class DamageItemComponent : global::System.IDisposa
 
     public short mDamage
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1f6f6b5e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1f6f6b5e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1f6f6b5e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1f6f6b5e((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -56,7 +56,7 @@ public sealed unsafe partial class DamageItemComponent : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4ca2229f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4ca2229f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

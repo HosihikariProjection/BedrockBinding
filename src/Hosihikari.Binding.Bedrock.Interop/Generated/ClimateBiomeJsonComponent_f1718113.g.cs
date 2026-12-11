@@ -46,7 +46,7 @@ public sealed unsafe partial class ClimateBiomeJsonComponent : global::System.ID
 
     public static ClimateBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_60.ClimateBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2379ea3e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2379ea3e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,19 +67,19 @@ public sealed unsafe partial class ClimateBiomeJsonComponent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mDownfall_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b2cae7c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b2cae7c2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSnowAccumulation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_28566775((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_28566775((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTemperature_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6eadb284((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6eadb284((void*)__hosihikari_shim_handle);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class ClimateBiomeJsonComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f1718113((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f1718113((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

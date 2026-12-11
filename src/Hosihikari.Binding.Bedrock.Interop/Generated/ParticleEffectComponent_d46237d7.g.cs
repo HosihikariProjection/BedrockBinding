@@ -46,7 +46,7 @@ public sealed unsafe partial class ParticleEffectComponent : global::System.IDis
 
     public static ParticleEffectComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleEffectComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_67fb28a1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_67fb28a1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ParticleEffectComponent : global::System.IDis
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d929d90c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d929d90c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ParticleEffectComponent : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d46237d7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d46237d7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

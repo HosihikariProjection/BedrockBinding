@@ -54,7 +54,7 @@ public sealed unsafe partial class ParticleLifetimeExpireIfInBlocksComponent : g
 
     public static ParticleLifetimeExpireIfInBlocksComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.ParticleLifetimeExpireIfInBlocksComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_38048765((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_38048765((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ParticleLifetimeExpireIfInBlocksComponent : g
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_517037d2((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_517037d2((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class ParticleLifetimeExpireIfInBlocksComponent : g
     // The native field type is not projected; this is the address of the field storage.
     public nint mSurviveBlockList_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_83bd0e0f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_83bd0e0f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -88,7 +88,7 @@ public sealed unsafe partial class ParticleLifetimeExpireIfInBlocksComponent : g
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e6b2a78e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e6b2a78e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

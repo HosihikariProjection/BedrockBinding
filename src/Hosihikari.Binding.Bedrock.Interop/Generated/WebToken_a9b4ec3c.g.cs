@@ -42,7 +42,7 @@ public sealed unsafe partial class WebToken : global::System.IDisposable
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.WebToken arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_778b27ff((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_778b27ff((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,12 +53,12 @@ public sealed unsafe partial class WebToken : global::System.IDisposable
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C4.hs_method_200daa04((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_200daa04((void*)__hosihikari_shim_handle);
     }
 
     public static WebToken? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_998315f9();
+        var handle = NativeMethods.TablePtr->C5.hs_create_998315f9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class WebToken : global::System.IDisposable
 
     public static WebToken? Create(global::Hosihikari.Binding.Bedrock.Interop.WebToken arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4cf1f2ac((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4cf1f2ac((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,31 +95,31 @@ public sealed unsafe partial class WebToken : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e34abbcd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e34abbcd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDataInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f29a1322((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f29a1322((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHeader_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d3b12873((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d3b12873((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHeaderInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_26e44c80((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_26e44c80((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSignature_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c5353a96((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c5353a96((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -146,7 +146,7 @@ public sealed unsafe partial class WebToken : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(token, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_acd70f53(__hs_stringData0, (nuint)__hs_stringByteCount0, maxLength, &__hs_hasValue);
+            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_acd70f53(__hs_stringData0, (nuint)__hs_stringByteCount0, maxLength, &__hs_hasValue);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -171,7 +171,7 @@ public sealed unsafe partial class WebToken : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_a9b4ec3c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_a9b4ec3c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

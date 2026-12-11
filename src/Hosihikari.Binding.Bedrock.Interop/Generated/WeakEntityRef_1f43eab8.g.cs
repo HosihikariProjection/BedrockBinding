@@ -42,7 +42,7 @@ public sealed unsafe partial class WeakEntityRef : global::System.IDisposable
 
     public static WeakEntityRef? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_8b05dbb4();
+        var handle = NativeMethods.TablePtr->C5.hs_create_8b05dbb4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class WeakEntityRef : global::System.IDisposable
 
     public static WeakEntityRef? Create(global::Hosihikari.Binding.Bedrock.Interop.WeakEntityRef arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_a90bfa75((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_a90bfa75((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class WeakEntityRef : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.WeakEntityRef? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.WeakEntityRef arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0a6f56e6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0a6f56e6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,13 +87,13 @@ public sealed unsafe partial class WeakEntityRef : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5220feb4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5220feb4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_58a61039((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_58a61039((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -102,7 +102,7 @@ public sealed unsafe partial class WeakEntityRef : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_1f43eab8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_1f43eab8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

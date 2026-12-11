@@ -46,7 +46,7 @@ public sealed unsafe partial class CreatureSpawnProbabilityBiomeJsonComponent : 
 
     public static CreatureSpawnProbabilityBiomeJsonComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_60.CreatureSpawnProbabilityBiomeJsonComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6af2a6dd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6af2a6dd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class CreatureSpawnProbabilityBiomeJsonComponent : 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProbability_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7088a561((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7088a561((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class CreatureSpawnProbabilityBiomeJsonComponent : 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_88e7f63d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_88e7f63d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

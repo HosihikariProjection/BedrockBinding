@@ -50,7 +50,7 @@ public sealed unsafe partial class EmitterShapeDiscComponent : global::System.ID
 
     public static EmitterShapeDiscComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_20_80.EmitterShapeDiscComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d648c839((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d648c839((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class EmitterShapeDiscComponent : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.HashedString? getIdentifier()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e9182f0e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e9182f0e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,32 +78,32 @@ public sealed unsafe partial class EmitterShapeDiscComponent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlaneNormal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_31c8ed87((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_31c8ed87((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDirection_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fe517610((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fe517610((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOffsetExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b4a9d53e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b4a9d53e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRadiusExpr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_358c013c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_358c013c((void*)__hosihikari_shim_handle);
     }
 
     public bool mSurfaceOnly
     {
-        get => NativeMethods.TablePtr->C3.hs_get_eeb52b35((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_eeb52b35((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_eeb52b35((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_eeb52b35((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -112,7 +112,7 @@ public sealed unsafe partial class EmitterShapeDiscComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_79c208b3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_79c208b3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
