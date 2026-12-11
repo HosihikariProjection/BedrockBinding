@@ -42,8 +42,8 @@ public sealed unsafe partial class TripodCameraVariableIndexComponent : global::
 
     public ushort mIsFlashing
     {
-        get => NativeMethods.TablePtr->C4.hs_get_fbfade11((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_fbfade11((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_fbfade11((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_fbfade11((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class TripodCameraVariableIndexComponent : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_2e4abc8f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_2e4abc8f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

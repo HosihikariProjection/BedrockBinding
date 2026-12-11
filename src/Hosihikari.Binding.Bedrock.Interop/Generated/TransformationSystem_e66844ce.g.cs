@@ -46,7 +46,7 @@ public sealed unsafe partial class TransformationSystem : global::System.IDispos
 
     public static TransformationSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.TransformationSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_7bdbc040((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_7bdbc040((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class TransformationSystem : global::System.IDispos
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C4.hs_method_afe99c85((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C5.hs_method_afe99c85((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class TransformationSystem : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_e66844ce((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_e66844ce((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

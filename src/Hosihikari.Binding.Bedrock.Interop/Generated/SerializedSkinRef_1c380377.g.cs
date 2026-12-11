@@ -42,7 +42,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public nint? _ctor()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0b78810f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0b78810f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.ConnectionRequest connectionRequest)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ebd0705a((void*)__hosihikari_shim_handle, (void*)connectionRequest.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ebd0705a((void*)__hosihikari_shim_handle, (void*)connectionRequest.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.SubClientConnectionRequest request)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1d087975((void*)__hosihikari_shim_handle, (void*)request.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1d087975((void*)__hosihikari_shim_handle, (void*)request.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,12 +79,12 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C3.hs_method_f474b390((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_f474b390((void*)__hosihikari_shim_handle);
     }
 
     public static SerializedSkinRef? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_cd5e7fa2();
+        var handle = NativeMethods.TablePtr->C4.hs_create_cd5e7fa2();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public static SerializedSkinRef? Create(global::Hosihikari.Binding.Bedrock.Interop.ConnectionRequest connectionRequest)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_570c57cd((void*)connectionRequest.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_570c57cd((void*)connectionRequest.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public static SerializedSkinRef? Create(global::Hosihikari.Binding.Bedrock.Interop.SerializedSkinRef arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ffae8ced((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ffae8ced((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public static SerializedSkinRef? Create(global::Hosihikari.Binding.Bedrock.Interop.SubClientConnectionRequest request)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_328c8d5a((void*)request.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_328c8d5a((void*)request.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,7 +136,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public static global::Hosihikari.Binding.Bedrock.Interop.SerializedSkinRef? createTrustedDefaultSerializedSkin()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b9e81b42();
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b9e81b42();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -147,13 +147,13 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C3.hs_method_e8a5eebe((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_e8a5eebe((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSkinImpl_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cdd8d215((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cdd8d215((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
@@ -162,7 +162,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.SerializedSkinRef? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SerializedSkinRef rhs)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_413c44ab((void*)__hosihikari_shim_handle, (void*)rhs.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_413c44ab((void*)__hosihikari_shim_handle, (void*)rhs.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -190,13 +190,13 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(animationData, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C3.hs_method_b570d154((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C4.hs_method_b570d154((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void setArmSize(nint armSizeType)
     {
-        NativeMethods.TablePtr->C3.hs_method_7878655b((void*)__hosihikari_shim_handle, (void*)armSizeType);
+        NativeMethods.TablePtr->C4.hs_method_7878655b((void*)__hosihikari_shim_handle, (void*)armSizeType);
     }
 
     public void setCapeId(string capeId)
@@ -214,13 +214,13 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(capeId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C3.hs_method_4c9a7da7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C4.hs_method_4c9a7da7((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void setCapeImageDataCereal(global::Hosihikari.Binding.Bedrock.Interop.SkinImage image)
     {
-        NativeMethods.TablePtr->C3.hs_method_c2f6a2b3((void*)__hosihikari_shim_handle, (void*)image.Handle);
+        NativeMethods.TablePtr->C4.hs_method_c2f6a2b3((void*)__hosihikari_shim_handle, (void*)image.Handle);
     }
 
     public void setFullId(string fullId)
@@ -238,13 +238,13 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(fullId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C3.hs_method_04df5d23((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C4.hs_method_04df5d23((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void setGeometryDataMinEngineVersion(global::Hosihikari.Binding.Bedrock.Interop.MinEngineVersion minEngineVersion)
     {
-        NativeMethods.TablePtr->C3.hs_method_05b0a298((void*)__hosihikari_shim_handle, (void*)minEngineVersion.Handle);
+        NativeMethods.TablePtr->C4.hs_method_05b0a298((void*)__hosihikari_shim_handle, (void*)minEngineVersion.Handle);
     }
 
     public void setId(string id)
@@ -262,18 +262,18 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(id, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C3.hs_method_2c8f53c4((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C4.hs_method_2c8f53c4((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void setImageDataCereal(global::Hosihikari.Binding.Bedrock.Interop.SkinImage image)
     {
-        NativeMethods.TablePtr->C3.hs_method_6f765a05((void*)__hosihikari_shim_handle, (void*)image.Handle);
+        NativeMethods.TablePtr->C4.hs_method_6f765a05((void*)__hosihikari_shim_handle, (void*)image.Handle);
     }
 
     public void setIsTrustedSkinFlag(nint isTrustedSkinFlag)
     {
-        NativeMethods.TablePtr->C3.hs_method_3f7e0670((void*)__hosihikari_shim_handle, (void*)isTrustedSkinFlag);
+        NativeMethods.TablePtr->C4.hs_method_3f7e0670((void*)__hosihikari_shim_handle, (void*)isTrustedSkinFlag);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: map value type 'TintMapColor' is not supported.", false)]
@@ -303,13 +303,13 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(profileHash, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C3.hs_method_fae81fed((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C4.hs_method_fae81fed((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void setSkinColor(global::Hosihikari.Binding.Bedrock.Interop.mce.Color color)
     {
-        NativeMethods.TablePtr->C3.hs_method_a891a8b4((void*)__hosihikari_shim_handle, (void*)color.Handle);
+        NativeMethods.TablePtr->C4.hs_method_a891a8b4((void*)__hosihikari_shim_handle, (void*)color.Handle);
     }
 
 
@@ -319,7 +319,7 @@ public sealed unsafe partial class SerializedSkinRef : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1c380377((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1c380377((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,25 +43,25 @@ public sealed unsafe partial class SeaAnemoneFeature : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlacerID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_da3eec5d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_da3eec5d((void*)__hosihikari_shim_handle);
     }
 
     public nint mTransaction
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bbf270b2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_bbf270b2((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bbf270b2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_bbf270b2((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C3.hs_get_191f8cb7((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_191f8cb7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_191f8cb7((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_191f8cb7((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2cc2d340((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_2cc2d340((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2cc2d340((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_2cc2d340((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class SeaAnemoneFeature : global::System.IDisposabl
 
     public static SeaAnemoneFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.SeaAnemoneFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f42c2a4e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f42c2a4e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class SeaAnemoneFeature : global::System.IDisposabl
 
     public bool place(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        return NativeMethods.TablePtr->C3.hs_method_709ed5be((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_709ed5be((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
     }
 
 
@@ -92,7 +92,7 @@ public sealed unsafe partial class SeaAnemoneFeature : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1eb2025f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1eb2025f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

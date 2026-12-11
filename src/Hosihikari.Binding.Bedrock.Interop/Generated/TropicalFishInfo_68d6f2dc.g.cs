@@ -46,7 +46,7 @@ public sealed unsafe partial class TropicalFishInfo : global::System.IDisposable
 
     public static TropicalFishInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_d3e9fc95();
+        var handle = NativeMethods.TablePtr->C5.hs_create_d3e9fc95();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class TropicalFishInfo : global::System.IDisposable
 
     public static TropicalFishInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.TropicalFishInfo arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_deeb5796((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_deeb5796((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,32 +74,32 @@ public sealed unsafe partial class TropicalFishInfo : global::System.IDisposable
 
     public int mColor
     {
-        get => NativeMethods.TablePtr->C4.hs_get_13232aaa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_13232aaa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_13232aaa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_13232aaa((void*)__hosihikari_shim_handle, value);
     }
 
     public int mColor2
     {
-        get => NativeMethods.TablePtr->C4.hs_get_99bfb10c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_99bfb10c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_99bfb10c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_99bfb10c((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMarkVariant
     {
-        get => NativeMethods.TablePtr->C4.hs_get_2fc0b4ef((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_2fc0b4ef((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_2fc0b4ef((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_2fc0b4ef((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_6f54cc32((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_6f54cc32((void*)__hosihikari_shim_handle);
     }
 
     public int mVariant
     {
-        get => NativeMethods.TablePtr->C4.hs_get_51d35eca((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_51d35eca((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_51d35eca((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_51d35eca((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -109,7 +109,7 @@ public sealed unsafe partial class TropicalFishInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_68d6f2dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_68d6f2dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

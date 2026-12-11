@@ -46,7 +46,7 @@ public sealed unsafe partial class RegisteredAudioContent : global::System.IDisp
 
     public static RegisteredAudioContent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_307b7aae();
+        var handle = NativeMethods.TablePtr->C4.hs_create_307b7aae();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class RegisteredAudioContent : global::System.IDisp
 
     public static RegisteredAudioContent? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerAudioContentRegistry_Nested.RegisteredAudioContent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_42defee2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_42defee2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,30 +71,30 @@ public sealed unsafe partial class RegisteredAudioContent : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk408133_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9a417126((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9a417126((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk48c903_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a8f2a532((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a8f2a532((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk858cde_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_693b7e77((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_693b7e77((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9cd471_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a7c07cc2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a7c07cc2((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerAudioContentRegistry_Nested.RegisteredAudioContent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerAudioContentRegistry_Nested.RegisteredAudioContent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9957ed57((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_9957ed57((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class RegisteredAudioContent : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a405b324((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a405b324((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

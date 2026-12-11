@@ -54,7 +54,7 @@ public sealed unsafe partial class TrialSpawnerConfig : global::System.IDisposab
 
     public static TrialSpawnerConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.TrialSpawnerConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e7826bcc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e7826bcc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,67 +75,67 @@ public sealed unsafe partial class TrialSpawnerConfig : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemsToDropWhenOminous_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0f698edb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0f698edb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLootTables_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2a810399((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2a810399((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistryKey_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a3673969((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a3673969((void*)__hosihikari_shim_handle);
     }
 
     public float mSimultaneousMobs
     {
-        get => NativeMethods.TablePtr->C4.hs_get_716894ee((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_716894ee((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_716894ee((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_716894ee((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSimultaneousMobsAddedPerPlayer
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4f706013((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_4f706013((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4f706013((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_4f706013((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSpawnPotentials_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_b445d1a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_b445d1a1((void*)__hosihikari_shim_handle);
     }
 
     public int mSpawnRange
     {
-        get => NativeMethods.TablePtr->C4.hs_get_023840e2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_023840e2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_023840e2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_023840e2((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mTargetCooldownLength
     {
-        get => NativeMethods.TablePtr->C4.hs_get_dd7da12e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_dd7da12e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_dd7da12e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_dd7da12e((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTicksBetweenSpawns
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8563d25c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_8563d25c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8563d25c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_8563d25c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTotalMobs
     {
-        get => NativeMethods.TablePtr->C4.hs_get_576c7372((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_576c7372((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_576c7372((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_576c7372((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTotalMobsAddedPerPlayer
     {
-        get => NativeMethods.TablePtr->C4.hs_get_07c92fcc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_07c92fcc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_07c92fcc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_07c92fcc((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -149,7 +149,7 @@ public sealed unsafe partial class TrialSpawnerConfig : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_1d330605((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_1d330605((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class TypedClientNetId_ItemStackLegacyRequestIdTag_
 
     public static TypedClientNetId_ItemStackLegacyRequestIdTag__int__0_? Create(nint arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_42eacb4a((void*)arg0);
+        var handle = NativeMethods.TablePtr->C5.hs_create_42eacb4a((void*)arg0);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,18 +54,18 @@ public sealed unsafe partial class TypedClientNetId_ItemStackLegacyRequestIdTag_
 
     public void clientInit()
     {
-        NativeMethods.TablePtr->C4.hs_method_d173e088((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_d173e088((void*)__hosihikari_shim_handle);
     }
 
     public void clientInit(nint arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_49ae3b15((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_49ae3b15((void*)__hosihikari_shim_handle, (void*)arg0);
     }
 
     public int mRawId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0158f003((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0158f003((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0158f003((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0158f003((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the static field has no symbol in the IR.", false)]
@@ -82,7 +82,7 @@ public sealed unsafe partial class TypedClientNetId_ItemStackLegacyRequestIdTag_
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0fc76e2a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0fc76e2a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

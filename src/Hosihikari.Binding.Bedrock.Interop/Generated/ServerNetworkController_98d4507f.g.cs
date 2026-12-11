@@ -50,7 +50,7 @@ public sealed unsafe partial class ServerNetworkController : global::System.IDis
 
     public static ServerNetworkController? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d7f5cf31();
+        var handle = NativeMethods.TablePtr->C4.hs_create_d7f5cf31();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ServerNetworkController : global::System.IDis
 
     public static ServerNetworkController? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerNetworkController arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1f23f3da((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_1f23f3da((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,29 +74,29 @@ public sealed unsafe partial class ServerNetworkController : global::System.IDis
 
     public bool canChangePermission(global::Hosihikari.Binding.Bedrock.Interop.ServerPlayer player)
     {
-        return NativeMethods.TablePtr->C3.hs_method_9bee5e2e((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_9bee5e2e((void*)__hosihikari_shim_handle, (void*)player.Handle) != 0;
     }
 
     public bool isDedicatedServer()
     {
-        return NativeMethods.TablePtr->C3.hs_method_34c36c1b((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_34c36c1b((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk522e4e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d0d68b14((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d0d68b14((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk733c97_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e29d1b1a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e29d1b1a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerNetworkController? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerNetworkController arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_625641ec((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_625641ec((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class ServerNetworkController : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_98d4507f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_98d4507f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

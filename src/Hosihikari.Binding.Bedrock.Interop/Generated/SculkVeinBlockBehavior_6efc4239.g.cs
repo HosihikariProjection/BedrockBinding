@@ -70,31 +70,31 @@ public sealed unsafe partial class SculkVeinBlockBehavior
 
     public bool attemptSpreadVeins(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int arg3, global::Hosihikari.Binding.Bedrock.Interop.SculkSpreader arg4)
     {
-        return NativeMethods.TablePtr->C3.hs_method_af727bd0((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)pos.Handle, (void*)block.Handle, arg3, (void*)arg4.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_af727bd0((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)pos.Handle, (void*)block.Handle, arg3, (void*)arg4.Handle) != 0;
     }
 
     public int attemptUseCharge(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockSource? region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos arg2, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, int charge, int arg5, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.SculkSpreader spreader, bool spreadVeins)
     {
-        return NativeMethods.TablePtr->C3.hs_method_6a8f3506((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)(region?.Handle ?? 0), (void*)arg2.Handle, (void*)pos.Handle, charge, arg5, (void*)random.Handle, (void*)spreader.Handle, spreadVeins);
+        return NativeMethods.TablePtr->C4.hs_method_6a8f3506((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)(region?.Handle ?? 0), (void*)arg2.Handle, (void*)pos.Handle, charge, arg5, (void*)random.Handle, (void*)spreader.Handle, spreadVeins);
     }
 
     public bool canChangeBlockOnSpread()
     {
-        return NativeMethods.TablePtr->C3.hs_method_84e61ff6((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_84e61ff6((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void onDischarged(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockSource? region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        NativeMethods.TablePtr->C3.hs_method_60299c1a((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)(region?.Handle ?? 0), (void*)pos.Handle);
+        NativeMethods.TablePtr->C4.hs_method_60299c1a((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)(region?.Handle ?? 0), (void*)pos.Handle);
     }
 
     public int updateDecayDelay(int arg0)
     {
-        return NativeMethods.TablePtr->C3.hs_method_a62c9bb5((void*)__hosihikari_shim_handle, arg0);
+        return NativeMethods.TablePtr->C4.hs_method_a62c9bb5((void*)__hosihikari_shim_handle, arg0);
     }
 
     public int updateFacingData(int arg0, global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C3.hs_method_f1a27df8((void*)__hosihikari_shim_handle, arg0, (void*)block.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_f1a27df8((void*)__hosihikari_shim_handle, arg0, (void*)block.Handle);
     }
 }

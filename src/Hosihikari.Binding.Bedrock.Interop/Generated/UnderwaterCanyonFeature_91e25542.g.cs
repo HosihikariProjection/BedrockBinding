@@ -42,13 +42,13 @@ public sealed unsafe partial class UnderwaterCanyonFeature : global::System.IDis
 
     public bool mAllowMegaCanyons
     {
-        get => NativeMethods.TablePtr->C4.hs_get_2117beec((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_2117beec((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_2117beec((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_2117beec((void*)__hosihikari_shim_handle, value);
     }
 
     public short mSeaLevel
     {
-        get => NativeMethods.TablePtr->C4.hs_get_ff813a8f((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C5.hs_get_ff813a8f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -65,7 +65,7 @@ public sealed unsafe partial class UnderwaterCanyonFeature : global::System.IDis
 
     public static UnderwaterCanyonFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.UnderwaterCanyonFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_7f091972((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_7f091972((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,13 +79,13 @@ public sealed unsafe partial class UnderwaterCanyonFeature : global::System.IDis
     {
         fixed (float* __hs_vectorData15 = widthRandomization)
         {
-            return NativeMethods.TablePtr->C4.hs_method_e41eda17((void*)__hosihikari_shim_handle, (void*)blocks.Handle, (void*)localBiomeSource.Handle, (void*)arg2, (void*)random.Handle, (void*)pos.Handle, (void*)startPos.Handle, (void*)originalStartPos.Handle, x0, x1, y0, y1, z0, z1, horizontalRadius, verticalRadius, (void*)arg16.Handle, (void*)biomeRegistry.Handle, __hs_vectorData15, (nuint)(widthRandomization?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C5.hs_method_e41eda17((void*)__hosihikari_shim_handle, (void*)blocks.Handle, (void*)localBiomeSource.Handle, (void*)arg2, (void*)random.Handle, (void*)pos.Handle, (void*)startPos.Handle, (void*)originalStartPos.Handle, x0, x1, y0, y1, z0, z1, horizontalRadius, verticalRadius, (void*)arg16.Handle, (void*)biomeRegistry.Handle, __hs_vectorData15, (nuint)(widthRandomization?.Length ?? 0)) != 0;
         }
     }
 
     public bool _isDiggable(global::Hosihikari.Binding.Bedrock.Interop.BlockType block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_1cbcf1dc((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_1cbcf1dc((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
     }
 
     public void Dispose()
@@ -94,7 +94,7 @@ public sealed unsafe partial class UnderwaterCanyonFeature : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_91e25542((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_91e25542((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

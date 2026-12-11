@@ -42,7 +42,7 @@ public sealed unsafe partial class TripodCameraActivatedComponent : global::Syst
 
     public static TripodCameraActivatedComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.TripodCameraActivatedComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_2a19588c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_2a19588c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class TripodCameraActivatedComponent : global::Syst
 
     public int mCountdown
     {
-        get => NativeMethods.TablePtr->C4.hs_get_05f0bde5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_05f0bde5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_05f0bde5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_05f0bde5((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSubject_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_70ebe1fb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_70ebe1fb((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class TripodCameraActivatedComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_2f755679((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_2f755679((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

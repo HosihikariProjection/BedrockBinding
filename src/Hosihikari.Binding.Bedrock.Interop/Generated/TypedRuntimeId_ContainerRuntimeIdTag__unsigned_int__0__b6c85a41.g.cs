@@ -42,13 +42,13 @@ public sealed unsafe partial class TypedRuntimeId_ContainerRuntimeIdTag__unsigne
 
     public uint mRawId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_93d7abc3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_93d7abc3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_93d7abc3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_93d7abc3((void*)__hosihikari_shim_handle, value);
     }
 
     public uint operator_unsigned_int()
     {
-        return NativeMethods.TablePtr->C4.hs_method_5a65c939((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_5a65c939((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the static field has no symbol in the IR.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class TypedRuntimeId_ContainerRuntimeIdTag__unsigne
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_b6c85a41((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_b6c85a41((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,19 +43,19 @@ public sealed unsafe partial class SelectorDefinition : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_08ed5161((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_08ed5161((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f9b779d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f9b779d4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mChildren_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2df2899d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2df2899d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class SelectorDefinition : global::System.IDisposab
 
     public static SelectorDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.SelectorDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a69580f5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a69580f5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class SelectorDefinition : global::System.IDisposab
 
     public void load(global::Hosihikari.Binding.Bedrock.Interop.Json.Value value, global::Hosihikari.Binding.Bedrock.Interop.BehaviorFactory factory)
     {
-        NativeMethods.TablePtr->C3.hs_method_c991fb7d((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
+        NativeMethods.TablePtr->C4.hs_method_c991fb7d((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
     }
 
 
@@ -86,7 +86,7 @@ public sealed unsafe partial class SelectorDefinition : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_07f77f28((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_07f77f28((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

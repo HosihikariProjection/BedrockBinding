@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerCameraAllowedControlSchemesComponent : 
 
     public static ServerCameraAllowedControlSchemesComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerCameraAllowedControlSchemesComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_50de90aa((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_50de90aa((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class ServerCameraAllowedControlSchemesComponent : 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAllowedSchemes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7fe25cc7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7fe25cc7((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class ServerCameraAllowedControlSchemesComponent : 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e75c8e00((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e75c8e00((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

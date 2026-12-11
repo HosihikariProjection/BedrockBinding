@@ -58,7 +58,7 @@ public sealed unsafe partial class SculkSpreader : global::System.IDisposable
 
     public static SculkSpreader? Create(global::Hosihikari.Binding.Bedrock.Interop.SculkSpreader arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c9debf80((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c9debf80((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,44 +74,44 @@ public sealed unsafe partial class SculkSpreader : global::System.IDisposable
 
     public int mAdditionalDecayRate
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1cda0157((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_1cda0157((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1cda0157((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_1cda0157((void*)__hosihikari_shim_handle, value);
     }
 
     public int mChargeDecayRate
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ae02772c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ae02772c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ae02772c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ae02772c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCursors_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_605d4649((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_605d4649((void*)__hosihikari_shim_handle);
     }
 
     public int mGrowthSpawnCost
     {
-        get => NativeMethods.TablePtr->C3.hs_get_68489b0d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_68489b0d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_68489b0d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_68489b0d((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsWorldGen
     {
-        get => NativeMethods.TablePtr->C3.hs_get_233feb53((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_233feb53((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_233feb53((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_233feb53((void*)__hosihikari_shim_handle, value);
     }
 
     public int mNoGrowthRadius
     {
-        get => NativeMethods.TablePtr->C3.hs_get_da51ff4c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_da51ff4c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_da51ff4c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_da51ff4c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSculkReplaceableBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7fd49ce8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7fd49ce8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -129,7 +129,7 @@ public sealed unsafe partial class SculkSpreader : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e883aa59((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e883aa59((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class SerializedAbilitiesData : global::System.IDis
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID targetPlayer, global::Hosihikari.Binding.Bedrock.Interop.LayeredAbilities layeredAbilities)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5bed3c5e((void*)__hosihikari_shim_handle, (void*)targetPlayer.Handle, (void*)layeredAbilities.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5bed3c5e((void*)__hosihikari_shim_handle, (void*)targetPlayer.Handle, (void*)layeredAbilities.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class SerializedAbilitiesData : global::System.IDis
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C3.hs_method_3ae9e532((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_3ae9e532((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class SerializedAbilitiesData : global::System.IDis
 
     public static SerializedAbilitiesData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e409778f();
+        var handle = NativeMethods.TablePtr->C4.hs_create_e409778f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class SerializedAbilitiesData : global::System.IDis
 
     public static SerializedAbilitiesData? Create(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID targetPlayer, global::Hosihikari.Binding.Bedrock.Interop.LayeredAbilities layeredAbilities)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c48669fa((void*)targetPlayer.Handle, (void*)layeredAbilities.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c48669fa((void*)targetPlayer.Handle, (void*)layeredAbilities.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class SerializedAbilitiesData : global::System.IDis
 
     public static SerializedAbilitiesData? Create(global::Hosihikari.Binding.Bedrock.Interop.SerializedAbilitiesData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ccbba311((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ccbba311((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,26 +98,26 @@ public sealed unsafe partial class SerializedAbilitiesData : global::System.IDis
 
     public byte mCommandPermissions
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f8c562dd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_f8c562dd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f8c562dd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_f8c562dd((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLayers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a510ed60((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a510ed60((void*)__hosihikari_shim_handle);
     }
 
     public sbyte mPlayerPermissions
     {
-        get => NativeMethods.TablePtr->C3.hs_get_cbc95e20((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_cbc95e20((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_cbc95e20((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_cbc95e20((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_151bb501((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_151bb501((void*)__hosihikari_shim_handle);
     }
 
 
@@ -127,7 +127,7 @@ public sealed unsafe partial class SerializedAbilitiesData : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ffb1d9a4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ffb1d9a4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,36 +42,36 @@ public sealed unsafe partial class ServerCommand : global::System.IDisposable
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5dc6615b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5dc6615b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5dc6615b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5dc6615b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cf272405((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cf272405((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C3.hs_get_390bb02b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_390bb02b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_390bb02b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_390bb02b((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8b923688((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8b923688((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d73cf25d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d73cf25d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d73cf25d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d73cf25d((void*)__hosihikari_shim_handle, value);
     }
 
     public static ServerCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5629b4e6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5629b4e6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class ServerCommand : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_86d56459((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_86d56459((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class UniqueIDManager : global::System.IDisposable
 
     public static UniqueIDManager? Create(global::Hosihikari.Binding.Bedrock.Interop.UniqueIDManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3195db36((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_3195db36((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,13 +54,13 @@ public sealed unsafe partial class UniqueIDManager : global::System.IDisposable
 
     public bool mIsClientSide
     {
-        get => NativeMethods.TablePtr->C4.hs_get_bae6f10e((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C5.hs_get_bae6f10e((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastUniqueID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_88bd751d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_88bd751d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -70,7 +70,7 @@ public sealed unsafe partial class UniqueIDManager : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_6109242c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_6109242c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

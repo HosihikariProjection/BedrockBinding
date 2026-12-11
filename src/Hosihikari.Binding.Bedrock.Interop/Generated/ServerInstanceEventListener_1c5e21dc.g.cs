@@ -90,7 +90,7 @@ public sealed unsafe partial class ServerInstanceEventListener : global::System.
 
     public static ServerInstanceEventListener? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceEventListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_98d71836((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_98d71836((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,62 +102,62 @@ public sealed unsafe partial class ServerInstanceEventListener : global::System.
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.ServerInstanceNotificationEvent @event)
     {
-        return NativeMethods.TablePtr->C3.hs_method_1d16f920((void*)__hosihikari_shim_handle, (void*)@event.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_1d16f920((void*)__hosihikari_shim_handle, (void*)@event.Handle);
     }
 
     public int onServerInitializeEnd(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_cb7a4433((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_cb7a4433((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
     public int onServerInitializeStart(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_21993ce1((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_21993ce1((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
     public int onServerLevelInitialized(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance, global::Hosihikari.Binding.Bedrock.Interop.Level level)
     {
-        return NativeMethods.TablePtr->C3.hs_method_973a45bd((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)level.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_973a45bd((void*)__hosihikari_shim_handle, (void*)instance.Handle, (void*)level.Handle);
     }
 
     public int onServerMinecraftInitialized(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance, global::Hosihikari.Binding.Abi.SharedHandle? minecraft)
     {
-        return NativeMethods.TablePtr->C3.hs_method_6fea89fd((void*)__hosihikari_shim_handle, (void*)instance.Handle, minecraft?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        return NativeMethods.TablePtr->C4.hs_method_6fea89fd((void*)__hosihikari_shim_handle, (void*)instance.Handle, minecraft?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public int onServerResume(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_020676ac((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_020676ac((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
     public int onServerSuspend(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_137144d6((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_137144d6((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
     public int onServerThreadStarted(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_5c2d0524((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_5c2d0524((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
     public int onServerThreadStopped(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_51797575((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_51797575((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
     public int onServerUpdateEnd(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_1c458296((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_1c458296((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
     public int onServerUpdateStart(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_8e344d23((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_8e344d23((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
     public int onStartLeaveGame(global::Hosihikari.Binding.Bedrock.Interop.ServerInstance instance)
     {
-        return NativeMethods.TablePtr->C3.hs_method_9cfcd9b8((void*)__hosihikari_shim_handle, (void*)instance.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_9cfcd9b8((void*)__hosihikari_shim_handle, (void*)instance.Handle);
     }
 
 
@@ -167,7 +167,7 @@ public sealed unsafe partial class ServerInstanceEventListener : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1c5e21dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1c5e21dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

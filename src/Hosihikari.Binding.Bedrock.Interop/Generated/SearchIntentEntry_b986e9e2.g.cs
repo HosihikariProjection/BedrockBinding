@@ -46,7 +46,7 @@ public sealed unsafe partial class SearchIntentEntry : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b986e9e2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b986e9e2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

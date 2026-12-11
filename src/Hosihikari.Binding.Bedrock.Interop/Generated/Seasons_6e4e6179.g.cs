@@ -42,7 +42,7 @@ public sealed unsafe partial class Seasons : global::System.IDisposable
 
     public static Seasons? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_76cd4cc5();
+        var handle = NativeMethods.TablePtr->C4.hs_create_76cd4cc5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class Seasons : global::System.IDisposable
 
     public static Seasons? Create(global::Hosihikari.Binding.Bedrock.Interop.Seasons arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_08eed61b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_08eed61b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class Seasons : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7e578e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_74784cc5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_74784cc5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk88ff00_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6b1363c4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6b1363c4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Seasons? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Seasons arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2d3951c0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2d3951c0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class Seasons : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6e4e6179((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6e4e6179((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

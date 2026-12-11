@@ -42,8 +42,8 @@ public sealed unsafe partial class TradeResupplyComponent : global::System.IDisp
 
     public bool mHasResupplied
     {
-        get => NativeMethods.TablePtr->C4.hs_get_aedd9420((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_aedd9420((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_aedd9420((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_aedd9420((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class TradeResupplyComponent : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_fb1fd910((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_fb1fd910((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

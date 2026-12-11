@@ -42,14 +42,14 @@ public sealed unsafe partial class UnleashRequestComponent : global::System.IDis
 
     public bool mUnleashOthers
     {
-        get => NativeMethods.TablePtr->C4.hs_get_18d11949((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_18d11949((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_18d11949((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_18d11949((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mUnleashSelf
     {
-        get => NativeMethods.TablePtr->C4.hs_get_07a05a19((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_07a05a19((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_07a05a19((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_07a05a19((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class UnleashRequestComponent : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_09014eb5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_09014eb5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

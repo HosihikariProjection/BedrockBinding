@@ -42,7 +42,7 @@ public sealed unsafe partial class TriggerJumpRequestComponent : global::System.
 
     public static TriggerJumpRequestComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.TriggerJumpRequestComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ccfd69b4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ccfd69b4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class TriggerJumpRequestComponent : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mJumpPreventionResult_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_16f60ecf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_16f60ecf((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class TriggerJumpRequestComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_327bf3a5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_327bf3a5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

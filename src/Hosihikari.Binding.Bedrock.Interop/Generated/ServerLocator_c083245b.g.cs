@@ -43,13 +43,13 @@ public sealed unsafe partial class ServerLocator : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9364d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4570e7ee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4570e7ee((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaf3b65_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4530ba36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4530ba36((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class ServerLocator : global::System.IDisposable
 
     public static ServerLocator? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerLocator arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9cbcec0d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9cbcec0d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,17 +82,17 @@ public sealed unsafe partial class ServerLocator : global::System.IDisposable
 
     public void _onDisable()
     {
-        NativeMethods.TablePtr->C3.hs_method_e7158f16((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_e7158f16((void*)__hosihikari_shim_handle);
     }
 
     public void _onEnable()
     {
-        NativeMethods.TablePtr->C3.hs_method_30715cea((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_30715cea((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.PubSub.Subscription? acquireHttpProbePermission()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_112a9da1((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_112a9da1((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class ServerLocator : global::System.IDisposable
 
     public void addCustomServer(global::Hosihikari.Binding.Bedrock.Interop.AsynchronousIPResolver futureIP, int port)
     {
-        NativeMethods.TablePtr->C3.hs_method_77dc6c7e((void*)__hosihikari_shim_handle, (void*)futureIP.Handle, port);
+        NativeMethods.TablePtr->C4.hs_method_77dc6c7e((void*)__hosihikari_shim_handle, (void*)futureIP.Handle, port);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -120,7 +120,7 @@ public sealed unsafe partial class ServerLocator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getTransportEndpointCache()
     {
-        var __hs_shared = NativeMethods.TablePtr->C3.hs_method_93c7c7bb((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C4.hs_method_93c7c7bb((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
@@ -152,7 +152,7 @@ public sealed unsafe partial class ServerLocator : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                NativeMethods.TablePtr->C3.hs_method_6717a6d4((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, worldGameType, numPlayers, maxNumPlayers, isJoinableThroughServerScreen, isEditorWorld, isHardcore, (void*)supportedAuth.Handle, (void*)nonce.Handle);
+                NativeMethods.TablePtr->C4.hs_method_6717a6d4((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, worldGameType, numPlayers, maxNumPlayers, isJoinableThroughServerScreen, isEditorWorld, isHardcore, (void*)supportedAuth.Handle, (void*)nonce.Handle);
             }
         }
     }
@@ -163,17 +163,17 @@ public sealed unsafe partial class ServerLocator : global::System.IDisposable
 
     public void stopAnnouncingServer()
     {
-        NativeMethods.TablePtr->C3.hs_method_cf832acb((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_cf832acb((void*)__hosihikari_shim_handle);
     }
 
     public void stopServerDiscovery()
     {
-        NativeMethods.TablePtr->C3.hs_method_59584194((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_59584194((void*)__hosihikari_shim_handle);
     }
 
     public void update()
     {
-        NativeMethods.TablePtr->C3.hs_method_4c95e55e((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_4c95e55e((void*)__hosihikari_shim_handle);
     }
 
 
@@ -183,7 +183,7 @@ public sealed unsafe partial class ServerLocator : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c083245b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c083245b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

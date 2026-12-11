@@ -42,7 +42,7 @@ public sealed unsafe partial class ServerNetworkEventHandler : global::System.ID
 
     public static ServerNetworkEventHandler? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerNetworkEventHandler arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b41affc6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b41affc6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ServerNetworkEventHandler : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.MutableServerNetworkGameplayEvent_CoordinatorResult_ @event)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_948899cc((void*)__hosihikari_shim_handle, (void*)@event.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_948899cc((void*)__hosihikari_shim_handle, (void*)@event.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class ServerNetworkEventHandler : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5134ec9c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5134ec9c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

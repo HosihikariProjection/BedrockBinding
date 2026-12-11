@@ -46,7 +46,7 @@ public sealed unsafe partial class TradeTable : global::System.IDisposable
 
     public static TradeTable? Create(global::Hosihikari.Binding.Bedrock.Interop.TradeTable arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_11da0466((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_11da0466((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class TradeTable : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mPath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d9fbc6cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d9fbc6cb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTiers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e8fa729e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e8fa729e((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class TradeTable : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_72233c8a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_72233c8a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

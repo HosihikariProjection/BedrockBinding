@@ -66,7 +66,7 @@ public sealed unsafe partial class ServerNetworkEventListener : global::System.I
 
     public static ServerNetworkEventListener? Create(global::Hosihikari.Binding.Bedrock.Interop.ServerNetworkEventListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3451a1e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3451a1e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,32 +78,32 @@ public sealed unsafe partial class ServerNetworkEventListener : global::System.I
 
     public int onDiagnostics(nint diagnosticsEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_4e9ef21c((void*)__hosihikari_shim_handle, (void*)diagnosticsEvent);
+        return NativeMethods.TablePtr->C4.hs_method_4e9ef21c((void*)__hosihikari_shim_handle, (void*)diagnosticsEvent);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.ServerNetworkGameplayNotificationEvent @event)
     {
-        return NativeMethods.TablePtr->C3.hs_method_60cc5443((void*)__hosihikari_shim_handle, (void*)@event.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_60cc5443((void*)__hosihikari_shim_handle, (void*)@event.Handle);
     }
 
     public int onMatchmakingTicketCancelRequested(nint @event)
     {
-        return NativeMethods.TablePtr->C3.hs_method_9d1b5c9f((void*)__hosihikari_shim_handle, (void*)@event);
+        return NativeMethods.TablePtr->C4.hs_method_9d1b5c9f((void*)__hosihikari_shim_handle, (void*)@event);
     }
 
     public int onMessage(global::Hosihikari.Binding.Bedrock.Interop.MessageEvent messageEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_08f52e96((void*)__hosihikari_shim_handle, (void*)messageEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_08f52e96((void*)__hosihikari_shim_handle, (void*)messageEvent.Handle);
     }
 
     public int onPartyChanged(nint @event)
     {
-        return NativeMethods.TablePtr->C3.hs_method_2b1e4f19((void*)__hosihikari_shim_handle, (void*)@event);
+        return NativeMethods.TablePtr->C4.hs_method_2b1e4f19((void*)__hosihikari_shim_handle, (void*)@event);
     }
 
     public int onPartyDestinationCookieResponse(nint @event)
     {
-        return NativeMethods.TablePtr->C3.hs_method_18e4f9de((void*)__hosihikari_shim_handle, (void*)@event);
+        return NativeMethods.TablePtr->C4.hs_method_18e4f9de((void*)__hosihikari_shim_handle, (void*)@event);
     }
 
 
@@ -113,7 +113,7 @@ public sealed unsafe partial class ServerNetworkEventListener : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9116e0d6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9116e0d6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -62,7 +62,7 @@ public sealed unsafe partial class TransformItemResponse : global::System.IDispo
 
     public static TransformItemResponse? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_78961ee5();
+        var handle = NativeMethods.TablePtr->C5.hs_create_78961ee5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class TransformItemResponse : global::System.IDispo
 
     public static TransformItemResponse? Create(global::Hosihikari.Binding.Bedrock.Interop.TransformItemResponse arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_bc9231ed((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_bc9231ed((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,29 +86,29 @@ public sealed unsafe partial class TransformItemResponse : global::System.IDispo
 
     public void buildSchema(global::Hosihikari.Binding.Abi.SharedHandle? root, global::Hosihikari.Binding.Bedrock.Interop.Factory_EventResponse_ factory)
     {
-        NativeMethods.TablePtr->C4.hs_method_41719c1f((void*)__hosihikari_shim_handle, root?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)factory.Handle);
+        NativeMethods.TablePtr->C5.hs_method_41719c1f((void*)__hosihikari_shim_handle, root?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)factory.Handle);
     }
 
     public void executeAction(global::Hosihikari.Binding.Bedrock.Interop.RenderParams @params)
     {
-        NativeMethods.TablePtr->C4.hs_method_b6173718((void*)__hosihikari_shim_handle, (void*)@params.Handle);
+        NativeMethods.TablePtr->C5.hs_method_b6173718((void*)__hosihikari_shim_handle, (void*)@params.Handle);
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_ed0211f4((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_ed0211f4((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk942521_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d6df014a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d6df014a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TransformItemResponse? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TransformItemResponse arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a327d51d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a327d51d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class TransformItemResponse : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_f3b16c83((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_f3b16c83((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

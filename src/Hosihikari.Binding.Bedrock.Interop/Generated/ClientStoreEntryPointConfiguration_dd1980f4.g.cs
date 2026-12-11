@@ -46,7 +46,7 @@ public sealed unsafe partial class ClientStoreEntryPointConfiguration : global::
 
     public static ClientStoreEntryPointConfiguration? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_709f3ace();
+        var handle = NativeMethods.TablePtr->C4.hs_create_709f3ace();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,13 +67,13 @@ public sealed unsafe partial class ClientStoreEntryPointConfiguration : global::
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk255c6c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f3c1ea25((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f3c1ea25((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk555114_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5160000f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5160000f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -82,7 +82,7 @@ public sealed unsafe partial class ClientStoreEntryPointConfiguration : global::
 
     public global::Hosihikari.Binding.Bedrock.Interop.ServerConfiguration.ClientStoreEntryPointConfiguration? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ServerConfiguration.ClientStoreEntryPointConfiguration arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_48b5465c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_48b5465c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class ClientStoreEntryPointConfiguration : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_dd1980f4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_dd1980f4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

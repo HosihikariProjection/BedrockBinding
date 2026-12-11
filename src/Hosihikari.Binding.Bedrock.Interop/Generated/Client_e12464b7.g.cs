@@ -46,7 +46,7 @@ public sealed unsafe partial class Client : global::System.IDisposable
 
     public static Client? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8cab606e();
+        var handle = NativeMethods.TablePtr->C4.hs_create_8cab606e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,37 +62,37 @@ public sealed unsafe partial class Client : global::System.IDisposable
 
     public void addSubClientPlayerInfo(byte subClientId, global::Hosihikari.Binding.Bedrock.Interop.PlayerAuthenticationInfo playerInfo)
     {
-        NativeMethods.TablePtr->C3.hs_method_14d3a7cb((void*)__hosihikari_shim_handle, subClientId, (void*)playerInfo.Handle);
+        NativeMethods.TablePtr->C4.hs_method_14d3a7cb((void*)__hosihikari_shim_handle, subClientId, (void*)playerInfo.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mClientInfoPartyId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ed2f232((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6ed2f232((void*)__hosihikari_shim_handle);
     }
 
     public byte mLoginState
     {
-        get => NativeMethods.TablePtr->C3.hs_get_d0ac1b86((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d0ac1b86((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_d0ac1b86((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_d0ac1b86((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPrimaryPlayerInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e8e40119((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e8e40119((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPrimaryRequest_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cf2917a2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cf2917a2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSubClientPlayerInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a7445bd6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a7445bd6((void*)__hosihikari_shim_handle);
     }
 
 
@@ -102,7 +102,7 @@ public sealed unsafe partial class Client : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e12464b7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e12464b7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
