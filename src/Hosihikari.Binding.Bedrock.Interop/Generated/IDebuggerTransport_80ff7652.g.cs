@@ -42,7 +42,7 @@ public sealed unsafe partial class IDebuggerTransport : global::System.IDisposab
 
     public static IDebuggerTransport? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IDebuggerTransport arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_95907fd8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_95907fd8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IDebuggerTransport : global::System.IDisposab
 
     public void close()
     {
-        NativeMethods.TablePtr->C3.hs_method_4b39634d((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_4b39634d((void*)__hosihikari_shim_handle);
     }
 
     public bool connect(string host, ushort port)
@@ -72,38 +72,38 @@ public sealed unsafe partial class IDebuggerTransport : global::System.IDisposab
         global::System.Text.Encoding.UTF8.GetBytes(host, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C3.hs_method_27a10a90((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, port) != 0;
+            return NativeMethods.TablePtr->C4.hs_method_27a10a90((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, port) != 0;
         }
     }
 
     public bool connected()
     {
-        return NativeMethods.TablePtr->C3.hs_method_7a7f707e((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_7a7f707e((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool listen(ushort port)
     {
-        return NativeMethods.TablePtr->C3.hs_method_cb99ac7c((void*)__hosihikari_shim_handle, port) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_cb99ac7c((void*)__hosihikari_shim_handle, port) != 0;
     }
 
     public bool lostConnection()
     {
-        return NativeMethods.TablePtr->C3.hs_method_c43be4b9((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_c43be4b9((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool peek()
     {
-        return NativeMethods.TablePtr->C3.hs_method_862b2e7a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_862b2e7a((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool readyClose()
     {
-        return NativeMethods.TablePtr->C3.hs_method_8ff6787a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_8ff6787a((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool receive(nint buffer, ulong length)
     {
-        return NativeMethods.TablePtr->C3.hs_method_ed54c416((void*)__hosihikari_shim_handle, (void*)buffer, length) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_ed54c416((void*)__hosihikari_shim_handle, (void*)buffer, length) != 0;
     }
 
     public bool selectClient(ref string outClient)
@@ -124,7 +124,7 @@ public sealed unsafe partial class IDebuggerTransport : global::System.IDisposab
         {
             try
             {
-                return NativeMethods.TablePtr->C3.hs_method_0d66863f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C4.hs_method_0d66863f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -135,12 +135,12 @@ public sealed unsafe partial class IDebuggerTransport : global::System.IDisposab
 
     public void send(nint buffer, ulong length)
     {
-        NativeMethods.TablePtr->C3.hs_method_1711c4dc((void*)__hosihikari_shim_handle, (void*)buffer, length);
+        NativeMethods.TablePtr->C4.hs_method_1711c4dc((void*)__hosihikari_shim_handle, (void*)buffer, length);
     }
 
     public bool started()
     {
-        return NativeMethods.TablePtr->C3.hs_method_3b78f236((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_3b78f236((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -150,7 +150,7 @@ public sealed unsafe partial class IDebuggerTransport : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_80ff7652((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_80ff7652((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

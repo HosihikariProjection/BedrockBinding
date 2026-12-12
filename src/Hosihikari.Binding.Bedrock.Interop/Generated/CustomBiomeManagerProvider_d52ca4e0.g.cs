@@ -52,9 +52,9 @@ public sealed unsafe partial class CustomBiomeManagerProvider : global::System.I
         return new CustomBiomeManagerProvider((nint)handle);
     }
 
-    public global::Hosihikari.Binding.Abi.SharedHandle? buildCustomSource(nint config)
+    public global::Hosihikari.Binding.Abi.SharedHandle? buildCustomSource(global::Hosihikari.Binding.Bedrock.Interop.CustomBiomeSourceConfig config)
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_f99f3c7a((void*)__hosihikari_shim_handle, (void*)config);
+        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_f99f3c7a((void*)__hosihikari_shim_handle, (void*)config.Handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 

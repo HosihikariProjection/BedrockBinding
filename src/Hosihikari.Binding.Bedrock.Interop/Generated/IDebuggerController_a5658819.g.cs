@@ -42,7 +42,7 @@ public sealed unsafe partial class IDebuggerController : global::System.IDisposa
 
     public static IDebuggerController? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IDebuggerController arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_49bc672a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_49bc672a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,17 +58,17 @@ public sealed unsafe partial class IDebuggerController : global::System.IDisposa
 
     public bool closed()
     {
-        return NativeMethods.TablePtr->C3.hs_method_b58ad40f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_b58ad40f((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void detach()
     {
-        NativeMethods.TablePtr->C3.hs_method_d04e66fa((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_d04e66fa((void*)__hosihikari_shim_handle);
     }
 
     public void pumpMessages()
     {
-        NativeMethods.TablePtr->C3.hs_method_8f7f6d9a((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_8f7f6d9a((void*)__hosihikari_shim_handle);
     }
 
 
@@ -78,7 +78,7 @@ public sealed unsafe partial class IDebuggerController : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a5658819((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a5658819((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ILifetimeObjectListener : global::System.IDis
 
     public static ILifetimeObjectListener? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ILifetimeObjectListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5a80e4b4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5a80e4b4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class ILifetimeObjectListener : global::System.IDis
 
     public void onDestroyObject(global::Hosihikari.Binding.Bedrock.Interop.Scripting.LifetimeRegistry arg0, global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle arg1, nint arg2, uint arg3)
     {
-        NativeMethods.TablePtr->C3.hs_method_1a8f2f79((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2, arg3);
+        NativeMethods.TablePtr->C4.hs_method_1a8f2f79((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2, arg3);
     }
 
     public void onMakeObject(global::Hosihikari.Binding.Bedrock.Interop.Scripting.LifetimeRegistry arg0, global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle arg1, nint arg2, uint arg3)
     {
-        NativeMethods.TablePtr->C3.hs_method_d837033a((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2, arg3);
+        NativeMethods.TablePtr->C4.hs_method_d837033a((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2, arg3);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class ILifetimeObjectListener : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b6fcff10((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b6fcff10((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

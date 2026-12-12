@@ -62,9 +62,9 @@ public sealed unsafe partial class ISurfaceBuilder : global::System.IDisposable
         return NativeMethods.TablePtr->C2.hs_method_6b187016((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public void initBiomeSurface(nint surfaceBuilderData)
+    public void initBiomeSurface(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData surfaceBuilderData)
     {
-        NativeMethods.TablePtr->C2.hs_method_7e35b1ac((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
+        NativeMethods.TablePtr->C2.hs_method_7e35b1ac((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData.Handle);
     }
 
     public void initBuilder(global::Hosihikari.Binding.Bedrock.Interop.LevelSeed64 levelSeed)
@@ -72,9 +72,9 @@ public sealed unsafe partial class ISurfaceBuilder : global::System.IDisposable
         NativeMethods.TablePtr->C2.hs_method_8ed33f49((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
     }
 
-    public bool isBestBuilder(nint surfaceBuilderData)
+    public bool isBestBuilder(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData surfaceBuilderData)
     {
-        return NativeMethods.TablePtr->C2.hs_method_857a5387((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_857a5387((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData.Handle) != 0;
     }
 
 

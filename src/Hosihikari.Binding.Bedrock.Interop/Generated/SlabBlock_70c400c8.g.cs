@@ -484,7 +484,7 @@ public sealed unsafe partial class SlabBlock : global::System.IDisposable
     public nint getDoubleSlab() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public nint? getMobToSpawn(global::Hosihikari.Binding.Bedrock.Interop.SpawnConditions conditions, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
+    public global::Hosihikari.Binding.Bedrock.Interop.MobSpawnerData? getMobToSpawn(global::Hosihikari.Binding.Bedrock.Interop.SpawnConditions conditions, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
     {
         var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a69d6f61((void*)__hosihikari_shim_handle, (void*)conditions.Handle, (void*)region.Handle);
         if (__hs_handle == null)
@@ -492,7 +492,7 @@ public sealed unsafe partial class SlabBlock : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.MobSpawnerData((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.AABB? getVisualShape(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.AABB bufferAABB)

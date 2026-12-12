@@ -42,7 +42,7 @@ public sealed unsafe partial class FloatRange : global::System.IDisposable
 
     public static FloatRange? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_8ca0fdec();
+        var handle = NativeMethods.TablePtr->C2.hs_create_8ca0fdec();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class FloatRange : global::System.IDisposable
 
     public static FloatRange? Create(global::Hosihikari.Binding.Bedrock.Interop.FloatRange arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_334a37bd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_334a37bd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class FloatRange : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaba715_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_03168b56((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_03168b56((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcfba95_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_cfde2f2d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_cfde2f2d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FloatRange? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FloatRange arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a77bffb8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a77bffb8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class FloatRange : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_586f2236((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_586f2236((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

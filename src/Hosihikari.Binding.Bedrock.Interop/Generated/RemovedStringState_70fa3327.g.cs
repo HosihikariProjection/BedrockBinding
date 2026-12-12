@@ -43,7 +43,7 @@ public sealed unsafe partial class RemovedStringState : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ab6e5929((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ab6e5929((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class RemovedStringState : global::System.IDisposab
 
     public static RemovedStringState? Create(global::Hosihikari.Binding.Bedrock.Interop.FlatteningUtils.RemovedStringState arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_6474200e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_6474200e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,23 +72,23 @@ public sealed unsafe partial class RemovedStringState : global::System.IDisposab
 
     public void addValue(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
-        NativeMethods.TablePtr->C1.hs_method_8117877c((void*)__hosihikari_shim_handle, (void*)tag.Handle);
+        NativeMethods.TablePtr->C2.hs_method_8117877c((void*)__hosihikari_shim_handle, (void*)tag.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValues_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c3e5d835((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c3e5d835((void*)__hosihikari_shim_handle);
     }
 
     public void match(global::Hosihikari.Binding.Bedrock.Interop.CompoundTagUpdaterNodeBuilder builder, ulong index)
     {
-        NativeMethods.TablePtr->C1.hs_method_32cd0d5c((void*)__hosihikari_shim_handle, (void*)builder.Handle, index);
+        NativeMethods.TablePtr->C2.hs_method_32cd0d5c((void*)__hosihikari_shim_handle, (void*)builder.Handle, index);
     }
 
     public ulong valueCount()
     {
-        return NativeMethods.TablePtr->C1.hs_method_032aa8bc((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_032aa8bc((void*)__hosihikari_shim_handle);
     }
 
 
@@ -98,7 +98,7 @@ public sealed unsafe partial class RemovedStringState : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_70fa3327((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_70fa3327((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

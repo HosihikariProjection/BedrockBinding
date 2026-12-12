@@ -76,9 +76,9 @@ public sealed unsafe partial class CustomBiomeManager : global::System.IDisposab
         return new CustomBiomeManager((nint)handle);
     }
 
-    public global::Hosihikari.Binding.Abi.SharedHandle? buildCustomSource(nint config)
+    public global::Hosihikari.Binding.Abi.SharedHandle? buildCustomSource(global::Hosihikari.Binding.Bedrock.Interop.CustomBiomeSourceConfig config)
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_4530a277((void*)__hosihikari_shim_handle, (void*)config);
+        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_4530a277((void*)__hosihikari_shim_handle, (void*)config.Handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 

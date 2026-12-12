@@ -46,7 +46,7 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
 
     public bool _equals(global::Hosihikari.Binding.Bedrock.Interop.Tag rhs)
     {
-        return NativeMethods.TablePtr->C1.hs_method_8d8fe8f5((void*)__hosihikari_shim_handle, (void*)rhs.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_8d8fe8f5((void*)__hosihikari_shim_handle, (void*)rhs.Handle) != 0;
     }
 
     public byte _getId()
@@ -179,7 +179,7 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0b0594a0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0b0594a0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

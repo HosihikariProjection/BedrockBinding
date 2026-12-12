@@ -42,8 +42,8 @@ public sealed unsafe partial class FloatComponent : global::System.IDisposable
 
     public float mValue
     {
-        get => NativeMethods.TablePtr->C1.hs_get_25d1037c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_25d1037c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_25d1037c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_25d1037c((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class FloatComponent : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_a1a9c5c9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_a1a9c5c9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
