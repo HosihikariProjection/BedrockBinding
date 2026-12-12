@@ -82,9 +82,9 @@ public sealed unsafe partial class TheEndSurfaceBuilder : global::System.IDispos
         return NativeMethods.TablePtr->C5.hs_method_004fdecf((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public void initBiomeSurface(nint arg0)
+    public void initBiomeSurface(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_5aeec981((void*)__hosihikari_shim_handle, (void*)arg0);
+        NativeMethods.TablePtr->C5.hs_method_5aeec981((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void initBuilder(global::Hosihikari.Binding.Bedrock.Interop.LevelSeed64 arg0)
@@ -92,9 +92,9 @@ public sealed unsafe partial class TheEndSurfaceBuilder : global::System.IDispos
         NativeMethods.TablePtr->C5.hs_method_e7d91839((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
-    public bool isBestBuilder(nint surfaceBuilderData)
+    public bool isBestBuilder(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData surfaceBuilderData)
     {
-        return NativeMethods.TablePtr->C5.hs_method_ecee9092((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_ecee9092((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData.Handle) != 0;
     }
 
 

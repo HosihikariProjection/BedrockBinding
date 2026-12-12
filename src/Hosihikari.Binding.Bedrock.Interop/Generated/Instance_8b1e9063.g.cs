@@ -46,7 +46,7 @@ public sealed unsafe partial class Instance : global::System.IDisposable
 
     public static Instance? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_59a03d51();
+        var handle = NativeMethods.TablePtr->C2.hs_create_59a03d51();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class Instance : global::System.IDisposable
 
     public static Instance? Create(global::Hosihikari.Binding.Bedrock.Interop.FlatteningUtils.Instance arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_33c99623((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_33c99623((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,36 +71,36 @@ public sealed unsafe partial class Instance : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint baseGameVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2f1475f6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2f1475f6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint blockComplexAliasCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_892badbd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_892badbd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint blockJsonFormatVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7866e64a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7866e64a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint info_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_1cb635c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_1cb635c6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint itemComplexAliasCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0f5751fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0f5751fd((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FlatteningUtils.Instance? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FlatteningUtils.Instance arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_8c1c54fe((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_8c1c54fe((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class Instance : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint registerAlteredStatesCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_d54c3a10((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d54c3a10((void*)__hosihikari_shim_handle);
     }
 
 
@@ -122,7 +122,7 @@ public sealed unsafe partial class Instance : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_8b1e9063((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_8b1e9063((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

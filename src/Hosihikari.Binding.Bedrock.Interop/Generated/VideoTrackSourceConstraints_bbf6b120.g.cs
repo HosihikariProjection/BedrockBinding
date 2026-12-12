@@ -42,7 +42,7 @@ public sealed unsafe partial class VideoTrackSourceConstraints : global::System.
 
     public static VideoTrackSourceConstraints? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_48822397();
+        var handle = NativeMethods.TablePtr->C6.hs_create_48822397();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class VideoTrackSourceConstraints : global::System.
 
     public static VideoTrackSourceConstraints? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceConstraints arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1d477c57((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_1d477c57((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class VideoTrackSourceConstraints : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka4e182_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5186cd43((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5186cd43((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkad9774_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4a655755((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4a655755((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceConstraints? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceConstraints arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ccbd58cf((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_ccbd58cf((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class VideoTrackSourceConstraints : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_bbf6b120((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_bbf6b120((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

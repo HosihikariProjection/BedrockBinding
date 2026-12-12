@@ -42,7 +42,7 @@ public sealed unsafe partial class IObjectInspector : global::System.IDisposable
 
     public static IObjectInspector? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IObjectInspector arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_55527f84((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_55527f84((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class IObjectInspector : global::System.IDisposable
 
     public uint getDataBufferByteLength(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle handle)
     {
-        return NativeMethods.TablePtr->C3.hs_method_2ed75620((void*)__hosihikari_shim_handle, (void*)handle.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_2ed75620((void*)__hosihikari_shim_handle, (void*)handle.Handle);
     }
 
     public nint? getDataBufferBytes(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle handle)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ab55e96a((void*)__hosihikari_shim_handle, (void*)handle.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ab55e96a((void*)__hosihikari_shim_handle, (void*)handle.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,13 +70,13 @@ public sealed unsafe partial class IObjectInspector : global::System.IDisposable
 
     public uint getDataBufferLength(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle handle)
     {
-        return NativeMethods.TablePtr->C3.hs_method_9cc4e35b((void*)__hosihikari_shim_handle, (void*)handle.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_9cc4e35b((void*)__hosihikari_shim_handle, (void*)handle.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.ResultAny? getPropertyValue(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle handle, nint name, nint expectedType)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4afe9039((void*)__hosihikari_shim_handle, (void*)handle.Handle, (void*)name, (void*)expectedType, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4afe9039((void*)__hosihikari_shim_handle, (void*)handle.Handle, (void*)name, (void*)expectedType, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,12 +87,12 @@ public sealed unsafe partial class IObjectInspector : global::System.IDisposable
 
     public bool hasBooleanPropertyValue(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle handle, nint name, bool expectedValue)
     {
-        return NativeMethods.TablePtr->C3.hs_method_d6395e23((void*)__hosihikari_shim_handle, (void*)handle.Handle, (void*)name, expectedValue) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_d6395e23((void*)__hosihikari_shim_handle, (void*)handle.Handle, (void*)name, expectedValue) != 0;
     }
 
     public bool isSameObject(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle handleA, global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle handleB)
     {
-        return NativeMethods.TablePtr->C3.hs_method_83422853((void*)__hosihikari_shim_handle, (void*)handleA.Handle, (void*)handleB.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_83422853((void*)__hosihikari_shim_handle, (void*)handleA.Handle, (void*)handleB.Handle) != 0;
     }
 
 
@@ -102,7 +102,7 @@ public sealed unsafe partial class IObjectInspector : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_429ad797((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_429ad797((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

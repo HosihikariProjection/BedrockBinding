@@ -42,7 +42,7 @@ public sealed unsafe partial class ModuleBindingBundle : global::System.IDisposa
 
     public static ModuleBindingBundle? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ModuleBindingBundle arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_66cf75ae((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_66cf75ae((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class ModuleBindingBundle : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint globals_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e5f9114((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e5f9114((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint modules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c14f5363((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c14f5363((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ModuleBindingBundle : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2a3541fc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2a3541fc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class IPayload : global::System.IDisposable
 
     public static IPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e7aa2a86((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e7aa2a86((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class IPayload : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.ResultAny? runOn(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId arg0, global::Hosihikari.Binding.Bedrock.Interop.Scripting.NativeRuntime arg1, byte? arg2)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_05a0b5df((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, arg2 ?? default(byte), arg2.HasValue);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_05a0b5df((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, arg2 ?? default(byte), arg2.HasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,7 +69,7 @@ public sealed unsafe partial class IPayload : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.ResultAny? runOn(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId, global::Hosihikari.Binding.Bedrock.Interop.Scripting.StringBasedRuntime runtime, byte? privilege)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_615b52f8((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)runtime.Handle, privilege ?? default(byte), privilege.HasValue);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_615b52f8((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)runtime.Handle, privilege ?? default(byte), privilege.HasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -85,7 +85,7 @@ public sealed unsafe partial class IPayload : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c1532ee4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c1532ee4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

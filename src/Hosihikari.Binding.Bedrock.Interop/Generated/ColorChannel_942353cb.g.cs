@@ -42,7 +42,7 @@ public sealed unsafe partial class ColorChannel : global::System.IDisposable
 
     public static ColorChannel? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_b635c031();
+        var handle = NativeMethods.TablePtr->C1.hs_create_b635c031();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ColorChannel : global::System.IDisposable
 
     public static ColorChannel? Create(global::Hosihikari.Binding.Bedrock.Interop.ColorChannel arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_8bf59731((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_8bf59731((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,12 +71,12 @@ public sealed unsafe partial class ColorChannel : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc791a4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_653713f7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_653713f7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ColorChannel? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ColorChannel arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_0be425f5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0be425f5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class ColorChannel : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_942353cb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_942353cb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

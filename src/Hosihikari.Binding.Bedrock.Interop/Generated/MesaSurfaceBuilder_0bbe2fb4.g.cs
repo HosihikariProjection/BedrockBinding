@@ -70,9 +70,9 @@ public sealed unsafe partial class MesaSurfaceBuilder : global::System.IDisposab
         return NativeMethods.TablePtr->C5.hs_method_8868e2ff((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public void initBiomeSurface(nint surfaceBuilderData)
+    public void initBiomeSurface(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData surfaceBuilderData)
     {
-        NativeMethods.TablePtr->C5.hs_method_b3fb1531((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
+        NativeMethods.TablePtr->C5.hs_method_b3fb1531((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData.Handle);
     }
 
     public void initBuilder(global::Hosihikari.Binding.Bedrock.Interop.LevelSeed64 levelSeed)
@@ -80,9 +80,9 @@ public sealed unsafe partial class MesaSurfaceBuilder : global::System.IDisposab
         NativeMethods.TablePtr->C5.hs_method_d87d75fc((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
     }
 
-    public bool isBestBuilder(nint surfaceBuilderData)
+    public bool isBestBuilder(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData surfaceBuilderData)
     {
-        return NativeMethods.TablePtr->C5.hs_method_5c117cc5((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_5c117cc5((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
