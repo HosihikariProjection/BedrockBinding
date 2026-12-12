@@ -42,7 +42,7 @@ public sealed unsafe partial class TimeMarkerData : global::System.IDisposable
 
     public static TimeMarkerData? Create(global::Hosihikari.Binding.Bedrock.Interop.TimeMarkerData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_377b009e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_377b009e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,26 +54,26 @@ public sealed unsafe partial class TimeMarkerData : global::System.IDisposable
 
     public ulong mId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_82020c33((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_82020c33((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_82020c33((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_82020c33((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a47893a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0a47893a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPeriod_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2c451c76((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2c451c76((void*)__hosihikari_shim_handle);
     }
 
     public int mTime
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8b6c30e4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_8b6c30e4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8b6c30e4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_8b6c30e4((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class TimeMarkerData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_849c81ff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_849c81ff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

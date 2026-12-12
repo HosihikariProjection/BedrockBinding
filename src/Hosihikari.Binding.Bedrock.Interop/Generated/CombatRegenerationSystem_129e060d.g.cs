@@ -46,7 +46,7 @@ public sealed unsafe partial class CombatRegenerationSystem : global::System.IDi
 
     public static CombatRegenerationSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.CombatRegenerationSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_5b420b3f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_5b420b3f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class CombatRegenerationSystem : global::System.IDi
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C0.hs_method_1bd437ed((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C1.hs_method_1bd437ed((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class CombatRegenerationSystem : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_129e060d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_129e060d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

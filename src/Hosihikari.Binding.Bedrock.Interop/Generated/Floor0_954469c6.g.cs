@@ -42,44 +42,44 @@ public sealed unsafe partial class Floor0 : global::System.IDisposable
 
     public byte amplitude_bits
     {
-        get => NativeMethods.TablePtr->C1.hs_get_20c2e382((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_20c2e382((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_20c2e382((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_20c2e382((void*)__hosihikari_shim_handle, value);
     }
 
     public byte amplitude_offset
     {
-        get => NativeMethods.TablePtr->C1.hs_get_13cdf419((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_13cdf419((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_13cdf419((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_13cdf419((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort bark_map_size
     {
-        get => NativeMethods.TablePtr->C1.hs_get_52e50ddb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_52e50ddb((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_52e50ddb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_52e50ddb((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint book_list_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_877687f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_877687f0((void*)__hosihikari_shim_handle);
     }
 
     public byte number_of_books
     {
-        get => NativeMethods.TablePtr->C1.hs_get_0c887e9c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_0c887e9c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_0c887e9c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_0c887e9c((void*)__hosihikari_shim_handle, value);
     }
 
     public byte order
     {
-        get => NativeMethods.TablePtr->C1.hs_get_263c223a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_263c223a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_263c223a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_263c223a((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort rate
     {
-        get => NativeMethods.TablePtr->C1.hs_get_89f111e0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_89f111e0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_89f111e0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_89f111e0((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -88,7 +88,7 @@ public sealed unsafe partial class Floor0 : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_954469c6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_954469c6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

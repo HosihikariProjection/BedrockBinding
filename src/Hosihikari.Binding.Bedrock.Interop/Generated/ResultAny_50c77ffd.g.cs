@@ -50,7 +50,7 @@ public sealed unsafe partial class ResultAny : global::System.IDisposable
 
     public static ResultAny? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ResultAny arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_858c64b3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_858c64b3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,13 +63,13 @@ public sealed unsafe partial class ResultAny : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3edf86_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5cf7937a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5cf7937a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk92ee80_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f80cc91a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f80cc91a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -102,7 +102,7 @@ public sealed unsafe partial class ResultAny : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_50c77ffd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_50c77ffd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

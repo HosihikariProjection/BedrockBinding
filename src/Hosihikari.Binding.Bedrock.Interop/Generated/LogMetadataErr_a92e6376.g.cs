@@ -42,7 +42,7 @@ public sealed unsafe partial class LogMetadataErr : global::System.IDisposable
 
     public static LogMetadataErr? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_778b7e38();
+        var handle = NativeMethods.TablePtr->C6.hs_create_778b7e38();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class LogMetadataErr : global::System.IDisposable
 
     public static LogMetadataErr? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.webrtc_logging_impl.LogMetadataErr arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_25c76244((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_25c76244((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class LogMetadataErr : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk25a112_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_286cb368((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_286cb368((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8bcdc4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8b2b83bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8b2b83bd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka55173_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0e63d004((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0e63d004((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.webrtc_logging_impl.LogMetadataErr? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.webrtc_logging_impl.LogMetadataErr arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_936781ce((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_936781ce((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class LogMetadataErr : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a92e6376((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a92e6376((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

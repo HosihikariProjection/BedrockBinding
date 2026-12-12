@@ -422,72 +422,72 @@ public sealed unsafe partial class TickingArea : global::System.IDisposable
 
     public bool mRemoved
     {
-        get => NativeMethods.TablePtr->C4.hs_get_fcb1e097((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_fcb1e097((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_fcb1e097((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_fcb1e097((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c4fa73e9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c4fa73e9((void*)__hosihikari_shim_handle);
     }
 
     public bool mSizeChanged
     {
-        get => NativeMethods.TablePtr->C4.hs_get_dc425c55((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_dc425c55((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_dc425c55((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_dc425c55((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9524ba7f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9524ba7f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mView_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0d7f7b59((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0d7f7b59((void*)__hosihikari_shim_handle);
     }
 
     public void onComponentChanged(uint radius, float maxDistToPlayers, bool alwaysActive, global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
     {
-        NativeMethods.TablePtr->C4.hs_method_710beeb0((void*)__hosihikari_shim_handle, radius, maxDistToPlayers, alwaysActive, (void*)levelStorage.Handle);
+        NativeMethods.TablePtr->C5.hs_method_710beeb0((void*)__hosihikari_shim_handle, radius, maxDistToPlayers, alwaysActive, (void*)levelStorage.Handle);
     }
 
     public void remove(global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
     {
-        NativeMethods.TablePtr->C4.hs_method_e31811bf((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle);
+        NativeMethods.TablePtr->C5.hs_method_e31811bf((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle);
     }
 
     public void setEntityFound()
     {
-        NativeMethods.TablePtr->C4.hs_method_bb54f172((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_bb54f172((void*)__hosihikari_shim_handle);
     }
 
     public void setLoadMode(byte loadMode, global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage)
     {
-        NativeMethods.TablePtr->C4.hs_method_bbbf5e9b((void*)__hosihikari_shim_handle, loadMode, (void*)levelStorage.Handle);
+        NativeMethods.TablePtr->C5.hs_method_bbbf5e9b((void*)__hosihikari_shim_handle, loadMode, (void*)levelStorage.Handle);
     }
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.Tick currentTick, bool randomize)
     {
-        NativeMethods.TablePtr->C4.hs_method_dbf9c29e((void*)__hosihikari_shim_handle, (void*)currentTick.Handle, randomize);
+        NativeMethods.TablePtr->C5.hs_method_dbf9c29e((void*)__hosihikari_shim_handle, (void*)currentTick.Handle, randomize);
     }
 
     public void tickSeasons(global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        NativeMethods.TablePtr->C4.hs_method_735bdbfc((void*)__hosihikari_shim_handle, (void*)random.Handle);
+        NativeMethods.TablePtr->C5.hs_method_735bdbfc((void*)__hosihikari_shim_handle, (void*)random.Handle);
     }
 
     public void updateAndCenter(global::Hosihikari.Binding.Bedrock.Interop.LevelStorage levelStorage, global::Hosihikari.Binding.Bedrock.Interop.Tick currentLevelTick)
     {
-        NativeMethods.TablePtr->C4.hs_method_9c6aa3dd((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle, (void*)currentLevelTick.Handle);
+        NativeMethods.TablePtr->C5.hs_method_9c6aa3dd((void*)__hosihikari_shim_handle, (void*)levelStorage.Handle, (void*)currentLevelTick.Handle);
     }
 
     public void updatePosition(global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos)
     {
-        NativeMethods.TablePtr->C4.hs_method_63e6d16b((void*)__hosihikari_shim_handle, (void*)pos.Handle);
+        NativeMethods.TablePtr->C5.hs_method_63e6d16b((void*)__hosihikari_shim_handle, (void*)pos.Handle);
     }
 
 

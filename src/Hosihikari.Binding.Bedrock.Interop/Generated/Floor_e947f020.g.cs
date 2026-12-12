@@ -43,12 +43,12 @@ public sealed unsafe partial class Floor
     // The native field type is not projected; this is the address of the field storage.
     public nint floor0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ef423427((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ef423427((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint floor1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3232f539((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3232f539((void*)__hosihikari_shim_handle);
     }
 }

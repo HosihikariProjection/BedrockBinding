@@ -46,7 +46,7 @@ public sealed unsafe partial class RtcpPacket : global::System.IDisposable
 
     public ulong BlockLength()
     {
-        return NativeMethods.TablePtr->C5.hs_method_85740a81((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_85740a81((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: parameter type 'webrtc::FunctionView<void (webrtc::ArrayView<const unsigned char>)>' is not supported.", false)]
@@ -71,7 +71,7 @@ public sealed unsafe partial class RtcpPacket : global::System.IDisposable
 
     public static RtcpPacket? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b1d7c64f();
+        var handle = NativeMethods.TablePtr->C6.hs_create_b1d7c64f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,7 +83,7 @@ public sealed unsafe partial class RtcpPacket : global::System.IDisposable
 
     public static RtcpPacket? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.RtcpPacket arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_dbf9def1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_dbf9def1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,12 +96,12 @@ public sealed unsafe partial class RtcpPacket : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk95023e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f2f5d48a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f2f5d48a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.RtcpPacket? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.RtcpPacket arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_89ada381((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_89ada381((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -117,7 +117,7 @@ public sealed unsafe partial class RtcpPacket : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_3b47266c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_3b47266c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

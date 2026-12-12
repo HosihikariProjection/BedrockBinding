@@ -229,7 +229,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
-    public nint? getStructureSpawnRegistry_78ef780b()
+    public global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry? getStructureSpawnRegistry_78ef780b()
     {
         var __hs_handle = NativeMethods.TablePtr->C2.hs_method_78ef780b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -237,10 +237,10 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry((nint)__hs_handle, false);
     }
 
-    public nint? getStructureSpawnRegistry_3900b27c()
+    public global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry? getStructureSpawnRegistry_3900b27c()
     {
         var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3900b27c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -248,7 +248,7 @@ public sealed unsafe partial class IWorldRegistriesProvider : global::System.IDi
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderRegistry? getSurfaceBuilderRegistry_413ada20()

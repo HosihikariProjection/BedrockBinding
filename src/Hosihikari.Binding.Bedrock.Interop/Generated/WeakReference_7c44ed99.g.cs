@@ -75,12 +75,12 @@ public sealed unsafe partial class WeakReference : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk274330_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f1f62d37((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f1f62d37((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.@internal.WeakReference? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.@internal.WeakReference arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_237db273((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_237db273((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class WeakReference : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_7c44ed99((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_7c44ed99((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

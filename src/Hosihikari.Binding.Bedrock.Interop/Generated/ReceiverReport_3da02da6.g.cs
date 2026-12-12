@@ -62,7 +62,7 @@ public sealed unsafe partial class ReceiverReport : global::System.IDisposable
 
     public ulong BlockLength()
     {
-        return NativeMethods.TablePtr->C5.hs_method_d309fcc6((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_d309fcc6((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: parameter type 'webrtc::FunctionView<void (webrtc::ArrayView<const unsigned char>)>' is not supported.", false)]
@@ -79,7 +79,7 @@ public sealed unsafe partial class ReceiverReport : global::System.IDisposable
 
     public static ReceiverReport? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ReceiverReport arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_56ee18d3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_56ee18d3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,12 +96,12 @@ public sealed unsafe partial class ReceiverReport : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb1f28a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0d6d43a7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0d6d43a7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ReceiverReport? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ReceiverReport arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_89b5ffeb((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_89b5ffeb((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class ReceiverReport : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk95023e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_169b441f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_169b441f((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -123,7 +123,7 @@ public sealed unsafe partial class ReceiverReport : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_3da02da6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_3da02da6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

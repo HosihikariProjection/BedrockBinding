@@ -43,13 +43,13 @@ public sealed unsafe partial class Tmmbn : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk95023e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8d474d3f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8d474d3f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkce9a35_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d56ae7d9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d56ae7d9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -78,7 +78,7 @@ public sealed unsafe partial class Tmmbn : global::System.IDisposable
 
     public ulong BlockLength()
     {
-        return NativeMethods.TablePtr->C5.hs_method_caec26a1((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_caec26a1((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: parameter type 'webrtc::FunctionView<void (webrtc::ArrayView<const unsigned char>)>' is not supported.", false)]
@@ -95,7 +95,7 @@ public sealed unsafe partial class Tmmbn : global::System.IDisposable
 
     public static Tmmbn? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Tmmbn arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b3825b54((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b3825b54((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,12 +108,12 @@ public sealed unsafe partial class Tmmbn : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7e45fc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_cf3702c4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_cf3702c4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Tmmbn? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Tmmbn arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_163609b3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_163609b3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class Tmmbn : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e623cefe((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e623cefe((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -63,18 +63,18 @@ public sealed unsafe partial class VoiceMediaSendInfo : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7c7839_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_65f71749((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_65f71749((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf0e3b2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_827eebb3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_827eebb3((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VoiceMediaSendInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VoiceMediaSendInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_26a7f3e4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_26a7f3e4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class VoiceMediaSendInfo : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_8e6c4831((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_8e6c4831((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

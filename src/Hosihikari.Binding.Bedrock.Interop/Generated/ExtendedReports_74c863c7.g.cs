@@ -66,7 +66,7 @@ public sealed unsafe partial class ExtendedReports : global::System.IDisposable
 
     public ulong BlockLength()
     {
-        return NativeMethods.TablePtr->C5.hs_method_43333e13((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_43333e13((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: parameter type 'webrtc::FunctionView<void (webrtc::ArrayView<const unsigned char>)>' is not supported.", false)]
@@ -79,7 +79,7 @@ public sealed unsafe partial class ExtendedReports : global::System.IDisposable
 
     public static ExtendedReports? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ExtendedReports arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2ec8b5c3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_2ec8b5c3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,24 +104,24 @@ public sealed unsafe partial class ExtendedReports : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5a9f4d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4a5e44ed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4a5e44ed((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk863b65_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_725e61ba((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_725e61ba((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkeb5da1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_96d5afef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_96d5afef((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ExtendedReports? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ExtendedReports arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0b29653e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0b29653e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -134,7 +134,7 @@ public sealed unsafe partial class ExtendedReports : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk95023e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ef11daf7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ef11daf7((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -143,7 +143,7 @@ public sealed unsafe partial class ExtendedReports : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_74c863c7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_74c863c7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

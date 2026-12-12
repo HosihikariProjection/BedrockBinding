@@ -42,7 +42,7 @@ public sealed unsafe partial class BitrateItem : global::System.IDisposable
 
     public static BitrateItem? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2e834417();
+        var handle = NativeMethods.TablePtr->C6.hs_create_2e834417();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class BitrateItem : global::System.IDisposable
 
     public static BitrateItem? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.TargetBitrate_Nested.BitrateItem arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_e69df9fb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_e69df9fb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class BitrateItem : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk522ded_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1d6f51dd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1d6f51dd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb35c44_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e2c9950d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e2c9950d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbfcfa3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_22dab17a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_22dab17a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.TargetBitrate_Nested.BitrateItem? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.TargetBitrate_Nested.BitrateItem arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d5f129ca((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d5f129ca((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class BitrateItem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_08444d50((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_08444d50((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

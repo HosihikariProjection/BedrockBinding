@@ -42,13 +42,13 @@ public sealed unsafe partial class WaitForCallbackStage : global::System.IDispos
 
     public bool mInitRan
     {
-        get => NativeMethods.TablePtr->C4.hs_get_493bee61((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_493bee61((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_493bee61((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_493bee61((void*)__hosihikari_shim_handle, value);
     }
 
     public static WaitForCallbackStage? Create(global::Hosihikari.Binding.Bedrock.Interop.TickingQueue_Nested.WaitForCallbackStage arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_51fb7fb7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_51fb7fb7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,24 +60,24 @@ public sealed unsafe partial class WaitForCallbackStage : global::System.IDispos
 
     public void init()
     {
-        NativeMethods.TablePtr->C4.hs_method_a4ec9e8c((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_a4ec9e8c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInitFn_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_33b6a7b0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_33b6a7b0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1a7a1fd2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1a7a1fd2((void*)__hosihikari_shim_handle);
     }
 
     public bool tick()
     {
-        return NativeMethods.TablePtr->C4.hs_method_a09f95b6((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_a09f95b6((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class WaitForCallbackStage : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_f871fe18((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_f871fe18((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptValue : global::System.IDisposable
 
     public static ScriptValue? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_90dcb1db();
+        var handle = NativeMethods.TablePtr->C4.hs_create_90dcb1db();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptValue : global::System.IDisposable
 
     public static ScriptValue? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptValue arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b5c8a6eb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b5c8a6eb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class ScriptValue : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5510fe_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dacdcc51((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dacdcc51((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7e6933_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c3dc4480((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c3dc4480((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk979b85_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ad52f0fc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ad52f0fc((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptValue? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptValue arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bd8fd343((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_bd8fd343((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class ScriptValue : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ae287220((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ae287220((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

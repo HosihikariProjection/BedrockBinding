@@ -46,7 +46,7 @@ public sealed unsafe partial class RaceCheckerScopeDoNothing : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_5abc0539((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_5abc0539((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

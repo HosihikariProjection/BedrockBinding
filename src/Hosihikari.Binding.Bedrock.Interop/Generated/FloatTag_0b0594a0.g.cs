@@ -51,17 +51,17 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
 
     public byte _getId()
     {
-        return NativeMethods.TablePtr->C1.hs_method_635e1fb6((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_635e1fb6((void*)__hosihikari_shim_handle);
     }
 
     public ulong _hash()
     {
-        return NativeMethods.TablePtr->C1.hs_method_df0f5f08((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_df0f5f08((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _load(global::Hosihikari.Binding.Bedrock.Interop.IDataInput dis)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_03d1c187((void*)__hosihikari_shim_handle, (void*)dis.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_03d1c187((void*)__hosihikari_shim_handle, (void*)dis.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,7 +72,7 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
 
     public string _toString()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_8b2b22aa((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_8b2b22aa((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -82,12 +82,12 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
 
     public void _write(global::Hosihikari.Binding.Bedrock.Interop.IDataOutput dos)
     {
-        NativeMethods.TablePtr->C1.hs_method_73c65430((void*)__hosihikari_shim_handle, (void*)dos.Handle);
+        NativeMethods.TablePtr->C2.hs_method_73c65430((void*)__hosihikari_shim_handle, (void*)dos.Handle);
     }
 
     public static FloatTag? Create(global::Hosihikari.Binding.Bedrock.Interop.FloatTag arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_cd8b1225((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_cd8b1225((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
 
     public static FloatTag? Create(float value)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_23a09e94(value);
+        var handle = NativeMethods.TablePtr->C2.hs_create_23a09e94(value);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,28 +115,28 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
 
     public float data
     {
-        get => NativeMethods.TablePtr->C1.hs_get_18a5da49((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_18a5da49((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_18a5da49((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_18a5da49((void*)__hosihikari_shim_handle, value);
     }
 
     public bool equals(global::Hosihikari.Binding.Bedrock.Interop.Tag rhs)
     {
-        return NativeMethods.TablePtr->C1.hs_method_aecb68d1((void*)__hosihikari_shim_handle, (void*)rhs.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_aecb68d1((void*)__hosihikari_shim_handle, (void*)rhs.Handle) != 0;
     }
 
     public byte getId()
     {
-        return NativeMethods.TablePtr->C1.hs_method_9df9c208((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_9df9c208((void*)__hosihikari_shim_handle);
     }
 
     public ulong hash()
     {
-        return NativeMethods.TablePtr->C1.hs_method_dfa324b9((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_dfa324b9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? load(global::Hosihikari.Binding.Bedrock.Interop.IDataInput dis)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_28e32bfc((void*)__hosihikari_shim_handle, (void*)dis.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_28e32bfc((void*)__hosihikari_shim_handle, (void*)dis.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -147,12 +147,12 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
 
     public float operator_float()
     {
-        return NativeMethods.TablePtr->C1.hs_method_c23ffefa((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_c23ffefa((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FloatTag? operator_assign(float value)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_5a6b1a43((void*)__hosihikari_shim_handle, value);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_5a6b1a43((void*)__hosihikari_shim_handle, value);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -163,13 +163,13 @@ public sealed unsafe partial class FloatTag : global::System.IDisposable
 
     public string toString()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_10cd7dab((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_10cd7dab((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public void write(global::Hosihikari.Binding.Bedrock.Interop.IDataOutput dos)
     {
-        NativeMethods.TablePtr->C1.hs_method_23e4ebf2((void*)__hosihikari_shim_handle, (void*)dos.Handle);
+        NativeMethods.TablePtr->C2.hs_method_23e4ebf2((void*)__hosihikari_shim_handle, (void*)dos.Handle);
     }
 
 

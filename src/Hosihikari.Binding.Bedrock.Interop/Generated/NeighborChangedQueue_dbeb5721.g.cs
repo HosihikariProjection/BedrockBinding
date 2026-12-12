@@ -42,7 +42,7 @@ public sealed unsafe partial class NeighborChangedQueue : global::System.IDispos
 
     public static NeighborChangedQueue? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5d3b87e1();
+        var handle = NativeMethods.TablePtr->C3.hs_create_5d3b87e1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NeighborChangedQueue : global::System.IDispos
 
     public static NeighborChangedQueue? Create(global::Hosihikari.Binding.Bedrock.Interop.NeighborChangedQueue arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ea31a025((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_ea31a025((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,25 +79,25 @@ public sealed unsafe partial class NeighborChangedQueue : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1a779f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b4631680((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b4631680((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3eeb66_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b9cccf7a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9cccf7a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5e63bc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_bfa957b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_bfa957b5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke165f1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f2f4ead9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f2f4ead9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -106,7 +106,7 @@ public sealed unsafe partial class NeighborChangedQueue : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.NeighborChangedQueue? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NeighborChangedQueue arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c799f390((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_c799f390((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -141,7 +141,7 @@ public sealed unsafe partial class NeighborChangedQueue : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_dbeb5721((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_dbeb5721((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

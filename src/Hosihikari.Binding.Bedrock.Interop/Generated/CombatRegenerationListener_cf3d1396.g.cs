@@ -50,7 +50,7 @@ public sealed unsafe partial class CombatRegenerationListener : global::System.I
 
     public static CombatRegenerationListener? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_030398e8();
+        var handle = NativeMethods.TablePtr->C1.hs_create_030398e8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class CombatRegenerationListener : global::System.I
 
     public static CombatRegenerationListener? Create(global::Hosihikari.Binding.Bedrock.Interop.CombatRegenerationListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_5f610e81((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_5f610e81((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,35 +79,35 @@ public sealed unsafe partial class CombatRegenerationListener : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorEventCoordinator_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_071a1c73((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_071a1c73((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMobId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_cf04a939((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_cf04a939((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetActorId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_8c53b84d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_8c53b84d((void*)__hosihikari_shim_handle);
     }
 
     public bool mTargetKilledByMob
     {
-        get => NativeMethods.TablePtr->C0.hs_get_a5365a76((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_a5365a76((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_a5365a76((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_a5365a76((void*)__hosihikari_shim_handle, value);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.ActorNotificationEvent @event)
     {
-        return NativeMethods.TablePtr->C0.hs_method_932fe17b((void*)__hosihikari_shim_handle, (void*)@event.Handle);
+        return NativeMethods.TablePtr->C1.hs_method_932fe17b((void*)__hosihikari_shim_handle, (void*)@event.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CombatRegenerationListener? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CombatRegenerationListener arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_74d883a6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_74d883a6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,7 +123,7 @@ public sealed unsafe partial class CombatRegenerationListener : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_cf3d1396((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_cf3d1396((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

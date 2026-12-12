@@ -78,7 +78,7 @@ public sealed unsafe partial class NumberRange : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.NumberRange? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.NumberRange arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e8789c37((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e8789c37((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

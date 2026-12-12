@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptingEventHandler : global::System.IDispo
 
     public static ScriptingEventHandler? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptingEventHandler arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6a9a7063((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6a9a7063((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptingEventHandler : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.MutableScriptingGameplayEvent_CoordinatorResult_ arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_98b81d8d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_98b81d8d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class ScriptingEventHandler : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.ScriptingGameplayEvent_CoordinatorResult_ arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f5b10160((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f5b10160((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -81,7 +81,7 @@ public sealed unsafe partial class ScriptingEventHandler : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_58aed6b0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_58aed6b0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

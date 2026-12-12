@@ -139,31 +139,31 @@ public sealed unsafe partial class NavigationFloatDescription : global::System.I
     public bool mCanWalk
     {
         get => NativeMethods.TablePtr->C2.hs_get_d5c321f3((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_d5c321f3((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C3.hs_set_d5c321f3((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mCanWalkInLava
     {
-        get => NativeMethods.TablePtr->C2.hs_get_62fc086c((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_62fc086c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_62fc086c((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_62fc086c((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsAmphibious
     {
-        get => NativeMethods.TablePtr->C2.hs_get_8132e83d((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_8132e83d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_8132e83d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_8132e83d((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNavigationType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5b208ac9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5b208ac9((void*)__hosihikari_shim_handle);
     }
 
     public bool mUsingDoorAnnotations
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a7a29e48((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_a7a29e48((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a7a29e48((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_a7a29e48((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -172,7 +172,7 @@ public sealed unsafe partial class NavigationFloatDescription : global::System.I
 
     public static NavigationFloatDescription? Create(global::Hosihikari.Binding.Bedrock.Interop.NavigationFloatDescription arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ad6c8dde((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_ad6c8dde((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -184,7 +184,7 @@ public sealed unsafe partial class NavigationFloatDescription : global::System.I
 
     public nint? getJsonName()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3f1b6c26((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3f1b6c26((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

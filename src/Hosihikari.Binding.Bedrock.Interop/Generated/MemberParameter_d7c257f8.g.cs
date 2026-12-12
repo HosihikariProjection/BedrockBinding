@@ -42,7 +42,7 @@ public sealed unsafe partial class MemberParameter : global::System.IDisposable
 
     public static MemberParameter? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_58daf3a0();
+        var handle = NativeMethods.TablePtr->C6.hs_create_58daf3a0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class MemberParameter : global::System.IDisposable
 
     public static MemberParameter? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.struct_parser_impl.MemberParameter arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_28e6dcf9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_28e6dcf9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class MemberParameter : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk860b3a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9fe8f7d6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9fe8f7d6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc6130e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_85f266c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_85f266c2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfd59c8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b3ee9365((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b3ee9365((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.struct_parser_impl.MemberParameter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.struct_parser_impl.MemberParameter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a0772217((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_a0772217((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class MemberParameter : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d7c257f8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d7c257f8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

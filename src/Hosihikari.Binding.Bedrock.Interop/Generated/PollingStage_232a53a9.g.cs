@@ -42,7 +42,7 @@ public sealed unsafe partial class PollingStage : global::System.IDisposable
 
     public static PollingStage? Create(global::Hosihikari.Binding.Bedrock.Interop.TickingQueue_Nested.PollingStage arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6c5c2020((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_6c5c2020((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,31 +54,31 @@ public sealed unsafe partial class PollingStage : global::System.IDisposable
 
     public void init()
     {
-        NativeMethods.TablePtr->C4.hs_method_0e961b56((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_0e961b56((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInitFn_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_fa415b7c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_fa415b7c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTickFn_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f4b6c4c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f4b6c4c6((void*)__hosihikari_shim_handle);
     }
 
     public bool tick()
     {
-        return NativeMethods.TablePtr->C4.hs_method_6f7a514e((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_6f7a514e((void*)__hosihikari_shim_handle) != 0;
     }
 
 
     public bool mInitRan
     {
-        get => NativeMethods.TablePtr->C4.hs_get_42fc0cb1((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_42fc0cb1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_42fc0cb1((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_42fc0cb1((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -87,7 +87,7 @@ public sealed unsafe partial class PollingStage : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_232a53a9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_232a53a9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,37 +50,37 @@ public sealed unsafe partial class VideoTrackSourceInterface : global::System.ID
 
     public void AddEncodedSink(nint a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_081e63e6((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C6.hs_method_081e63e6((void*)__hosihikari_shim_handle, (void*)a1);
     }
 
     public void GenerateKeyFrame()
     {
-        NativeMethods.TablePtr->C5.hs_method_a6cceb1f((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_a6cceb1f((void*)__hosihikari_shim_handle);
     }
 
     public bool GetStats(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceInterface_Nested.Stats? a1)
     {
-        return NativeMethods.TablePtr->C5.hs_method_e2935fba((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_e2935fba((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0)) != 0;
     }
 
     public void ProcessConstraints(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceConstraints a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_1cec4a1a((void*)__hosihikari_shim_handle, (void*)a1.Handle);
+        NativeMethods.TablePtr->C6.hs_method_1cec4a1a((void*)__hosihikari_shim_handle, (void*)a1.Handle);
     }
 
     public void RemoveEncodedSink(nint a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_1163d7f5((void*)__hosihikari_shim_handle, (void*)a1);
+        NativeMethods.TablePtr->C6.hs_method_1163d7f5((void*)__hosihikari_shim_handle, (void*)a1);
     }
 
     public bool SupportsEncodedOutput()
     {
-        return NativeMethods.TablePtr->C5.hs_method_5e7d79df((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_5e7d79df((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static VideoTrackSourceInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoTrackSourceInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_787392e3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_787392e3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,13 +92,13 @@ public sealed unsafe partial class VideoTrackSourceInterface : global::System.ID
 
     public bool is_screencast()
     {
-        return NativeMethods.TablePtr->C5.hs_method_b6407adc((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_b6407adc((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool? needs_denoising()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_76749573((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_76749573((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value != 0 : (bool?)null;
     }
 

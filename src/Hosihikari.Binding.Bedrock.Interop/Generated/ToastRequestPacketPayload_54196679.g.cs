@@ -42,7 +42,7 @@ public sealed unsafe partial class ToastRequestPacketPayload : global::System.ID
 
     public static ToastRequestPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.ToastRequestPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_516516c9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_516516c9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class ToastRequestPacketPayload : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mContent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_82c860fb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_82c860fb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTitle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8cf71b4d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8cf71b4d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ToastRequestPacketPayload : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_54196679((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_54196679((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

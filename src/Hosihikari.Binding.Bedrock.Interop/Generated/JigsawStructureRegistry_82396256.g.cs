@@ -52,9 +52,9 @@ public sealed unsafe partial class JigsawStructureRegistry : global::System.IDis
     public static JigsawStructureRegistry Create() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public void initialize(nint structureSpawnRegistry, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion baseGameVersion, global::Hosihikari.Binding.Bedrock.Interop.IWorldRegistriesProvider registries)
+    public void initialize(global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry structureSpawnRegistry, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion baseGameVersion, global::Hosihikari.Binding.Bedrock.Interop.IWorldRegistriesProvider registries)
     {
-        NativeMethods.TablePtr->C2.hs_method_d18165f6((void*)__hosihikari_shim_handle, (void*)structureSpawnRegistry, (void*)baseGameVersion.Handle, (void*)registries.Handle);
+        NativeMethods.TablePtr->C2.hs_method_d18165f6((void*)__hosihikari_shim_handle, (void*)structureSpawnRegistry.Handle, (void*)baseGameVersion.Handle, (void*)registries.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.

@@ -42,7 +42,7 @@ public sealed unsafe partial class Stage : global::System.IDisposable
 
     public static Stage? Create(global::Hosihikari.Binding.Bedrock.Interop.TickingQueue_Nested.Stage arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_8ba726e0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_8ba726e0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,18 +54,18 @@ public sealed unsafe partial class Stage : global::System.IDisposable
 
     public void init()
     {
-        NativeMethods.TablePtr->C4.hs_method_df49e303((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_df49e303((void*)__hosihikari_shim_handle);
     }
 
     public bool mInitRan
     {
-        get => NativeMethods.TablePtr->C4.hs_get_f97af4e1((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_f97af4e1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_f97af4e1((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_f97af4e1((void*)__hosihikari_shim_handle, value);
     }
 
     public bool tick()
     {
-        return NativeMethods.TablePtr->C4.hs_method_2df3e3fa((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_2df3e3fa((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class Stage : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7417f0f7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7417f0f7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

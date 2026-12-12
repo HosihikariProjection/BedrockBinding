@@ -58,12 +58,12 @@ public sealed unsafe partial class CongestionControlFeedback : global::System.ID
 
     public ulong BlockLength()
     {
-        return NativeMethods.TablePtr->C5.hs_method_69d42cf3((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_69d42cf3((void*)__hosihikari_shim_handle);
     }
 
     public static CongestionControlFeedback? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_9c0ddf8b();
+        var handle = NativeMethods.TablePtr->C6.hs_create_9c0ddf8b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class CongestionControlFeedback : global::System.ID
 
     public static CongestionControlFeedback? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.CongestionControlFeedback arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_40b203b2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_40b203b2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,18 +96,18 @@ public sealed unsafe partial class CongestionControlFeedback : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk629783_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_67b12977((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_67b12977((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk958e01_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b40a8107((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b40a8107((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.CongestionControlFeedback? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.CongestionControlFeedback arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9509b61e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9509b61e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,13 +120,13 @@ public sealed unsafe partial class CongestionControlFeedback : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk95023e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_bbda9441((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_bbda9441((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkce9a35_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e4931be9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e4931be9((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -135,7 +135,7 @@ public sealed unsafe partial class CongestionControlFeedback : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a9ac6074((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a9ac6074((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

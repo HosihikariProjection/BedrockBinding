@@ -46,7 +46,7 @@ public sealed unsafe partial class Callback : global::System.IDisposable
 
     public static Callback? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0b015712();
+        var handle = NativeMethods.TablePtr->C6.hs_create_0b015712();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class Callback : global::System.IDisposable
 
     public static Callback? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.callback_list_impl.CallbackListReceivers_Nested.Callback arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a53a15c9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a53a15c9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,18 +71,18 @@ public sealed unsafe partial class Callback : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk55fc13_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_78824490((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_78824490((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkba1869_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_749b6d9e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_749b6d9e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.callback_list_impl.CallbackListReceivers_Nested.Callback? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.callback_list_impl.CallbackListReceivers_Nested.Callback arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7f02ea4b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_7f02ea4b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class Callback : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_124244a4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_124244a4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

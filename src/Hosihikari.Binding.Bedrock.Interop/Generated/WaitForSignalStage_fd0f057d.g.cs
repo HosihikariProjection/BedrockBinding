@@ -42,13 +42,13 @@ public sealed unsafe partial class WaitForSignalStage : global::System.IDisposab
 
     public bool mInitRan
     {
-        get => NativeMethods.TablePtr->C4.hs_get_c980b992((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_c980b992((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_c980b992((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_c980b992((void*)__hosihikari_shim_handle, value);
     }
 
     public static WaitForSignalStage? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3d2c83f3();
+        var handle = NativeMethods.TablePtr->C5.hs_create_3d2c83f3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,7 +60,7 @@ public sealed unsafe partial class WaitForSignalStage : global::System.IDisposab
 
     public static WaitForSignalStage? Create(global::Hosihikari.Binding.Bedrock.Interop.TickingQueue_Nested.WaitForSignalStage arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_87fbc2a0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_87fbc2a0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,18 +72,18 @@ public sealed unsafe partial class WaitForSignalStage : global::System.IDisposab
 
     public void init()
     {
-        NativeMethods.TablePtr->C4.hs_method_ebeb4453((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_ebeb4453((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2bb9c135((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2bb9c135((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TickingQueue_Nested.WaitForSignalStage? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TickingQueue_Nested.WaitForSignalStage arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_71e10cea((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_71e10cea((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,7 +94,7 @@ public sealed unsafe partial class WaitForSignalStage : global::System.IDisposab
 
     public bool tick()
     {
-        return NativeMethods.TablePtr->C4.hs_method_137e6a4a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_137e6a4a((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -104,7 +104,7 @@ public sealed unsafe partial class WaitForSignalStage : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_fd0f057d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_fd0f057d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

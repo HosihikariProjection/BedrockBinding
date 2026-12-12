@@ -62,7 +62,7 @@ public sealed unsafe partial class Bye : global::System.IDisposable
 
     public ulong BlockLength()
     {
-        return NativeMethods.TablePtr->C5.hs_method_7829c19a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_7829c19a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -71,7 +71,7 @@ public sealed unsafe partial class Bye : global::System.IDisposable
 
     public static Bye? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Bye arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_7cfd321c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_7cfd321c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,18 +96,18 @@ public sealed unsafe partial class Bye : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4e29cc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9f8f9178((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9f8f9178((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka58b90_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_aab287f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_aab287f0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Bye? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Bye arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4d8fceb1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_4d8fceb1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class Bye : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk95023e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1f985865((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1f985865((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -129,7 +129,7 @@ public sealed unsafe partial class Bye : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_6418d1bc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_6418d1bc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

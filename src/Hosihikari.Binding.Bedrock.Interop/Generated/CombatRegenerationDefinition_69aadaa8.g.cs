@@ -42,7 +42,7 @@ public sealed unsafe partial class CombatRegenerationDefinition : global::System
 
     public static CombatRegenerationDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.CombatRegenerationDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_03976dd9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_03976dd9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,20 +58,20 @@ public sealed unsafe partial class CombatRegenerationDefinition : global::System
 
     public bool mApplyToFamily
     {
-        get => NativeMethods.TablePtr->C0.hs_get_428f56e6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_428f56e6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_428f56e6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_428f56e6((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mApplyToSelf
     {
-        get => NativeMethods.TablePtr->C0.hs_get_b6b70928((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_b6b70928((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_b6b70928((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_b6b70928((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegenerationDuration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_c373d952((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_c373d952((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -89,7 +89,7 @@ public sealed unsafe partial class CombatRegenerationDefinition : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_69aadaa8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_69aadaa8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class PacketMaskTable : global::System.IDisposable
 
     public static PacketMaskTable? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_ac5bd680();
+        var handle = NativeMethods.TablePtr->C6.hs_create_ac5bd680();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class PacketMaskTable : global::System.IDisposable
 
     public static PacketMaskTable? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.@internal.PacketMaskTable arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2d4e9ccc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_2d4e9ccc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,18 +83,18 @@ public sealed unsafe partial class PacketMaskTable : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk581c3c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_72329741((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_72329741((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfa290d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1a8c1020((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1a8c1020((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.@internal.PacketMaskTable? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.@internal.PacketMaskTable arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_27c195d6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_27c195d6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class PacketMaskTable : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_af772603((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_af772603((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

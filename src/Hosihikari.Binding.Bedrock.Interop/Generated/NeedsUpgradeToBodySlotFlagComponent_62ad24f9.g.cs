@@ -46,7 +46,7 @@ public sealed unsafe partial class NeedsUpgradeToBodySlotFlagComponent : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_62ad24f9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_62ad24f9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class StrongObjectHandle : global::System.IDisposab
 
     public static StrongObjectHandle? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bcb9740b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_bcb9740b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,13 +71,13 @@ public sealed unsafe partial class StrongObjectHandle : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk312e65_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_54ab2070((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_54ab2070((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd70ff5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1ec457e8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1ec457e8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -86,7 +86,7 @@ public sealed unsafe partial class StrongObjectHandle : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.StrongObjectHandle? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.StrongObjectHandle arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_9d4d0ba9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_9d4d0ba9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class StrongObjectHandle : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a678c5ee((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a678c5ee((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

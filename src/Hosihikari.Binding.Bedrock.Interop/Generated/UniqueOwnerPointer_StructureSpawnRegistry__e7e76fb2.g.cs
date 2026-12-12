@@ -68,11 +68,11 @@ public sealed unsafe partial class UniqueOwnerPointer_StructureSpawnRegistry_ : 
         return new UniqueOwnerPointer_StructureSpawnRegistry_((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr parameter pointee 'StructureSpawnRegistry' has no generated wrapper.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
     public static UniqueOwnerPointer_StructureSpawnRegistry_ Create_43722573(nint ptr) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr parameter pointee 'StructureSpawnRegistry' has no generated wrapper.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: the parameter needs a generated C++ type.");
 
-    public nint? get()
+    public global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry? get()
     {
         var __hs_handle = NativeMethods.TablePtr->C0.hs_method_28a68531((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -80,7 +80,7 @@ public sealed unsafe partial class UniqueOwnerPointer_StructureSpawnRegistry_ : 
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry((nint)__hs_handle, false);
     }
 
     public bool isValid()
@@ -105,7 +105,7 @@ public sealed unsafe partial class UniqueOwnerPointer_StructureSpawnRegistry_ : 
         return NativeMethods.TablePtr->C0.hs_method_ae924ec6((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public nint? operator_multiply()
+    public global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry? operator_multiply()
     {
         var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e161af38((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -113,10 +113,10 @@ public sealed unsafe partial class UniqueOwnerPointer_StructureSpawnRegistry_ : 
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry((nint)__hs_handle, false);
     }
 
-    public nint? operator_operator__()
+    public global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry? operator_operator__()
     {
         var __hs_handle = NativeMethods.TablePtr->C0.hs_method_ac321d79((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -124,7 +124,7 @@ public sealed unsafe partial class UniqueOwnerPointer_StructureSpawnRegistry_ : 
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.StructureSpawnRegistry((nint)__hs_handle, false);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
