@@ -46,7 +46,7 @@ public sealed unsafe partial class TraceEndOnScopeClose : global::System.IDispos
 
     public static TraceEndOnScopeClose? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_e8373b27();
+        var handle = NativeMethods.TablePtr->C6.hs_create_e8373b27();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class TraceEndOnScopeClose : global::System.IDispos
 
     public static TraceEndOnScopeClose? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.trace_event_internal.TraceEndOnScopeClose arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5a94eba6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_5a94eba6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,18 +71,18 @@ public sealed unsafe partial class TraceEndOnScopeClose : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk34de20_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e65eac6e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e65eac6e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk94d9d8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b9572809((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b9572809((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.trace_event_internal.TraceEndOnScopeClose? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.trace_event_internal.TraceEndOnScopeClose arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_93cab6d6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_93cab6d6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class TraceEndOnScopeClose : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_4e186440((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_4e186440((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

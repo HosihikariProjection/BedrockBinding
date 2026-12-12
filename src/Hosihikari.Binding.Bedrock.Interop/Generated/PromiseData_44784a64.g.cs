@@ -42,7 +42,7 @@ public sealed unsafe partial class PromiseData : global::System.IDisposable
 
     public static PromiseData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_504c443a();
+        var handle = NativeMethods.TablePtr->C4.hs_create_504c443a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class PromiseData : global::System.IDisposable
 
     public static PromiseData? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ScriptObjRef_Nested.PromiseData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4caf9a0a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_4caf9a0a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class PromiseData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1c1bd6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f38a0e6d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f38a0e6d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk71b30f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d61401eb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d61401eb((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ScriptObjRef_Nested.PromiseData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ScriptObjRef_Nested.PromiseData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_519aa552((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_519aa552((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class PromiseData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_44784a64((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_44784a64((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class Chunk : global::System.IDisposable
 
     public static Chunk? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_06808279();
+        var handle = NativeMethods.TablePtr->C6.hs_create_06808279();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class Chunk : global::System.IDisposable
 
     public static Chunk? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Sdes_Nested.Chunk arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a7a1a106((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a7a1a106((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,18 +71,18 @@ public sealed unsafe partial class Chunk : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk12ca64_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_db323149((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_db323149((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka234ae_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_02df4506((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_02df4506((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Sdes_Nested.Chunk? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Sdes_Nested.Chunk arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9e640519((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9e640519((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class Chunk : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_00c33ff1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_00c33ff1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

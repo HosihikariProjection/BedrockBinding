@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptContext : global::System.IDisposable
 
     public static ScriptContext? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b35129c5();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b35129c5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptContext : global::System.IDisposable
 
     public static ScriptContext? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptContext arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ec746304((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ec746304((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,19 +71,19 @@ public sealed unsafe partial class ScriptContext : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mContextId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_61393581((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_61393581((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_05e68c19((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_05e68c19((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRuntime_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_801e1afa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_801e1afa((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -92,7 +92,7 @@ public sealed unsafe partial class ScriptContext : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptContext? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptContext arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_25976ff3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_25976ff3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class ScriptContext : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a3cdafca((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a3cdafca((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

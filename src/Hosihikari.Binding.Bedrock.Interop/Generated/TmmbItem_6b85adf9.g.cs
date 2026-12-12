@@ -54,7 +54,7 @@ public sealed unsafe partial class TmmbItem : global::System.IDisposable
 
     public static TmmbItem? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3f0b89f7();
+        var handle = NativeMethods.TablePtr->C6.hs_create_3f0b89f7();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class TmmbItem : global::System.IDisposable
 
     public static TmmbItem? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.TmmbItem arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_812380f9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_812380f9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,24 +83,24 @@ public sealed unsafe partial class TmmbItem : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1022d3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4805b633((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4805b633((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4e4fef_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_66852d21((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_66852d21((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6e9804_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_cbbf4f1f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_cbbf4f1f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.TmmbItem? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.TmmbItem arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2e89c1b0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2e89c1b0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -119,7 +119,7 @@ public sealed unsafe partial class TmmbItem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_6b85adf9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_6b85adf9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

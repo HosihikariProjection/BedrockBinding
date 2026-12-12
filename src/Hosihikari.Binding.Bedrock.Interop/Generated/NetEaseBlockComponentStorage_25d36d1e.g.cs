@@ -42,7 +42,7 @@ public sealed unsafe partial class NetEaseBlockComponentStorage : global::System
 
     public static NetEaseBlockComponentStorage? Create(global::Hosihikari.Binding.Bedrock.Interop.NetEaseBlockComponentStorage arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_01a8f74d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_01a8f74d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class NetEaseBlockComponentStorage : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mStorage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1edcda31((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1edcda31((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class NetEaseBlockComponentStorage : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_25d36d1e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_25d36d1e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

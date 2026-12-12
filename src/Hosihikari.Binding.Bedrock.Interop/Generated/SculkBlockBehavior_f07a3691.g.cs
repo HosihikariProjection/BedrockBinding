@@ -46,7 +46,7 @@ public sealed unsafe partial class SculkBlockBehavior
 
     public int _attemptUseCharge(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockSource? region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos originPos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, int charge, int arg5, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.SculkSpreader spreader, bool arg8)
     {
-        return NativeMethods.TablePtr->C3.hs_method_5677c667((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)(region?.Handle ?? 0), (void*)originPos.Handle, (void*)pos.Handle, charge, arg5, (void*)random.Handle, (void*)spreader.Handle, arg8);
+        return NativeMethods.TablePtr->C4.hs_method_5677c667((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)(region?.Handle ?? 0), (void*)originPos.Handle, (void*)pos.Handle, charge, arg5, (void*)random.Handle, (void*)spreader.Handle, arg8);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -67,31 +67,31 @@ public sealed unsafe partial class SculkBlockBehavior
 
     public bool attemptSpreadVeins(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block block, int arg3, global::Hosihikari.Binding.Bedrock.Interop.SculkSpreader arg4)
     {
-        return NativeMethods.TablePtr->C3.hs_method_4cccb5cf((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)pos.Handle, (void*)block.Handle, arg3, (void*)arg4.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_4cccb5cf((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)pos.Handle, (void*)block.Handle, arg3, (void*)arg4.Handle) != 0;
     }
 
     public int attemptUseCharge(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.BlockSource? region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos originPos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, int charge, int arg5, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.SculkSpreader spreader, bool arg8)
     {
-        return NativeMethods.TablePtr->C3.hs_method_6c1a51a9((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)(region?.Handle ?? 0), (void*)originPos.Handle, (void*)pos.Handle, charge, arg5, (void*)random.Handle, (void*)spreader.Handle, arg8);
+        return NativeMethods.TablePtr->C4.hs_method_6c1a51a9((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)(region?.Handle ?? 0), (void*)originPos.Handle, (void*)pos.Handle, charge, arg5, (void*)random.Handle, (void*)spreader.Handle, arg8);
     }
 
     public bool canChangeBlockOnSpread()
     {
-        return NativeMethods.TablePtr->C3.hs_method_c8e9ef7d((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_c8e9ef7d((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void onDischarged(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI arg0, global::Hosihikari.Binding.Bedrock.Interop.BlockSource? arg1, global::Hosihikari.Binding.Bedrock.Interop.BlockPos arg2)
     {
-        NativeMethods.TablePtr->C3.hs_method_27035307((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)(arg1?.Handle ?? 0), (void*)arg2.Handle);
+        NativeMethods.TablePtr->C4.hs_method_27035307((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)(arg1?.Handle ?? 0), (void*)arg2.Handle);
     }
 
     public int updateDecayDelay(int arg0)
     {
-        return NativeMethods.TablePtr->C3.hs_method_b847f710((void*)__hosihikari_shim_handle, arg0);
+        return NativeMethods.TablePtr->C4.hs_method_b847f710((void*)__hosihikari_shim_handle, arg0);
     }
 
     public int updateFacingData(int arg0, global::Hosihikari.Binding.Bedrock.Interop.Block arg1)
     {
-        return NativeMethods.TablePtr->C3.hs_method_ac9fa5f0((void*)__hosihikari_shim_handle, arg0, (void*)arg1.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_ac9fa5f0((void*)__hosihikari_shim_handle, arg0, (void*)arg1.Handle);
     }
 }

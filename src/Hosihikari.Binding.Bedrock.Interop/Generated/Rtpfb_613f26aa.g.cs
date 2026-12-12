@@ -43,7 +43,7 @@ public sealed unsafe partial class Rtpfb : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk95023e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_3a065b6f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_3a065b6f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -56,7 +56,7 @@ public sealed unsafe partial class Rtpfb : global::System.IDisposable
 
     public static Rtpfb? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1123950e();
+        var handle = NativeMethods.TablePtr->C6.hs_create_1123950e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class Rtpfb : global::System.IDisposable
 
     public static Rtpfb? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Rtpfb arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_4a238efd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_4a238efd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -81,12 +81,12 @@ public sealed unsafe partial class Rtpfb : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkce9a35_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_aec5f13a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_aec5f13a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Rtpfb? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Rtpfb arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_94531a34((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_94531a34((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class Rtpfb : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_613f26aa((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_613f26aa((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -94,7 +94,7 @@ public sealed unsafe partial class WrappingActiveIceController : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Connection? FindNextPingableConnection()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3b1db18c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_3b1db18c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class WrappingActiveIceController : global::System.
 
     public bool GetUseCandidateAttribute(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Connection? connection, int mode, int remote_ice_mode)
     {
-        return NativeMethods.TablePtr->C5.hs_method_840fbf0c((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0), mode, remote_ice_mode) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_840fbf0c((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0), mode, remote_ice_mode) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -114,42 +114,42 @@ public sealed unsafe partial class WrappingActiveIceController : global::System.
 
     public void OnConnectionAdded(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Connection? connection)
     {
-        NativeMethods.TablePtr->C5.hs_method_f0d3d975((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_f0d3d975((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
     }
 
     public void OnConnectionDestroyed(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Connection? connection)
     {
-        NativeMethods.TablePtr->C5.hs_method_c7384ad1((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_c7384ad1((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
     }
 
     public void OnConnectionPinged(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Connection? connection)
     {
-        NativeMethods.TablePtr->C5.hs_method_b3025a9c((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_b3025a9c((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
     }
 
     public void OnConnectionSwitched(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Connection? connection)
     {
-        NativeMethods.TablePtr->C5.hs_method_7f8b90de((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_7f8b90de((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
     }
 
     public void OnConnectionUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Connection? connection)
     {
-        NativeMethods.TablePtr->C5.hs_method_15bd83d9((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_15bd83d9((void*)__hosihikari_shim_handle, (void*)(connection?.Handle ?? 0));
     }
 
     public void OnImmediateSortAndSwitchRequest(int reason)
     {
-        NativeMethods.TablePtr->C5.hs_method_f02ccf0a((void*)__hosihikari_shim_handle, reason);
+        NativeMethods.TablePtr->C6.hs_method_f02ccf0a((void*)__hosihikari_shim_handle, reason);
     }
 
     public bool OnImmediateSwitchRequest(int reason, global::Hosihikari.Binding.Bedrock.Interop.webrtc.Connection? selected)
     {
-        return NativeMethods.TablePtr->C5.hs_method_c7390e3a((void*)__hosihikari_shim_handle, reason, (void*)(selected?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_c7390e3a((void*)__hosihikari_shim_handle, reason, (void*)(selected?.Handle ?? 0)) != 0;
     }
 
     public void OnSortAndSwitchRequest(int reason)
     {
-        NativeMethods.TablePtr->C5.hs_method_67a64b5d((void*)__hosihikari_shim_handle, reason);
+        NativeMethods.TablePtr->C6.hs_method_67a64b5d((void*)__hosihikari_shim_handle, reason);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -158,7 +158,7 @@ public sealed unsafe partial class WrappingActiveIceController : global::System.
 
     public void SetIceConfig(global::Hosihikari.Binding.Bedrock.Interop.webrtc.IceConfig config)
     {
-        NativeMethods.TablePtr->C5.hs_method_1dda3945((void*)__hosihikari_shim_handle, (void*)config.Handle);
+        NativeMethods.TablePtr->C6.hs_method_1dda3945((void*)__hosihikari_shim_handle, (void*)config.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -171,7 +171,7 @@ public sealed unsafe partial class WrappingActiveIceController : global::System.
 
     public static WrappingActiveIceController? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6809d1c7();
+        var handle = NativeMethods.TablePtr->C6.hs_create_6809d1c7();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -183,7 +183,7 @@ public sealed unsafe partial class WrappingActiveIceController : global::System.
 
     public static WrappingActiveIceController? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.WrappingActiveIceController arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_95cba54b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_95cba54b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -200,48 +200,48 @@ public sealed unsafe partial class WrappingActiveIceController : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk17eeff_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c5d66155((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c5d66155((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk35383e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9a71ed1e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9a71ed1e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk384766_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_32cb54be((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_32cb54be((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk91baec_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d4ec9bff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d4ec9bff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk99d796_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2840d0c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2840d0c9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc6421c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_800d7f5e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_800d7f5e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd63068_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_dfdd269e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_dfdd269e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.WrappingActiveIceController? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.WrappingActiveIceController arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9b621af9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9b621af9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -257,7 +257,7 @@ public sealed unsafe partial class WrappingActiveIceController : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a450860b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a450860b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

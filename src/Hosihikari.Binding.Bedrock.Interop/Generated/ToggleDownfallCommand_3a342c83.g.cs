@@ -42,31 +42,31 @@ public sealed unsafe partial class ToggleDownfallCommand : global::System.IDispo
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C4.hs_get_69c8ef11((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_69c8ef11((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_69c8ef11((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_69c8ef11((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5e417a56((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5e417a56((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C4.hs_get_c1e9d8f5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_c1e9d8f5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_c1e9d8f5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_c1e9d8f5((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0ee5f313((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0ee5f313((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C4.hs_get_0872087d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_0872087d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_0872087d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_0872087d((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class ToggleDownfallCommand : global::System.IDispo
 
     public static ToggleDownfallCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.ToggleDownfallCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3de04b71((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_3de04b71((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,7 +87,7 @@ public sealed unsafe partial class ToggleDownfallCommand : global::System.IDispo
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C4.hs_method_f2c546cd((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C5.hs_method_f2c546cd((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -101,7 +101,7 @@ public sealed unsafe partial class ToggleDownfallCommand : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_3a342c83((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_3a342c83((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

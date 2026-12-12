@@ -46,7 +46,7 @@ public sealed unsafe partial class TickingAreasManager : global::System.IDisposa
 
     public static TickingAreasManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_b046fd48();
+        var handle = NativeMethods.TablePtr->C5.hs_create_b046fd48();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class TickingAreasManager : global::System.IDisposa
 
     public static TickingAreasManager? Create(global::Hosihikari.Binding.Bedrock.Interop.TickingAreasManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3a4f4000((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_3a4f4000((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -119,7 +119,7 @@ public sealed unsafe partial class TickingAreasManager : global::System.IDisposa
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7eeaefa3((void*)__hosihikari_shim_handle, (void*)dimensionId.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, scopeKey, (void*)uuid.Handle, (void*)bounds.Handle);
+            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7eeaefa3((void*)__hosihikari_shim_handle, (void*)dimensionId.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, scopeKey, (void*)uuid.Handle, (void*)bounds.Handle);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -140,43 +140,43 @@ public sealed unsafe partial class TickingAreasManager : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mActiveAreas_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_47662e39((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_47662e39((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsPreloadDone
     {
-        get => NativeMethods.TablePtr->C4.hs_get_ff57ee69((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_ff57ee69((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_ff57ee69((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_ff57ee69((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelStorage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4f2b020b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4f2b020b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLimitPolicy_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9be61b0d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9be61b0d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnCanStartGameSaveTimerCheckSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_394bd464((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_394bd464((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPendingAreas_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_13507cdb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_13507cdb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPostReloadActorAdded_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_09372256((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_09372256((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -206,7 +206,7 @@ public sealed unsafe partial class TickingAreasManager : global::System.IDisposa
         fixed (nint* __hs_vectorHandleData0 = __hs_vectorHandles0)
         {
             var __hs_vectorData0 = (void**)__hs_vectorHandleData0;
-            NativeMethods.TablePtr->C4.hs_method_62f0813e((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(uuids?.Length ?? 0));
+            NativeMethods.TablePtr->C5.hs_method_62f0813e((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(uuids?.Length ?? 0));
         }
     }
 
@@ -229,7 +229,7 @@ public sealed unsafe partial class TickingAreasManager : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_15251ae5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_15251ae5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

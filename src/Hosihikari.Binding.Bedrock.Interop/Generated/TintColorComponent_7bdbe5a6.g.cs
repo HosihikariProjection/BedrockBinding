@@ -42,7 +42,7 @@ public sealed unsafe partial class TintColorComponent : global::System.IDisposab
 
     public static TintColorComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.TintColorComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_b3bdae06((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_b3bdae06((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class TintColorComponent : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mTintColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e4d8a631((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e4d8a631((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTintColor2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_87076b88((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_87076b88((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class TintColorComponent : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7bdbe5a6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7bdbe5a6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

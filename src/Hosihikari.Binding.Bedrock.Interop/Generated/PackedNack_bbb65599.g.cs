@@ -42,7 +42,7 @@ public sealed unsafe partial class PackedNack : global::System.IDisposable
 
     public static PackedNack? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_394f3d44();
+        var handle = NativeMethods.TablePtr->C6.hs_create_394f3d44();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class PackedNack : global::System.IDisposable
 
     public static PackedNack? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Nack_Nested.PackedNack arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5f1c4630((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_5f1c4630((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class PackedNack : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka1eb66_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_92b6bfc2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_92b6bfc2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc31428_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_578d6b49((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_578d6b49((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Nack_Nested.PackedNack? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Nack_Nested.PackedNack arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c573395a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c573395a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class PackedNack : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_bbb65599((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_bbb65599((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptContextResult : global::System.IDisposa
 
     public static ScriptContextResult? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_405016aa();
+        var handle = NativeMethods.TablePtr->C4.hs_create_405016aa();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptContextResult : global::System.IDisposa
 
     public static ScriptContextResult? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptContextResult arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7027b389((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7027b389((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class ScriptContextResult : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk748fa8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aae3428b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aae3428b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk82e013_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0a93c87d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a93c87d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd0c8cb_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_24de7a05((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_24de7a05((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptContextResult? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ScriptContextResult arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e37f938a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e37f938a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class ScriptContextResult : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_000fc7db((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_000fc7db((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

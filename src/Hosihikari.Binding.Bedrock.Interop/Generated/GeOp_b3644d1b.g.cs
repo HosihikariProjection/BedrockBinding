@@ -46,7 +46,7 @@ public sealed unsafe partial class GeOp : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_b3644d1b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_b3644d1b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

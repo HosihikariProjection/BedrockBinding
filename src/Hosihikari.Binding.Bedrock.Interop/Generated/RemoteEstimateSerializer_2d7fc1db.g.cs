@@ -46,7 +46,7 @@ public sealed unsafe partial class RemoteEstimateSerializer : global::System.IDi
 
     public static RemoteEstimateSerializer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.RemoteEstimateSerializer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_7fd2a5c1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_7fd2a5c1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class RemoteEstimateSerializer : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_2d7fc1db((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_2d7fc1db((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

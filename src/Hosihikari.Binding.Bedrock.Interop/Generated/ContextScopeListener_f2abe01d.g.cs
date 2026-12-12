@@ -50,7 +50,7 @@ public sealed unsafe partial class ContextScopeListener : global::System.IDispos
 
     public static ContextScopeListener? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_afa1890b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_afa1890b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ContextScopeListener : global::System.IDispos
 
     public static ContextScopeListener? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ContextScopeListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_62dc855f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_62dc855f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,34 +75,34 @@ public sealed unsafe partial class ContextScopeListener : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1aace1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_158d30e8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_158d30e8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk910ca8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a98249d7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a98249d7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkad91a9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_59f108c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_59f108c6((void*)__hosihikari_shim_handle);
     }
 
     public void onPostLifetimeScopeDestroy(global::Hosihikari.Binding.Bedrock.Interop.Scripting.LifetimeRegistry arg0)
     {
-        NativeMethods.TablePtr->C3.hs_method_fb307d94((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C4.hs_method_fb307d94((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void onPreLifetimeScopeDestroy(global::Hosihikari.Binding.Bedrock.Interop.Scripting.LifetimeRegistry registry)
     {
-        NativeMethods.TablePtr->C3.hs_method_9b5279dc((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C4.hs_method_9b5279dc((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ContextScopeListener? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ContextScopeListener arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bb4450f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_bb4450f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class ContextScopeListener : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f2abe01d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f2abe01d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

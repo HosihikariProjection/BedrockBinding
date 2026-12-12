@@ -42,7 +42,7 @@ public sealed unsafe partial class PrivilegeScope : global::System.IDisposable
 
     public static PrivilegeScope? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b5dd8717();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b5dd8717();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class PrivilegeScope : global::System.IDisposable
 
     public static PrivilegeScope? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.PrivilegeScope arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_002da5ec((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_002da5ec((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class PrivilegeScope : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk80be42_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5ab0b756((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5ab0b756((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf87478_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_145ea932((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_145ea932((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.PrivilegeScope? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.PrivilegeScope arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_c70b2e1b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c70b2e1b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class PrivilegeScope : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9f7b98b8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9f7b98b8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

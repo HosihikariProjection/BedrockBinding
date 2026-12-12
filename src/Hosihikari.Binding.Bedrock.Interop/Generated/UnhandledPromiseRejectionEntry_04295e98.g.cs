@@ -42,7 +42,7 @@ public sealed unsafe partial class UnhandledPromiseRejectionEntry : global::Syst
 
     public static UnhandledPromiseRejectionEntry? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f492701f();
+        var handle = NativeMethods.TablePtr->C4.hs_create_f492701f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class UnhandledPromiseRejectionEntry : global::Syst
 
     public static UnhandledPromiseRejectionEntry? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ContextObject_Nested.UnhandledPromiseRejectionEntry arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_51045e31((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_51045e31((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class UnhandledPromiseRejectionEntry : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc8e476_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e7f07ff4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e7f07ff4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcaed09_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_45ce2716((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_45ce2716((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ContextObject_Nested.UnhandledPromiseRejectionEntry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ContextObject_Nested.UnhandledPromiseRejectionEntry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2d58915e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2d58915e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class UnhandledPromiseRejectionEntry : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_04295e98((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_04295e98((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

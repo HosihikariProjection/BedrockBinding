@@ -105,9 +105,9 @@ public sealed unsafe partial class StructureProcessor : global::System.IDisposab
     public nint finalize(nint region, nint pos, nint structurePos, nint originalBlocks, nint processedBlocks, nint settings) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: vector return type 'br::worldgen::StructureBlockInfo' is not supported.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'br::worldgen::StructureBlockInfo' is not supported.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
     public nint process(nint arg0, nint arg1, nint arg2, nint arg3, nint processedBlockInfo, nint arg5) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'br::worldgen::StructureBlockInfo' is not supported.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.");
 
     public byte type()
     {

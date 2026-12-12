@@ -50,7 +50,7 @@ public sealed unsafe partial class Operation : global::System.IDisposable
 
     public static Operation? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtc_operations_chain_internal.Operation arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_8485a633((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_8485a633((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class Operation : global::System.IDisposable
 
     public void Run()
     {
-        NativeMethods.TablePtr->C5.hs_method_b3254ab5((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_b3254ab5((void*)__hosihikari_shim_handle);
     }
 
 
@@ -72,7 +72,7 @@ public sealed unsafe partial class Operation : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_6352baf8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_6352baf8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

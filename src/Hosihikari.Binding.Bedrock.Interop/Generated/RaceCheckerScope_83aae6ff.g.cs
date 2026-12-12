@@ -50,7 +50,7 @@ public sealed unsafe partial class RaceCheckerScope : global::System.IDisposable
 
     public static RaceCheckerScope? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5b99d9df();
+        var handle = NativeMethods.TablePtr->C6.hs_create_5b99d9df();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class RaceCheckerScope : global::System.IDisposable
 
     public static RaceCheckerScope? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.@internal.RaceCheckerScope arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_98ff4e8d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_98ff4e8d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,18 +83,18 @@ public sealed unsafe partial class RaceCheckerScope : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkae9556_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_598faad5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_598faad5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd6b80e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5ad4064d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5ad4064d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.@internal.RaceCheckerScope? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.@internal.RaceCheckerScope arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_45af5cf8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_45af5cf8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class RaceCheckerScope : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_83aae6ff((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_83aae6ff((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

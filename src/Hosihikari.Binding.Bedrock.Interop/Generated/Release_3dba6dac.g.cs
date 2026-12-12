@@ -50,7 +50,7 @@ public sealed unsafe partial class Release : global::System.IDisposable
 
     public static Release? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_970a0940();
+        var handle = NativeMethods.TablePtr->C4.hs_create_970a0940();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class Release : global::System.IDisposable
 
     public static Release? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.Release arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_170da435((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_170da435((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,24 +79,24 @@ public sealed unsafe partial class Release : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk63e5f1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bacf377b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bacf377b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd7338f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cde2eeec((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cde2eeec((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf154f7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c1e333c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c1e333c6((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.Release? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.Release arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2eab6d95((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2eab6d95((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class Release : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3dba6dac((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3dba6dac((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

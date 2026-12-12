@@ -46,7 +46,7 @@ public sealed unsafe partial class IPropertyGetter : global::System.IDisposable
 
     public static IPropertyGetter? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d8e7f5f8();
+        var handle = NativeMethods.TablePtr->C4.hs_create_d8e7f5f8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class IPropertyGetter : global::System.IDisposable
 
     public static IPropertyGetter? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.Reflection.IPropertyGetter arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_85a212e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_85a212e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,29 +74,29 @@ public sealed unsafe partial class IPropertyGetter : global::System.IDisposable
 
     public byte getReturnPolicy()
     {
-        return NativeMethods.TablePtr->C3.hs_method_199aed2a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C4.hs_method_199aed2a((void*)__hosihikari_shim_handle);
     }
 
     public bool isReferenceType()
     {
-        return NativeMethods.TablePtr->C3.hs_method_a80d3d74((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_a80d3d74((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2af62d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eda21c88((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eda21c88((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka968c5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f8ac6e96((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f8ac6e96((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.Reflection.IPropertyGetter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.Reflection.IPropertyGetter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4f57f5c9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4f57f5c9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class IPropertyGetter : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e1a3ef15((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e1a3ef15((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

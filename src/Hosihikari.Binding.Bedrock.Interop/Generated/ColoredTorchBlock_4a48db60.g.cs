@@ -324,61 +324,61 @@ public sealed unsafe partial class ColoredTorchBlock : global::System.IDisposabl
     public bool mShouldRandomTickExtraLayer
     {
         get => NativeMethods.TablePtr->C0.hs_get_245bce84((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_245bce84((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C1.hs_set_245bce84((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mSolid
     {
-        get => NativeMethods.TablePtr->C0.hs_get_12aced1b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_12aced1b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_12aced1b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_12aced1b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStateNameMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_8009de67((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_8009de67((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStates_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_c74d4aee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_c74d4aee((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_dfb35ee6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_dfb35ee6((void*)__hosihikari_shim_handle);
     }
 
     public float mThickness
     {
-        get => NativeMethods.TablePtr->C0.hs_get_40801597((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_40801597((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_40801597((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_40801597((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mTintMethod
     {
-        get => NativeMethods.TablePtr->C0.hs_get_265500f2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_265500f2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_265500f2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_265500f2((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mTotalBitsUsed
     {
-        get => NativeMethods.TablePtr->C0.hs_get_f0d5002c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_f0d5002c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_f0d5002c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_f0d5002c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTranslucency
     {
-        get => NativeMethods.TablePtr->C0.hs_get_269f4f7d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_269f4f7d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_269f4f7d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_269f4f7d((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVisualShape_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_336bc427((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_336bc427((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -403,7 +403,7 @@ public sealed unsafe partial class ColoredTorchBlock : global::System.IDisposabl
 
     public static ColoredTorchBlock? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_0d3d7bc8();
+        var handle = NativeMethods.TablePtr->C1.hs_create_0d3d7bc8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -419,17 +419,17 @@ public sealed unsafe partial class ColoredTorchBlock : global::System.IDisposabl
 
     public void animateTickBedrockLegacy(global::Hosihikari.Binding.Bedrock.Interop.BlockAnimateTickData tickData)
     {
-        NativeMethods.TablePtr->C0.hs_method_ffdd550f((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
+        NativeMethods.TablePtr->C1.hs_method_ffdd550f((void*)__hosihikari_shim_handle, (void*)tickData.Handle);
     }
 
     public bool canBeUsedInCommands(global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion requiredBaseGameVersion)
     {
-        return NativeMethods.TablePtr->C0.hs_method_0f813557((void*)__hosihikari_shim_handle, (void*)requiredBaseGameVersion.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_0f813557((void*)__hosihikari_shim_handle, (void*)requiredBaseGameVersion.Handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getPlacementBlock(global::Hosihikari.Binding.Bedrock.Interop.Actor by, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, global::Hosihikari.Binding.Bedrock.Interop.Vec3 clickPos, int itemValue)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_9d12aee9((void*)__hosihikari_shim_handle, (void*)by.Handle, (void*)pos.Handle, face, (void*)clickPos.Handle, itemValue);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_9d12aee9((void*)__hosihikari_shim_handle, (void*)by.Handle, (void*)pos.Handle, face, (void*)clickPos.Handle, itemValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -440,15 +440,15 @@ public sealed unsafe partial class ColoredTorchBlock : global::System.IDisposabl
 
     public byte mBaseColor
     {
-        get => NativeMethods.TablePtr->C0.hs_get_5adac845((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_5adac845((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_5adac845((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_5adac845((void*)__hosihikari_shim_handle, value);
     }
 
 
     public int mFlameParticle
     {
-        get => NativeMethods.TablePtr->C0.hs_get_c1c19938((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_c1c19938((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_c1c19938((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_c1c19938((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()

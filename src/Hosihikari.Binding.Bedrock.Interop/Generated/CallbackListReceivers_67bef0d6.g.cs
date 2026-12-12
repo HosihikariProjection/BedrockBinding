@@ -54,7 +54,7 @@ public sealed unsafe partial class CallbackListReceivers : global::System.IDispo
 
     public static CallbackListReceivers? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.callback_list_impl.CallbackListReceivers arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_701e2c4e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_701e2c4e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,18 +75,18 @@ public sealed unsafe partial class CallbackListReceivers : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk115720_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_cb0980f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_cb0980f1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc29813_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_3139b89f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_3139b89f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.callback_list_impl.CallbackListReceivers? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.callback_list_impl.CallbackListReceivers arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1c7e9038((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_1c7e9038((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class CallbackListReceivers : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_67bef0d6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_67bef0d6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

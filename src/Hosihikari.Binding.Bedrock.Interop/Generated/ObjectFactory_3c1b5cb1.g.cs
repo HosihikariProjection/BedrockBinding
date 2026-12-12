@@ -50,7 +50,7 @@ public sealed unsafe partial class ObjectFactory : global::System.IDisposable
 
     public static ObjectFactory? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f3df2c8d();
+        var handle = NativeMethods.TablePtr->C4.hs_create_f3df2c8d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ObjectFactory : global::System.IDisposable
 
     public static ObjectFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ObjectFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_050d1d54((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_050d1d54((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,13 +75,13 @@ public sealed unsafe partial class ObjectFactory : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk282d2d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb184393((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cb184393((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7c0899_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f5f623d8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f5f623d8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'Scripting::StrongTypedObjectHandle<Scripting::DataBufferHandleType>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -94,7 +94,7 @@ public sealed unsafe partial class ObjectFactory : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ObjectFactory? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.QuickJS.ObjectFactory arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e42cb832((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e42cb832((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class ObjectFactory : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3c1b5cb1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3c1b5cb1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

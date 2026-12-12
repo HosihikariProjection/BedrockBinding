@@ -42,12 +42,12 @@ public sealed unsafe partial class NavigationSystem : global::System.IDisposable
 
     public void _tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C2.hs_method_a8685287((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C3.hs_method_a8685287((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
     public static NavigationSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.NavigationSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_edee0513((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_edee0513((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class NavigationSystem : global::System.IDisposable
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.EntityRegistry registry)
     {
-        NativeMethods.TablePtr->C2.hs_method_04bba4d3((void*)__hosihikari_shim_handle, (void*)registry.Handle);
+        NativeMethods.TablePtr->C3.hs_method_04bba4d3((void*)__hosihikari_shim_handle, (void*)registry.Handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class NavigationSystem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_d91ec2dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_d91ec2dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

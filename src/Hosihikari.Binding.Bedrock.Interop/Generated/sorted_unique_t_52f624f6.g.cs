@@ -46,7 +46,7 @@ public sealed unsafe partial class sorted_unique_t : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_52f624f6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_52f624f6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

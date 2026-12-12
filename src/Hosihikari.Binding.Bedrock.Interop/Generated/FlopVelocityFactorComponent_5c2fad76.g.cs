@@ -42,14 +42,14 @@ public sealed unsafe partial class FlopVelocityFactorComponent : global::System.
 
     public float mHorizontal
     {
-        get => NativeMethods.TablePtr->C1.hs_get_353c251b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_353c251b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_353c251b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_353c251b((void*)__hosihikari_shim_handle, value);
     }
 
     public float mVertical
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a9137486((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_a9137486((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_a9137486((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_a9137486((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class FlopVelocityFactorComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_5c2fad76((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_5c2fad76((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

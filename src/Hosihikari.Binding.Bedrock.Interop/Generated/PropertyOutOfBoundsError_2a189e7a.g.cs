@@ -43,43 +43,43 @@ public sealed unsafe partial class PropertyOutOfBoundsError : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1599d8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dc45b01a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dc45b01a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk364254_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fa3188a3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fa3188a3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk724204_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f8552aef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f8552aef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7b9e22_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4a048d11((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4a048d11((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka1db66_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ff994ad4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ff994ad4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkacfaf5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4d747c20((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4d747c20((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaf2820_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8bf8e5cf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8bf8e5cf((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -92,7 +92,7 @@ public sealed unsafe partial class PropertyOutOfBoundsError : global::System.IDi
 
     public static PropertyOutOfBoundsError? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f9ac68c7();
+        var handle = NativeMethods.TablePtr->C4.hs_create_f9ac68c7();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class PropertyOutOfBoundsError : global::System.IDi
 
     public static PropertyOutOfBoundsError? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.PropertyOutOfBoundsError arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a4634328((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a4634328((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,24 +125,24 @@ public sealed unsafe partial class PropertyOutOfBoundsError : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk442b6c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_40b6b2a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_40b6b2a4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk57acd1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_abe2e0d3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_abe2e0d3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk932921_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bf67caee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bf67caee((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.PropertyOutOfBoundsError? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.PropertyOutOfBoundsError arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_96722437((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_96722437((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -158,7 +158,7 @@ public sealed unsafe partial class PropertyOutOfBoundsError : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2a189e7a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2a189e7a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

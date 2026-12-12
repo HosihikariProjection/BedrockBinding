@@ -206,9 +206,9 @@ public sealed unsafe partial class WorldGenerator : global::System.IDisposable
     public static WorldGenerator Create(nint dimension, nint structureFeatureRegistry) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    public bool _tryGenerateStructure(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.Structure structure, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos, nint structureAccess)
+    public bool _tryGenerateStructure(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.Structure structure, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos chunkPos, global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.ChunkStructureAccess structureAccess)
     {
-        return NativeMethods.TablePtr->C5.hs_method_d30f21b2((void*)__hosihikari_shim_handle, (void*)structure.Handle, (void*)chunkPos.Handle, (void*)structureAccess) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_d30f21b2((void*)__hosihikari_shim_handle, (void*)structure.Handle, (void*)chunkPos.Handle, (void*)structureAccess.Handle) != 0;
     }
 
     public global::Hosihikari.Binding.Abi.SharedHandle? _tryGetOrLoadStructureInstanceAt(global::Hosihikari.Binding.Bedrock.Interop.ChunkPos cp, global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.Structure structure)

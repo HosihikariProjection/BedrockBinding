@@ -79,9 +79,9 @@ public sealed unsafe partial class Rule : global::System.IDisposable
         get => (nint)NativeMethods.TablePtr->C5.hs_get_109b2804((void*)__hosihikari_shim_handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'br::worldgen::StructureBlockInfo' is not supported.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
     public nint process(nint region, nint arg1, nint structurePos, nint originalBlockInfo, nint processedBlockInfo, nint arg5) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'br::worldgen::StructureBlockInfo' is not supported.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.");
 
     public byte type()
     {

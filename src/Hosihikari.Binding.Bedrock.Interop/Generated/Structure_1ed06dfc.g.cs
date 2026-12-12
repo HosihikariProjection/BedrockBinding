@@ -68,9 +68,17 @@ public sealed unsafe partial class Structure : global::System.IDisposable
     public static Structure Create(nint arg0) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'br::worldgen::GenerationStub' is not supported.", false)]
-    public nint findValidGenerationPoint(nint context) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'br::worldgen::GenerationStub' is not supported.");
+    public global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationStub? findValidGenerationPoint(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationContext context)
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d5df2209((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationStub((nint)__hs_handle);
+    }
 
     public global::Hosihikari.Binding.Abi.SharedHandle? generate(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationContext context)
     {

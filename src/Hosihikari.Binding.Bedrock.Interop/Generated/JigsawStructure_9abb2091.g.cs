@@ -44,9 +44,17 @@ public sealed unsafe partial class JigsawStructure : global::System.IDisposable
     public void _dtor() =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.");
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'br::worldgen::GenerationStub' is not supported.", false)]
-    public nint _findValidGenerationPoint(nint context) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'br::worldgen::GenerationStub' is not supported.");
+    public global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationStub? _findValidGenerationPoint(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationContext context)
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5aafbac4((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationStub((nint)__hs_handle);
+    }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
     public static nint _vftable() =>
@@ -64,9 +72,17 @@ public sealed unsafe partial class JigsawStructure : global::System.IDisposable
         return new JigsawStructure((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: optional return type 'br::worldgen::GenerationStub' is not supported.", false)]
-    public nint findValidGenerationPoint(nint context) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: optional return type 'br::worldgen::GenerationStub' is not supported.");
+    public global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationStub? findValidGenerationPoint(global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationContext context)
+    {
+        var __hs_hasValue = false;
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_79b6455f((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            if (!__hs_hasValue) { return null; }
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.br.worldgen.GenerationStub((nint)__hs_handle);
+    }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionPadding_Address

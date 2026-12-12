@@ -75,11 +75,11 @@ public sealed unsafe partial class UnderwaterCanyonFeature : global::System.IDis
         return new UnderwaterCanyonFeature((nint)handle);
     }
 
-    public bool _carve(global::Hosihikari.Binding.Bedrock.Interop.BlockVolume blocks, global::Hosihikari.Binding.Bedrock.Interop.BiomeSource localBiomeSource, nint arg2, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos pos, global::Hosihikari.Binding.Bedrock.Interop.Vec3 startPos, global::Hosihikari.Binding.Bedrock.Interop.Vec3 originalStartPos, int x0, int x1, int y0, int y1, int z0, int z1, float horizontalRadius, float verticalRadius, float[] widthRandomization, global::Hosihikari.Binding.Bedrock.Interop.WorldGenContext arg16, global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry biomeRegistry)
+    public bool _carve(global::Hosihikari.Binding.Bedrock.Interop.BlockVolume blocks, global::Hosihikari.Binding.Bedrock.Interop.BiomeSource localBiomeSource, global::Hosihikari.Binding.Bedrock.Interop.CanyonFeatureUtils.CanyonConfiguration arg2, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.ChunkPos pos, global::Hosihikari.Binding.Bedrock.Interop.Vec3 startPos, global::Hosihikari.Binding.Bedrock.Interop.Vec3 originalStartPos, int x0, int x1, int y0, int y1, int z0, int z1, float horizontalRadius, float verticalRadius, float[] widthRandomization, global::Hosihikari.Binding.Bedrock.Interop.WorldGenContext arg16, global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry biomeRegistry)
     {
         fixed (float* __hs_vectorData15 = widthRandomization)
         {
-            return NativeMethods.TablePtr->C5.hs_method_e41eda17((void*)__hosihikari_shim_handle, (void*)blocks.Handle, (void*)localBiomeSource.Handle, (void*)arg2, (void*)random.Handle, (void*)pos.Handle, (void*)startPos.Handle, (void*)originalStartPos.Handle, x0, x1, y0, y1, z0, z1, horizontalRadius, verticalRadius, (void*)arg16.Handle, (void*)biomeRegistry.Handle, __hs_vectorData15, (nuint)(widthRandomization?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C5.hs_method_e41eda17((void*)__hosihikari_shim_handle, (void*)blocks.Handle, (void*)localBiomeSource.Handle, (void*)arg2.Handle, (void*)random.Handle, (void*)pos.Handle, (void*)startPos.Handle, (void*)originalStartPos.Handle, x0, x1, y0, y1, z0, z1, horizontalRadius, verticalRadius, (void*)arg16.Handle, (void*)biomeRegistry.Handle, __hs_vectorData15, (nuint)(widthRandomization?.Length ?? 0)) != 0;
         }
     }
 

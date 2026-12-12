@@ -46,7 +46,7 @@ public sealed unsafe partial class CreateSessionDescriptionRequest : global::Sys
 
     public static CreateSessionDescriptionRequest? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_403184f4();
+        var handle = NativeMethods.TablePtr->C6.hs_create_403184f4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class CreateSessionDescriptionRequest : global::Sys
 
     public static CreateSessionDescriptionRequest? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.WebRtcSessionDescriptionFactory_Nested.CreateSessionDescriptionRequest arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6580180b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_6580180b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class CreateSessionDescriptionRequest : global::Sys
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk48f0c7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b9d53a4d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b9d53a4d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk73d5e7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fe2eb51a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fe2eb51a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf169e9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_527805c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_527805c9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.WebRtcSessionDescriptionFactory_Nested.CreateSessionDescriptionRequest? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.WebRtcSessionDescriptionFactory_Nested.CreateSessionDescriptionRequest arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2aa73caf((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2aa73caf((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class CreateSessionDescriptionRequest : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_79be1457((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_79be1457((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

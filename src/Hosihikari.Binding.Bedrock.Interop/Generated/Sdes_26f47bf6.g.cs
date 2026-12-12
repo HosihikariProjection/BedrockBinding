@@ -43,7 +43,7 @@ public sealed unsafe partial class Sdes : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk95023e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c0c8b798((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c0c8b798((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,7 +72,7 @@ public sealed unsafe partial class Sdes : global::System.IDisposable
 
     public ulong BlockLength()
     {
-        return NativeMethods.TablePtr->C5.hs_method_a0a23b71((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_a0a23b71((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: parameter type 'webrtc::FunctionView<void (webrtc::ArrayView<const unsigned char>)>' is not supported.", false)]
@@ -89,7 +89,7 @@ public sealed unsafe partial class Sdes : global::System.IDisposable
 
     public static Sdes? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Sdes arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1332820a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_1332820a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,18 +102,18 @@ public sealed unsafe partial class Sdes : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4e6e46_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fa3339ea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fa3339ea((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk83ad7b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9bd6f963((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9bd6f963((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Sdes? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.Sdes arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b4acc3a8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_b4acc3a8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class Sdes : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_26f47bf6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_26f47bf6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

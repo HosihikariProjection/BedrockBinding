@@ -42,7 +42,7 @@ public sealed unsafe partial class cipher_list : global::System.IDisposable
 
     public static cipher_list? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f4d3649d();
+        var handle = NativeMethods.TablePtr->C6.hs_create_f4d3649d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class cipher_list : global::System.IDisposable
 
     public static cipher_list? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.cipher_list arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_db13656c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_db13656c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class cipher_list : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcd5a22_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fbc8ff4b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fbc8ff4b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf937fd_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9c8b8c3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9c8b8c3c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.cipher_list? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.cipher_list arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_cd0133a0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_cd0133a0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class cipher_list : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e0e12be5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e0e12be5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
