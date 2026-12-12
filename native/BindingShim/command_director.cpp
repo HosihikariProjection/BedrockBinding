@@ -40,9 +40,11 @@
 
 #include "mc/network/ServerNetworkHandler.h"
 #include "mc/network/packet/ModalFormResponsePacket.h"
+#include "mc/network/packet/Packet.h"
 #include "mc/server/commands/CommandOrigin.h"
 #include "mc/server/commands/CommandOutput.h"
 #include "mc/server/commands/CommandParameterData.h"
+#include "mc/world/actor/player/Player.h"
 #include "mc/world/level/Command.h"
 
 #if defined(_WIN32)
@@ -776,6 +778,7 @@ bool hs_installUiHook()
     }
     g_uiTrampoline = reinterpret_cast<hs_uiResponseFn>(trampoline);
     g_uiInstalled.store(true, std::memory_order_release);
+
     return true;
 }
 
@@ -1269,6 +1272,11 @@ HOSIHIKARI_SHIM_EXPORT const char* hosihikari_bedrock_command_sender_name(::Comm
 HOSIHIKARI_SHIM_EXPORT void* hosihikari_bedrock_command_sender_player(::CommandOrigin const* origin) noexcept
 {
     try {
+        // The managed adapter borrows this as a Player, so filter here: only a player origin's
+        // entity is one. Other origins keep the slot empty.
+        if (origin->getOriginType() != ::CommandOriginType::Player) {
+            return nullptr;
+        }
         return origin->getEntity();
     }
     catch (...) {
@@ -1302,6 +1310,18 @@ HOSIHIKARI_SHIM_EXPORT void hosihikari_bedrock_command_output_error(::CommandOut
 {
     try {
         output->error(std::string{line.data, line.data ? line.size : 0});
+    }
+    catch (...) {
+    }
+}
+
+// Sends a borrowed packet through the player. The projected Player::sendNetworkPacket is an empty
+// stub on this surface, so the send has to go through the object's virtual slot here.
+HOSIHIKARI_SHIM_EXPORT void hosihikari_bedrock_player_send_packet(void* player_actor, void* packet) noexcept
+{
+    try {
+        auto* const player = static_cast<::Player*>(reinterpret_cast<::Actor*>(player_actor));
+        player->sendNetworkPacket(*static_cast<::Packet*>(packet));
     }
     catch (...) {
     }
