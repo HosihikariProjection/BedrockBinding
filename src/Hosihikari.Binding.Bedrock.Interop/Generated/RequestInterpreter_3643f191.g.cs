@@ -50,7 +50,7 @@ public sealed unsafe partial class RequestInterpreter : global::System.IDisposab
 
     public static RequestInterpreter? Create(global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.RequestInterpreter arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_2564702b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_2564702b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class RequestInterpreter : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk180610_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_4d7f3702((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_4d7f3702((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6fe2ec_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_67d7c21c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_67d7c21c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.RequestInterpreter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.RequestInterpreter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_f29bbb23((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_f29bbb23((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

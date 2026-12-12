@@ -54,7 +54,7 @@ public sealed unsafe partial class ContextConfig : global::System.IDisposable
 
     public static ContextConfig? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e83b6387();
+        var handle = NativeMethods.TablePtr->C4.hs_create_e83b6387();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,61 +75,61 @@ public sealed unsafe partial class ContextConfig : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3c790a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b2deefa2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b2deefa2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk67ca24_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7c116b78((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7c116b78((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk785f32_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_11426f83((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_11426f83((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8946f9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e9fc95b3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e9fc95b3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8d4a5a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_92ec98e5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_92ec98e5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8dcce4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac7fb909((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ac7fb909((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkae7c5b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b502c37c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b502c37c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc9edc0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_29de2670((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_29de2670((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcb7615_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f7e15b49((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f7e15b49((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke423f8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a213d1f9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a213d1f9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -147,7 +147,7 @@ public sealed unsafe partial class ContextConfig : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7738cc85((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7738cc85((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

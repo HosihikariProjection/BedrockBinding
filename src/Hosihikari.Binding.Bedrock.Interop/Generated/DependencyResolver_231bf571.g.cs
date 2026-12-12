@@ -42,7 +42,7 @@ public sealed unsafe partial class DependencyResolver : global::System.IDisposab
 
     public static DependencyResolver? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3cc7ec7b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_3cc7ec7b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class DependencyResolver : global::System.IDisposab
 
     public static DependencyResolver? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.DependencyResolver arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1f6fea3a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_1f6fea3a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,18 +75,18 @@ public sealed unsafe partial class DependencyResolver : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcb02eb_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6a5fac96((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6a5fac96((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke3be7c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d4d5c5c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d4d5c5c2((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.DependencyResolver? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.DependencyResolver arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_acaf5d55((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_acaf5d55((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class DependencyResolver : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_231bf571((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_231bf571((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

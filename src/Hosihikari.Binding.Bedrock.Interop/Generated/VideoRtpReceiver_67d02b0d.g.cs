@@ -154,7 +154,7 @@ public sealed unsafe partial class VideoRtpReceiver : global::System.IDisposable
 
     public int AttachmentId()
     {
-        return NativeMethods.TablePtr->C5.hs_method_aa5ad8f8((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_aa5ad8f8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::FrameDecryptorInterface>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -459,7 +459,7 @@ public sealed unsafe partial class VideoRtpReceiver : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_67d02b0d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_67d02b0d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

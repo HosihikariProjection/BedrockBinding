@@ -46,7 +46,7 @@ public sealed unsafe partial class VideoPlayoutDelay : global::System.IDisposabl
 
     public static VideoPlayoutDelay? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_8282ae6b();
+        var handle = NativeMethods.TablePtr->C6.hs_create_8282ae6b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class VideoPlayoutDelay : global::System.IDisposabl
 
     public static VideoPlayoutDelay? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoPlayoutDelay arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_cdcd8bbd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_cdcd8bbd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,18 +75,18 @@ public sealed unsafe partial class VideoPlayoutDelay : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7d310f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_56127cd2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_56127cd2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7ff959_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_efc4ad03((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_efc4ad03((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoPlayoutDelay? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoPlayoutDelay arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e502343e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_e502343e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class VideoPlayoutDelay : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_fdb529a9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_fdb529a9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

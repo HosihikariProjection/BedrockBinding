@@ -46,7 +46,7 @@ public sealed unsafe partial class EnumValue : global::System.IDisposable
 
     public static EnumValue? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7b015957();
+        var handle = NativeMethods.TablePtr->C4.hs_create_7b015957();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class EnumValue : global::System.IDisposable
 
     public static EnumValue? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.EnumBinding_Nested.EnumValue arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e842ad95((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e842ad95((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class EnumValue : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk202d6e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5268a0d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5268a0d1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9df397_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1f95c653((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1f95c653((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka386bd_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a11638b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a11638b4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.EnumBinding_Nested.EnumValue? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.EnumBinding_Nested.EnumValue arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_fabeef77((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fabeef77((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class EnumValue : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f9645a05((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f9645a05((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

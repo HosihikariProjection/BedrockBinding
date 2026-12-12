@@ -54,7 +54,7 @@ public sealed unsafe partial class ConstantFactory : global::System.IDisposable
 
     public static ConstantFactory? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_af497268();
+        var handle = NativeMethods.TablePtr->C4.hs_create_af497268();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,25 +75,25 @@ public sealed unsafe partial class ConstantFactory : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2f1d92_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_570e4954((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_570e4954((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk35e387_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b1bc9b4a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b1bc9b4a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk88f6ea_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d8ded39f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d8ded39f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9acbec_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_681fabaa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_681fabaa((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -104,7 +104,7 @@ public sealed unsafe partial class ConstantFactory : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1ec4ac_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b3473745((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b3473745((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -113,7 +113,7 @@ public sealed unsafe partial class ConstantFactory : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6caed117((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6caed117((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

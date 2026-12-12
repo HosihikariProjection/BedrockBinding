@@ -42,7 +42,7 @@ public sealed unsafe partial class FlatSurfaceDensityFunction : global::System.I
 
     public static FlatSurfaceDensityFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.FlatSurfaceDensityFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_78d71dcd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_78d71dcd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,19 +54,19 @@ public sealed unsafe partial class FlatSurfaceDensityFunction : global::System.I
 
     public ushort addToCalculators(global::Hosihikari.Binding.Bedrock.Interop.DensityCalculators arg0, global::Hosihikari.Binding.Bedrock.Interop.DensityFunctionRegistry arg1)
     {
-        return NativeMethods.TablePtr->C1.hs_method_f02bcf1a((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_f02bcf1a((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
     }
 
     public int mSurfaceHeight
     {
-        get => NativeMethods.TablePtr->C1.hs_get_a718fabf((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C2.hs_get_a718fabf((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_f39ebac9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_f39ebac9((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -75,7 +75,7 @@ public sealed unsafe partial class FlatSurfaceDensityFunction : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_8c1a42c1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_8c1a42c1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

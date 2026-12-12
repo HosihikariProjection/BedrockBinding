@@ -42,7 +42,7 @@ public sealed unsafe partial class FlatSurfaceDensityCalculator : global::System
 
     public static FlatSurfaceDensityCalculator? Create(global::Hosihikari.Binding.Bedrock.Interop.FlatSurfaceDensityCalculator arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_13e6535a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_13e6535a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class FlatSurfaceDensityCalculator : global::System
 
     public void fill(global::Hosihikari.Binding.Bedrock.Interop.DensityVolume arg0, global::Hosihikari.Binding.Bedrock.Interop.DensityAllocator arg1, global::Hosihikari.Binding.Bedrock.Interop.DensityCalculators arg2)
     {
-        NativeMethods.TablePtr->C1.hs_method_05a2e6ff((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle);
+        NativeMethods.TablePtr->C2.hs_method_05a2e6ff((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle);
     }
 
     public int mSurfaceHeight
     {
-        get => NativeMethods.TablePtr->C1.hs_get_fbdf7faa((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C2.hs_get_fbdf7faa((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class FlatSurfaceDensityCalculator : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_14b97cca((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_14b97cca((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
