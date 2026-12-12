@@ -42,7 +42,7 @@ public sealed unsafe partial class IModuleBindingFactory : global::System.IDispo
 
     public static IModuleBindingFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IModuleBindingFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_0d2351c8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_0d2351c8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class IModuleBindingFactory : global::System.IDispo
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_e2c01849((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_e2c01849((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -72,7 +72,7 @@ public sealed unsafe partial class IModuleBindingFactory : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.UUID? getUUID()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e64a816d((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e64a816d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class IModuleBindingFactory : global::System.IDispo
         global::System.Text.Encoding.UTF8.GetBytes(alias, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C3.hs_method_8cc2ac0c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C4.hs_method_8cc2ac0c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -107,7 +107,7 @@ public sealed unsafe partial class IModuleBindingFactory : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_929ad50d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_929ad50d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

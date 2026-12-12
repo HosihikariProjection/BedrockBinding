@@ -54,7 +54,7 @@ public sealed unsafe partial class RemovedBoolState : global::System.IDisposable
 
     public static RemovedBoolState? Create(global::Hosihikari.Binding.Bedrock.Interop.FlatteningUtils.RemovedBoolState arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_648d72d8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_648d72d8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,30 +66,30 @@ public sealed unsafe partial class RemovedBoolState : global::System.IDisposable
 
     public void addValue(global::Hosihikari.Binding.Bedrock.Interop.CompoundTag tag)
     {
-        NativeMethods.TablePtr->C1.hs_method_da5fc553((void*)__hosihikari_shim_handle, (void*)tag.Handle);
+        NativeMethods.TablePtr->C2.hs_method_da5fc553((void*)__hosihikari_shim_handle, (void*)tag.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValues_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e595a8d0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e595a8d0((void*)__hosihikari_shim_handle);
     }
 
     public void match(global::Hosihikari.Binding.Bedrock.Interop.CompoundTagUpdaterNodeBuilder builder, ulong index)
     {
-        NativeMethods.TablePtr->C1.hs_method_bf3ecfe3((void*)__hosihikari_shim_handle, (void*)builder.Handle, index);
+        NativeMethods.TablePtr->C2.hs_method_bf3ecfe3((void*)__hosihikari_shim_handle, (void*)builder.Handle, index);
     }
 
     public ulong valueCount()
     {
-        return NativeMethods.TablePtr->C1.hs_method_88306719((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_88306719((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4c7a1678((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4c7a1678((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -98,7 +98,7 @@ public sealed unsafe partial class RemovedBoolState : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_4a7c9af9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_4a7c9af9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class MissingModuleRequest : global::System.IDispos
 
     public static MissingModuleRequest? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b740d9c9();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b740d9c9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class MissingModuleRequest : global::System.IDispos
 
     public static MissingModuleRequest? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.MissingModuleRequest arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7a4efa9c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7a4efa9c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,18 +71,18 @@ public sealed unsafe partial class MissingModuleRequest : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke95a67_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c3e365d9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c3e365d9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf9e291_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0f2a1ebd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0f2a1ebd((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.MissingModuleRequest? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.MissingModuleRequest arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_83e6b29c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_83e6b29c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class MissingModuleRequest : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_59e8572b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_59e8572b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

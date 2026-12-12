@@ -42,7 +42,7 @@ public sealed unsafe partial class IDependencyLoader : global::System.IDisposabl
 
     public static IDependencyLoader? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IDependencyLoader arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c4e41ad1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c4e41ad1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class IDependencyLoader : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ff251fd2((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, &__hs_hasValue);
+            var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ff251fd2((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, &__hs_hasValue);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -85,7 +85,7 @@ public sealed unsafe partial class IDependencyLoader : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e57bab08((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e57bab08((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

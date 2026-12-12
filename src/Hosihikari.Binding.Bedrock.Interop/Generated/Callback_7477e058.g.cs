@@ -42,7 +42,7 @@ public sealed unsafe partial class Callback : global::System.IDisposable
 
     public static Callback? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoRtpTrackSource_Nested.Callback arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_405d4f14((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_405d4f14((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class Callback : global::System.IDisposable
 
     public void OnEncodedSinkEnabled(bool enable)
     {
-        NativeMethods.TablePtr->C5.hs_method_2eab2c8e((void*)__hosihikari_shim_handle, enable);
+        NativeMethods.TablePtr->C6.hs_method_2eab2c8e((void*)__hosihikari_shim_handle, enable);
     }
 
     public void OnGenerateKeyFrame()
     {
-        NativeMethods.TablePtr->C5.hs_method_6bd6523f((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_6bd6523f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class Callback : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_7477e058((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_7477e058((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

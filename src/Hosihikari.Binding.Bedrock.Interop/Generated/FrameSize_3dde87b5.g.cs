@@ -42,7 +42,7 @@ public sealed unsafe partial class FrameSize : global::System.IDisposable
 
     public static FrameSize? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0403d4f7();
+        var handle = NativeMethods.TablePtr->C6.hs_create_0403d4f7();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class FrameSize : global::System.IDisposable
 
     public static FrameSize? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkWants_Nested.FrameSize arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_7dbee1d2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_7dbee1d2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class FrameSize : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk308baf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_80ece99c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_80ece99c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk99ee9d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c8f81697((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c8f81697((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkWants_Nested.FrameSize? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkWants_Nested.FrameSize arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_68e9bbd3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_68e9bbd3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class FrameSize : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_3dde87b5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_3dde87b5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

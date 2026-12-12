@@ -62,7 +62,7 @@ public sealed unsafe partial class VideoSourceBase : global::System.IDisposable
 
     public void AddOrUpdateSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? sink, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkWants wants)
     {
-        NativeMethods.TablePtr->C5.hs_method_8f5feec2((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0), (void*)wants.Handle);
+        NativeMethods.TablePtr->C6.hs_method_8f5feec2((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0), (void*)wants.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -71,7 +71,7 @@ public sealed unsafe partial class VideoSourceBase : global::System.IDisposable
 
     public void RemoveSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_0a3b3f6e((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_0a3b3f6e((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -80,7 +80,7 @@ public sealed unsafe partial class VideoSourceBase : global::System.IDisposable
 
     public static VideoSourceBase? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSourceBase arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_cf6497ac((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_cf6497ac((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,12 +93,12 @@ public sealed unsafe partial class VideoSourceBase : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk60a49a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_752cf104((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_752cf104((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSourceBase? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSourceBase arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a603b5d2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_a603b5d2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class VideoSourceBase : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_0ed4608a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_0ed4608a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

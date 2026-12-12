@@ -42,7 +42,7 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
 
     public static IRuntime? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IRuntime arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e46df2a1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e46df2a1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,22 +66,22 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
 
     public void destroyContext(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId)
     {
-        NativeMethods.TablePtr->C3.hs_method_98e3000b((void*)__hosihikari_shim_handle, (void*)contextId.Handle);
+        NativeMethods.TablePtr->C4.hs_method_98e3000b((void*)__hosihikari_shim_handle, (void*)contextId.Handle);
     }
 
     public void disableDebugger()
     {
-        NativeMethods.TablePtr->C3.hs_method_62db0f1a((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_62db0f1a((void*)__hosihikari_shim_handle);
     }
 
     public void disableWatchdog()
     {
-        NativeMethods.TablePtr->C3.hs_method_77b6c50b((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_77b6c50b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.IDebuggerController? enableDebugger(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IDebuggerTransport transport, nint validator)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_95c5c1f2((void*)__hosihikari_shim_handle, (void*)transport.Handle, (void*)validator);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_95c5c1f2((void*)__hosihikari_shim_handle, (void*)transport.Handle, (void*)validator);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,7 +92,7 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.IWatchdog? enableWatchdog(global::Hosihikari.Binding.Bedrock.Interop.Scripting.WatchdogSettings settings)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bdd0c68e((void*)__hosihikari_shim_handle, (void*)settings.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_bdd0c68e((void*)__hosihikari_shim_handle, (void*)settings.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
 
     public nint? getMetadata()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2f959f19((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2f959f19((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -127,7 +127,7 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.TypeNameInfo? getNameForType(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId, nint type, bool allowUnknownTypes)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_40e77682((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)type, allowUnknownTypes, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_40e77682((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)type, allowUnknownTypes, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,7 +138,7 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.IWatchdog? getWatchdog()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bd1aa6ea((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_bd1aa6ea((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -149,12 +149,12 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
 
     public bool hasPendingJobs()
     {
-        return NativeMethods.TablePtr->C3.hs_method_89c4c8e1((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_89c4c8e1((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void moveToThread()
     {
-        NativeMethods.TablePtr->C3.hs_method_430e8436((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_430e8436((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'Scripting::TypedObjectHandle<Scripting::PromiseType>' is not a known bindable declaration.", false)]
@@ -167,7 +167,7 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.ResultAny? run(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId, global::Hosihikari.Binding.Bedrock.Interop.Scripting.IPayload? payload, byte? privilege)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7e86dbf5((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)(payload?.Handle ?? 0), privilege ?? default(byte), privilege.HasValue);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7e86dbf5((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)(payload?.Handle ?? 0), privilege ?? default(byte), privilege.HasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -178,7 +178,7 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
 
     public void startProfiler()
     {
-        NativeMethods.TablePtr->C3.hs_method_3cc53e29((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_3cc53e29((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: optional record parameter 'std::reference_wrapper<const std::basic_string<char>>' is abstract or not copy-constructible.", false)]
@@ -192,7 +192,7 @@ public sealed unsafe partial class IRuntime : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a6c95e01((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a6c95e01((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

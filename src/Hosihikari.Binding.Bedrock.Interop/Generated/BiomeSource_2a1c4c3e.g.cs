@@ -75,9 +75,9 @@ public sealed unsafe partial class BiomeSource : global::System.IDisposable
         return new BiomeSource((nint)handle);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.Biome? _getBiome(nint getBiomeOptions)
+    public global::Hosihikari.Binding.Bedrock.Interop.Biome? _getBiome(global::Hosihikari.Binding.Bedrock.Interop.GetBiomeOptions getBiomeOptions)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e6342635((void*)__hosihikari_shim_handle, (void*)getBiomeOptions);
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_e6342635((void*)__hosihikari_shim_handle, (void*)getBiomeOptions.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -121,9 +121,9 @@ public sealed unsafe partial class BiomeSource : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.BiomeArea((nint)__hs_handle);
     }
 
-    public global::Hosihikari.Binding.Bedrock.Interop.BiomeArea? getBiomeArea(global::Hosihikari.Binding.Bedrock.Interop.BoundingBox area, uint scale, nint getBiomeOptionsIn)
+    public global::Hosihikari.Binding.Bedrock.Interop.BiomeArea? getBiomeArea(global::Hosihikari.Binding.Bedrock.Interop.BoundingBox area, uint scale, global::Hosihikari.Binding.Bedrock.Interop.GetBiomeOptions getBiomeOptionsIn)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_f00d6eda((void*)__hosihikari_shim_handle, (void*)area.Handle, scale, (void*)getBiomeOptionsIn);
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_f00d6eda((void*)__hosihikari_shim_handle, (void*)area.Handle, scale, (void*)getBiomeOptionsIn.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -150,9 +150,10 @@ public sealed unsafe partial class BiomeSource : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_034ed55e((void*)__hosihikari_shim_handle, (void*)id.Handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'BiomeHashType' is not a known bindable declaration.", false)]
-    public bool hasBiomeByNameHash(nint hash) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'BiomeHashType' is not a known bindable declaration.");
+    public bool hasBiomeByNameHash(global::Hosihikari.Binding.Bedrock.Interop.BiomeHashType hash)
+    {
+        return NativeMethods.TablePtr->C0.hs_method_468ac30d((void*)__hosihikari_shim_handle, (void*)hash.Handle) != 0;
+    }
 
 
     public void Dispose()

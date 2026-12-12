@@ -42,7 +42,7 @@ public sealed unsafe partial class IWatchdog : global::System.IDisposable
 
     public static IWatchdog? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4c338f29();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4c338f29();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IWatchdog : global::System.IDisposable
 
     public static IWatchdog? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IWatchdog arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3f211ecf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3f211ecf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,28 +66,28 @@ public sealed unsafe partial class IWatchdog : global::System.IDisposable
 
     public void beginTiming(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId)
     {
-        NativeMethods.TablePtr->C3.hs_method_48323789((void*)__hosihikari_shim_handle, (void*)contextId.Handle);
+        NativeMethods.TablePtr->C4.hs_method_48323789((void*)__hosihikari_shim_handle, (void*)contextId.Handle);
     }
 
     public void endFrame()
     {
-        NativeMethods.TablePtr->C3.hs_method_2235bd66((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_2235bd66((void*)__hosihikari_shim_handle);
     }
 
     public void endTiming(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId)
     {
-        NativeMethods.TablePtr->C3.hs_method_044fdcea((void*)__hosihikari_shim_handle, (void*)contextId.Handle);
+        NativeMethods.TablePtr->C4.hs_method_044fdcea((void*)__hosihikari_shim_handle, (void*)contextId.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4aaa86_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6a4a563e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6a4a563e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.IWatchdog? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IWatchdog arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5d8a2683((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5d8a2683((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class IWatchdog : global::System.IDisposable
 
     public void popPhase()
     {
-        NativeMethods.TablePtr->C3.hs_method_b9ed9aa2((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_b9ed9aa2((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -107,7 +107,7 @@ public sealed unsafe partial class IWatchdog : global::System.IDisposable
 
     public void resetTimings()
     {
-        NativeMethods.TablePtr->C3.hs_method_6b51657c((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_6b51657c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -116,7 +116,7 @@ public sealed unsafe partial class IWatchdog : global::System.IDisposable
 
     public void setWatchdogInterruptPollCounter(uint counter)
     {
-        NativeMethods.TablePtr->C3.hs_method_084af4ca((void*)__hosihikari_shim_handle, counter);
+        NativeMethods.TablePtr->C4.hs_method_084af4ca((void*)__hosihikari_shim_handle, counter);
     }
 
 
@@ -126,7 +126,7 @@ public sealed unsafe partial class IWatchdog : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6af39a16((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6af39a16((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,14 +46,14 @@ public sealed unsafe partial class NameableComponent : global::System.IDisposabl
 
     public bool mAllowNameTagRenaming
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c53ee696((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_c53ee696((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_c53ee696((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_c53ee696((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mAlwaysShow
     {
-        get => NativeMethods.TablePtr->C2.hs_get_647a5239((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_647a5239((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_647a5239((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_647a5239((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class NameableComponent : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_db3f6c01((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_db3f6c01((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class VideoTimingExtension : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_268d9dd3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_268d9dd3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

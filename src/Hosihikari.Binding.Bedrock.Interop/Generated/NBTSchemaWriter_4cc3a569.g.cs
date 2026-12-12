@@ -169,17 +169,17 @@ public sealed unsafe partial class NBTSchemaWriter : global::System.IDisposable
 
     public byte openArray(bool isDynamicExtent, ulong length)
     {
-        return NativeMethods.TablePtr->C2.hs_method_a90b2f84((void*)__hosihikari_shim_handle, isDynamicExtent, length);
+        return NativeMethods.TablePtr->C3.hs_method_a90b2f84((void*)__hosihikari_shim_handle, isDynamicExtent, length);
     }
 
     public byte openObject()
     {
-        return NativeMethods.TablePtr->C2.hs_method_dc20d7dc((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_dc20d7dc((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.NBTSchemaWriter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.NBTSchemaWriter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_def7a54d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_def7a54d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -190,7 +190,7 @@ public sealed unsafe partial class NBTSchemaWriter : global::System.IDisposable
 
     public void popMember()
     {
-        NativeMethods.TablePtr->C2.hs_method_3ca92d29((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_3ca92d29((void*)__hosihikari_shim_handle);
     }
 
     public bool pushMember(string memberName)
@@ -208,18 +208,18 @@ public sealed unsafe partial class NBTSchemaWriter : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(memberName, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C2.hs_method_79426460((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C3.hs_method_79426460((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
     public bool write(bool value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_dad1e145((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_dad1e145((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public bool write(global::Hosihikari.Binding.Bedrock.Interop.cereal.NullType arg0)
     {
-        return NativeMethods.TablePtr->C2.hs_method_4193f6be((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_4193f6be((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public bool write(string value)
@@ -237,71 +237,71 @@ public sealed unsafe partial class NBTSchemaWriter : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(value, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C2.hs_method_abcb4f23((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C3.hs_method_abcb4f23((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
     public bool write(double value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_5b22cabd((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_5b22cabd((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public bool write(float value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_a601fd16((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_a601fd16((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public bool write(byte[] view)
     {
         fixed (byte* __hs_vectorData0 = view)
         {
-            return NativeMethods.TablePtr->C2.hs_method_552022ad((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(view?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C3.hs_method_552022ad((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(view?.Length ?? 0)) != 0;
         }
     }
 
     public bool write(int value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_346ac61e((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_346ac61e((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public bool write(long value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_99bdc572((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_99bdc572((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public bool write(short value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_b5e63901((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_b5e63901((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public bool write(sbyte arg0)
     {
-        return NativeMethods.TablePtr->C2.hs_method_568b7bc1((void*)__hosihikari_shim_handle, arg0) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_568b7bc1((void*)__hosihikari_shim_handle, arg0) != 0;
     }
 
     public bool write(byte arg0)
     {
-        return NativeMethods.TablePtr->C2.hs_method_bb34af5c((void*)__hosihikari_shim_handle, arg0) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_bb34af5c((void*)__hosihikari_shim_handle, arg0) != 0;
     }
 
     public bool write(uint value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_38df5da4((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_38df5da4((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public bool write(ulong value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_23bdc240((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_23bdc240((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public bool write(ushort value)
     {
-        return NativeMethods.TablePtr->C2.hs_method_6eba1f05((void*)__hosihikari_shim_handle, value) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_6eba1f05((void*)__hosihikari_shim_handle, value) != 0;
     }
 
     public void writeAdditionalData(bool arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_9319dbb3((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C3.hs_method_9319dbb3((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void writeAdditionalData(string arg0)
@@ -319,26 +319,26 @@ public sealed unsafe partial class NBTSchemaWriter : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C2.hs_method_fa2fb3b1((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C3.hs_method_fa2fb3b1((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public void writeAdditionalData(uint arg0)
     {
-        NativeMethods.TablePtr->C2.hs_method_715b3f6c((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C3.hs_method_715b3f6c((void*)__hosihikari_shim_handle, arg0);
     }
 
 
     public byte mSerializationTraits
     {
-        get => NativeMethods.TablePtr->C2.hs_get_47e1befe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_47e1befe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_47e1befe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_47e1befe((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mSerializationTraitsOverride
     {
-        get => NativeMethods.TablePtr->C2.hs_get_ae2f162e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_ae2f162e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_ae2f162e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_ae2f162e((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()

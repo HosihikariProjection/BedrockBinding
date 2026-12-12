@@ -58,7 +58,7 @@ public sealed unsafe partial class IPrinter : global::System.IDisposable
 
     public static IPrinter? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.IPrinter arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2d60fb56((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2d60fb56((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,13 +83,13 @@ public sealed unsafe partial class IPrinter : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(message, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C3.hs_method_4db1a4c8((void*)__hosihikari_shim_handle, (void*)contextId.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            NativeMethods.TablePtr->C4.hs_method_4db1a4c8((void*)__hosihikari_shim_handle, (void*)contextId.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public void onException(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId, global::Hosihikari.Binding.Bedrock.Interop.Scripting.BaseError error, nint errorAny)
     {
-        NativeMethods.TablePtr->C3.hs_method_2b761ac0((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)error.Handle, (void*)errorAny);
+        NativeMethods.TablePtr->C4.hs_method_2b761ac0((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)error.Handle, (void*)errorAny);
     }
 
     public void onInfo(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId, string message)
@@ -107,13 +107,13 @@ public sealed unsafe partial class IPrinter : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(message, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C3.hs_method_39987bd9((void*)__hosihikari_shim_handle, (void*)contextId.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            NativeMethods.TablePtr->C4.hs_method_39987bd9((void*)__hosihikari_shim_handle, (void*)contextId.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public void onPromiseRejection(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId, global::Hosihikari.Binding.Bedrock.Interop.Scripting.BaseError error, nint errorAny, bool isHandled)
     {
-        NativeMethods.TablePtr->C3.hs_method_b172f79e((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)error.Handle, (void*)errorAny, isHandled);
+        NativeMethods.TablePtr->C4.hs_method_b172f79e((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)error.Handle, (void*)errorAny, isHandled);
     }
 
     public void onWarn(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId, string message)
@@ -131,13 +131,13 @@ public sealed unsafe partial class IPrinter : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(message, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C3.hs_method_fabba9e9((void*)__hosihikari_shim_handle, (void*)contextId.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            NativeMethods.TablePtr->C4.hs_method_fabba9e9((void*)__hosihikari_shim_handle, (void*)contextId.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public bool shouldPrintException(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId contextId, global::Hosihikari.Binding.Bedrock.Interop.Scripting.BaseError error, nint errorAny)
     {
-        return NativeMethods.TablePtr->C3.hs_method_50653689((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)error.Handle, (void*)errorAny) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_50653689((void*)__hosihikari_shim_handle, (void*)contextId.Handle, (void*)error.Handle, (void*)errorAny) != 0;
     }
 
 
@@ -147,7 +147,7 @@ public sealed unsafe partial class IPrinter : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9b559092((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9b559092((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

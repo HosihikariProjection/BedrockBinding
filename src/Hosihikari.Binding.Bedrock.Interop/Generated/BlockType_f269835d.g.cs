@@ -395,7 +395,7 @@ public sealed unsafe partial class BlockType : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_19e3d56c((void*)__hosihikari_shim_handle, face, (void*)block.Handle);
     }
 
-    public nint? _getMobToSpawn(global::Hosihikari.Binding.Bedrock.Interop.SpawnConditions conditions, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
+    public global::Hosihikari.Binding.Bedrock.Interop.MobSpawnerData? _getMobToSpawn(global::Hosihikari.Binding.Bedrock.Interop.SpawnConditions conditions, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
     {
         var __hs_handle = NativeMethods.TablePtr->C0.hs_method_6fb4551d((void*)__hosihikari_shim_handle, (void*)conditions.Handle, (void*)region.Handle);
         if (__hs_handle == null)
@@ -403,7 +403,7 @@ public sealed unsafe partial class BlockType : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.MobSpawnerData((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? _getNextBlockPermutation(global::Hosihikari.Binding.Bedrock.Interop.Block currentBlock)
@@ -1407,7 +1407,7 @@ public sealed unsafe partial class BlockType : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_cca286b9((void*)__hosihikari_shim_handle, face, (void*)block.Handle);
     }
 
-    public nint? getMobToSpawn(global::Hosihikari.Binding.Bedrock.Interop.SpawnConditions conditions, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
+    public global::Hosihikari.Binding.Bedrock.Interop.MobSpawnerData? getMobToSpawn(global::Hosihikari.Binding.Bedrock.Interop.SpawnConditions conditions, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region)
     {
         var __hs_handle = NativeMethods.TablePtr->C0.hs_method_7fb38fae((void*)__hosihikari_shim_handle, (void*)conditions.Handle, (void*)region.Handle);
         if (__hs_handle == null)
@@ -1415,7 +1415,7 @@ public sealed unsafe partial class BlockType : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.MobSpawnerData((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getNextBlockPermutation(global::Hosihikari.Binding.Bedrock.Interop.Block currentBlock)

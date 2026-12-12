@@ -46,7 +46,7 @@ public sealed unsafe partial class CodeScreenCapabilities : global::System.IDisp
 
     public static CodeScreenCapabilities? Create(global::Hosihikari.Binding.Bedrock.Interop.CodeScreenCapabilities arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_efbc38d2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_efbc38d2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class CodeScreenCapabilities : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_b54845de((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_b54845de((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

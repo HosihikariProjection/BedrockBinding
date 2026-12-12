@@ -94,9 +94,9 @@ public sealed unsafe partial class OceanFrozenSurfaceBuilder : global::System.ID
         return NativeMethods.TablePtr->C5.hs_method_fb427a68((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public void initBiomeSurface(nint surfaceBuilderData)
+    public void initBiomeSurface(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData surfaceBuilderData)
     {
-        NativeMethods.TablePtr->C5.hs_method_6fff3f88((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData);
+        NativeMethods.TablePtr->C5.hs_method_6fff3f88((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData.Handle);
     }
 
     public void initBuilder(global::Hosihikari.Binding.Bedrock.Interop.LevelSeed64 levelSeed)
@@ -104,9 +104,9 @@ public sealed unsafe partial class OceanFrozenSurfaceBuilder : global::System.ID
         NativeMethods.TablePtr->C5.hs_method_3eb2a859((void*)__hosihikari_shim_handle, (void*)levelSeed.Handle);
     }
 
-    public bool isBestBuilder(nint surfaceBuilderData)
+    public bool isBestBuilder(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData surfaceBuilderData)
     {
-        return NativeMethods.TablePtr->C5.hs_method_61773db3((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_61773db3((void*)__hosihikari_shim_handle, (void*)surfaceBuilderData.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.

@@ -50,7 +50,7 @@ public sealed unsafe partial class GeneratorIteratorAny : global::System.IDispos
 
     public static GeneratorIteratorAny? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4dc4a6a8();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4dc4a6a8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class GeneratorIteratorAny : global::System.IDispos
 
     public static GeneratorIteratorAny? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.GeneratorIteratorAny arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ad26776d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ad26776d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,13 +79,13 @@ public sealed unsafe partial class GeneratorIteratorAny : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6eb472_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d754629f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d754629f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbb8819_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8c317eb1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8c317eb1((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -94,7 +94,7 @@ public sealed unsafe partial class GeneratorIteratorAny : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.GeneratorIteratorAny? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.GeneratorIteratorAny arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_50326458((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_50326458((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,19 +107,19 @@ public sealed unsafe partial class GeneratorIteratorAny : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5510fe_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1ede04ec((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1ede04ec((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7e6933_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_761176cc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_761176cc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk979b85_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eff53349((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eff53349((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -128,7 +128,7 @@ public sealed unsafe partial class GeneratorIteratorAny : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f3a470c1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f3a470c1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -74,7 +74,7 @@ public sealed unsafe partial class GenericModuleBindingFactory : global::System.
 
     public static GenericModuleBindingFactory? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_dfa15ed1();
+        var handle = NativeMethods.TablePtr->C4.hs_create_dfa15ed1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class GenericModuleBindingFactory : global::System.
 
     public static GenericModuleBindingFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.GenericModuleBindingFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f1658aad((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f1658aad((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class GenericModuleBindingFactory : global::System.
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_cb16d35d((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_cb16d35d((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -128,7 +128,7 @@ public sealed unsafe partial class GenericModuleBindingFactory : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.mce.UUID? getUUID()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a45fc3ef((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a45fc3ef((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -152,31 +152,31 @@ public sealed unsafe partial class GenericModuleBindingFactory : global::System.
         global::System.Text.Encoding.UTF8.GetBytes(alias, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C3.hs_method_d7debaf5((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C4.hs_method_d7debaf5((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk13b033_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f6ce0597((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f6ce0597((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk89d8eb_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5f5b3dae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5f5b3dae((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb046b8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_435656fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_435656fd((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.GenericModuleBindingFactory? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.GenericModuleBindingFactory arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5a842867((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5a842867((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -192,7 +192,7 @@ public sealed unsafe partial class GenericModuleBindingFactory : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_07d1a3f6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_07d1a3f6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -70,7 +70,7 @@ public sealed unsafe partial class FloatNavigation : global::System.IDisposable
 
     public static FloatNavigation? Create(global::Hosihikari.Binding.Bedrock.Interop.FloatNavigation arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_01c6384d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_01c6384d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,12 +90,12 @@ public sealed unsafe partial class FloatNavigation : global::System.IDisposable
 
     public bool moveTo(global::Hosihikari.Binding.Bedrock.Interop.NavigationComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob, global::Hosihikari.Binding.Bedrock.Interop.Actor target, float speed)
     {
-        return NativeMethods.TablePtr->C1.hs_method_30f89459((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle, (void*)target.Handle, speed) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_30f89459((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle, (void*)target.Handle, speed) != 0;
     }
 
     public bool moveTo(global::Hosihikari.Binding.Bedrock.Interop.NavigationComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, float speed)
     {
-        return NativeMethods.TablePtr->C1.hs_method_e0d2545d((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle, (void*)pos.Handle, speed) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_e0d2545d((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle, (void*)pos.Handle, speed) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -104,7 +104,7 @@ public sealed unsafe partial class FloatNavigation : global::System.IDisposable
 
     public bool travel(global::Hosihikari.Binding.Bedrock.Interop.NavigationComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob, nint xa, nint ya, nint za)
     {
-        return NativeMethods.TablePtr->C1.hs_method_2b38d210((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle, (void*)xa, (void*)ya, (void*)za) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_2b38d210((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle, (void*)xa, (void*)ya, (void*)za) != 0;
     }
 
 
@@ -114,7 +114,7 @@ public sealed unsafe partial class FloatNavigation : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b1928337((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b1928337((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
