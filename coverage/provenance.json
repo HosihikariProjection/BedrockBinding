@@ -5,7 +5,7 @@
   "coverageManifestSha256": "sha256:bcaa127651b74839e4be0163b03f30da8fa455aa49b39f225353f4fa88bfbc4c",
   "carrier": "LeviLamina 9a5a19c926acf78118e0bb93c5e02276d64f114b (BDS 1.26.60.6)",
   "carrierCommit": "9a5a19c926acf78118e0bb93c5e02276d64f114b",
-  "headers": 14253,
+  "headers": 14417,
   "surface": "bedrock",
   "configurations": [
     "win-x64-server"

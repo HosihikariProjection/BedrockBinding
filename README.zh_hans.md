@@ -19,7 +19,7 @@ Hosihikari 绑定项目的 **Bedrock / MCAPI** 互操作面：生成的、贴近
 - 绑定垫片：`native/BindingShim/generated/win-x64-server/bedrock/` 下 180,638 个函数。
 - 覆盖：`win-x64-server` 配置绑定 20,304 个声明与 146,756 个成员。
 - 载体标注为 `MCNAPI`（已知但不导出）的成员保留为带原因的 stub：对 pin 的 `bedrockdata v26.60.6-server.21` 实测，39,821 个名称中 82 个可解析（0.21%），而 5,533 个 `MCAPI` 名称中有 5,219 个可解析（94.32%）。`v26.60.8` 大规模重写了注解，26.60 线延续了这一过程，两个数字随每个载具变化。
-- `scripts/headers-26.60.txt` 列出解析的 14,253 个头文件。从这些头文件可达的声明都会发射；布局与字段偏移来自前端的 AST record layout，只要头文件能证明，record 就保留字段。
+- `scripts/headers-26.60.txt` 列出解析的 14,417 个头文件。从这些头文件可达的声明都会发射；布局与字段偏移来自前端的 AST record layout，只要头文件能证明，record 就保留字段。
 
 shim 以 `--symbol-dispatch --resolve-by-name` 模式发射。支持的 ABI：
 
