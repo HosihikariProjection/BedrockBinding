@@ -50,7 +50,7 @@ public sealed unsafe partial class SliderControl : global::System.IDisposable
 
     public static SliderControl? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_501e5a68();
+        var handle = NativeMethods.TablePtr->C4.hs_create_501e5a68();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class SliderControl : global::System.IDisposable
 
     public static SliderControl? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.SliderControl arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_99c010cf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_99c010cf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,42 +83,42 @@ public sealed unsafe partial class SliderControl : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5faac6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9b0d9b2f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9b0d9b2f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6671e6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c6f85828((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c6f85828((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka37abf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c941fd8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c941fd8b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb0e775_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8f03fe82((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8f03fe82((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc29b0a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_37634f0a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_37634f0a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf5463a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8f2f6090((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8f2f6090((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.SliderControl? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.SliderControl arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_52402be1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_52402be1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -134,7 +134,7 @@ public sealed unsafe partial class SliderControl : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8a71050d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8a71050d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

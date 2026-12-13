@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptScriptingEventHandler
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.BeforeWatchdogTerminateEvent beforeWatchdogTerminateEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d954648f((void*)__hosihikari_shim_handle, (void*)beforeWatchdogTerminateEvent.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d954648f((void*)__hosihikari_shim_handle, (void*)beforeWatchdogTerminateEvent.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class ScriptScriptingEventHandler
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleShutdownEvent moduleShutdownEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3750fc8f((void*)__hosihikari_shim_handle, (void*)moduleShutdownEvent.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3750fc8f((void*)__hosihikari_shim_handle, (void*)moduleShutdownEvent.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptScriptingEventHandler
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleStartupEvent moduleStartupEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_26b66fce((void*)__hosihikari_shim_handle, (void*)moduleStartupEvent.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_26b66fce((void*)__hosihikari_shim_handle, (void*)moduleStartupEvent.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

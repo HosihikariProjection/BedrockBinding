@@ -42,7 +42,7 @@ public sealed unsafe partial class EncoderSpecificSettings : global::System.IDis
 
     public static EncoderSpecificSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.EncoderSpecificSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b9f9fefa((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b9f9fefa((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,17 +54,17 @@ public sealed unsafe partial class EncoderSpecificSettings : global::System.IDis
 
     public void FillVideoCodecAv1(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecAV1? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_9ccfc318((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_9ccfc318((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public void FillVideoCodecVp8(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecVP8? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_b0df3c8f((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_b0df3c8f((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public void FillVideoCodecVp9(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecVP9? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_c58a4b67((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_c58a4b67((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
 
@@ -74,7 +74,7 @@ public sealed unsafe partial class EncoderSpecificSettings : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_2464fd72((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_2464fd72((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

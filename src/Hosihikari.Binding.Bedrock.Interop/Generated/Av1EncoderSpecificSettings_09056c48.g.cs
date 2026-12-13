@@ -42,7 +42,7 @@ public sealed unsafe partial class Av1EncoderSpecificSettings : global::System.I
 
     public static Av1EncoderSpecificSettings? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_9961765a();
+        var handle = NativeMethods.TablePtr->C6.hs_create_9961765a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class Av1EncoderSpecificSettings : global::System.I
 
     public static Av1EncoderSpecificSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Av1EncoderSpecificSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d608e848((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d608e848((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,18 +66,18 @@ public sealed unsafe partial class Av1EncoderSpecificSettings : global::System.I
 
     public void FillVideoCodecAv1(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecAV1? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_f4251b22((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_f4251b22((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5fd9b0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f7b7460f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f7b7460f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Av1EncoderSpecificSettings? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Av1EncoderSpecificSettings arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_35368bf7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_35368bf7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class Av1EncoderSpecificSettings : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_09056c48((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_09056c48((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

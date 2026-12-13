@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptSecretString : global::System.IDisposab
 
     public static ScriptSecretString? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d38cd4cb();
+        var handle = NativeMethods.TablePtr->C4.hs_create_d38cd4cb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,12 +71,12 @@ public sealed unsafe partial class ScriptSecretString : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka4633b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7905fbb4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7905fbb4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleServerAdmin.ScriptSecretString? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleServerAdmin.ScriptSecretString arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4a5ef621((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4a5ef621((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,7 +92,7 @@ public sealed unsafe partial class ScriptSecretString : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7ea94c54((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7ea94c54((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

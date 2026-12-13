@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptPackConfiguration : global::System.IDis
 
     public static ScriptPackConfiguration? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6375b2e4();
+        var handle = NativeMethods.TablePtr->C4.hs_create_6375b2e4();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class ScriptPackConfiguration : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackPermisions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8333cde7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8333cde7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackSecrets_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7bbe5819((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7bbe5819((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackVariables_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6e3f08c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6e3f08c3((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptPackConfiguration? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptPackConfiguration arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_aba37ae4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_aba37ae4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class ScriptPackConfiguration : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_981b9feb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_981b9feb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -77,18 +77,18 @@ public sealed unsafe partial class EncryptionRequest : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfc44d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_a41e26d8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_a41e26d8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfec9d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_03ddab91((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_03ddab91((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.EncryptionRequest? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.EncryptionRequest arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_0e63c2dc((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0e63c2dc((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

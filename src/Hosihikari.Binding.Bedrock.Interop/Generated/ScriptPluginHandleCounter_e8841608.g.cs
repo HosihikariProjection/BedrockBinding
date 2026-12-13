@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptPluginHandleCounter : global::System.ID
 
     public static ScriptPluginHandleCounter? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e2aaa9bd();
+        var handle = NativeMethods.TablePtr->C4.hs_create_e2aaa9bd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class ScriptPluginHandleCounter : global::System.ID
 
     public static ScriptPluginHandleCounter? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptPluginHandleCounter arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ec509dba((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ec509dba((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,34 +87,34 @@ public sealed unsafe partial class ScriptPluginHandleCounter : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb0d518_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_20691bbb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_20691bbb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbc6a55_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_96fa36fc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_96fa36fc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc4a47b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ea215e40((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ea215e40((void*)__hosihikari_shim_handle);
     }
 
     public void onDestroyObject(global::Hosihikari.Binding.Bedrock.Interop.Scripting.LifetimeRegistry arg0, global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle arg1, nint type, uint size)
     {
-        NativeMethods.TablePtr->C3.hs_method_6070091f((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)type, size);
+        NativeMethods.TablePtr->C4.hs_method_6070091f((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)type, size);
     }
 
     public void onMakeObject(global::Hosihikari.Binding.Bedrock.Interop.Scripting.LifetimeRegistry arg0, global::Hosihikari.Binding.Bedrock.Interop.Scripting.ObjectHandle arg1, nint type, uint size)
     {
-        NativeMethods.TablePtr->C3.hs_method_cf094f69((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)type, size);
+        NativeMethods.TablePtr->C4.hs_method_cf094f69((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)type, size);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptPluginHandleCounter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptPluginHandleCounter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_11c9aaf8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_11c9aaf8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -130,7 +130,7 @@ public sealed unsafe partial class ScriptPluginHandleCounter : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e8841608((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e8841608((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

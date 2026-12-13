@@ -42,12 +42,12 @@ public sealed unsafe partial class Vp8EncoderSpecificSettings : global::System.I
 
     public void FillVideoCodecVp8(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecVP8? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_895fc29b((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_895fc29b((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public static Vp8EncoderSpecificSettings? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_191dee3f();
+        var handle = NativeMethods.TablePtr->C6.hs_create_191dee3f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class Vp8EncoderSpecificSettings : global::System.I
 
     public static Vp8EncoderSpecificSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Vp8EncoderSpecificSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_66365f46((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_66365f46((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,12 +72,12 @@ public sealed unsafe partial class Vp8EncoderSpecificSettings : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaeb698_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0b90e62c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0b90e62c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Vp8EncoderSpecificSettings? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Vp8EncoderSpecificSettings arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2bbe01a9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2bbe01a9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class Vp8EncoderSpecificSettings : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_8b222430((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_8b222430((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

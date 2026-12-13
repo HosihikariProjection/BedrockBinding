@@ -43,7 +43,7 @@ public sealed unsafe partial class ScriptPackConfigurationManager : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8be3c735((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8be3c735((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class ScriptPackConfigurationManager : global::Syst
 
     public static ScriptPackConfigurationManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8b485f36();
+        var handle = NativeMethods.TablePtr->C4.hs_create_8b485f36();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,42 +93,42 @@ public sealed unsafe partial class ScriptPackConfigurationManager : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mCommandsRegistryConfiguration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1dfc9838((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1dfc9838((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mConfigDirectory_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_00f74a9c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_00f74a9c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDefaultPackConfiguration_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_14545219((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_14545219((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPackConfigurations_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_53aa5652((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_53aa5652((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSentryMaxEventsPerWindow_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c2dd1ed9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c2dd1ed9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSentryRateLimitWindow_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9f1e7f09((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9f1e7f09((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptPackConfigurationManager? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptPackConfigurationManager arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1443ea69((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1443ea69((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -144,7 +144,7 @@ public sealed unsafe partial class ScriptPackConfigurationManager : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_400caf1e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_400caf1e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

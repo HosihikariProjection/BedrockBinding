@@ -42,7 +42,7 @@ public sealed unsafe partial class Warning : global::System.IDisposable
 
     public static Warning? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptPluginResult_Nested.Warning arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_647da852((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_647da852((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class Warning : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint message_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_86643df0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_86643df0((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class Warning : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2fae3f85((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2fae3f85((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

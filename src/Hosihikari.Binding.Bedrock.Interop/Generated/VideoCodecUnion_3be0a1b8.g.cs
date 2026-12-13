@@ -43,25 +43,25 @@ public sealed unsafe partial class VideoCodecUnion : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk12d633_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7ea71669((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7ea71669((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk21df80_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fe2653d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fe2653d2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2b9688_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_17eb7155((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_17eb7155((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc2ebd8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_79091197((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_79091197((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -70,7 +70,7 @@ public sealed unsafe partial class VideoCodecUnion : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_3be0a1b8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_3be0a1b8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

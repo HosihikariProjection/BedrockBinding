@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptServerVariables : global::System.IDispo
 
     public static ScriptServerVariables? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b7243c16();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b7243c16();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptServerVariables : global::System.IDispo
 
     public static ScriptServerVariables? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleServerAdmin.ScriptServerVariables arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_307c722c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_307c722c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,18 +79,18 @@ public sealed unsafe partial class ScriptServerVariables : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkacdc32_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0459625b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0459625b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf89f71_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d1f3de51((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d1f3de51((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleServerAdmin.ScriptServerVariables? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleServerAdmin.ScriptServerVariables arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_00e09114((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_00e09114((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class ScriptServerVariables : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_09a982ad((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_09a982ad((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

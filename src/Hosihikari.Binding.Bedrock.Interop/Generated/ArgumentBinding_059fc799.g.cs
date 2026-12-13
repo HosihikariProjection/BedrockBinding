@@ -46,7 +46,7 @@ public sealed unsafe partial class ArgumentBinding : global::System.IDisposable
 
     public static ArgumentBinding? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d9f2fa04();
+        var handle = NativeMethods.TablePtr->C4.hs_create_d9f2fa04();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ArgumentBinding : global::System.IDisposable
 
     public static ArgumentBinding? Create(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ArgumentBinding arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d75cbead((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d75cbead((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class ArgumentBinding : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3a8eaa_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6257ff32((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6257ff32((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9a9c1d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4ed92157((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4ed92157((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb650d4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dff3a3c0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dff3a3c0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Scripting.ArgumentBinding? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ArgumentBinding arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_033aa393((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_033aa393((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class ArgumentBinding : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_059fc799((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_059fc799((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

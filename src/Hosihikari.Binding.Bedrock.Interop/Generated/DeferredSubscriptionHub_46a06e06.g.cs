@@ -70,9 +70,9 @@ public sealed unsafe partial class DeferredSubscriptionHub : global::System.IDis
         return NativeMethods.TablePtr->C0.hs_method_f51492ea((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public ulong erase(nint subscription)
+    public ulong erase(global::Hosihikari.Binding.Bedrock.Interop.Bedrock.PubSub.RawSubscription subscription)
     {
-        return NativeMethods.TablePtr->C0.hs_method_a3e20edc((void*)__hosihikari_shim_handle, (void*)subscription);
+        return NativeMethods.TablePtr->C0.hs_method_a3e20edc((void*)__hosihikari_shim_handle, (void*)subscription.Handle);
     }
 
     public void flushPendingEvents()

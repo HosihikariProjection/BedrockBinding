@@ -42,12 +42,12 @@ public sealed unsafe partial class VideoFecGenerator : global::System.IDisposabl
 
     public void AddPacketAndGenerateFec(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketToSend packet)
     {
-        NativeMethods.TablePtr->C5.hs_method_3497e8fa((void*)__hosihikari_shim_handle, (void*)packet.Handle);
+        NativeMethods.TablePtr->C6.hs_method_3497e8fa((void*)__hosihikari_shim_handle, (void*)packet.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataRate? CurrentFecRate()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_839468b5((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_839468b5((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class VideoFecGenerator : global::System.IDisposabl
     public uint? FecSsrc()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_534a4810((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_534a4810((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (uint?)null;
     }
 
@@ -69,13 +69,13 @@ public sealed unsafe partial class VideoFecGenerator : global::System.IDisposabl
 
     public int GetFecType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_5bd4cd63((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_5bd4cd63((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpState? GetRtpState()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4770a252((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_4770a252((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,17 +86,17 @@ public sealed unsafe partial class VideoFecGenerator : global::System.IDisposabl
 
     public ulong MaxPacketOverhead()
     {
-        return NativeMethods.TablePtr->C5.hs_method_7c2ba2e2((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_7c2ba2e2((void*)__hosihikari_shim_handle);
     }
 
     public void SetProtectionParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.FecProtectionParams delta_params, global::Hosihikari.Binding.Bedrock.Interop.webrtc.FecProtectionParams key_params)
     {
-        NativeMethods.TablePtr->C5.hs_method_098bf7ef((void*)__hosihikari_shim_handle, (void*)delta_params.Handle, (void*)key_params.Handle);
+        NativeMethods.TablePtr->C6.hs_method_098bf7ef((void*)__hosihikari_shim_handle, (void*)delta_params.Handle, (void*)key_params.Handle);
     }
 
     public static VideoFecGenerator? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoFecGenerator arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_c1a6a31f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_c1a6a31f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -113,7 +113,7 @@ public sealed unsafe partial class VideoFecGenerator : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_13274066((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_13274066((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

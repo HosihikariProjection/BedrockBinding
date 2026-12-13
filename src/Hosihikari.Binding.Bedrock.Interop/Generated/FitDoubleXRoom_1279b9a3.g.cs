@@ -50,7 +50,7 @@ public sealed unsafe partial class FitDoubleXRoom : global::System.IDisposable
 
     public static FitDoubleXRoom? Create(global::Hosihikari.Binding.Bedrock.Interop.FitDoubleXRoom arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_86e7129e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_86e7129e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class FitDoubleXRoom : global::System.IDisposable
 
     public bool fits(global::Hosihikari.Binding.Bedrock.Interop.RoomDefinition definition)
     {
-        return NativeMethods.TablePtr->C1.hs_method_c0abdfd8((void*)__hosihikari_shim_handle, (void*)definition.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_c0abdfd8((void*)__hosihikari_shim_handle, (void*)definition.Handle) != 0;
     }
 
 
@@ -76,7 +76,7 @@ public sealed unsafe partial class FitDoubleXRoom : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_1279b9a3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_1279b9a3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

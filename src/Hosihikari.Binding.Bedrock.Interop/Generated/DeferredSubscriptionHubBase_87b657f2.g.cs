@@ -107,9 +107,9 @@ public sealed unsafe partial class DeferredSubscriptionHubBase : global::System.
         return NativeMethods.TablePtr->C0.hs_method_3ef1b3de((void*)__hosihikari_shim_handle) != 0;
     }
 
-    public ulong erase(nint subscription)
+    public ulong erase(global::Hosihikari.Binding.Bedrock.Interop.Bedrock.PubSub.RawSubscription subscription)
     {
-        return NativeMethods.TablePtr->C0.hs_method_08b438ad((void*)__hosihikari_shim_handle, (void*)subscription);
+        return NativeMethods.TablePtr->C0.hs_method_08b438ad((void*)__hosihikari_shim_handle, (void*)subscription.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.

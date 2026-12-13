@@ -42,7 +42,7 @@ public sealed unsafe partial class IconData : global::System.IDisposable
 
     public static IconData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_08c6c413();
+        var handle = NativeMethods.TablePtr->C4.hs_create_08c6c413();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IconData : global::System.IDisposable
 
     public static IconData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ScriptModalFormData_Nested.IconData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_76971a1a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_76971a1a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class IconData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk307e5b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_35f2378b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_35f2378b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcc4970_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_730e260c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_730e260c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ScriptModalFormData_Nested.IconData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ScriptModalFormData_Nested.IconData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3c00854b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3c00854b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class IconData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_bdda73e6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_bdda73e6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

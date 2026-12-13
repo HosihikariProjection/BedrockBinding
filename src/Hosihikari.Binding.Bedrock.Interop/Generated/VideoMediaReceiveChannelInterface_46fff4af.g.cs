@@ -42,17 +42,17 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
 
     public bool AddDefaultRecvStreamForTesting(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamParams arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_6cc6f06a((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_6cc6f06a((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     public void ClearRecordableEncodedFrameCallback(uint arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_0985a073((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_0985a073((void*)__hosihikari_shim_handle, arg0);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetDefaultRtpReceiveParameters()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4555fae2((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_4555fae2((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetRtpReceiverParameters(uint arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0ccb235b((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0ccb235b((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[] GetSources(uint arg0)
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_97a277cd((void*)__hosihikari_shim_handle, arg0);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_97a277cd((void*)__hosihikari_shim_handle, arg0);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -86,22 +86,22 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
 
     public bool GetStats(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveInfo? arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_ff58e13d((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_ff58e13d((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0)) != 0;
     }
 
     public void RequestRecvKeyFrame(uint arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_a05ad396((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_a05ad396((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void SetDefaultSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_92d1df08((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_92d1df08((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public void SetReceive(bool arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_728dbae5((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_728dbae5((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void SetReceiverFeedbackParameters(bool arg0, bool arg1, int arg2, int? arg3)
@@ -142,7 +142,7 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_46fff4af((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_46fff4af((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
