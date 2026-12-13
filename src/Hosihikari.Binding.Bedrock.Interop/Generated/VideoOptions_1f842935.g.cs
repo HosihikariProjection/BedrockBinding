@@ -54,7 +54,7 @@ public sealed unsafe partial class VideoOptions : global::System.IDisposable
 
     public static VideoOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d09d3c52((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d09d3c52((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class VideoOptions : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk27498b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8df8188a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8df8188a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk77a831_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d83dec49((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d83dec49((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk941d80_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0ae541f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0ae541f2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke80c5c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8ee01090((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8ee01090((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoOptions? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoOptions arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_09fda547((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_09fda547((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class VideoOptions : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_1f842935((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_1f842935((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

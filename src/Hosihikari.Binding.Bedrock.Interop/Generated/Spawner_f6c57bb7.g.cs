@@ -111,7 +111,7 @@ public sealed unsafe partial class Spawner : global::System.IDisposable
         return NativeMethods.TablePtr->C4.hs_method_fe5dd91c((void*)region.Handle, (void*)pos.Handle, materialToSpawnIn ?? default(byte), spawnBlockRequirements, materialToSpawnIn.HasValue) != 0;
     }
 
-    public nint? getEntityTypeCache()
+    public global::Hosihikari.Binding.Bedrock.Interop.br.spawn.EntityTypeCache? getEntityTypeCache()
     {
         var __hs_handle = NativeMethods.TablePtr->C4.hs_method_dc60974a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -119,7 +119,7 @@ public sealed unsafe partial class Spawner : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.br.spawn.EntityTypeCache((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SpawnGroupRegistry? getSpawnGroupRegistry()
@@ -133,7 +133,7 @@ public sealed unsafe partial class Spawner : global::System.IDisposable
         return new global::Hosihikari.Binding.Bedrock.Interop.SpawnGroupRegistry((nint)__hs_handle, false);
     }
 
-    public nint? getSpawnPlacements()
+    public global::Hosihikari.Binding.Bedrock.Interop.br.spawn.SpawnPlacements? getSpawnPlacements()
     {
         var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8edb0f9c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
@@ -141,7 +141,7 @@ public sealed unsafe partial class Spawner : global::System.IDisposable
             NativeMethods.GetLastError();
             return null;
         }
-        return (nint)__hs_handle;
+        return new global::Hosihikari.Binding.Bedrock.Interop.br.spawn.SpawnPlacements((nint)__hs_handle, false);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ActorSpawnRuleGroup? getSpawnRules()

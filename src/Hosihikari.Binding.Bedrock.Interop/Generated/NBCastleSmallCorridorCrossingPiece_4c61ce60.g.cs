@@ -93,20 +93,20 @@ public sealed unsafe partial class NBCastleSmallCorridorCrossingPiece : global::
 
     public int mGenDepth
     {
-        get => NativeMethods.TablePtr->C2.hs_get_5b9017cf((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_5b9017cf((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_5b9017cf((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_5b9017cf((void*)__hosihikari_shim_handle, value);
     }
 
     public int mOrientation
     {
-        get => NativeMethods.TablePtr->C2.hs_get_63fb96ea((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_63fb96ea((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_63fb96ea((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_63fb96ea((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTerrainAdjustmentToken_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a2dff858((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a2dff858((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()

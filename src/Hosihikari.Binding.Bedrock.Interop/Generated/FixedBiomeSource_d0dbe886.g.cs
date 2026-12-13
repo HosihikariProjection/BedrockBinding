@@ -42,7 +42,7 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Biome? __getBiome(global::Hosihikari.Binding.Bedrock.Interop.GetBiomeOptions arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_8beafcf3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_8beafcf3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -57,12 +57,12 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public void _fillBiomes(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk, global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache? chunkLocalNoiseCache)
     {
-        NativeMethods.TablePtr->C1.hs_method_57d76bda((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle, (void*)(chunkLocalNoiseCache?.Handle ?? 0));
+        NativeMethods.TablePtr->C2.hs_method_57d76bda((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle, (void*)(chunkLocalNoiseCache?.Handle ?? 0));
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeArea? _getBiomeArea(global::Hosihikari.Binding.Bedrock.Interop.BoundingBox area, uint scale)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3af55f12((void*)__hosihikari_shim_handle, (void*)area.Handle, scale);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3af55f12((void*)__hosihikari_shim_handle, (void*)area.Handle, scale);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,7 +73,7 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeArea? _getBiomeArea(global::Hosihikari.Binding.Bedrock.Interop.BoundingBox area, uint scale, global::Hosihikari.Binding.Bedrock.Interop.GetBiomeOptions getBiomeOptions)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_382aa506((void*)__hosihikari_shim_handle, (void*)area.Handle, scale, (void*)getBiomeOptions.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_382aa506((void*)__hosihikari_shim_handle, (void*)area.Handle, scale, (void*)getBiomeOptions.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,17 +84,17 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public int _getType()
     {
-        return NativeMethods.TablePtr->C1.hs_method_7ac7443b((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_7ac7443b((void*)__hosihikari_shim_handle);
     }
 
     public bool _hasBiomeById(global::Hosihikari.Binding.Bedrock.Interop.BiomeIdType id)
     {
-        return NativeMethods.TablePtr->C1.hs_method_3dce249c((void*)__hosihikari_shim_handle, (void*)id.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_3dce249c((void*)__hosihikari_shim_handle, (void*)id.Handle) != 0;
     }
 
     public bool _hasBiomeByNameHash(global::Hosihikari.Binding.Bedrock.Interop.BiomeHashType hash)
     {
-        return NativeMethods.TablePtr->C1.hs_method_54de7807((void*)__hosihikari_shim_handle, (void*)hash.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_54de7807((void*)__hosihikari_shim_handle, (void*)hash.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -103,7 +103,7 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public static FixedBiomeSource? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_0d9011f8();
+        var handle = NativeMethods.TablePtr->C2.hs_create_0d9011f8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public static FixedBiomeSource? Create(global::Hosihikari.Binding.Bedrock.Interop.Biome biome)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_dda5a203((void*)biome.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_dda5a203((void*)biome.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -127,7 +127,7 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public static FixedBiomeSource? Create(global::Hosihikari.Binding.Bedrock.Interop.FixedBiomeSource arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_538becf6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_538becf6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -139,7 +139,7 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Biome? _getBiome(global::Hosihikari.Binding.Bedrock.Interop.GetBiomeOptions arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_4129ad83((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4129ad83((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -154,12 +154,12 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public void fillBiomes(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk levelChunk, global::Hosihikari.Binding.Bedrock.Interop.ChunkLocalNoiseCache? chunkLocalNoiseCache)
     {
-        NativeMethods.TablePtr->C1.hs_method_d9c2234a((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle, (void*)(chunkLocalNoiseCache?.Handle ?? 0));
+        NativeMethods.TablePtr->C2.hs_method_d9c2234a((void*)__hosihikari_shim_handle, (void*)levelChunk.Handle, (void*)(chunkLocalNoiseCache?.Handle ?? 0));
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeArea? getBiomeArea(global::Hosihikari.Binding.Bedrock.Interop.BoundingBox area, uint scale)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ca42389e((void*)__hosihikari_shim_handle, (void*)area.Handle, scale);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ca42389e((void*)__hosihikari_shim_handle, (void*)area.Handle, scale);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -170,7 +170,7 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.BiomeArea? getBiomeArea(global::Hosihikari.Binding.Bedrock.Interop.BoundingBox area, uint scale, global::Hosihikari.Binding.Bedrock.Interop.GetBiomeOptions getBiomeOptions)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0a404df1((void*)__hosihikari_shim_handle, (void*)area.Handle, scale, (void*)getBiomeOptions.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0a404df1((void*)__hosihikari_shim_handle, (void*)area.Handle, scale, (void*)getBiomeOptions.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -181,28 +181,28 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
 
     public int getType()
     {
-        return NativeMethods.TablePtr->C1.hs_method_acc3457b((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_acc3457b((void*)__hosihikari_shim_handle);
     }
 
     public bool hasBiomeById(global::Hosihikari.Binding.Bedrock.Interop.BiomeIdType id)
     {
-        return NativeMethods.TablePtr->C1.hs_method_b225c40e((void*)__hosihikari_shim_handle, (void*)id.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_b225c40e((void*)__hosihikari_shim_handle, (void*)id.Handle) != 0;
     }
 
     public bool hasBiomeByNameHash(global::Hosihikari.Binding.Bedrock.Interop.BiomeHashType hash)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5a201b2d((void*)__hosihikari_shim_handle, (void*)hash.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5a201b2d((void*)__hosihikari_shim_handle, (void*)hash.Handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFixedBiome_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_0f6ad4d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_0f6ad4d1((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FixedBiomeSource? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FixedBiomeSource arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_0e956e05((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0e956e05((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -218,7 +218,7 @@ public sealed unsafe partial class FixedBiomeSource : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_d0dbe886((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_d0dbe886((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -63,18 +63,18 @@ public sealed unsafe partial class VideoMediaReceiveInfo : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk22fb3b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1c6cd1c0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1c6cd1c0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk880087_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0d217d37((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0d217d37((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bbfbabc8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_bbfbabc8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class VideoMediaReceiveInfo : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_bf45c08d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_bf45c08d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

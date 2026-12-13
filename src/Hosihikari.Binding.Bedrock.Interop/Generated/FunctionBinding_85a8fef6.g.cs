@@ -50,7 +50,7 @@ public sealed unsafe partial class FunctionBinding : global::System.IDisposable
 
     public static FunctionBinding? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3869f1bb();
+        var handle = NativeMethods.TablePtr->C4.hs_create_3869f1bb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,25 +67,25 @@ public sealed unsafe partial class FunctionBinding : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk245df8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0b2d0eb3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0b2d0eb3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5d6400_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f91a2ddb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f91a2ddb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk76729b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e1f8a60c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e1f8a60c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka16366_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6c0ded98((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6c0ded98((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -96,7 +96,7 @@ public sealed unsafe partial class FunctionBinding : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1ec4ac_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eb4fd34a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eb4fd34a((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -105,7 +105,7 @@ public sealed unsafe partial class FunctionBinding : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_85a8fef6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_85a8fef6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

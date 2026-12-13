@@ -106,12 +106,12 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
 
     public void SetReceiverFeedbackParameters(bool arg0, bool arg1, int arg2, int? arg3)
     {
-        NativeMethods.TablePtr->C5.hs_method_5c2e8248((void*)__hosihikari_shim_handle, arg0, arg1, arg2, arg3 ?? default(int), arg3.HasValue);
+        NativeMethods.TablePtr->C6.hs_method_5c2e8248((void*)__hosihikari_shim_handle, arg0, arg1, arg2, arg3 ?? default(int), arg3.HasValue);
     }
 
     public bool SetReceiverParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoReceiverParameters arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_25854922((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_25854922((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -120,12 +120,12 @@ public sealed unsafe partial class VideoMediaReceiveChannelInterface : global::S
 
     public bool SetSink(uint arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoSinkInterface_webrtc__VideoFrame_? arg1)
     {
-        return NativeMethods.TablePtr->C5.hs_method_b99c36e7((void*)__hosihikari_shim_handle, arg0, (void*)(arg1?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_b99c36e7((void*)__hosihikari_shim_handle, arg0, (void*)(arg1?.Handle ?? 0)) != 0;
     }
 
     public static VideoMediaReceiveChannelInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveChannelInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_31ea9c41((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_31ea9c41((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
