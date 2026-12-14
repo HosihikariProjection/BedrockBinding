@@ -132,7 +132,7 @@ public sealed unsafe partial class TurnEntry : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TurnEntry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TurnEntry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d0b7ce1d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d0b7ce1d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
