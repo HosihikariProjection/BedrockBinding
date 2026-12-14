@@ -271,7 +271,7 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VoiceChannel? AsVoiceChannel()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_fd511c6b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_fd511c6b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -298,7 +298,7 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
         {
             try
             {
-                return NativeMethods.TablePtr->C5.hs_method_2afded5f((void*)__hosihikari_shim_handle, (void*)(content?.Handle ?? 0), type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C6.hs_method_2afded5f((void*)__hosihikari_shim_handle, (void*)(content?.Handle ?? 0), type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -325,7 +325,7 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
         {
             try
             {
-                return NativeMethods.TablePtr->C5.hs_method_29ba74f8((void*)__hosihikari_shim_handle, (void*)(content?.Handle ?? 0), type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C6.hs_method_29ba74f8((void*)__hosihikari_shim_handle, (void*)(content?.Handle ?? 0), type, __hs_stringData2, (nuint)__hs_stringByteCount2, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -336,12 +336,12 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
 
     public void UpdateMediaSendRecvState_w()
     {
-        NativeMethods.TablePtr->C5.hs_method_ebcf1d37((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_ebcf1d37((void*)__hosihikari_shim_handle);
     }
 
     public static VideoChannel? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_4174d596();
+        var handle = NativeMethods.TablePtr->C6.hs_create_4174d596();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -353,7 +353,7 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
 
     public static VideoChannel? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoChannel arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a0f1cdb4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a0f1cdb4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -370,18 +370,18 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1c577d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5f80b16b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5f80b16b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf336ba_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9a319fce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9a319fce((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveChannelInterface? media_receive_channel()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f7f4648f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_f7f4648f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -392,7 +392,7 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaSendChannelInterface? media_send_channel()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d6ac3480((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d6ac3480((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -403,12 +403,12 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
 
     public int media_type()
     {
-        return NativeMethods.TablePtr->C5.hs_method_fd329e11((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_fd329e11((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoChannel? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoChannel arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f230f16e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_f230f16e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -419,7 +419,7 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaReceiveChannelInterface? video_media_receive_channel()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d69ec244((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d69ec244((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -430,7 +430,7 @@ public sealed unsafe partial class VideoChannel : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoMediaSendChannelInterface? video_media_send_channel()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_da9dad41((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_da9dad41((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
