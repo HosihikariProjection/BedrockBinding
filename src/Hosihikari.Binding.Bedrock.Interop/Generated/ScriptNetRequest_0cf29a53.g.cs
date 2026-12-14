@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptNetRequest : global::System.IDisposable
 
     public static ScriptNetRequest? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3b7c85ad();
+        var handle = NativeMethods.TablePtr->C4.hs_create_3b7c85ad();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptNetRequest : global::System.IDisposable
 
     public static ScriptNetRequest? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetRequest arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_445b6d97((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_445b6d97((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,36 +71,36 @@ public sealed unsafe partial class ScriptNetRequest : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4b319b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_305c8df3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_305c8df3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5227c1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c0b5bff0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c0b5bff0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5b8bc6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_785a9f17((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_785a9f17((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk807e94_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bbadb19e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bbadb19e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke5dba2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_735bf655((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_735bf655((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetRequest? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetRequest arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8897cc80((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8897cc80((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class ScriptNetRequest : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0cf29a53((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0cf29a53((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ValueParams : global::System.IDisposable
 
     public static ValueParams? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ValueParams arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e0a0fa8b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e0a0fa8b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,44 +54,44 @@ public sealed unsafe partial class ValueParams : global::System.IDisposable
 
     public bool boolVal
     {
-        get => NativeMethods.TablePtr->C3.hs_get_39b92ed9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_39b92ed9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_39b92ed9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_39b92ed9((void*)__hosihikari_shim_handle, value);
     }
 
     public float floatVal
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4fa65e76((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_4fa65e76((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4fa65e76((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_4fa65e76((void*)__hosihikari_shim_handle, value);
     }
 
     public int intVal
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3ee349ca((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_3ee349ca((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_3ee349ca((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_3ee349ca((void*)__hosihikari_shim_handle, value);
     }
 
     public bool isBool
     {
-        get => NativeMethods.TablePtr->C3.hs_get_f5bcc1cc((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_f5bcc1cc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_f5bcc1cc((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_f5bcc1cc((void*)__hosihikari_shim_handle, value);
     }
 
     public bool isFloat
     {
-        get => NativeMethods.TablePtr->C3.hs_get_28031d68((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_28031d68((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_28031d68((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_28031d68((void*)__hosihikari_shim_handle, value);
     }
 
     public bool isNumber
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c5d67b0d((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_c5d67b0d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c5d67b0d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_c5d67b0d((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint stringVal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bcef0c50((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bcef0c50((void*)__hosihikari_shim_handle);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class ValueParams : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9a991173((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9a991173((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

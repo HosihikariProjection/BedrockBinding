@@ -42,7 +42,7 @@ public sealed unsafe partial class UntypedFunction : global::System.IDisposable
 
     public static UntypedFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5322f89c();
+        var handle = NativeMethods.TablePtr->C6.hs_create_5322f89c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class UntypedFunction : global::System.IDisposable
 
     public static UntypedFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UntypedFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_12ce1492((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_12ce1492((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class UntypedFunction : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk162c30_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c1046426((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c1046426((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5b4e9b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5019fb7b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5019fb7b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfa7cce_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_48d7c650((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_48d7c650((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.UntypedFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UntypedFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_54b5f681((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_54b5f681((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class UntypedFunction : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a8fbebcf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a8fbebcf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

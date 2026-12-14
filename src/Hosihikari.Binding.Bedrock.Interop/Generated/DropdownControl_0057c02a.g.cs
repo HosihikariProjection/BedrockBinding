@@ -50,7 +50,7 @@ public sealed unsafe partial class DropdownControl : global::System.IDisposable
 
     public static DropdownControl? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_73d73876();
+        var handle = NativeMethods.TablePtr->C4.hs_create_73d73876();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class DropdownControl : global::System.IDisposable
 
     public static DropdownControl? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.DropdownControl arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2cdc5fef((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2cdc5fef((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,30 +83,30 @@ public sealed unsafe partial class DropdownControl : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2a4364_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_891e8ce7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_891e8ce7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk516966_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2cacbd3f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2cacbd3f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk59ecce_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f836590d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f836590d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk608e4e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eb315e3f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eb315e3f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.DropdownControl? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.DropdownControl arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1babe505((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1babe505((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class DropdownControl : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0057c02a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0057c02a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

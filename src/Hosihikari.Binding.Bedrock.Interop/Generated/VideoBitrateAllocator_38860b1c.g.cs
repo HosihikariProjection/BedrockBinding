@@ -42,7 +42,7 @@ public sealed unsafe partial class VideoBitrateAllocator : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocation? Allocate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocationParameters arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5ed244f2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_5ed244f2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class VideoBitrateAllocator : global::System.IDispo
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocation? GetAllocation(uint arg0, uint arg1)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0eb82538((void*)__hosihikari_shim_handle, arg0, arg1);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0eb82538((void*)__hosihikari_shim_handle, arg0, arg1);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,12 +64,12 @@ public sealed unsafe partial class VideoBitrateAllocator : global::System.IDispo
 
     public void SetLegacyConferenceMode(bool arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_5fb56e7e((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_5fb56e7e((void*)__hosihikari_shim_handle, arg0);
     }
 
     public static VideoBitrateAllocator? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocator arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_ff701202((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_ff701202((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class VideoBitrateAllocator : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_38860b1c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_38860b1c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

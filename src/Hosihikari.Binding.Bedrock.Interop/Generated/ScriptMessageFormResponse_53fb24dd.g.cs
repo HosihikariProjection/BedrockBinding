@@ -43,7 +43,7 @@ public sealed unsafe partial class ScriptMessageFormResponse : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk743ef7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a601da9f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a601da9f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
@@ -103,7 +103,7 @@ public sealed unsafe partial class ScriptMessageFormResponse : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_53fb24dd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_53fb24dd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

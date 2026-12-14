@@ -42,7 +42,7 @@ public sealed unsafe partial class NontrivialUntypedFunctionArgs : global::Syste
 
     public static NontrivialUntypedFunctionArgs? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_e321974a();
+        var handle = NativeMethods.TablePtr->C6.hs_create_e321974a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NontrivialUntypedFunctionArgs : global::Syste
 
     public static NontrivialUntypedFunctionArgs? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UntypedFunction_Nested.NontrivialUntypedFunctionArgs arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5637d1b7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_5637d1b7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class NontrivialUntypedFunctionArgs : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5a11a4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_66fb608a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_66fb608a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk70eaf6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f60661df((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f60661df((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke220ec_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fae04055((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fae04055((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.UntypedFunction_Nested.NontrivialUntypedFunctionArgs? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UntypedFunction_Nested.NontrivialUntypedFunctionArgs arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2a0b8968((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2a0b8968((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class NontrivialUntypedFunctionArgs : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_435f573d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_435f573d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,13 +43,13 @@ public sealed unsafe partial class UlpfecHeaderReader : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8278b0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_517749e7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_517749e7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke75c8d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8dae2d9f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8dae2d9f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class UlpfecHeaderReader : global::System.IDisposab
 
     public bool ReadFecHeader(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ForwardErrorCorrection_Nested.ReceivedFecPacket? fec_packet)
     {
-        return NativeMethods.TablePtr->C5.hs_method_4f1988c5((void*)__hosihikari_shim_handle, (void*)(fec_packet?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_4f1988c5((void*)__hosihikari_shim_handle, (void*)(fec_packet?.Handle ?? 0)) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class UlpfecHeaderReader : global::System.IDisposab
 
     public static UlpfecHeaderReader? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UlpfecHeaderReader arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_74478304((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_74478304((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,7 +92,7 @@ public sealed unsafe partial class UlpfecHeaderReader : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_70a76502((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_70a76502((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

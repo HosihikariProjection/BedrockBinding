@@ -62,7 +62,7 @@ public sealed unsafe partial class UniqueStringGenerator : global::System.IDispo
 
     public static UniqueStringGenerator? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UniqueStringGenerator arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b83c3c14((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b83c3c14((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,12 +75,12 @@ public sealed unsafe partial class UniqueStringGenerator : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk61c5bf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b9c49b0e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b9c49b0e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.UniqueStringGenerator? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UniqueStringGenerator arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9fbf42e8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9fbf42e8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class UniqueStringGenerator : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_41e59380((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_41e59380((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

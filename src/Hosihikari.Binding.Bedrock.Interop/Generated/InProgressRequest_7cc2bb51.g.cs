@@ -42,7 +42,7 @@ public sealed unsafe partial class InProgressRequest : global::System.IDisposabl
 
     public static InProgressRequest? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_119f2a1a();
+        var handle = NativeMethods.TablePtr->C4.hs_create_119f2a1a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class InProgressRequest : global::System.IDisposabl
 
     public static InProgressRequest? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetPromiseTracker_Nested.InProgressRequest arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_576d24e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_576d24e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class InProgressRequest : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6af6af_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4e6a5cac((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4e6a5cac((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8292dc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_32aff3cf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_32aff3cf((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetPromiseTracker_Nested.InProgressRequest? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetPromiseTracker_Nested.InProgressRequest arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_25ce9ab8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_25ce9ab8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class InProgressRequest : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7cc2bb51((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7cc2bb51((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
