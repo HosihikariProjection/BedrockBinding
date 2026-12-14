@@ -84,7 +84,7 @@ public sealed unsafe partial class PacketTiming : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TrendlineEstimator_Nested.PacketTiming? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TrendlineEstimator_Nested.PacketTiming arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3db294ac((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_3db294ac((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

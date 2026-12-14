@@ -42,17 +42,17 @@ public sealed unsafe partial class TurnCustomizer : global::System.IDisposable
 
     public bool AllowChannelData(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PortInterface? arg0, nint arg1, ulong arg2, bool arg3)
     {
-        return NativeMethods.TablePtr->C5.hs_method_e025846d((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), (void*)arg1, arg2, arg3) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_e025846d((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), (void*)arg1, arg2, arg3) != 0;
     }
 
     public void MaybeModifyOutgoingStunMessage(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PortInterface? arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunMessage? arg1)
     {
-        NativeMethods.TablePtr->C5.hs_method_b1d72143((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), (void*)(arg1?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_b1d72143((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), (void*)(arg1?.Handle ?? 0));
     }
 
     public static TurnCustomizer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TurnCustomizer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1b7bc9be((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_1b7bc9be((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,7 +69,7 @@ public sealed unsafe partial class TurnCustomizer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_23cb2451((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_23cb2451((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
