@@ -106,6 +106,8 @@ if [ -n "$levilamina_root" ]; then
     defines+=(-DFMT_HEADER_ONLY)
     sources+=("$script_root/command_director.cpp")
 fi
+sources+=("$script_root/inline_hook.cpp")
+sources+=("$script_root/hook_bridge.cpp")
 
 mkdir -p "$(dirname "$output")"
 "$cxx" \
