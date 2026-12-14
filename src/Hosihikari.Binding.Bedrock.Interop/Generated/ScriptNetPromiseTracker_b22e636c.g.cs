@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptNetPromiseTracker : global::System.IDis
 
     public static ScriptNetPromiseTracker? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4c80755f();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4c80755f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptNetPromiseTracker : global::System.IDis
 
     public static ScriptNetPromiseTracker? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetPromiseTracker arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6bcbe4c8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6bcbe4c8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class ScriptNetPromiseTracker : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk50e0b3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_91d961f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_91d961f0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk77e70b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a63d594b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a63d594b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke5d2b6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1ba9252c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1ba9252c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetPromiseTracker? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetPromiseTracker arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_25a74e5e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_25a74e5e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class ScriptNetPromiseTracker : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b22e636c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b22e636c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

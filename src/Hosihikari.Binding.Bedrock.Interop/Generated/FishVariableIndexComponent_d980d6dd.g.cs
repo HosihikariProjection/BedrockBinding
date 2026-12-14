@@ -42,14 +42,14 @@ public sealed unsafe partial class FishVariableIndexComponent : global::System.I
 
     public ushort mAnimationAmount
     {
-        get => NativeMethods.TablePtr->C1.hs_get_93657162((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_93657162((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_93657162((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_93657162((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mAnimationAmountPrev
     {
-        get => NativeMethods.TablePtr->C1.hs_get_15c3dc63((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_15c3dc63((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_15c3dc63((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_15c3dc63((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class FishVariableIndexComponent : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_d980d6dd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_d980d6dd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptNetHeader : global::System.IDisposable
 
     public static ScriptNetHeader? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_748ff047();
+        var handle = NativeMethods.TablePtr->C4.hs_create_748ff047();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,13 +79,13 @@ public sealed unsafe partial class ScriptNetHeader : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcef7b0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_49b659ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_49b659ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkec2e98_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c2198f4a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c2198f4a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -94,7 +94,7 @@ public sealed unsafe partial class ScriptNetHeader : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetHeader? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftNet.ScriptNetHeader arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_c35c176e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_c35c176e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class ScriptNetHeader : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5200f1cf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5200f1cf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

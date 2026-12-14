@@ -42,7 +42,7 @@ public sealed unsafe partial class BaseScriptFormResponse : global::System.IDisp
 
     public static BaseScriptFormResponse? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_05d38fa8();
+        var handle = NativeMethods.TablePtr->C4.hs_create_05d38fa8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class BaseScriptFormResponse : global::System.IDisp
 
     public static BaseScriptFormResponse? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.BaseScriptFormResponse arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ed951b98((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ed951b98((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class BaseScriptFormResponse : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk743ef7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_31843a7d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_31843a7d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbe8f2e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0ff6ff18((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0ff6ff18((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.BaseScriptFormResponse? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.BaseScriptFormResponse arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3fb395af((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3fb395af((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class BaseScriptFormResponse : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9ef91261((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9ef91261((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

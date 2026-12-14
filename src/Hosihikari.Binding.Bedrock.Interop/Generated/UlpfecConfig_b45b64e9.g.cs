@@ -42,7 +42,7 @@ public sealed unsafe partial class UlpfecConfig : global::System.IDisposable
 
     public static UlpfecConfig? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a876c11e();
+        var handle = NativeMethods.TablePtr->C6.hs_create_a876c11e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class UlpfecConfig : global::System.IDisposable
 
     public static UlpfecConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UlpfecConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b901dcff((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b901dcff((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class UlpfecConfig : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk33366c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4a4debde((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4a4debde((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk504d34_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6f992c29((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6f992c29((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk861314_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_99ba265b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_99ba265b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.UlpfecConfig? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UlpfecConfig arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_00334543((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_00334543((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class UlpfecConfig : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_b45b64e9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_b45b64e9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

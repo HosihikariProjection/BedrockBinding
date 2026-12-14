@@ -42,12 +42,12 @@ public sealed unsafe partial class VideoBitrateAllocationObserver : global::Syst
 
     public void OnBitrateAllocationUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocation arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_4b5736c9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_4b5736c9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public static VideoBitrateAllocationObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocationObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_c377050c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_c377050c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class VideoBitrateAllocationObserver : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_1a13f06f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_1a13f06f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

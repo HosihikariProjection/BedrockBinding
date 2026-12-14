@@ -66,7 +66,7 @@ public sealed unsafe partial class TurnPortFactory : global::System.IDisposable
 
     public static TurnPortFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TurnPortFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d57c9920((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d57c9920((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,7 +83,7 @@ public sealed unsafe partial class TurnPortFactory : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_5775825c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_5775825c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

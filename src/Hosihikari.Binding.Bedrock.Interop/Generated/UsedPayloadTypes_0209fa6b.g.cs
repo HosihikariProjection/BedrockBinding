@@ -58,7 +58,7 @@ public sealed unsafe partial class UsedPayloadTypes : global::System.IDisposable
 
     public bool IsIdUsed(int new_id)
     {
-        return NativeMethods.TablePtr->C5.hs_method_289762a8((void*)__hosihikari_shim_handle, new_id) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_289762a8((void*)__hosihikari_shim_handle, new_id) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -67,7 +67,7 @@ public sealed unsafe partial class UsedPayloadTypes : global::System.IDisposable
 
     public static UsedPayloadTypes? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UsedPayloadTypes arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_89821d99((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_89821d99((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,7 +84,7 @@ public sealed unsafe partial class UsedPayloadTypes : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_0209fa6b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_0209fa6b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

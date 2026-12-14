@@ -430,22 +430,22 @@ public sealed unsafe partial class CocoaBlock : global::System.IDisposable
 
     public bool breaksFallingBlocks(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion version)
     {
-        return NativeMethods.TablePtr->C0.hs_method_6699fbc1((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)version.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_6699fbc1((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)version.Handle) != 0;
     }
 
     public bool canBeFertilized(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Block aboveBlock)
     {
-        return NativeMethods.TablePtr->C0.hs_method_899944e4((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)aboveBlock.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_899944e4((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)aboveBlock.Handle) != 0;
     }
 
     public bool canSurvive(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos)
     {
-        return NativeMethods.TablePtr->C0.hs_method_c7cbd6d9((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_c7cbd6d9((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Block? getPlacementBlock(global::Hosihikari.Binding.Bedrock.Interop.Actor by, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte face, global::Hosihikari.Binding.Bedrock.Interop.Vec3 clickPos, int itemValue)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_a6a083e4((void*)__hosihikari_shim_handle, (void*)by.Handle, (void*)pos.Handle, face, (void*)clickPos.Handle, itemValue);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_a6a083e4((void*)__hosihikari_shim_handle, (void*)by.Handle, (void*)pos.Handle, face, (void*)clickPos.Handle, itemValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -456,7 +456,7 @@ public sealed unsafe partial class CocoaBlock : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.AABB? getVisualShape(global::Hosihikari.Binding.Bedrock.Interop.Block block, global::Hosihikari.Binding.Bedrock.Interop.AABB bufferAABB)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_73155dc4((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)bufferAABB.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_73155dc4((void*)__hosihikari_shim_handle, (void*)block.Handle, (void*)bufferAABB.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -467,12 +467,12 @@ public sealed unsafe partial class CocoaBlock : global::System.IDisposable
 
     public void neighborChanged(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.BlockPos neighborPos)
     {
-        NativeMethods.TablePtr->C0.hs_method_573e3359((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)neighborPos.Handle);
+        NativeMethods.TablePtr->C1.hs_method_573e3359((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)neighborPos.Handle);
     }
 
     public bool onFertilized(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Actor? entity, byte fType)
     {
-        return NativeMethods.TablePtr->C0.hs_method_6d164ab1((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)(entity?.Handle ?? 0), fType) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_6d164ab1((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)(entity?.Handle ?? 0), fType) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

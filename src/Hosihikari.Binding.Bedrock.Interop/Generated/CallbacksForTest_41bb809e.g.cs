@@ -42,7 +42,7 @@ public sealed unsafe partial class CallbacksForTest : global::System.IDisposable
 
     public static CallbacksForTest? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TurnPort_Nested.CallbacksForTest arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0f9e1015((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_0f9e1015((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,17 +54,17 @@ public sealed unsafe partial class CallbacksForTest : global::System.IDisposable
 
     public void OnTurnCreatePermissionResult(int arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_5f4073e3((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_5f4073e3((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void OnTurnPortClosed()
     {
-        NativeMethods.TablePtr->C5.hs_method_f8b1731c((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_f8b1731c((void*)__hosihikari_shim_handle);
     }
 
     public void OnTurnRefreshResult(int arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_e5b7a6ed((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_e5b7a6ed((void*)__hosihikari_shim_handle, arg0);
     }
 
 
@@ -74,7 +74,7 @@ public sealed unsafe partial class CallbacksForTest : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_41bb809e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_41bb809e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptWorldClockResumedAfterEventIntermediate
 
     public static ScriptWorldClockResumedAfterEventIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptWorldClockResumedAfterEventIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1689d457((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_1689d457((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class ScriptWorldClockResumedAfterEventIntermediate
     // The native field type is not projected; this is the address of the field storage.
     public nint mClock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_81dd3732((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_81dd3732((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class ScriptWorldClockResumedAfterEventIntermediate
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_09ce199c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_09ce199c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

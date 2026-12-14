@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptWorldClockNotFoundError : global::Syste
 
     public static ScriptWorldClockNotFoundError? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_616e175a();
+        var handle = NativeMethods.TablePtr->C4.hs_create_616e175a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptWorldClockNotFoundError : global::Syste
 
     public static ScriptWorldClockNotFoundError? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptWorldClockNotFoundError arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7395a813((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7395a813((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,43 +80,43 @@ public sealed unsafe partial class ScriptWorldClockNotFoundError : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1599d8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fcdfe844((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fcdfe844((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk364254_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6b8bc271((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6b8bc271((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk724204_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3a7eb2b3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3a7eb2b3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7b9e22_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cf3ca09b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cf3ca09b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka1db66_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_00cccf13((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_00cccf13((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkacfaf5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2f46a37e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2f46a37e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaf2820_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dbe4825e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dbe4825e((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -125,7 +125,7 @@ public sealed unsafe partial class ScriptWorldClockNotFoundError : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2d6ddf5e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2d6ddf5e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

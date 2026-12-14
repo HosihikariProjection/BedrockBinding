@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptWorldSoundOptions : global::System.IDis
 
     public static ScriptWorldSoundOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptWorldSoundOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a85cfd60((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a85cfd60((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,25 +59,25 @@ public sealed unsafe partial class ScriptWorldSoundOptions : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mIsBroadcast_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_430c16ba((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_430c16ba((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLoopCount_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_99efb457((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_99efb457((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPitch_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8b6e2080((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8b6e2080((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVolume_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5c47a07a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5c47a07a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -91,7 +91,7 @@ public sealed unsafe partial class ScriptWorldSoundOptions : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9f7a1d0f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9f7a1d0f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -70,7 +70,7 @@ public sealed unsafe partial class VideoBitrateAllocation : global::System.IDisp
 
     public static VideoBitrateAllocation? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocation arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3b026d7d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_3b026d7d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,24 +83,24 @@ public sealed unsafe partial class VideoBitrateAllocation : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk31ebe8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_812d34da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_812d34da((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk83ac0d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_54f7af88((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_54f7af88((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka9dff0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c6ec40e0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c6ec40e0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocation? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoBitrateAllocation arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c7415547((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c7415547((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class VideoBitrateAllocation : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_4b410cc3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_4b410cc3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

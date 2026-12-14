@@ -43,19 +43,19 @@ public sealed unsafe partial class UlpfecHeaderWriter : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1458ba_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fb6b40e7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fb6b40e7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2cf929_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7e615868((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7e615868((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke11c02_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c1a64634((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c1a64634((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -80,7 +80,7 @@ public sealed unsafe partial class UlpfecHeaderWriter : global::System.IDisposab
 
     public ulong FecHeaderSize(ulong packet_mask_size)
     {
-        return NativeMethods.TablePtr->C5.hs_method_9c283b48((void*)__hosihikari_shim_handle, packet_mask_size);
+        return NativeMethods.TablePtr->C6.hs_method_9c283b48((void*)__hosihikari_shim_handle, packet_mask_size);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::ArrayView<const webrtc::FecHeaderWriter::ProtectedStream>' is not a known bindable declaration.", false)]
@@ -89,7 +89,7 @@ public sealed unsafe partial class UlpfecHeaderWriter : global::System.IDisposab
 
     public ulong MinPacketMaskSize(nint arg0, ulong packet_mask_size)
     {
-        return NativeMethods.TablePtr->C5.hs_method_307742fa((void*)__hosihikari_shim_handle, (void*)arg0, packet_mask_size);
+        return NativeMethods.TablePtr->C6.hs_method_307742fa((void*)__hosihikari_shim_handle, (void*)arg0, packet_mask_size);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -98,7 +98,7 @@ public sealed unsafe partial class UlpfecHeaderWriter : global::System.IDisposab
 
     public static UlpfecHeaderWriter? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.UlpfecHeaderWriter arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5fcf593f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_5fcf593f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class UlpfecHeaderWriter : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_1548d5e4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_1548d5e4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

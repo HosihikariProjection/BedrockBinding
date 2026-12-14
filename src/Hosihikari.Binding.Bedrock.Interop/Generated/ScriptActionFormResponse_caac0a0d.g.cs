@@ -43,18 +43,18 @@ public sealed unsafe partial class ScriptActionFormResponse : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk743ef7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e77c20f7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e77c20f7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbe8f2e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1abeb7c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1abeb7c8((void*)__hosihikari_shim_handle);
     }
 
     public static ScriptActionFormResponse? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_332848b7();
+        var handle = NativeMethods.TablePtr->C4.hs_create_332848b7();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ScriptActionFormResponse : global::System.IDi
 
     public static ScriptActionFormResponse? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ScriptActionFormResponse arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a7db35c5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a7db35c5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,12 +83,12 @@ public sealed unsafe partial class ScriptActionFormResponse : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk582e77_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_32307a3b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_32307a3b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ScriptActionFormResponse? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ScriptActionFormResponse arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_5f18a40a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_5f18a40a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class ScriptActionFormResponse : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_caac0a0d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_caac0a0d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
