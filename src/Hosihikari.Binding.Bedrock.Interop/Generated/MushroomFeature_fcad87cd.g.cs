@@ -43,30 +43,30 @@ public sealed unsafe partial class MushroomFeature : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlacerID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fa1b3838((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fa1b3838((void*)__hosihikari_shim_handle);
     }
 
     public nint mTransaction
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_78a3324d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_78a3324d((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_78a3324d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_78a3324d((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C2.hs_get_7724c1ea((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_7724c1ea((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_7724c1ea((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_7724c1ea((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C2.hs_get_2ce319d4((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_2ce319d4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_2ce319d4((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_2ce319d4((void*)__hosihikari_shim_handle, value);
     }
 
     public bool _place(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        return NativeMethods.TablePtr->C2.hs_method_18e34f0f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_18e34f0f((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class MushroomFeature : global::System.IDisposable
 
     public static MushroomFeature? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f9f7b9b6();
+        var handle = NativeMethods.TablePtr->C3.hs_create_f9f7b9b6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,7 +87,7 @@ public sealed unsafe partial class MushroomFeature : global::System.IDisposable
 
     public static MushroomFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.MushroomFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7454f21e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_7454f21e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,18 +99,18 @@ public sealed unsafe partial class MushroomFeature : global::System.IDisposable
 
     public int mIterations
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cce26f97((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_cce26f97((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMushroomBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_74f8006d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_74f8006d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MushroomFeature? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MushroomFeature arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_98c0ef1d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_98c0ef1d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -121,7 +121,7 @@ public sealed unsafe partial class MushroomFeature : global::System.IDisposable
 
     public bool place(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        return NativeMethods.TablePtr->C2.hs_method_2195fbd5((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_2195fbd5((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
     }
 
 
@@ -131,7 +131,7 @@ public sealed unsafe partial class MushroomFeature : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_fcad87cd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_fcad87cd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

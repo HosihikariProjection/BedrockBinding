@@ -42,7 +42,7 @@ public sealed unsafe partial class QpThresholds : global::System.IDisposable
 
     public static QpThresholds? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5ce65ea6();
+        var handle = NativeMethods.TablePtr->C6.hs_create_5ce65ea6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class QpThresholds : global::System.IDisposable
 
     public static QpThresholds? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.QpThresholds arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_08274fd0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_08274fd0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class QpThresholds : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5e7fe6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b1576015((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b1576015((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk96a8cc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6b21c7e1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6b21c7e1((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.QpThresholds? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.QpThresholds arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7b465472((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_7b465472((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class QpThresholds : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_6b298f97((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_6b298f97((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

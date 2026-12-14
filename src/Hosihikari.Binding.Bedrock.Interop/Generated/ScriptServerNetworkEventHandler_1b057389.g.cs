@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptServerNetworkEventHandler
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? _handleEvent(global::Hosihikari.Binding.Bedrock.Interop.IncomingPacketEvent packetEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b00b3ad1((void*)__hosihikari_shim_handle, (void*)packetEvent.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b00b3ad1((void*)__hosihikari_shim_handle, (void*)packetEvent.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -61,7 +61,7 @@ public sealed unsafe partial class ScriptServerNetworkEventHandler
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.ChatEvent chatEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_de4e0962((void*)__hosihikari_shim_handle, (void*)chatEvent.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_de4e0962((void*)__hosihikari_shim_handle, (void*)chatEvent.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,7 +72,7 @@ public sealed unsafe partial class ScriptServerNetworkEventHandler
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.IncomingPacketEvent packetEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bfbfb66a((void*)__hosihikari_shim_handle, (void*)packetEvent.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_bfbfb66a((void*)__hosihikari_shim_handle, (void*)packetEvent.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,7 +83,7 @@ public sealed unsafe partial class ScriptServerNetworkEventHandler
 
     public global::Hosihikari.Binding.Bedrock.Interop.GameplayHandlerResult_CoordinatorResult_? handleEvent(global::Hosihikari.Binding.Bedrock.Interop.OutgoingPacketEvent packetEvent)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_6628618c((void*)__hosihikari_shim_handle, (void*)packetEvent.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_6628618c((void*)__hosihikari_shim_handle, (void*)packetEvent.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

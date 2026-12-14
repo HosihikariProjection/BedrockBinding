@@ -42,7 +42,7 @@ public sealed unsafe partial class ResolutionBitrateLimits : global::System.IDis
 
     public static ResolutionBitrateLimits? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_4abb177f();
+        var handle = NativeMethods.TablePtr->C6.hs_create_4abb177f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ResolutionBitrateLimits : global::System.IDis
 
     public static ResolutionBitrateLimits? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.ResolutionBitrateLimits arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5bc73524((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_5bc73524((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class ResolutionBitrateLimits : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8c7e9a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_bc98c169((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_bc98c169((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9e7e3f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9d32af72((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9d32af72((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb47c68_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f06f1034((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f06f1034((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke3bcf5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_58a78e05((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_58a78e05((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.ResolutionBitrateLimits? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.ResolutionBitrateLimits arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8d562ced((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_8d562ced((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class ResolutionBitrateLimits : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_7ea0069e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_7ea0069e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

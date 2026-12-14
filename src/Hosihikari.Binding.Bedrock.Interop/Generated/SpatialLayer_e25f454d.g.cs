@@ -42,7 +42,7 @@ public sealed unsafe partial class SpatialLayer : global::System.IDisposable
 
     public static SpatialLayer? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_e85c221e();
+        var handle = NativeMethods.TablePtr->C6.hs_create_e85c221e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class SpatialLayer : global::System.IDisposable
 
     public static SpatialLayer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoLayersAllocation_Nested.SpatialLayer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b789a2e4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b789a2e4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,42 +67,42 @@ public sealed unsafe partial class SpatialLayer : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4af1e5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_57068bea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_57068bea((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk54d5a3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0efb88ca((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0efb88ca((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb9e9b7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_55d90509((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_55d90509((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbc067d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_db2f3140((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_db2f3140((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc39312_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7c60ce09((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7c60ce09((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf332ae_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_dabb587c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_dabb587c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoLayersAllocation_Nested.SpatialLayer? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoLayersAllocation_Nested.SpatialLayer arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f59de6a7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_f59de6a7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -117,7 +117,7 @@ public sealed unsafe partial class SpatialLayer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e25f454d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e25f454d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

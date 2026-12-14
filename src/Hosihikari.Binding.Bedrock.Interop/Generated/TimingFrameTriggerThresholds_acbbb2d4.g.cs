@@ -42,7 +42,7 @@ public sealed unsafe partial class TimingFrameTriggerThresholds : global::System
 
     public static TimingFrameTriggerThresholds? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_59ab35df();
+        var handle = NativeMethods.TablePtr->C6.hs_create_59ab35df();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class TimingFrameTriggerThresholds : global::System
 
     public static TimingFrameTriggerThresholds? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodec_Nested.TimingFrameTriggerThresholds arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_8b36b160((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_8b36b160((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class TimingFrameTriggerThresholds : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9e4ae3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_797b387c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_797b387c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka5313e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d5d493f9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d5d493f9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodec_Nested.TimingFrameTriggerThresholds? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodec_Nested.TimingFrameTriggerThresholds arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ada26268((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_ada26268((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class TimingFrameTriggerThresholds : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_acbbb2d4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_acbbb2d4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

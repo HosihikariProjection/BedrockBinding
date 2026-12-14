@@ -54,7 +54,7 @@ public sealed unsafe partial class VideoLayersAllocation : global::System.IDispo
 
     public static VideoLayersAllocation? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f015782c();
+        var handle = NativeMethods.TablePtr->C6.hs_create_f015782c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,24 +75,24 @@ public sealed unsafe partial class VideoLayersAllocation : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8071e8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4f562983((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4f562983((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka78e9e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_187826f6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_187826f6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf72c9c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b6fd0db0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b6fd0db0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoLayersAllocation? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoLayersAllocation arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9da003e3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9da003e3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class VideoLayersAllocation : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d49a0682((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d49a0682((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

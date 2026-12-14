@@ -46,7 +46,7 @@ public sealed unsafe partial class ArgumentOutOfBoundsError : global::System.IDi
 
     public static ArgumentOutOfBoundsError? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_71d561ed();
+        var handle = NativeMethods.TablePtr->C4.hs_create_71d561ed();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -156,7 +156,7 @@ public sealed unsafe partial class ArgumentOutOfBoundsError : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_abc0fe52((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_abc0fe52((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

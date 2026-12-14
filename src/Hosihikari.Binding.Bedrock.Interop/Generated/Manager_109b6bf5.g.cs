@@ -43,7 +43,7 @@ public sealed unsafe partial class Manager : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_42c0a53c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_42c0a53c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,7 +64,7 @@ public sealed unsafe partial class Manager : global::System.IDisposable
 
     public static Manager? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_cf2a4ee9();
+        var handle = NativeMethods.TablePtr->C1.hs_create_cf2a4ee9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,7 +80,7 @@ public sealed unsafe partial class Manager : global::System.IDisposable
 
     public static Manager? Create(global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.Manager arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_7a75d758((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_7a75d758((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,31 +92,31 @@ public sealed unsafe partial class Manager : global::System.IDisposable
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getAutomationClient()
     {
-        var __hs_shared = NativeMethods.TablePtr->C0.hs_method_9f6d59be((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_9f6d59be((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
     public global::Hosihikari.Binding.Abi.SharedHandle? getEventing()
     {
-        var __hs_shared = NativeMethods.TablePtr->C0.hs_method_4691e3bf((void*)__hosihikari_shim_handle);
+        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_4691e3bf((void*)__hosihikari_shim_handle);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5e1ae7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_dbacaeac((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_dbacaeac((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk67ed09_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_1791132c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_1791132c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.Manager? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.Manager arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_604f6a77((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_604f6a77((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -132,7 +132,7 @@ public sealed unsafe partial class Manager : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_109b6bf5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_109b6bf5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

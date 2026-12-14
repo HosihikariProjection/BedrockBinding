@@ -42,7 +42,7 @@ public sealed unsafe partial class GameContext : global::System.IDisposable
 
     public static GameContext? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_55372beb();
+        var handle = NativeMethods.TablePtr->C1.hs_create_55372beb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class GameContext : global::System.IDisposable
 
     public static GameContext? Create(global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.GameContext arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_f334a0ca((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_f334a0ca((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,18 +79,18 @@ public sealed unsafe partial class GameContext : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk62ec0b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_c59ebb15((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_c59ebb15((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfd6f86_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_70af28d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_70af28d1((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.GameContext? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.CodeBuilder.GameContext arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_d6aea03d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d6aea03d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class GameContext : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_72721213((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_72721213((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

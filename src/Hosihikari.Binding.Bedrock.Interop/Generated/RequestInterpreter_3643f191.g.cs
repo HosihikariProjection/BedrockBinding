@@ -97,7 +97,7 @@ public sealed unsafe partial class RequestInterpreter : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_3643f191((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_3643f191((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

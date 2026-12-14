@@ -42,12 +42,12 @@ public sealed unsafe partial class Vp9EncoderSpecificSettings : global::System.I
 
     public void FillVideoCodecVp9(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecVP9? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_9262de64((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_9262de64((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public static Vp9EncoderSpecificSettings? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0dfa0740();
+        var handle = NativeMethods.TablePtr->C6.hs_create_0dfa0740();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class Vp9EncoderSpecificSettings : global::System.I
 
     public static Vp9EncoderSpecificSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Vp9EncoderSpecificSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f1ea843d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_f1ea843d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,12 +72,12 @@ public sealed unsafe partial class Vp9EncoderSpecificSettings : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfbb500_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f9069195((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f9069195((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Vp9EncoderSpecificSettings? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.Vp9EncoderSpecificSettings arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_04903692((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_04903692((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class Vp9EncoderSpecificSettings : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_92cc55ad((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_92cc55ad((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,7 +43,7 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_8df412ad((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_8df412ad((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -184,7 +184,7 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
 
     public static Messenger? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_bccde317();
+        var handle = NativeMethods.TablePtr->C1.hs_create_bccde317();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -200,37 +200,37 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
 
     public void blockBroken(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.Block block, int method, int variantData, ushort auxType)
     {
-        NativeMethods.TablePtr->C0.hs_method_97849edf((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)block.Handle, method, variantData, auxType);
+        NativeMethods.TablePtr->C1.hs_method_97849edf((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)block.Handle, method, variantData, auxType);
     }
 
     public void blockPlaced(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.Block block, bool underWater, ushort auxType)
     {
-        NativeMethods.TablePtr->C0.hs_method_90f14725((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)block.Handle, underWater, auxType);
+        NativeMethods.TablePtr->C1.hs_method_90f14725((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)block.Handle, underWater, auxType);
     }
 
     public void blockPlacedByCommand(global::Hosihikari.Binding.Bedrock.Interop.Block block, ushort auxType, int numberOfBlocksPlaced)
     {
-        NativeMethods.TablePtr->C0.hs_method_22f646fc((void*)__hosihikari_shim_handle, (void*)block.Handle, auxType, numberOfBlocksPlaced);
+        NativeMethods.TablePtr->C1.hs_method_22f646fc((void*)__hosihikari_shim_handle, (void*)block.Handle, auxType, numberOfBlocksPlaced);
     }
 
     public void cameraUsed(bool isSelfie)
     {
-        NativeMethods.TablePtr->C0.hs_method_d5ec90b8((void*)__hosihikari_shim_handle, isSelfie);
+        NativeMethods.TablePtr->C1.hs_method_d5ec90b8((void*)__hosihikari_shim_handle, isSelfie);
     }
 
     public void chunkChanged(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk chunk)
     {
-        NativeMethods.TablePtr->C0.hs_method_b258416f((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
+        NativeMethods.TablePtr->C1.hs_method_b258416f((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
     }
 
     public void chunkLoaded(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk chunk)
     {
-        NativeMethods.TablePtr->C0.hs_method_ddca4bef((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
+        NativeMethods.TablePtr->C1.hs_method_ddca4bef((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
     }
 
     public void chunkUnloaded(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk chunk)
     {
-        NativeMethods.TablePtr->C0.hs_method_bc853800((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
+        NativeMethods.TablePtr->C1.hs_method_bc853800((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
     }
 
     public void codeBuilderRuntimeAction(string action)
@@ -248,7 +248,7 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(action, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C0.hs_method_33723af0((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            NativeMethods.TablePtr->C1.hs_method_33723af0((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
@@ -267,64 +267,64 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(objective, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C0.hs_method_bdf4ff04((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, score);
+            NativeMethods.TablePtr->C1.hs_method_bdf4ff04((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, score);
         }
     }
 
     public void endOfDay(global::Hosihikari.Binding.Bedrock.Interop.Player? player)
     {
-        NativeMethods.TablePtr->C0.hs_method_d02c4cdb((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0));
+        NativeMethods.TablePtr->C1.hs_method_d02c4cdb((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0));
     }
 
     public void entitySpawned(global::Hosihikari.Binding.Bedrock.Interop.Player? player, int mobType, uint spawnMethod)
     {
-        NativeMethods.TablePtr->C0.hs_method_0c723125((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), mobType, spawnMethod);
+        NativeMethods.TablePtr->C1.hs_method_0c723125((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), mobType, spawnMethod);
     }
 
     public void itemAcquired(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor item, int arg2, uint amountAcquired, int acquisitionMethod)
     {
-        NativeMethods.TablePtr->C0.hs_method_15abce4b((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, arg2, amountAcquired, acquisitionMethod);
+        NativeMethods.TablePtr->C1.hs_method_15abce4b((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, arg2, amountAcquired, acquisitionMethod);
     }
 
     public void itemCrafted(global::Hosihikari.Binding.Bedrock.Interop.Player? player, bool craftingTable, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance item, bool recipeBook, bool hadSearchString, bool craftedAutomatically, int startingTabId, int endingTabId, int numTabsChanged, bool filterOn, bool recipeBookShown)
     {
-        NativeMethods.TablePtr->C0.hs_method_7ef7a97d((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), craftingTable, (void*)item.Handle, recipeBook, hadSearchString, craftedAutomatically, startingTabId, endingTabId, numTabsChanged, filterOn, recipeBookShown);
+        NativeMethods.TablePtr->C1.hs_method_7ef7a97d((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), craftingTable, (void*)item.Handle, recipeBook, hadSearchString, craftedAutomatically, startingTabId, endingTabId, numTabsChanged, filterOn, recipeBookShown);
     }
 
     public void itemDropped(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor item)
     {
-        NativeMethods.TablePtr->C0.hs_method_67e6b85c((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle);
+        NativeMethods.TablePtr->C1.hs_method_67e6b85c((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle);
     }
 
     public void itemEquipped(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance item, int slot)
     {
-        NativeMethods.TablePtr->C0.hs_method_b752eaee((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, slot);
+        NativeMethods.TablePtr->C1.hs_method_b752eaee((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, slot);
     }
 
     public void itemInteracted(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance item, int method)
     {
-        NativeMethods.TablePtr->C0.hs_method_bd5c0d30((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, method);
+        NativeMethods.TablePtr->C1.hs_method_bd5c0d30((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, method);
     }
 
     public void itemSmelted(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor item, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor lastFuelItem)
     {
-        NativeMethods.TablePtr->C0.hs_method_305cc602((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, (void*)lastFuelItem.Handle);
+        NativeMethods.TablePtr->C1.hs_method_305cc602((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, (void*)lastFuelItem.Handle);
     }
 
     public void itemUsed(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor item, int useMethod)
     {
-        NativeMethods.TablePtr->C0.hs_method_19da89cf((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, useMethod);
+        NativeMethods.TablePtr->C1.hs_method_19da89cf((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)item.Handle, useMethod);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCodeBuilderClient_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_d5c4821d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_d5c4821d((void*)__hosihikari_shim_handle);
     }
 
     public void mobInteracted(global::Hosihikari.Binding.Bedrock.Interop.Player? player, int legacyInteractedEntityType, int interactionType, int interactedEntityVariant, byte interactedEntityColor)
     {
-        NativeMethods.TablePtr->C0.hs_method_03541376((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), legacyInteractedEntityType, interactionType, interactedEntityVariant, interactedEntityColor);
+        NativeMethods.TablePtr->C1.hs_method_03541376((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), legacyInteractedEntityType, interactionType, interactedEntityVariant, interactedEntityColor);
     }
 
     public void mobKilled(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.Actor? entKiller, global::Hosihikari.Binding.Bedrock.Interop.Mob mobKilled, uint method, string arg4, int traderTier)
@@ -342,7 +342,7 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(arg4, __hs_stringBytes4);
         fixed (byte* __hs_stringData4 = __hs_stringBytes4)
         {
-            NativeMethods.TablePtr->C0.hs_method_4a8e6b16((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)(entKiller?.Handle ?? 0), (void*)mobKilled.Handle, method, __hs_stringData4, (nuint)__hs_stringByteCount4, traderTier);
+            NativeMethods.TablePtr->C1.hs_method_4a8e6b16((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)(entKiller?.Handle ?? 0), (void*)mobKilled.Handle, method, __hs_stringData4, (nuint)__hs_stringByteCount4, traderTier);
         }
     }
 
@@ -361,13 +361,13 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(requestId, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C0.hs_method_219fe920((void*)__hosihikari_shim_handle, actionType, __hs_stringData1, (nuint)__hs_stringByteCount1, (void*)result.Handle);
+            NativeMethods.TablePtr->C1.hs_method_219fe920((void*)__hosihikari_shim_handle, actionType, __hs_stringData1, (nuint)__hs_stringByteCount1, (void*)result.Handle);
         }
     }
 
     public void onCommand(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput output)
     {
-        NativeMethods.TablePtr->C0.hs_method_03aeecf5((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
+        NativeMethods.TablePtr->C1.hs_method_03aeecf5((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)output.Handle);
     }
 
     public void piglinBarter(global::Hosihikari.Binding.Bedrock.Interop.Player? player, string itemUsed, bool wasTargetingBarteringPlayer)
@@ -385,28 +385,28 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(itemUsed, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C0.hs_method_928e9bec((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), __hs_stringData1, (nuint)__hs_stringByteCount1, wasTargetingBarteringPlayer);
+            NativeMethods.TablePtr->C1.hs_method_928e9bec((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), __hs_stringData1, (nuint)__hs_stringByteCount1, wasTargetingBarteringPlayer);
         }
     }
 
     public void playerBounced(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.Block block, int bounceHeight, int auxType)
     {
-        NativeMethods.TablePtr->C0.hs_method_97a8c854((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)block.Handle, bounceHeight, auxType);
+        NativeMethods.TablePtr->C1.hs_method_97a8c854((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)block.Handle, bounceHeight, auxType);
     }
 
     public void playerDied(global::Hosihikari.Binding.Bedrock.Interop.Player? player, int killerId, int killerVariant, int reason, bool inRaid)
     {
-        NativeMethods.TablePtr->C0.hs_method_68682b95((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), killerId, killerVariant, reason, inRaid);
+        NativeMethods.TablePtr->C1.hs_method_68682b95((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), killerId, killerVariant, reason, inRaid);
     }
 
     public void playerJoined(global::Hosihikari.Binding.Bedrock.Interop.Player? player)
     {
-        NativeMethods.TablePtr->C0.hs_method_b24c52bb((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0));
+        NativeMethods.TablePtr->C1.hs_method_b24c52bb((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0));
     }
 
     public void playerLeave(global::Hosihikari.Binding.Bedrock.Interop.Player? player)
     {
-        NativeMethods.TablePtr->C0.hs_method_9a6fa56c((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0));
+        NativeMethods.TablePtr->C1.hs_method_9a6fa56c((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0));
     }
 
     public void playerMessage(string fromName, string toName, string message, string messageType)
@@ -463,7 +463,7 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
                 {
                     fixed (byte* __hs_stringData3 = __hs_stringBytes3)
                     {
-                        NativeMethods.TablePtr->C0.hs_method_00ed34cb((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2, __hs_stringData3, (nuint)__hs_stringByteCount3);
+                        NativeMethods.TablePtr->C1.hs_method_00ed34cb((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_stringData2, (nuint)__hs_stringByteCount2, __hs_stringData3, (nuint)__hs_stringByteCount3);
                     }
                 }
             }
@@ -472,34 +472,34 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
 
     public void playerTeleported(global::Hosihikari.Binding.Bedrock.Interop.Player? player, float metersTravelled, int cause, int sourceType)
     {
-        NativeMethods.TablePtr->C0.hs_method_d041cd9b((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), metersTravelled, cause, sourceType);
+        NativeMethods.TablePtr->C1.hs_method_d041cd9b((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), metersTravelled, cause, sourceType);
     }
 
     public void playerTransform(global::Hosihikari.Binding.Bedrock.Interop.Player? player)
     {
-        NativeMethods.TablePtr->C0.hs_method_c01e497f((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0));
+        NativeMethods.TablePtr->C1.hs_method_c01e497f((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0));
     }
 
     public void playerTravelled(global::Hosihikari.Binding.Bedrock.Interop.Player? player, float metersTravelledSinceLastEvent, int travelMethodType, int newBiome)
     {
-        NativeMethods.TablePtr->C0.hs_method_e83028ac((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), metersTravelledSinceLastEvent, travelMethodType, newBiome);
+        NativeMethods.TablePtr->C1.hs_method_e83028ac((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), metersTravelledSinceLastEvent, travelMethodType, newBiome);
     }
 
     public void targetBlockHit(global::Hosihikari.Binding.Bedrock.Interop.Player? player, int redstoneLevel)
     {
-        NativeMethods.TablePtr->C0.hs_method_22d858d1((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), redstoneLevel);
+        NativeMethods.TablePtr->C1.hs_method_22d858d1((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), redstoneLevel);
     }
 
     public void tradeCompleted(global::Hosihikari.Binding.Bedrock.Interop.Player? player, global::Hosihikari.Binding.Bedrock.Interop.Actor? trader, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor itemA, global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor itemB, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance tradedFor, int traderEmeraldCount)
     {
-        NativeMethods.TablePtr->C0.hs_method_0d30871a((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)(trader?.Handle ?? 0), (void*)itemA.Handle, (void*)itemB.Handle, (void*)tradedFor.Handle, traderEmeraldCount);
+        NativeMethods.TablePtr->C1.hs_method_0d30871a((void*)__hosihikari_shim_handle, (void*)(player?.Handle ?? 0), (void*)(trader?.Handle ?? 0), (void*)itemA.Handle, (void*)itemB.Handle, (void*)tradedFor.Handle, traderEmeraldCount);
     }
 
 
     public nint mpSubject
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_8ff008cb((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_8ff008cb((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_8ff008cb((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_8ff008cb((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -508,7 +508,7 @@ public sealed unsafe partial class Messenger : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_84a9fbdc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_84a9fbdc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

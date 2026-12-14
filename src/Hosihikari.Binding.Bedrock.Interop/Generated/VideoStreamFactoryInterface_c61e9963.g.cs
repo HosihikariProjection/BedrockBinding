@@ -42,7 +42,7 @@ public sealed unsafe partial class VideoStreamFactoryInterface : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoStream[] CreateEncoderStreams(global::Hosihikari.Binding.Bedrock.Interop.webrtc.FieldTrialsView arg0, int arg1, int arg2, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig arg3)
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_d80f9500((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2, (void*)arg3.Handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_d80f9500((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1, arg2, (void*)arg3.Handle);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoStream>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoStream[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -54,7 +54,7 @@ public sealed unsafe partial class VideoStreamFactoryInterface : global::System.
 
     public static VideoStreamFactoryInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoderConfig_Nested.VideoStreamFactoryInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f664ee3a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_f664ee3a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class VideoStreamFactoryInterface : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_c61e9963((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_c61e9963((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

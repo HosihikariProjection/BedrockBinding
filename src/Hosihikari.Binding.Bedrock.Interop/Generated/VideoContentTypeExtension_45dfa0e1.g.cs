@@ -50,7 +50,7 @@ public sealed unsafe partial class VideoContentTypeExtension : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_45dfa0e1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_45dfa0e1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class KOff : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_b3c84c5f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_b3c84c5f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

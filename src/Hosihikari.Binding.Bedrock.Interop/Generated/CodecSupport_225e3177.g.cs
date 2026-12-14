@@ -42,7 +42,7 @@ public sealed unsafe partial class CodecSupport : global::System.IDisposable
 
     public static CodecSupport? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_7395e0fd();
+        var handle = NativeMethods.TablePtr->C6.hs_create_7395e0fd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class CodecSupport : global::System.IDisposable
 
     public static CodecSupport? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoDecoderFactory_Nested.CodecSupport arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3cd27722((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_3cd27722((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class CodecSupport : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk35eb9f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_069a36a9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_069a36a9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc9d82e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7ff163f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7ff163f0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoDecoderFactory_Nested.CodecSupport? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoDecoderFactory_Nested.CodecSupport arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5bff3ef2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_5bff3ef2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class CodecSupport : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_225e3177((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_225e3177((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class VideoCodecVP8 : global::System.IDisposable
 
     public static VideoCodecVP8? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5e7515a9();
+        var handle = NativeMethods.TablePtr->C6.hs_create_5e7515a9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class VideoCodecVP8 : global::System.IDisposable
 
     public static VideoCodecVP8? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecVP8 arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5485133d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_5485133d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class VideoCodecVP8 : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5f482c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ed731cc5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ed731cc5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc9af3c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_3302b3f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_3302b3f0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkce2561_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8d3e5d97((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8d3e5d97((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkff341a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_563c2c31((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_563c2c31((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecVP8? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodecVP8 arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1518a903((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_1518a903((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class VideoCodecVP8 : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_fe7219c5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_fe7219c5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

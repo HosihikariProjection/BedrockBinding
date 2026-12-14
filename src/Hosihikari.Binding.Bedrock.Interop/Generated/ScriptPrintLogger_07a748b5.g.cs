@@ -66,7 +66,7 @@ public sealed unsafe partial class ScriptPrintLogger : global::System.IDisposabl
 
     public static ScriptPrintLogger? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptPrintLogger arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f70aadd8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f70aadd8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,13 +91,13 @@ public sealed unsafe partial class ScriptPrintLogger : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(message, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C3.hs_method_ab594f5c((void*)__hosihikari_shim_handle, (void*)arg0.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            NativeMethods.TablePtr->C4.hs_method_ab594f5c((void*)__hosihikari_shim_handle, (void*)arg0.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public void onException(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId arg0, global::Hosihikari.Binding.Bedrock.Interop.Scripting.BaseError error, nint arg2)
     {
-        NativeMethods.TablePtr->C3.hs_method_1fad329d((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)error.Handle, (void*)arg2);
+        NativeMethods.TablePtr->C4.hs_method_1fad329d((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)error.Handle, (void*)arg2);
     }
 
     public void onInfo(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId arg0, string message)
@@ -115,13 +115,13 @@ public sealed unsafe partial class ScriptPrintLogger : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(message, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C3.hs_method_e5075e95((void*)__hosihikari_shim_handle, (void*)arg0.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            NativeMethods.TablePtr->C4.hs_method_e5075e95((void*)__hosihikari_shim_handle, (void*)arg0.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public void onPromiseRejection(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId arg0, global::Hosihikari.Binding.Bedrock.Interop.Scripting.BaseError error, nint arg2, bool isHandled)
     {
-        NativeMethods.TablePtr->C3.hs_method_1c5a8c5d((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)error.Handle, (void*)arg2, isHandled);
+        NativeMethods.TablePtr->C4.hs_method_1c5a8c5d((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)error.Handle, (void*)arg2, isHandled);
     }
 
     public void onWarn(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId arg0, string message)
@@ -139,13 +139,13 @@ public sealed unsafe partial class ScriptPrintLogger : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(message, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C3.hs_method_051a9d82((void*)__hosihikari_shim_handle, (void*)arg0.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            NativeMethods.TablePtr->C4.hs_method_051a9d82((void*)__hosihikari_shim_handle, (void*)arg0.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public bool shouldPrintException(global::Hosihikari.Binding.Bedrock.Interop.Scripting.ContextId arg0, global::Hosihikari.Binding.Bedrock.Interop.Scripting.BaseError arg1, nint errorAny)
     {
-        return NativeMethods.TablePtr->C3.hs_method_aaf9be2c((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)errorAny) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_aaf9be2c((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)errorAny) != 0;
     }
 
 
@@ -155,7 +155,7 @@ public sealed unsafe partial class ScriptPrintLogger : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_07a748b5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_07a748b5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

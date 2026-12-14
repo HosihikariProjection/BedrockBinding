@@ -58,7 +58,7 @@ public sealed unsafe partial class VideoFrameBuffer : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.I420BufferInterface? GetI420()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a9f2adbc((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_a9f2adbc((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class VideoFrameBuffer : global::System.IDisposable
 
     public static VideoFrameBuffer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoFrameBuffer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_df7ced7f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_df7ced7f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,23 +89,23 @@ public sealed unsafe partial class VideoFrameBuffer : global::System.IDisposable
 
     public int height()
     {
-        return NativeMethods.TablePtr->C5.hs_method_abe5a611((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_abe5a611((void*)__hosihikari_shim_handle);
     }
 
     public string storage_representation()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_a03f4db9((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_a03f4db9((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public int type()
     {
-        return NativeMethods.TablePtr->C5.hs_method_f31f4c9e((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_f31f4c9e((void*)__hosihikari_shim_handle);
     }
 
     public int width()
     {
-        return NativeMethods.TablePtr->C5.hs_method_ed2c01c7((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_ed2c01c7((void*)__hosihikari_shim_handle);
     }
 
 
@@ -115,7 +115,7 @@ public sealed unsafe partial class VideoFrameBuffer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_2c2e6be1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_2c2e6be1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

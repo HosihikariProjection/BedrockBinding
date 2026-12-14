@@ -50,7 +50,7 @@ public sealed unsafe partial class ToggleControl : global::System.IDisposable
 
     public static ToggleControl? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e6edbfa5();
+        var handle = NativeMethods.TablePtr->C4.hs_create_e6edbfa5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ToggleControl : global::System.IDisposable
 
     public static ToggleControl? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ToggleControl arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_01ad216e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_01ad216e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,24 +83,24 @@ public sealed unsafe partial class ToggleControl : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk18eab1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e4ae234f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e4ae234f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4bedaa_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a563d7cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a563d7cb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke05b7d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3d2a92d0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3d2a92d0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ToggleControl? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraftServerUI.ToggleControl arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f2c01739((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_f2c01739((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class ToggleControl : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ff8ffa14((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ff8ffa14((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

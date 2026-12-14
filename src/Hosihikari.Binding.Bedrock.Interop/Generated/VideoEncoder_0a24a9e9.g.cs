@@ -42,12 +42,12 @@ public sealed unsafe partial class VideoEncoder : global::System.IDisposable
 
     public int Encode(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoFrame arg0, nint arg1)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a3f4d431((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1);
+        return NativeMethods.TablePtr->C6.hs_method_a3f4d431((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.EncoderInfo? GetEncoderInfo()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_03f623f5((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_03f623f5((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,52 +58,52 @@ public sealed unsafe partial class VideoEncoder : global::System.IDisposable
 
     public int InitEncode(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodec? arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.Settings arg1)
     {
-        return NativeMethods.TablePtr->C5.hs_method_750314d6((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), (void*)arg1.Handle);
+        return NativeMethods.TablePtr->C6.hs_method_750314d6((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), (void*)arg1.Handle);
     }
 
     public int InitEncode(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoCodec? arg0, int arg1, ulong arg2)
     {
-        return NativeMethods.TablePtr->C5.hs_method_5de1a8b1((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), arg1, arg2);
+        return NativeMethods.TablePtr->C6.hs_method_5de1a8b1((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0), arg1, arg2);
     }
 
     public void OnLossNotification(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.LossNotification arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_26a20bbe((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_26a20bbe((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void OnPacketLossRateUpdate(float arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_4faa8fa9((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_4faa8fa9((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void OnRttUpdate(long arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_f020ef07((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_f020ef07((void*)__hosihikari_shim_handle, arg0);
     }
 
     public int RegisterEncodeCompleteCallback(global::Hosihikari.Binding.Bedrock.Interop.webrtc.EncodedImageCallback? arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_74057b31((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        return NativeMethods.TablePtr->C6.hs_method_74057b31((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public int Release()
     {
-        return NativeMethods.TablePtr->C5.hs_method_5936be6b((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_5936be6b((void*)__hosihikari_shim_handle);
     }
 
     public void SetFecControllerOverride(global::Hosihikari.Binding.Bedrock.Interop.webrtc.FecControllerOverride? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_90556b93((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_90556b93((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     public void SetRates(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder_Nested.RateControlParameters arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_33824361((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_33824361((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public static VideoEncoder? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoEncoder arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_85f75103((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_85f75103((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -120,7 +120,7 @@ public sealed unsafe partial class VideoEncoder : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_0a24a9e9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_0a24a9e9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
