@@ -42,17 +42,17 @@ public sealed unsafe partial class TargetTransferRateObserver : global::System.I
 
     public void OnStartRateUpdate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataRate arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_1f6cc6fc((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_1f6cc6fc((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void OnTargetTransferRate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TargetTransferRate arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_a745b60c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_a745b60c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public static TargetTransferRateObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TargetTransferRateObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_66bf4ca5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_66bf4ca5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,7 +69,7 @@ public sealed unsafe partial class TargetTransferRateObserver : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_96f73837((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_96f73837((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

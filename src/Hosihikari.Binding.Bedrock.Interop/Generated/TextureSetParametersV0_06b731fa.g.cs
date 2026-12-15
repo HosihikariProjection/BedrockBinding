@@ -42,7 +42,7 @@ public sealed unsafe partial class TextureSetParametersV0 : global::System.IDisp
 
     public static TextureSetParametersV0? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e84c102b();
+        var handle = NativeMethods.TablePtr->C5.hs_create_e84c102b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class TextureSetParametersV0 : global::System.IDisp
 
     public static TextureSetParametersV0? Create(global::Hosihikari.Binding.Bedrock.Interop.TextureSetHelpers.TextureSetDefinitionCerealParser_Nested.TextureSetParametersV0 arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_003c1e21((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_003c1e21((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,36 +67,36 @@ public sealed unsafe partial class TextureSetParametersV0 : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5522b8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_016c85a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_016c85a4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk606734_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_cdd1a9ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_cdd1a9ae((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk742ded_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_152eb720((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_152eb720((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk877043_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_86508ea4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_86508ea4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc7c863_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8c0a7540((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8c0a7540((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TextureSetHelpers.TextureSetDefinitionCerealParser_Nested.TextureSetParametersV0? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TextureSetHelpers.TextureSetDefinitionCerealParser_Nested.TextureSetParametersV0 arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_351ac832((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_351ac832((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class TextureSetParametersV0 : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_06b731fa((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_06b731fa((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

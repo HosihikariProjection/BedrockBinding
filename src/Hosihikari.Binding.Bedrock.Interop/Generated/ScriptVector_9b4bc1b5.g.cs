@@ -93,13 +93,13 @@ public sealed unsafe partial class ScriptVector : global::System.IDisposable
     public float y
     {
         get => NativeMethods.TablePtr->C3.hs_get_9ec5ad12((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9ec5ad12((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C4.hs_set_9ec5ad12((void*)__hosihikari_shim_handle, value);
     }
 
     public float z
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a5c4d738((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a5c4d738((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a5c4d738((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a5c4d738((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()

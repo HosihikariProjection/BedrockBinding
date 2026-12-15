@@ -63,30 +63,30 @@ public sealed unsafe partial class TargetRateConstraints : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk685d55_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_574aaaf1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_574aaaf1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7a4b60_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_97f3f3ef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_97f3f3ef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3446c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9a2b34fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9a2b34fe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd5e9df_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8bc2c53f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8bc2c53f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TargetRateConstraints? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TargetRateConstraints arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_be7b670b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_be7b670b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class TargetRateConstraints : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_2271c316((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_2271c316((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

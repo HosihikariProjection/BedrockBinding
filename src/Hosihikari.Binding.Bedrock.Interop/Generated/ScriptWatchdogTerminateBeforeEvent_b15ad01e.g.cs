@@ -46,14 +46,14 @@ public sealed unsafe partial class ScriptWatchdogTerminateBeforeEvent : global::
 
     public bool mCancel
     {
-        get => NativeMethods.TablePtr->C3.hs_get_371d8ecc((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_371d8ecc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_371d8ecc((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_371d8ecc((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTerminateReason
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e0f4240b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e0f4240b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e0f4240b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e0f4240b((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptWatchdogTerminateBeforeEvent : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b15ad01e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b15ad01e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

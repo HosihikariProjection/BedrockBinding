@@ -74,17 +74,17 @@ public sealed unsafe partial class StunAttribute : global::System.IDisposable
 
     public bool Read(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ByteBufferReader? buf)
     {
-        return NativeMethods.TablePtr->C5.hs_method_aec196e0((void*)__hosihikari_shim_handle, (void*)(buf?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_aec196e0((void*)__hosihikari_shim_handle, (void*)(buf?.Handle ?? 0)) != 0;
     }
 
     public void SetOwner(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunMessage? owner)
     {
-        NativeMethods.TablePtr->C5.hs_method_192d924b((void*)__hosihikari_shim_handle, (void*)(owner?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_192d924b((void*)__hosihikari_shim_handle, (void*)(owner?.Handle ?? 0));
     }
 
     public static StunAttribute? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_ef021b13();
+        var handle = NativeMethods.TablePtr->C6.hs_create_ef021b13();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class StunAttribute : global::System.IDisposable
 
     public static StunAttribute? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunAttribute arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_9733527c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_9733527c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,24 +108,24 @@ public sealed unsafe partial class StunAttribute : global::System.IDisposable
 
     public bool Write(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ByteBufferWriter? buf)
     {
-        return NativeMethods.TablePtr->C5.hs_method_88aa4349((void*)__hosihikari_shim_handle, (void*)(buf?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_88aa4349((void*)__hosihikari_shim_handle, (void*)(buf?.Handle ?? 0)) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaa2c03_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9ad579cc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9ad579cc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf43ab9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_82a51714((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_82a51714((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunAttribute? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunAttribute arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_af3d2f1e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_af3d2f1e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,7 +136,7 @@ public sealed unsafe partial class StunAttribute : global::System.IDisposable
 
     public int value_type()
     {
-        return NativeMethods.TablePtr->C5.hs_method_62619e19((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_62619e19((void*)__hosihikari_shim_handle);
     }
 
 
@@ -146,7 +146,7 @@ public sealed unsafe partial class StunAttribute : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_8647158f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_8647158f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

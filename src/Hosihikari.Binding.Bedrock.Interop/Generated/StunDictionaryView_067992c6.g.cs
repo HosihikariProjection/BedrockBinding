@@ -66,7 +66,7 @@ public sealed unsafe partial class StunDictionaryView : global::System.IDisposab
 
     public static StunDictionaryView? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunDictionaryView arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1994dcff((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_1994dcff((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,30 +79,30 @@ public sealed unsafe partial class StunDictionaryView : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4fef4c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2d7d1197((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2d7d1197((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8d4193_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d712d05a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d712d05a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka049d2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7e98e34c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7e98e34c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd86c4f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_914b9d49((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_914b9d49((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunDictionaryView? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunDictionaryView arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2f086ec7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2f086ec7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class StunDictionaryView : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_067992c6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_067992c6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
