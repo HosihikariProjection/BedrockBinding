@@ -46,7 +46,7 @@ public sealed unsafe partial class ClubsReportFeedItemRequestXbox : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_e3750bec((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_e3750bec((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

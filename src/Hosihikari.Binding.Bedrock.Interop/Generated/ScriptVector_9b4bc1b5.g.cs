@@ -50,49 +50,49 @@ public sealed unsafe partial class ScriptVector : global::System.IDisposable
 
     public float b
     {
-        get => NativeMethods.TablePtr->C3.hs_get_833dc7c4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_833dc7c4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_833dc7c4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_833dc7c4((void*)__hosihikari_shim_handle, value);
     }
 
     public float g
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ab1009bd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ab1009bd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ab1009bd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ab1009bd((void*)__hosihikari_shim_handle, value);
     }
 
     public float p
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e031e0c1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e031e0c1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e031e0c1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e031e0c1((void*)__hosihikari_shim_handle, value);
     }
 
     public float r
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ee06232a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ee06232a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ee06232a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ee06232a((void*)__hosihikari_shim_handle, value);
     }
 
     public float s
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9911b658((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_9911b658((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9911b658((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_9911b658((void*)__hosihikari_shim_handle, value);
     }
 
     public float t
     {
-        get => NativeMethods.TablePtr->C3.hs_get_99283df4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_99283df4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_99283df4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_99283df4((void*)__hosihikari_shim_handle, value);
     }
 
     public float x
     {
-        get => NativeMethods.TablePtr->C3.hs_get_25a7d58d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_25a7d58d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_25a7d58d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_25a7d58d((void*)__hosihikari_shim_handle, value);
     }
 
     public float y
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9ec5ad12((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_9ec5ad12((void*)__hosihikari_shim_handle);
         set => NativeMethods.TablePtr->C4.hs_set_9ec5ad12((void*)__hosihikari_shim_handle, value);
     }
 
@@ -108,7 +108,7 @@ public sealed unsafe partial class ScriptVector : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9b4bc1b5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9b4bc1b5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -74,7 +74,7 @@ public sealed unsafe partial class FireworksRecipe : global::System.IDisposable
 
     public static FireworksRecipe? Create(global::Hosihikari.Binding.Bedrock.Interop.FireworksRecipe arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e47bda00((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e47bda00((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class FireworksRecipe : global::System.IDisposable
 
     public nint? assemble(global::Hosihikari.Binding.Bedrock.Interop.CraftingContainer arg0, global::Hosihikari.Binding.Bedrock.Interop.CraftingContext arg1)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_9de7ad5d((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9de7ad5d((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,12 +101,12 @@ public sealed unsafe partial class FireworksRecipe : global::System.IDisposable
 
     public int getCraftingSize()
     {
-        return NativeMethods.TablePtr->C1.hs_method_53f90f9a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_53f90f9a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.RecipeIngredient? getIngredient(int arg0, int arg1)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_69c4b5bf((void*)__hosihikari_shim_handle, arg0, arg1);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_69c4b5bf((void*)__hosihikari_shim_handle, arg0, arg1);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -117,7 +117,7 @@ public sealed unsafe partial class FireworksRecipe : global::System.IDisposable
 
     public nint? getResultItems()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_f5df5c53((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f5df5c53((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,90 +128,90 @@ public sealed unsafe partial class FireworksRecipe : global::System.IDisposable
 
     public bool isShapeless()
     {
-        return NativeMethods.TablePtr->C1.hs_method_945fff4f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_945fff4f((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mResult_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6a584de2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6a584de2((void*)__hosihikari_shim_handle);
     }
 
     public bool matches(global::Hosihikari.Binding.Bedrock.Interop.CraftingContainer craftSlots, global::Hosihikari.Binding.Bedrock.Interop.CraftingContext arg1)
     {
-        return NativeMethods.TablePtr->C1.hs_method_79843b72((void*)__hosihikari_shim_handle, (void*)craftSlots.Handle, (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_79843b72((void*)__hosihikari_shim_handle, (void*)craftSlots.Handle, (void*)arg1.Handle) != 0;
     }
 
     public int size()
     {
-        return NativeMethods.TablePtr->C1.hs_method_b7001c87((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_b7001c87((void*)__hosihikari_shim_handle);
     }
 
 
     public int mHeight
     {
-        get => NativeMethods.TablePtr->C1.hs_get_2e633458((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_2e633458((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_2e633458((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_2e633458((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMyId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9bb68390((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9bb68390((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMyIngredients_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ab6980e0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ab6980e0((void*)__hosihikari_shim_handle);
     }
 
     public int mPriority
     {
-        get => NativeMethods.TablePtr->C1.hs_get_0299e6da((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_0299e6da((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_0299e6da((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_0299e6da((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRecipeDataVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_344af4ce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_344af4ce((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRecipeId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_1a75b149((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_1a75b149((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRecipeNetId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e483875d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e483875d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mResults_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_fe0ff8d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_fe0ff8d4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTag_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2ef144cd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2ef144cd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnlockingRequirement_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c7266229((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c7266229((void*)__hosihikari_shim_handle);
     }
 
     public int mWidth
     {
-        get => NativeMethods.TablePtr->C1.hs_get_57fc68ef((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_57fc68ef((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_57fc68ef((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_57fc68ef((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -220,7 +220,7 @@ public sealed unsafe partial class FireworksRecipe : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_cc34aaef((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_cc34aaef((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

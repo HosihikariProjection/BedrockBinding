@@ -46,7 +46,7 @@ public sealed unsafe partial class SocketFactory : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket? CreateSocket(int family, int type)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b97daef8((void*)__hosihikari_shim_handle, family, type);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_b97daef8((void*)__hosihikari_shim_handle, family, type);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -57,7 +57,7 @@ public sealed unsafe partial class SocketFactory : global::System.IDisposable
 
     public static SocketFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_62b87bc5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_62b87bc5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class SocketFactory : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_6e1f1531((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_6e1f1531((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

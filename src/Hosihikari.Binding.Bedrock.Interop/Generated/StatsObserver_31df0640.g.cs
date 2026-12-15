@@ -46,13 +46,13 @@ public sealed unsafe partial class StatsObserver : global::System.IDisposable
         fixed (nint* __hs_vectorHandleData0 = __hs_vectorItems0)
         {
             var __hs_vectorData0 = (void**)__hs_vectorHandleData0;
-            NativeMethods.TablePtr->C5.hs_method_876c096b((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(arg0?.Length ?? 0));
+            NativeMethods.TablePtr->C6.hs_method_876c096b((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(arg0?.Length ?? 0));
         }
     }
 
     public static StatsObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StatsObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b9e0b891((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b9e0b891((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,7 +69,7 @@ public sealed unsafe partial class StatsObserver : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_31df0640((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_31df0640((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

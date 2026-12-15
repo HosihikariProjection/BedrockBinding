@@ -46,7 +46,7 @@ public sealed unsafe partial class CloseWebSocketCommand : global::System.IDispo
 
     public static CloseWebSocketCommand? Create(global::Hosihikari.Binding.Bedrock.Interop.CloseWebSocketCommand arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_8c9926cd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_8c9926cd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class CloseWebSocketCommand : global::System.IDispo
 
     public void execute(global::Hosihikari.Binding.Bedrock.Interop.CommandOrigin origin, global::Hosihikari.Binding.Bedrock.Interop.CommandOutput arg1)
     {
-        NativeMethods.TablePtr->C0.hs_method_eaaf170d((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)arg1.Handle);
+        NativeMethods.TablePtr->C1.hs_method_eaaf170d((void*)__hosihikari_shim_handle, (void*)origin.Handle, (void*)arg1.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,31 +72,31 @@ public sealed unsafe partial class CloseWebSocketCommand : global::System.IDispo
 
     public int mCommandSymbol
     {
-        get => NativeMethods.TablePtr->C0.hs_get_3ad11c5c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_3ad11c5c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_3ad11c5c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_3ad11c5c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFlags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_2571cf0c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_2571cf0c((void*)__hosihikari_shim_handle);
     }
 
     public byte mPermissionLevel
     {
-        get => NativeMethods.TablePtr->C0.hs_get_a79e4fce((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_a79e4fce((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_a79e4fce((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_a79e4fce((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mRegistry
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_05b57adf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_05b57adf((void*)__hosihikari_shim_handle);
     }
 
     public int mVersion
     {
-        get => NativeMethods.TablePtr->C0.hs_get_ae6d3c42((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_ae6d3c42((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_ae6d3c42((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_ae6d3c42((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -105,7 +105,7 @@ public sealed unsafe partial class CloseWebSocketCommand : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_5033a7a0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_5033a7a0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

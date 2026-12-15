@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptTickingArea : global::System.IDisposabl
 
     public static ScriptTickingArea? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTickingArea arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4c80163f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_4c80163f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,31 +59,31 @@ public sealed unsafe partial class ScriptTickingArea : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mBoundingBox_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_53339973((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_53339973((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c050a4f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c050a4f1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ead7534a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ead7534a((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsFullyLoaded
     {
-        get => NativeMethods.TablePtr->C3.hs_get_fff2d02b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_fff2d02b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_fff2d02b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_fff2d02b((void*)__hosihikari_shim_handle, value);
     }
 
     public int mNumberOfChunks
     {
-        get => NativeMethods.TablePtr->C3.hs_get_853bca46((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_853bca46((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_853bca46((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_853bca46((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -97,7 +97,7 @@ public sealed unsafe partial class ScriptTickingArea : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f6b895c9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f6b895c9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptSoundInstance : global::System.IDisposa
 
     public static ScriptSoundInstance? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2e26f48b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_2e26f48b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,19 +75,19 @@ public sealed unsafe partial class ScriptSoundInstance : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mDurationInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_75fa92ef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_75fa92ef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRecipient_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c71419a8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c71419a8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSoundInstance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2738bd45((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2738bd45((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

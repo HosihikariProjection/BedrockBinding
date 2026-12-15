@@ -42,14 +42,14 @@ public sealed unsafe partial class MultiBlockFeature : global::System.IDisposabl
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a3e4fa39((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_a3e4fa39((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a3e4fa39((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_a3e4fa39((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a6d5bb5b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_a6d5bb5b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a6d5bb5b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_a6d5bb5b((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class MultiBlockFeature : global::System.IDisposabl
 
     public static MultiBlockFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.MultiBlockFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9f588fb4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_9f588fb4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,37 +70,37 @@ public sealed unsafe partial class MultiBlockFeature : global::System.IDisposabl
 
     public nint mBlock
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c5df192c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c5df192c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f2d941fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f2d941fd((void*)__hosihikari_shim_handle);
     }
 
     public bool mEnforcePlacementRules
     {
-        get => NativeMethods.TablePtr->C2.hs_get_673dc2ce((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_673dc2ce((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_673dc2ce((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_673dc2ce((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMayReplace_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3d2884c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3d2884c2((void*)__hosihikari_shim_handle);
     }
 
     public bool mRandomRotation
     {
-        get => NativeMethods.TablePtr->C2.hs_get_085d3239((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_085d3239((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_085d3239((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_085d3239((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_c147ed50((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_c147ed50((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class MultiBlockFeature : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_d59cf8ab((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_d59cf8ab((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

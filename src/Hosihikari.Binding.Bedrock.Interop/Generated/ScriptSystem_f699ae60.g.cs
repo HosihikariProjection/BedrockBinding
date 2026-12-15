@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptSystem : global::System.IDisposable
 
     public static ScriptSystem? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5175374c();
+        var handle = NativeMethods.TablePtr->C4.hs_create_5175374c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptSystem : global::System.IDisposable
 
     public static ScriptSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c3211ec7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c3211ec7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,37 +75,37 @@ public sealed unsafe partial class ScriptSystem : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mGlobalEventListeners_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8cc00d67((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8cc00d67((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0e908268((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0e908268((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c3f8a784((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c3f8a784((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSystemAfterEventsHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_07a631bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_07a631bd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSystemBeforeEventsHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7be8c5cc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7be8c5cc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSystemInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f67989d0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f67989d0((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -114,7 +114,7 @@ public sealed unsafe partial class ScriptSystem : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSystem? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSystem arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a5c62364((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a5c62364((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -146,7 +146,7 @@ public sealed unsafe partial class ScriptSystem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f699ae60((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f699ae60((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

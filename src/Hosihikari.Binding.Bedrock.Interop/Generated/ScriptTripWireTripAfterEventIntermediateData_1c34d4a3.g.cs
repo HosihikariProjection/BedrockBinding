@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptTripWireTripAfterEventIntermediateData 
 
     public static ScriptTripWireTripAfterEventIntermediateData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_23cdbef5();
+        var handle = NativeMethods.TablePtr->C4.hs_create_23cdbef5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptTripWireTripAfterEventIntermediateData 
 
     public static ScriptTripWireTripAfterEventIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTripWireTripAfterEventIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_150af992((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_150af992((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class ScriptTripWireTripAfterEventIntermediateData 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dfbe74e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dfbe74e4((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsPowered
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8133ca9e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_8133ca9e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8133ca9e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_8133ca9e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0443de9d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0443de9d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSources_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d9e70e02((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d9e70e02((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTripWireTripAfterEventIntermediateData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTripWireTripAfterEventIntermediateData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3fd12db1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3fd12db1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class ScriptTripWireTripAfterEventIntermediateData 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1c34d4a3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1c34d4a3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

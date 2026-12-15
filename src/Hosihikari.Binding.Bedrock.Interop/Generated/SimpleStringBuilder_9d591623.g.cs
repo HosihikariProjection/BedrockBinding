@@ -50,7 +50,7 @@ public sealed unsafe partial class SimpleStringBuilder : global::System.IDisposa
 
     public static SimpleStringBuilder? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_9589ecff();
+        var handle = NativeMethods.TablePtr->C6.hs_create_9589ecff();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class SimpleStringBuilder : global::System.IDisposa
 
     public static SimpleStringBuilder? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SimpleStringBuilder arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_795c2926((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_795c2926((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,13 +79,13 @@ public sealed unsafe partial class SimpleStringBuilder : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb514f3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1b4bace3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1b4bace3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkffdc98_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8c47a893((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8c47a893((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -114,7 +114,7 @@ public sealed unsafe partial class SimpleStringBuilder : global::System.IDisposa
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SimpleStringBuilder? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SimpleStringBuilder arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_84c91196((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_84c91196((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class SimpleStringBuilder : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_9d591623((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_9d591623((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

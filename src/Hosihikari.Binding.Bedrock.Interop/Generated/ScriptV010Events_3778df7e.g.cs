@@ -134,7 +134,7 @@ public sealed unsafe partial class ScriptV010Events : global::System.IDisposable
 
     public static ScriptV010Events? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_99c64d9b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_99c64d9b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -150,7 +150,7 @@ public sealed unsafe partial class ScriptV010Events : global::System.IDisposable
 
     public static ScriptV010Events? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptV010Events arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_cef95de8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_cef95de8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -170,7 +170,7 @@ public sealed unsafe partial class ScriptV010Events : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Level? getLevel()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_3a39f1de((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_3a39f1de((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -182,127 +182,127 @@ public sealed unsafe partial class ScriptV010Events : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeChatSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8572e661((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8572e661((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDataDrivenEntityEventSend_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fc08d9d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fc08d9d2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityCreateSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d89519c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d89519c3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityHitSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8f3cf8f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8f3cf8f0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityHurtSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4a8a5e21((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4a8a5e21((void*)__hosihikari_shim_handle);
     }
 
     public nint mGlobalEventListeners
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_67d1571d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_67d1571d((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_67d1571d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_67d1571d((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b94d946b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b94d946b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemBeforeUseEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4d4454fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4d4454fd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemBeforeUseOnEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2b63428f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2b63428f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemCompleteChargeEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_04983f14((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_04983f14((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemReleaseChargeEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3e48680c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3e48680c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStartChargeEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_10259f1c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_10259f1c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStopChargeEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fa7d9d7a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fa7d9d7a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemUseOnEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f73b2568((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f73b2568((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2964e4ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2964e4ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerJoinEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dd8ad9ec((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dd8ad9ec((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerLeaveEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e82ff67a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e82ff67a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_51cb46d0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_51cb46d0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTickSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_620dcad7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_620dcad7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWeatherChangeSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9aaece1a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9aaece1a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWorldInitializeSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f79e0bcc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f79e0bcc((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -311,22 +311,22 @@ public sealed unsafe partial class ScriptV010Events : global::System.IDisposable
 
     public void onActorHitBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_5008f879((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_5008f879((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorHitEntity(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_25ea2d84((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_25ea2d84((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorHurt(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_af7a9096((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_af7a9096((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorRemoved(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_0447a199((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_0447a199((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: optional return type 'Scripting::StrongTypedObjectHandle<ScriptModuleMinecraft::ScriptChatSendBeforeEvent>' is not supported.", false)]
@@ -343,52 +343,52 @@ public sealed unsafe partial class ScriptV010Events : global::System.IDisposable
 
     public void onDataDrivenActorEventSend(global::Hosihikari.Binding.Abi.SharedHandle? dataDrivenActorEventSend)
     {
-        NativeMethods.TablePtr->C3.hs_method_4c00ca17((void*)__hosihikari_shim_handle, dataDrivenActorEventSend?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_4c00ca17((void*)__hosihikari_shim_handle, dataDrivenActorEventSend?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemCompleteUse(global::Hosihikari.Binding.Abi.SharedHandle? itemEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_ed46c36e((void*)__hosihikari_shim_handle, itemEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_ed46c36e((void*)__hosihikari_shim_handle, itemEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemReleaseUse(global::Hosihikari.Binding.Abi.SharedHandle? itemEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_07dc5b4d((void*)__hosihikari_shim_handle, itemEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_07dc5b4d((void*)__hosihikari_shim_handle, itemEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemStartUse(global::Hosihikari.Binding.Abi.SharedHandle? itemEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_f9d81abb((void*)__hosihikari_shim_handle, itemEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_f9d81abb((void*)__hosihikari_shim_handle, itemEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemStopUse(global::Hosihikari.Binding.Abi.SharedHandle? itemEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_c6be898f((void*)__hosihikari_shim_handle, itemEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_c6be898f((void*)__hosihikari_shim_handle, itemEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemUseOn(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_a0b9f347((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_a0b9f347((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerJoin(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_50ca6a04((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_50ca6a04((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerLeave(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_c8d86a37((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_c8d86a37((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onWeatherChanged(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_9d578fa9((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_9d578fa9((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onWorldInitialize(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_c135a9e0((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_c135a9e0((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -397,7 +397,7 @@ public sealed unsafe partial class ScriptV010Events : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptV010Events? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptV010Events arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_888da329((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_888da329((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -417,7 +417,7 @@ public sealed unsafe partial class ScriptV010Events : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3778df7e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3778df7e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

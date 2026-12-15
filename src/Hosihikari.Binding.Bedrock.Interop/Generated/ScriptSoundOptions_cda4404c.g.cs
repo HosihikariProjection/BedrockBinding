@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptSoundOptions : global::System.IDisposab
 
     public static ScriptSoundOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSoundOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c614af79((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c614af79((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,19 +59,19 @@ public sealed unsafe partial class ScriptSoundOptions : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0cec9452((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0cec9452((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPitch_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0a43eb72((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a43eb72((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVolume_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9c28a755((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9c28a755((void*)__hosihikari_shim_handle);
     }
 
 
@@ -81,7 +81,7 @@ public sealed unsafe partial class ScriptSoundOptions : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cda4404c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cda4404c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

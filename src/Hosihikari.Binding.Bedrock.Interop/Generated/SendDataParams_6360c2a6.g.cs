@@ -79,18 +79,18 @@ public sealed unsafe partial class SendDataParams : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc6ff9f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_16f0b9f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_16f0b9f2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkca6ccf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c1d19849((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c1d19849((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SendDataParams? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SendDataParams arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2532fd48((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2532fd48((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

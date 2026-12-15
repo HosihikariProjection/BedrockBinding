@@ -43,31 +43,31 @@ public sealed unsafe partial class ScriptUnderwaterMovementComponent : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mSharedAttribute_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac98d7ef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ac98d7ef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRef_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_316472e3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_316472e3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e34c93b6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e34c93b6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1af8a37c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1af8a37c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4e4bf667((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4e4bf667((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptUnderwaterMovementComponent : global::S
 
     public static ScriptUnderwaterMovementComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptUnderwaterMovementComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d1cc4ec5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d1cc4ec5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class ScriptUnderwaterMovementComponent : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6ed41db7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6ed41db7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

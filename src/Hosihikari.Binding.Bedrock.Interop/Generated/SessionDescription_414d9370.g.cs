@@ -103,36 +103,36 @@ public sealed unsafe partial class SessionDescription : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1445d3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_34684ffc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_34684ffc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk435af6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2a101960((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2a101960((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4bbc70_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_15278fa6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_15278fa6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb2aaf0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_68208d63((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_68208d63((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc733d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b2f2096c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b2f2096c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescription? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescription arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_017e2e5b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_017e2e5b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -152,7 +152,7 @@ public sealed unsafe partial class SessionDescription : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_414d9370((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_414d9370((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

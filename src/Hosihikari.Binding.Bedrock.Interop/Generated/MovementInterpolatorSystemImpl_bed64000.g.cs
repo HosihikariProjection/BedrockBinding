@@ -54,7 +54,7 @@ public sealed unsafe partial class MovementInterpolatorSystemImpl : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_bed64000((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_bed64000((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

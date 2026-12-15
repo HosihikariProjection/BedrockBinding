@@ -42,7 +42,7 @@ public sealed unsafe partial class ClockTimeMarkerNameCommandParam : global::Sys
 
     public static ClockTimeMarkerNameCommandParam? Create(global::Hosihikari.Binding.Bedrock.Interop.ClockTimeMarkerNameCommandParam arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_9268e111((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_9268e111((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class ClockTimeMarkerNameCommandParam : global::Sys
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_0a39fee0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_0a39fee0((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class ClockTimeMarkerNameCommandParam : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_960f2bb6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_960f2bb6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

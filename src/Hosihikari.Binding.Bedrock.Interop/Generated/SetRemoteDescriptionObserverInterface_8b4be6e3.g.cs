@@ -46,12 +46,12 @@ public sealed unsafe partial class SetRemoteDescriptionObserverInterface : globa
 
     public void OnSetRemoteDescriptionComplete(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError error)
     {
-        NativeMethods.TablePtr->C5.hs_method_22af60ab((void*)__hosihikari_shim_handle, (void*)error.Handle);
+        NativeMethods.TablePtr->C6.hs_method_22af60ab((void*)__hosihikari_shim_handle, (void*)error.Handle);
     }
 
     public static SetRemoteDescriptionObserverInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SetRemoteDescriptionObserverInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_7ef7bfd7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_7ef7bfd7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class SetRemoteDescriptionObserverInterface : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_8b4be6e3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_8b4be6e3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

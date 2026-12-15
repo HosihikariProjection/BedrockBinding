@@ -42,7 +42,7 @@ public sealed unsafe partial class StreamFeedbackProvider : global::System.IDisp
 
     public void DeRegisterStreamFeedbackObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamFeedbackObserver? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_6a865c48((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_6a865c48((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value vector parameters are not supported by symbol dispatch.", false)]
@@ -51,7 +51,7 @@ public sealed unsafe partial class StreamFeedbackProvider : global::System.IDisp
 
     public static StreamFeedbackProvider? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamFeedbackProvider arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_476965d3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_476965d3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class StreamFeedbackProvider : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_9dc28b56((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_9dc28b56((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

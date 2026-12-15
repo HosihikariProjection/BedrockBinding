@@ -42,12 +42,12 @@ public sealed unsafe partial class SendPacketObserver : global::System.IDisposab
 
     public void OnSendPacket(ushort? arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp arg1, uint arg2)
     {
-        NativeMethods.TablePtr->C5.hs_method_7d779abd((void*)__hosihikari_shim_handle, arg0 ?? default(ushort), (void*)arg1.Handle, arg2, arg0.HasValue);
+        NativeMethods.TablePtr->C6.hs_method_7d779abd((void*)__hosihikari_shim_handle, arg0 ?? default(ushort), (void*)arg1.Handle, arg2, arg0.HasValue);
     }
 
     public static SendPacketObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SendPacketObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_95a64774((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_95a64774((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class SendPacketObserver : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_876a770c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_876a770c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

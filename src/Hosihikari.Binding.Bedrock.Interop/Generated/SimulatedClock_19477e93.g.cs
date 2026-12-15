@@ -42,7 +42,7 @@ public sealed unsafe partial class SimulatedClock : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.NtpTime? ConvertTimestampToNtpTime(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_44097034((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_44097034((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class SimulatedClock : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? CurrentTime()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e134cd69((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_e134cd69((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class SimulatedClock : global::System.IDisposable
 
     public static SimulatedClock? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_16999641();
+        var handle = NativeMethods.TablePtr->C6.hs_create_16999641();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class SimulatedClock : global::System.IDisposable
 
     public static SimulatedClock? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SimulatedClock arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_968f120e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_968f120e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,12 +89,12 @@ public sealed unsafe partial class SimulatedClock : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8ff226_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a059fddd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a059fddd((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SimulatedClock? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SimulatedClock arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_cc9858f9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_cc9858f9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class SimulatedClock : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_19477e93((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_19477e93((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -4025,9 +4025,9 @@ public sealed unsafe partial class MinecraftEventing : global::System.IDisposabl
         }
     }
 
-    public void fireEventOnlineAudioStreamEnded(nint telemetry)
+    public void fireEventOnlineAudioStreamEnded(global::Hosihikari.Binding.Bedrock.Interop.OnlineAudioStreamEnded telemetry)
     {
-        NativeMethods.TablePtr->C2.hs_method_0075226c((void*)__hosihikari_shim_handle, (void*)telemetry);
+        NativeMethods.TablePtr->C2.hs_method_0075226c((void*)__hosihikari_shim_handle, (void*)telemetry.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]

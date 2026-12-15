@@ -50,7 +50,7 @@ public sealed unsafe partial class StreamDataCounters : global::System.IDisposab
 
     public static StreamDataCounters? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamDataCounters arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_325e7f00((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_325e7f00((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,30 +63,30 @@ public sealed unsafe partial class StreamDataCounters : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk31e650_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d2a825f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d2a825f2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk364c42_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d6180a2d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d6180a2d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka190e7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a345d465((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a345d465((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkdea04a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_98d39361((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_98d39361((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamDataCounters? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamDataCounters arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b011243e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_b011243e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class StreamDataCounters : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_6b8dc210((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_6b8dc210((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

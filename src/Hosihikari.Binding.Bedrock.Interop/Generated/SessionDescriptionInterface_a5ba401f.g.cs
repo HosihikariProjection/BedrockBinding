@@ -58,7 +58,7 @@ public sealed unsafe partial class SessionDescriptionInterface : global::System.
 
     public bool AddCandidate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.IceCandidate? candidate)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a44d05a8((void*)__hosihikari_shim_handle, (void*)(candidate?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_a44d05a8((void*)__hosihikari_shim_handle, (void*)(candidate?.Handle ?? 0)) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::SessionDescriptionInterface' has no accessible destructor.", false)]
@@ -67,17 +67,17 @@ public sealed unsafe partial class SessionDescriptionInterface : global::System.
 
     public int GetType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_b9cf345a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_b9cf345a((void*)__hosihikari_shim_handle);
     }
 
     public bool RemoveCandidate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.IceCandidate? candidate)
     {
-        return NativeMethods.TablePtr->C5.hs_method_70705c3c((void*)__hosihikari_shim_handle, (void*)(candidate?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_70705c3c((void*)__hosihikari_shim_handle, (void*)(candidate?.Handle ?? 0)) != 0;
     }
 
     public static SessionDescriptionInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1e613d0d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_1e613d0d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,12 +89,12 @@ public sealed unsafe partial class SessionDescriptionInterface : global::System.
 
     public bool ToString(nint @out)
     {
-        return NativeMethods.TablePtr->C5.hs_method_c679b5c4((void*)__hosihikari_shim_handle, (void*)@out) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_c679b5c4((void*)__hosihikari_shim_handle, (void*)@out) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.IceCandidateCollection? candidates(ulong mediasection_index)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_62b0c9e7((void*)__hosihikari_shim_handle, mediasection_index);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_62b0c9e7((void*)__hosihikari_shim_handle, mediasection_index);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class SessionDescriptionInterface : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescription? description_f501fea3()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f501fea3((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_f501fea3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class SessionDescriptionInterface : global::System.
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescription? description_2c3d83c3()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2c3d83c3((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2c3d83c3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -143,24 +143,24 @@ public sealed unsafe partial class SessionDescriptionInterface : global::System.
 
     public ulong number_of_mediasections()
     {
-        return NativeMethods.TablePtr->C5.hs_method_e84bc23d((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_e84bc23d((void*)__hosihikari_shim_handle);
     }
 
     public string session_id()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_95e0b1fe((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_95e0b1fe((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string session_version()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_0947fd8c((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_0947fd8c((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string type()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_81180f8c((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_81180f8c((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -171,7 +171,7 @@ public sealed unsafe partial class SessionDescriptionInterface : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a5ba401f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a5ba401f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

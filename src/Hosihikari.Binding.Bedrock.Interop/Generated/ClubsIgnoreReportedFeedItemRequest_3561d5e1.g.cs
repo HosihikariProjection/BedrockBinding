@@ -46,7 +46,7 @@ public sealed unsafe partial class ClubsIgnoreReportedFeedItemRequest : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_3561d5e1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_3561d5e1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

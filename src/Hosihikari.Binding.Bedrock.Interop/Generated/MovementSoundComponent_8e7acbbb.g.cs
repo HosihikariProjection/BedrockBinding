@@ -42,32 +42,32 @@ public sealed unsafe partial class MovementSoundComponent : global::System.IDisp
 
     public float mCrystalSoundIntensity
     {
-        get => NativeMethods.TablePtr->C2.hs_get_024a8496((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_024a8496((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_024a8496((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_024a8496((void*)__hosihikari_shim_handle, value);
     }
 
     public int mLastCrystalSoundPlayTick
     {
-        get => NativeMethods.TablePtr->C2.hs_get_41e34ace((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_41e34ace((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_41e34ace((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_41e34ace((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mMakesFlySound
     {
-        get => NativeMethods.TablePtr->C2.hs_get_74c80c94((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_74c80c94((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_74c80c94((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_74c80c94((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mMakesStepSound
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1b554d76((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_1b554d76((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1b554d76((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_1b554d76((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTravelType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_549e310a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_549e310a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_549e310a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_549e310a((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -76,7 +76,7 @@ public sealed unsafe partial class MovementSoundComponent : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8e7acbbb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8e7acbbb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

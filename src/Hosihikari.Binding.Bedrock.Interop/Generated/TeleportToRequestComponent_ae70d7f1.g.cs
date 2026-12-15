@@ -42,7 +42,7 @@ public sealed unsafe partial class TeleportToRequestComponent : global::System.I
 
     public static TeleportToRequestComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.TeleportToRequestComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e3bfbc84((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e3bfbc84((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class TeleportToRequestComponent : global::System.I
 
     public bool mStopRiding
     {
-        get => NativeMethods.TablePtr->C4.hs_get_090b339b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_090b339b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_090b339b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_090b339b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTargetPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d4f3daf8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d4f3daf8((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class TeleportToRequestComponent : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_ae70d7f1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_ae70d7f1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

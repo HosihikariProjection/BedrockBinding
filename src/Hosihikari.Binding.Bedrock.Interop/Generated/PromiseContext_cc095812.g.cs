@@ -42,7 +42,7 @@ public sealed unsafe partial class PromiseContext : global::System.IDisposable
 
     public static PromiseContext? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTickingAreaManager_Nested.PromiseContext arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_36c9c886((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_36c9c886((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,31 +55,31 @@ public sealed unsafe partial class PromiseContext : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBounds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4c976b3a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4c976b3a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ada226fa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ada226fa((void*)__hosihikari_shim_handle);
     }
 
     public bool mFinishedLoading
     {
-        get => NativeMethods.TablePtr->C3.hs_get_283b330f((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_283b330f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_283b330f((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_283b330f((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5d9f466a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5d9f466a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPromise_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_421cb813((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_421cb813((void*)__hosihikari_shim_handle);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class PromiseContext : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_cc095812((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_cc095812((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

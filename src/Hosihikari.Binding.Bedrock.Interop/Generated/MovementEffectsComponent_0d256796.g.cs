@@ -42,7 +42,7 @@ public sealed unsafe partial class MovementEffectsComponent : global::System.IDi
 
     public static MovementEffectsComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.MovementEffectsComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_653b288f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_653b288f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class MovementEffectsComponent : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mMovementEffects_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2a3c519e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2a3c519e((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class MovementEffectsComponent : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_0d256796((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_0d256796((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

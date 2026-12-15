@@ -42,7 +42,7 @@ public sealed unsafe partial class MovementWasCorrectedComponent : global::Syste
 
     public static MovementWasCorrectedComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.MovementWasCorrectedComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_910e0e52((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_910e0e52((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class MovementWasCorrectedComponent : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mDivergence_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_94ecfc3c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_94ecfc3c((void*)__hosihikari_shim_handle);
     }
 
     public bool mShouldReportTelemetry
     {
-        get => NativeMethods.TablePtr->C2.hs_get_9dfb3008((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_9dfb3008((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_9dfb3008((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_9dfb3008((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class MovementWasCorrectedComponent : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_b4c2177a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_b4c2177a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptTeleportOptions : global::System.IDispo
 
     public static ScriptTeleportOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTeleportOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7ec6ce69((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7ec6ce69((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,37 +59,37 @@ public sealed unsafe partial class ScriptTeleportOptions : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mCheckForBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bfb90c3d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bfb90c3d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_52086a0f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_52086a0f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFacingLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_80cad1b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_80cad1b5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mForceProvidedPositionOnDimensionChange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eab44e74((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eab44e74((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mKeepVelocity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1af8e0dc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1af8e0dc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9f8850bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9f8850bd((void*)__hosihikari_shim_handle);
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class ScriptTeleportOptions : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7a90fe6d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7a90fe6d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

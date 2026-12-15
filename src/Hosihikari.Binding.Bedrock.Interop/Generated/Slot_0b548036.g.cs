@@ -46,7 +46,7 @@ public sealed unsafe partial class Slot : global::System.IDisposable
 
     public static Slot? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTickSignal_Nested.Slot arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a8ee1014((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a8ee1014((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,37 +59,37 @@ public sealed unsafe partial class Slot : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint closure_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ab26499f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ab26499f((void*)__hosihikari_shim_handle);
     }
 
     public uint currentInterval
     {
-        get => NativeMethods.TablePtr->C3.hs_get_62f38df4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_62f38df4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_62f38df4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_62f38df4((void*)__hosihikari_shim_handle, value);
     }
 
     public uint id
     {
-        get => NativeMethods.TablePtr->C3.hs_get_922da810((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_922da810((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_922da810((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_922da810((void*)__hosihikari_shim_handle, value);
     }
 
     public uint initialInterval
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a7b8ff93((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a7b8ff93((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a7b8ff93((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a7b8ff93((void*)__hosihikari_shim_handle, value);
     }
 
     public uint lastTick
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5d7f062e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_5d7f062e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5d7f062e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_5d7f062e((void*)__hosihikari_shim_handle, value);
     }
 
     public uint status
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b5d90f20((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b5d90f20((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b5d90f20((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b5d90f20((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class Slot : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0b548036((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0b548036((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
