@@ -50,7 +50,7 @@ public sealed unsafe partial class MultiplyValueAmplifier : global::System.IDisp
 
     public static MultiplyValueAmplifier? Create(global::Hosihikari.Binding.Bedrock.Interop.MultiplyValueAmplifier arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fbf3e1ca((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_fbf3e1ca((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,13 +62,13 @@ public sealed unsafe partial class MultiplyValueAmplifier : global::System.IDisp
 
     public float getAmount(int amplification, float arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_9c248e86((void*)__hosihikari_shim_handle, amplification, arg1);
+        return NativeMethods.TablePtr->C3.hs_method_9c248e86((void*)__hosihikari_shim_handle, amplification, arg1);
     }
 
     public float mScalar
     {
-        get => NativeMethods.TablePtr->C2.hs_get_b4c812f8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_b4c812f8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_b4c812f8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_b4c812f8((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -78,7 +78,7 @@ public sealed unsafe partial class MultiplyValueAmplifier : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_c3a7c565((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_c3a7c565((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

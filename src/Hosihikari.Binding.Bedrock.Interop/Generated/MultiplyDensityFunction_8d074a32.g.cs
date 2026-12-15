@@ -43,12 +43,12 @@ public sealed unsafe partial class MultiplyDensityFunction : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e522a7de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e522a7de((void*)__hosihikari_shim_handle);
     }
 
     public static MultiplyDensityFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.MultiplyDensityFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d62a217c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_d62a217c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,19 +60,19 @@ public sealed unsafe partial class MultiplyDensityFunction : global::System.IDis
 
     public ushort addToCalculators(global::Hosihikari.Binding.Bedrock.Interop.DensityCalculators arg0, global::Hosihikari.Binding.Bedrock.Interop.DensityFunctionRegistry arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_37663d54((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
+        return NativeMethods.TablePtr->C3.hs_method_37663d54((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInputA_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_146f213e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_146f213e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInputB_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d7e20bfb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d7e20bfb((void*)__hosihikari_shim_handle);
     }
 
 
@@ -82,7 +82,7 @@ public sealed unsafe partial class MultiplyDensityFunction : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8d074a32((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8d074a32((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

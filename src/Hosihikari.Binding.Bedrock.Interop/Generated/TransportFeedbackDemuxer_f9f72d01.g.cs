@@ -62,7 +62,7 @@ public sealed unsafe partial class TransportFeedbackDemuxer : global::System.IDi
 
     public void DeRegisterStreamFeedbackObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamFeedbackObserver? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_c170931c((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_c170931c((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -79,7 +79,7 @@ public sealed unsafe partial class TransportFeedbackDemuxer : global::System.IDi
 
     public static TransportFeedbackDemuxer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportFeedbackDemuxer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d623c8d1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d623c8d1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,18 +92,18 @@ public sealed unsafe partial class TransportFeedbackDemuxer : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk323496_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_deb7fdaf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_deb7fdaf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk545058_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7a485160((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7a485160((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportFeedbackDemuxer? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportFeedbackDemuxer arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5c7e7560((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_5c7e7560((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -119,7 +119,7 @@ public sealed unsafe partial class TransportFeedbackDemuxer : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_f9f72d01((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_f9f72d01((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

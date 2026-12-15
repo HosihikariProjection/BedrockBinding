@@ -42,7 +42,7 @@ public sealed unsafe partial class TransportOptions : global::System.IDisposable
 
     public static TransportOptions? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_4ebca95f();
+        var handle = NativeMethods.TablePtr->C6.hs_create_4ebca95f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class TransportOptions : global::System.IDisposable
 
     public static TransportOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_e3e3ceee((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_e3e3ceee((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class TransportOptions : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk146a45_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0df17fd8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0df17fd8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk215323_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a2068565((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a2068565((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4c33be_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0066a1c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0066a1c2((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportOptions? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportOptions arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7e0ba867((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_7e0ba867((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class TransportOptions : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_ca8122e5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_ca8122e5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

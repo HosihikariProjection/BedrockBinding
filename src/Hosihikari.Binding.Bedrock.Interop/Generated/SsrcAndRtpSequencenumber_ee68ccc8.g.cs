@@ -42,7 +42,7 @@ public sealed unsafe partial class SsrcAndRtpSequencenumber : global::System.IDi
 
     public static SsrcAndRtpSequencenumber? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_339d254a();
+        var handle = NativeMethods.TablePtr->C6.hs_create_339d254a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class SsrcAndRtpSequencenumber : global::System.IDi
 
     public static SsrcAndRtpSequencenumber? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportFeedbackAdapter_Nested.SsrcAndRtpSequencenumber arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_876951eb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_876951eb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class SsrcAndRtpSequencenumber : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk79bef8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1bcf5e43((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1bcf5e43((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd6c514_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_109f4e4b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_109f4e4b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportFeedbackAdapter_Nested.SsrcAndRtpSequencenumber? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportFeedbackAdapter_Nested.SsrcAndRtpSequencenumber arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1b7e513a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_1b7e513a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class SsrcAndRtpSequencenumber : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_ee68ccc8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_ee68ccc8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

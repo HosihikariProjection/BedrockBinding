@@ -281,43 +281,43 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeWeatherChangedEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c387ffcd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c387ffcd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeWorldClockRestartEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eaadb04d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eaadb04d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeWorldInitializeEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0256eeda((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0256eeda((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6e2b2ac1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6e2b2ac1((void*)__hosihikari_shim_handle);
     }
 
     public nint mLevel
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e25e0875((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_e25e0875((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e25e0875((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_e25e0875((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c3b0ff4d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c3b0ff4d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mServerModuleVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0ca7ce01((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0ca7ce01((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: optional return type 'Scripting::StrongTypedObjectHandle<ScriptModuleMinecraft::ScriptActorHealBeforeEvent>' is not supported.", false)]
@@ -334,7 +334,7 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
 
     public void onBeforeActorRemove(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        NativeMethods.TablePtr->C3.hs_method_9e6e1dfe((void*)__hosihikari_shim_handle, (void*)actor.Handle);
+        NativeMethods.TablePtr->C4.hs_method_9e6e1dfe((void*)__hosihikari_shim_handle, (void*)actor.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: optional return type 'Scripting::StrongTypedObjectHandle<ScriptModuleMinecraft::ScriptActorTamedBeforeEvent>' is not supported.", false)]
@@ -383,7 +383,7 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
 
     public void onBeforePlayerLeave(global::Hosihikari.Binding.Bedrock.Interop.Player player)
     {
-        NativeMethods.TablePtr->C3.hs_method_e6b41f62((void*)__hosihikari_shim_handle, (void*)player.Handle);
+        NativeMethods.TablePtr->C4.hs_method_e6b41f62((void*)__hosihikari_shim_handle, (void*)player.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: optional return type 'Scripting::StrongTypedObjectHandle<ScriptModuleMinecraft::ScriptPlayerPlaceBlockBeforeEvent>' is not supported.", false)]
@@ -400,7 +400,7 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
 
     public void onBeforeWorldInitialize(global::Hosihikari.Binding.Bedrock.Interop.ScriptingWorldInitializeEvent eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_05cea6e7((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
+        NativeMethods.TablePtr->C4.hs_method_05cea6e7((void*)__hosihikari_shim_handle, (void*)eventData.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -409,7 +409,7 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptWorldBeforeEvents? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptWorldBeforeEvents arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_be951dc1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_be951dc1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

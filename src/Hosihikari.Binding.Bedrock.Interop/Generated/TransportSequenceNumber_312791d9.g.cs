@@ -54,7 +54,7 @@ public sealed unsafe partial class TransportSequenceNumber : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_312791d9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_312791d9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

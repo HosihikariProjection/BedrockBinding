@@ -60,13 +60,13 @@ public sealed unsafe partial class MultiplyDensityCalculator : global::System.ID
     public ushort mInputA
     {
         get => NativeMethods.TablePtr->C2.hs_get_02966414((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_02966414((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C3.hs_set_02966414((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mInputB
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1ddb4c13((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_1ddb4c13((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1ddb4c13((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_1ddb4c13((void*)__hosihikari_shim_handle, value);
     }
 
 

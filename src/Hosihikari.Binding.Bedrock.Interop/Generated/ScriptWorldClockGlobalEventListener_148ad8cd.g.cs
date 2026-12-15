@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptWorldClockGlobalEventListener : global:
 
     public static ScriptWorldClockGlobalEventListener? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptWorldClockGlobalEventListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_99384cdd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_99384cdd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,17 +71,17 @@ public sealed unsafe partial class ScriptWorldClockGlobalEventListener : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mListeners_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5828428c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5828428c((void*)__hosihikari_shim_handle);
     }
 
     public int onWorldClockPaused(nint clock)
     {
-        return NativeMethods.TablePtr->C3.hs_method_2b6ac2eb((void*)__hosihikari_shim_handle, (void*)clock);
+        return NativeMethods.TablePtr->C4.hs_method_2b6ac2eb((void*)__hosihikari_shim_handle, (void*)clock);
     }
 
     public int onWorldClockResumed(nint clock)
     {
-        return NativeMethods.TablePtr->C3.hs_method_91c18ed7((void*)__hosihikari_shim_handle, (void*)clock);
+        return NativeMethods.TablePtr->C4.hs_method_91c18ed7((void*)__hosihikari_shim_handle, (void*)clock);
     }
 
     public int onWorldClockTimeMarker(nint clock, string timeMarkerName)
@@ -99,13 +99,13 @@ public sealed unsafe partial class ScriptWorldClockGlobalEventListener : global:
         global::System.Text.Encoding.UTF8.GetBytes(timeMarkerName, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            return NativeMethods.TablePtr->C3.hs_method_a612b3c7((void*)__hosihikari_shim_handle, (void*)clock, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            return NativeMethods.TablePtr->C4.hs_method_a612b3c7((void*)__hosihikari_shim_handle, (void*)clock, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public int onWorldClockTimeModified(nint clock)
     {
-        return NativeMethods.TablePtr->C3.hs_method_b06f64cb((void*)__hosihikari_shim_handle, (void*)clock);
+        return NativeMethods.TablePtr->C4.hs_method_b06f64cb((void*)__hosihikari_shim_handle, (void*)clock);
     }
 
 
@@ -115,7 +115,7 @@ public sealed unsafe partial class ScriptWorldClockGlobalEventListener : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_148ad8cd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_148ad8cd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
