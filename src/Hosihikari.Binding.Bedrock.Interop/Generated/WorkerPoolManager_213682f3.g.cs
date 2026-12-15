@@ -58,7 +58,7 @@ public sealed unsafe partial class WorkerPoolManager : global::System.IDisposabl
         return new WorkerPoolManager((nint)handle);
     }
 
-    public global::Hosihikari.Binding.Abi.SharedHandle? createWorkerPool(string name, byte frameType, nint config)
+    public global::Hosihikari.Binding.Abi.SharedHandle? createWorkerPool(string name, byte frameType, global::Hosihikari.Binding.Bedrock.Interop.WorkerPoolConfig config)
     {
         var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(name);
         scoped global::System.Span<byte> __hs_stringBytes0;
@@ -73,7 +73,7 @@ public sealed unsafe partial class WorkerPoolManager : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_shared = NativeMethods.TablePtr->C0.hs_method_2e4906e0((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, frameType, (void*)config);
+            var __hs_shared = NativeMethods.TablePtr->C0.hs_method_2e4906e0((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, frameType, (void*)config.Handle);
             return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
         }
     }

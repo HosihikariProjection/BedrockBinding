@@ -42,7 +42,7 @@ public sealed unsafe partial class PacketTiming : global::System.IDisposable
 
     public static PacketTiming? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b607c2aa();
+        var handle = NativeMethods.TablePtr->C6.hs_create_b607c2aa();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class PacketTiming : global::System.IDisposable
 
     public static PacketTiming? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TrendlineEstimator_Nested.PacketTiming arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a37f4e9e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a37f4e9e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,19 +67,19 @@ public sealed unsafe partial class PacketTiming : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk79b52f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0f6df88a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0f6df88a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9826d8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_25533e4e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_25533e4e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfed16e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_022a99d6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_022a99d6((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TrendlineEstimator_Nested.PacketTiming? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TrendlineEstimator_Nested.PacketTiming arg0)
@@ -99,7 +99,7 @@ public sealed unsafe partial class PacketTiming : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_896f6d43((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_896f6d43((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
