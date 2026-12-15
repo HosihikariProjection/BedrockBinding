@@ -46,7 +46,7 @@ public sealed unsafe partial class Passkey : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_ee2a7c12((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_ee2a7c12((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

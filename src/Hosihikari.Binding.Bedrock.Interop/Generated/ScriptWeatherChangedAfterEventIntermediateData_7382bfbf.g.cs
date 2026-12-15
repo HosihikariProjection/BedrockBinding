@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptWeatherChangedAfterEventIntermediateDat
 
     public static ScriptWeatherChangedAfterEventIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptWeatherChangedAfterEventIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b5eadcf2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b5eadcf2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,31 +55,31 @@ public sealed unsafe partial class ScriptWeatherChangedAfterEventIntermediateDat
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_14b60dbb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_14b60dbb((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsLightning
     {
-        get => NativeMethods.TablePtr->C3.hs_get_1bdcd28e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_1bdcd28e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_1bdcd28e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_1bdcd28e((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsRaining
     {
-        get => NativeMethods.TablePtr->C3.hs_get_5cdd2f2c((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_5cdd2f2c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_5cdd2f2c((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_5cdd2f2c((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mWasLightning
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9f269fe9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_9f269fe9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_9f269fe9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_9f269fe9((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mWasRaining
     {
-        get => NativeMethods.TablePtr->C3.hs_get_31d75c15((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_31d75c15((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_31d75c15((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_31d75c15((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -89,7 +89,7 @@ public sealed unsafe partial class ScriptWeatherChangedAfterEventIntermediateDat
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7382bfbf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7382bfbf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

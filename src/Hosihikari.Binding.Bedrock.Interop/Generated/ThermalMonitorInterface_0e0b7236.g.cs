@@ -42,7 +42,7 @@ public sealed unsafe partial class ThermalMonitorInterface : global::System.IDis
 
     public static ThermalMonitorInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.ThermalMonitorInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_d92ac067((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_d92ac067((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ThermalMonitorInterface : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0e0b7236((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0e0b7236((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

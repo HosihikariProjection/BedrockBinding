@@ -85718,6 +85718,175 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_2952a574;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_120a59c0;
         public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_cc0bf38a;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_009ac777;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_24948983;
+        public delegate* unmanaged[Cdecl]<void*, uint> hs_get_e14bef3e;
+        public delegate* unmanaged[Cdecl]<void*, uint, void> hs_set_e14bef3e;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_f8a481aa;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_61a82418;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_f4f4b540;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_d875555c;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_e60238d1;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_4950fc0d;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_54bab7b9;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_01ce92b1;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_8246f516;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_89ce8031;
+        public delegate* unmanaged[Cdecl]<void*, long> hs_get_06fecb4d;
+        public delegate* unmanaged[Cdecl]<void*, long, void> hs_set_06fecb4d;
+        public delegate* unmanaged[Cdecl]<void*, int> hs_get_d4e1ec49;
+        public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_d4e1ec49;
+        public delegate* unmanaged[Cdecl]<void*, byte> hs_get_25315619;
+        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_25315619;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_5caee270;
+        public delegate* unmanaged[Cdecl]<void*> hs_create_7515b300;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_e9790773;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_31d994e2;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_85183f18;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_bf9d8821;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_bf9d8821;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_181c6aa5;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_181c6aa5;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_9fd17ada;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_9fd17ada;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_706d6fa9;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_706d6fa9;
+        public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_4c71ba67;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_ee814fbe;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_ecfe090d;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_7c970c05;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_aa29c403;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_e2db10c6;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_e2db10c6;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_9a1c17fe;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_01401dfe;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_01401dfe;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_abce1344;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_6e6a3897;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_4d5cb4f8;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_4d5cb4f8;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_9951f050;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_56e170e9;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_46de7acb;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_4badcb2b;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_4badcb2b;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_dd817ecd;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_4b0cb5b7;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_4b0cb5b7;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_21ff18f4;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_4e97bd52;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_2c22d6d1;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_521e7797;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_fe4cd60c;
+        public delegate* unmanaged[Cdecl]<void*> hs_create_7185d15d;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_45aae386;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_45aae386;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_1ec7c206;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_1ec7c206;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_79cec574;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_79cec574;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_18b2543b;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_75e69abc;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_75e69abc;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_b90b8c20;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_de551bac;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_25994205;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_1ff59f08;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_f40a6f28;
+        public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_a2320288;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_e172ee2b;
+        public delegate* unmanaged[Cdecl]<void*, byte> hs_get_7850998a;
+        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_7850998a;
+        public delegate* unmanaged[Cdecl]<void*, byte> hs_get_b67c8b5c;
+        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_b67c8b5c;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_c294b4fd;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_5dfbb6cf;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_cf4b1929;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_85f3e19b;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_fc5622d1;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_55d12564;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_55d12564;
+        public delegate* unmanaged[Cdecl]<void*, int> hs_get_8997a7b7;
+        public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_8997a7b7;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_d4eb123a;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_2bec772e;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_5fd7c1a2;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_17c524e1;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_fa2e5f81;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_e7f474e2;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_359712ef;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_c92c9f36;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_b32a3885;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_b7268e77;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_eceb9d05;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_82bcbbd8;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_7079a29b;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_c35db4ae;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_ab39c0a3;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_1b975aa5;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_a6e4a538;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_c3c946d1;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_43bc6090;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_a369e67f;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_d3ad491c;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_d3ad491c;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_9ee0b025;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_9ee0b025;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_bce43039;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_55bbacd5;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_55bbacd5;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_176e9cfa;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_176e9cfa;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_c5bd87ca;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_c5bd87ca;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_d2dee5f5;
+        public delegate* unmanaged[Cdecl]<void*, byte> hs_get_e0cc5af0;
+        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_e0cc5af0;
+        public delegate* unmanaged[Cdecl]<void*, byte> hs_get_08287520;
+        public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_08287520;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_1e666dcc;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_1e666dcc;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_88644963;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_88644963;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_0a1fef0d;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_0a1fef0d;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_ac861b4a;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_ac861b4a;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_d3116f31;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_d3116f31;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_8f29ca04;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_8f29ca04;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_15ae22f7;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_15ae22f7;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_78dd9cb7;
+        public delegate* unmanaged[Cdecl]<void*, int> hs_get_9a97dfc6;
+        public delegate* unmanaged[Cdecl]<void*, int, void> hs_set_9a97dfc6;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_6082b52b;
+        public delegate* unmanaged[Cdecl]<void*, ulong> hs_get_1a897842;
+        public delegate* unmanaged[Cdecl]<void*, ulong, void> hs_set_1a897842;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_9ca8e8ca;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_82be29d0;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_47b86b9f;
+        public delegate* unmanaged[Cdecl]<void*, byte> hs_get_fe3192b3;
+        public delegate* unmanaged[Cdecl]<void*, byte, void> hs_set_fe3192b3;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_bbc20bb1;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_cd77e247;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_cd77e247;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_a89cc02d;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_0a7414a8;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_827823f0;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_ed27eeb4;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_649eba92;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_b2c99c73;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_81df2375;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_168d37d6;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_ac9e8973;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_160acd9f;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_160acd9f;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_d43f2472;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_create_e858992e;
+        public delegate* unmanaged[Cdecl]<void*, void*> hs_get_1f652ef8;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_6de35fd3;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_57ad992d;
         public delegate* unmanaged[Cdecl]<void*> hs_create_cdc31f8d;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_70d513ad;
@@ -89851,6 +90020,11 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, byte, void> hs_set_9ff03835;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_87c152f8;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_get_088dc4dc;
+    }
+
+    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
+    internal struct TableChunk3
+    {
         public delegate* unmanaged[Cdecl]<void*, bool, void> hs_set_088dc4dc;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_2bcfbd44;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_e2927a48;
@@ -90020,11 +90194,6 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_4eff351b;
         public delegate* unmanaged[Cdecl]<void*, void*, void*, void*, void> hs_method_a98d2d48;
         public delegate* unmanaged[Cdecl]<void*, ushort> hs_get_02966414;
-    }
-
-    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
-    internal struct TableChunk3
-    {
         public delegate* unmanaged[Cdecl]<void*, ushort, void> hs_set_02966414;
         public delegate* unmanaged[Cdecl]<void*, ushort> hs_get_1ddb4c13;
         public delegate* unmanaged[Cdecl]<void*, ushort, void> hs_set_1ddb4c13;
@@ -119856,6 +120025,11 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_668440f3;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_44ee443c;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_6614559b;
+    }
+
+    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
+    internal struct TableChunk4
+    {
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_a5fda71a;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_1f09f4e1;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_303806e5;
@@ -120025,11 +120199,6 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_ee20687e;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_57443f96;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_e8be0a50;
-    }
-
-    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
-    internal struct TableChunk4
-    {
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_c387ffcd;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_eaadb04d;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_0256eeda;
@@ -143370,6 +143539,13 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_be2e76d6;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_get_5b8a8588;
         public delegate* unmanaged[Cdecl]<void*, byte, void> hs_set_5b8a8588;
+        public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_958fe693;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_3a937b0d;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_3a937b0d;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_a85171d5;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_a85171d5;
+        public delegate* unmanaged[Cdecl]<void*, float> hs_get_090f13f4;
+        public delegate* unmanaged[Cdecl]<void*, float, void> hs_set_090f13f4;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_f804536e;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_cb3afaf6;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_8ee0dc52;
@@ -149854,6 +150030,11 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_d466c918;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_a24e0ec3;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_29e76f27;
+    }
+
+    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
+    internal struct TableChunk5
+    {
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_6f087c3f;
         public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_7764d446;
         public delegate* unmanaged[Cdecl]<void*, void*, bool*, uint> hs_method_9e6d15da;
@@ -150030,11 +150211,6 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_17c0187f;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_0e0b7236;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_create_d92ac067;
-    }
-
-    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
-    internal struct TableChunk5
-    {
         public delegate* unmanaged[Cdecl]<void*, int> hs_method_b5b32e78;
         public delegate* unmanaged[Cdecl]<void*, float> hs_method_65da7299;
         public delegate* unmanaged[Cdecl]<void*, byte> hs_method_e751b1d3;
@@ -179859,6 +180035,11 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_b110eaa4;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_d31a8f43;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_9fb5d745;
+    }
+
+    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
+    internal struct TableChunk6
+    {
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_71b394be;
         public delegate* unmanaged[Cdecl]<void*, void*, void*> hs_method_0519852f;
         public delegate* unmanaged[Cdecl]<void*, void> hs_destroy_014e8522;
@@ -180035,11 +180216,6 @@ public static unsafe class NativeMethods
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_8e24ea57;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_f4644e00;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_adda58bc;
-    }
-
-    [global::System.Runtime.InteropServices.StructLayout(global::System.Runtime.InteropServices.LayoutKind.Sequential)]
-    internal struct TableChunk6
-    {
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_44017c30;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_e9dda48d;
         public delegate* unmanaged[Cdecl]<void*, void*> hs_get_88ed445c;

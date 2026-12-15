@@ -46,25 +46,25 @@ public sealed unsafe partial class ScriptWeatherChangedBeforeEvent : global::Sys
 
     public bool mCancel
     {
-        get => NativeMethods.TablePtr->C3.hs_get_634b6158((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_634b6158((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_634b6158((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_634b6158((void*)__hosihikari_shim_handle, value);
     }
 
     public int mDuration
     {
-        get => NativeMethods.TablePtr->C3.hs_get_28684977((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_28684977((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_28684977((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_28684977((void*)__hosihikari_shim_handle, value);
     }
 
     public int mNewWeatherType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_18d6f0ff((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_18d6f0ff((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_18d6f0ff((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_18d6f0ff((void*)__hosihikari_shim_handle, value);
     }
 
     public int mPreviousWeatherType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_3ef780a7((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_3ef780a7((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -73,7 +73,7 @@ public sealed unsafe partial class ScriptWeatherChangedBeforeEvent : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_42141f00((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_42141f00((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,20 +43,20 @@ public sealed unsafe partial class TransformableAudioFrameInterface : global::Sy
     public ulong? AbsoluteCaptureTimestamp()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_0f8e7b17((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_0f8e7b17((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (ulong?)null;
     }
 
     public byte? AudioLevel()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_ac5c72fc((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_ac5c72fc((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (byte?)null;
     }
 
     public bool CanSetAudioLevel()
     {
-        return NativeMethods.TablePtr->C5.hs_method_a5a34123((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_a5a34123((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::ArrayView<const unsigned int>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -66,18 +66,18 @@ public sealed unsafe partial class TransformableAudioFrameInterface : global::Sy
     public ushort? SequenceNumber()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_0aef80d7((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_0aef80d7((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (ushort?)null;
     }
 
     public void SetAudioLevel(byte? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_680df09a((void*)__hosihikari_shim_handle, arg0 ?? default(byte), arg0.HasValue);
+        NativeMethods.TablePtr->C6.hs_method_680df09a((void*)__hosihikari_shim_handle, arg0 ?? default(byte), arg0.HasValue);
     }
 
     public static TransformableAudioFrameInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransformableAudioFrameInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5f06e532((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_5f06e532((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class TransformableAudioFrameInterface : global::Sy
 
     public int Type()
     {
-        return NativeMethods.TablePtr->C5.hs_method_59672242((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_59672242((void*)__hosihikari_shim_handle);
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class TransformableAudioFrameInterface : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_248d5039((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_248d5039((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,12 +50,12 @@ public sealed unsafe partial class TransformableVideoFrameInterface : global::Sy
 
     public bool IsKeyFrame()
     {
-        return NativeMethods.TablePtr->C5.hs_method_b9acb034((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_b9acb034((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoFrameMetadata? Metadata()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ed453b8a((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_ed453b8a((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,12 +66,12 @@ public sealed unsafe partial class TransformableVideoFrameInterface : global::Sy
 
     public void SetMetadata(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoFrameMetadata metadata)
     {
-        NativeMethods.TablePtr->C5.hs_method_a1da679d((void*)__hosihikari_shim_handle, (void*)metadata.Handle);
+        NativeMethods.TablePtr->C6.hs_method_a1da679d((void*)__hosihikari_shim_handle, (void*)metadata.Handle);
     }
 
     public static TransformableVideoFrameInterface? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f6e85b72();
+        var handle = NativeMethods.TablePtr->C6.hs_create_f6e85b72();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,7 +83,7 @@ public sealed unsafe partial class TransformableVideoFrameInterface : global::Sy
 
     public static TransformableVideoFrameInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransformableVideoFrameInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_28aed893((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_28aed893((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class TransformableVideoFrameInterface : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_116e5169((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_116e5169((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

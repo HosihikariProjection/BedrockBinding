@@ -50,7 +50,7 @@ public sealed unsafe partial class Timestamp : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_9a5d1c9f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_9a5d1c9f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

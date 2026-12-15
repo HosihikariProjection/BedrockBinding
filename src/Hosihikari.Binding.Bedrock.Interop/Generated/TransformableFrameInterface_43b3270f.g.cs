@@ -70,18 +70,18 @@ public sealed unsafe partial class TransformableFrameInterface : global::System.
 
     public bool CanSetCaptureTime()
     {
-        return NativeMethods.TablePtr->C5.hs_method_703adae8((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_703adae8((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool CanSetPayloadType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_151082c8((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_151082c8((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? CaptureTime()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_fa8418a8((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_fa8418a8((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class TransformableFrameInterface : global::System.
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? GetCaptureTimeIdentifier()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6a1df0e8((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6a1df0e8((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,24 +108,24 @@ public sealed unsafe partial class TransformableFrameInterface : global::System.
 
     public int GetDirection()
     {
-        return NativeMethods.TablePtr->C5.hs_method_8f41c964((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_8f41c964((void*)__hosihikari_shim_handle);
     }
 
     public string GetMimeType()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_8441ce66((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_8441ce66((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public byte GetPayloadType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_2c1964c0((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_2c1964c0((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? GetPresentationTimestamp()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5881114f((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_5881114f((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,18 +136,18 @@ public sealed unsafe partial class TransformableFrameInterface : global::System.
 
     public uint GetSsrc()
     {
-        return NativeMethods.TablePtr->C5.hs_method_08de1b7a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_08de1b7a((void*)__hosihikari_shim_handle);
     }
 
     public uint GetTimestamp()
     {
-        return NativeMethods.TablePtr->C5.hs_method_23b64123((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_23b64123((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? ReceiveTime()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6e7f885e((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6e7f885e((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -159,7 +159,7 @@ public sealed unsafe partial class TransformableFrameInterface : global::System.
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TimeDelta? SenderCaptureTimeOffset()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5b19387b((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_5b19387b((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -170,7 +170,7 @@ public sealed unsafe partial class TransformableFrameInterface : global::System.
 
     public void SetCaptureTime(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? capture_time)
     {
-        NativeMethods.TablePtr->C5.hs_method_53e7d981((void*)__hosihikari_shim_handle, (void*)(capture_time?.Handle ?? 0), capture_time is not null);
+        NativeMethods.TablePtr->C6.hs_method_53e7d981((void*)__hosihikari_shim_handle, (void*)(capture_time?.Handle ?? 0), capture_time is not null);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::ArrayView<const unsigned char>' is not a known bindable declaration.", false)]
@@ -179,17 +179,17 @@ public sealed unsafe partial class TransformableFrameInterface : global::System.
 
     public void SetPayloadType(byte payload_type)
     {
-        NativeMethods.TablePtr->C5.hs_method_6f6d17b9((void*)__hosihikari_shim_handle, payload_type);
+        NativeMethods.TablePtr->C6.hs_method_6f6d17b9((void*)__hosihikari_shim_handle, payload_type);
     }
 
     public void SetRTPTimestamp(uint timestamp)
     {
-        NativeMethods.TablePtr->C5.hs_method_cc2b34e9((void*)__hosihikari_shim_handle, timestamp);
+        NativeMethods.TablePtr->C6.hs_method_cc2b34e9((void*)__hosihikari_shim_handle, timestamp);
     }
 
     public static TransformableFrameInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransformableFrameInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_64730262((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_64730262((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -206,7 +206,7 @@ public sealed unsafe partial class TransformableFrameInterface : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_43b3270f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_43b3270f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

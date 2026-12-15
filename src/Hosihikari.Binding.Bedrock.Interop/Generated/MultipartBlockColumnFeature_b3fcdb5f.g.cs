@@ -42,14 +42,14 @@ public sealed unsafe partial class MultipartBlockColumnFeature : global::System.
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C2.hs_get_b55e02b3((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_b55e02b3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_b55e02b3((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_b55e02b3((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C2.hs_get_2853b1f2((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_2853b1f2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_2853b1f2((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_2853b1f2((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class MultipartBlockColumnFeature : global::System.
 
     public static MultipartBlockColumnFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.MultipartBlockColumnFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_13c58fcd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_13c58fcd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,61 +71,61 @@ public sealed unsafe partial class MultipartBlockColumnFeature : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mBaseBlockDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_42d6526e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_42d6526e((void*)__hosihikari_shim_handle);
     }
 
     public byte mDirection
     {
-        get => NativeMethods.TablePtr->C2.hs_get_31ac05af((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_31ac05af((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_31ac05af((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_31ac05af((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFrustumBlockDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_14459370((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_14459370((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHeightRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8a92a571((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8a92a571((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMayPlaceOn_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_0eecb06e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_0eecb06e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMayReplace_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8758fa3a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8758fa3a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMiddleBlockDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a313c525((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a313c525((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTipBlockDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b2d89698((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b2d89698((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWeightedHeights_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e29dff03((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e29dff03((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockPos? place(global::Hosihikari.Binding.Bedrock.Interop.IFeature_Nested.PlacementContext context)
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a2c2fad5((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a2c2fad5((void*)__hosihikari_shim_handle, (void*)context.Handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -141,7 +141,7 @@ public sealed unsafe partial class MultipartBlockColumnFeature : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_b3fcdb5f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_b3fcdb5f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
