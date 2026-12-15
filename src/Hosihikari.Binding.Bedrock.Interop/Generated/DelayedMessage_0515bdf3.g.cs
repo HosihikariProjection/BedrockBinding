@@ -91,7 +91,7 @@ public sealed unsafe partial class DelayedMessage : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc18709_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9fb5d745((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9fb5d745((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
