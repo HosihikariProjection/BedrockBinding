@@ -7,7 +7,8 @@ param(
     [string]$BedrockRuntimeData = "",
     [string]$PrelinkExe = "",
     [string[]]$AdditionalIncludePath = @(),
-    [switch]$SkipCommandDirector
+    [switch]$SkipCommandDirector,
+    [switch]$TestHookBridge
 )
 
 $ErrorActionPreference = "Stop"
@@ -89,6 +90,16 @@ $Compile = "`"$ClangCl`" $CommonFlags /c `"$ShimSource`" /I `"$ShimDirectory`" /
 if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the shim." }
 
 $Objects = @($TableObject)
+$InlineObject = [System.IO.Path]::ChangeExtension($Output, ".inline_hook.obj")
+$Compile = "`"$ClangCl`" $CommonFlags /c `"$(Join-Path $PSScriptRoot 'inline_hook.cpp')`" /I `"$ShimDirectory`" /Fo:`"$InlineObject`""
+& cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $Compile"
+if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the inline hook machinery." }
+$Objects += $InlineObject
+$HookObject = [System.IO.Path]::ChangeExtension($Output, ".hook_bridge.obj")
+$Compile = "`"$ClangCl`" $CommonFlags /c `"$(Join-Path $PSScriptRoot 'hook_bridge.cpp')`" /I `"$ShimDirectory`" /Fo:`"$HookObject`""
+& cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $Compile"
+if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the hook bridge." }
+$Objects += $HookObject
 if (-not $SkipCommandDirector) {
     $DirectorSource = Join-Path $PSScriptRoot "command_director.cpp"
     $Compile = "`"$ClangCl`" $CommonFlags /c `"$DirectorSource`" /I `"$ShimDirectory`" $IncludeArgs /Fo:`"$CommandObject`""
@@ -183,5 +194,20 @@ for ($Attempt = 1; $Attempt -le 8; $Attempt++) {
 
 Remove-Item $LinkLog -Force -ErrorAction SilentlyContinue
 Remove-Item $TableObject, $CommandObject -Force -ErrorAction SilentlyContinue
+
+if ($TestHookBridge) {
+    $TestObject = [System.IO.Path]::ChangeExtension($Output, ".hook_tests.obj")
+    $TestSource = Join-Path $PSScriptRoot "hook_tests.cpp"
+    $Compile = "`"$ClangCl`" $CommonFlags /c `"$TestSource`" /I `"$ShimDirectory`" /Fo:`"$TestObject`""
+    & cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $Compile"
+    if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the hook tests." }
+    $TestExe = Join-Path $OutputDirectory "hook_tests.exe"
+    $TestLink = "`"$ClangCl`" /nologo /EHsc /MD /Fe:`"$TestExe`" `"$TestObject`" `"$InlineObject`" `"$HookObject`""
+    & cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $TestLink"
+    if ($LASTEXITCODE -ne 0) { throw "clang-cl could not link the hook tests." }
+    & $TestExe
+    if ($LASTEXITCODE -ne 0) { throw "the hook tests failed." }
+    Remove-Item $TestObject -Force -ErrorAction SilentlyContinue
+}
 
 Write-Output "Built $Output"

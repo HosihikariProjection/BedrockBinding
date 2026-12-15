@@ -34,6 +34,7 @@
 #include <fmt/format.h>
 
 #include "hosihikari_abi.h"
+#include "inline_hook.h"
 #include "ui_bridge.h"
 
 #include "ll/api/memory/Memory.h"
@@ -91,23 +92,7 @@ struct hs_closureStub {
 };
 #pragma pack(pop)
 
-void* hs_unwrapJump(void* fn)
-{
-    auto* bytes = static_cast<std::uint8_t*>(fn);
-    if (bytes[0] == 0xE9) {
-        std::int32_t rel;
-        std::memcpy(&rel, bytes + 1, sizeof(rel));
-        return bytes + 5 + rel;
-    }
-    if (bytes[0] == 0xFF && bytes[1] == 0x25) {
-        std::int32_t rel;
-        std::memcpy(&rel, bytes + 2, sizeof(rel));
-        void* target;
-        std::memcpy(&target, bytes + 6 + rel, sizeof(target));
-        return target;
-    }
-    return fn;
-}
+void* hs_unwrapJump(void* fn) { return hosihikari::inline_hook::unwrap_jump(fn); }
 
 std::size_t hs_volatileOffset(void* fn)
 {
@@ -122,195 +107,17 @@ std::size_t hs_volatileOffset(void* fn)
     return 0;
 }
 
-void* hs_allocExecutable(std::size_t size)
-{
-#if defined(_WIN32)
-    return ::VirtualAlloc(nullptr, size, MEM_COMMIT | MEM_RESERVE, PAGE_READWRITE);
-#else
-    return ::mmap(nullptr, size, PROT_READ | PROT_WRITE, MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
-#endif
-}
+std::uintptr_t hs_moduleBase();
+
+void* hs_allocExecutable(std::size_t size) { return hosihikari::inline_hook::allocate_executable(size); }
 
 void hs_protectExecutable(void* code, std::size_t size)
 {
-#if defined(_WIN32)
-    ulong previous;
-    ::VirtualProtect(code, size, PAGE_EXECUTE_READ, &previous);
-#else
-    ::mprotect(code, size, PROT_READ | PROT_EXEC);
-#endif
+    hosihikari::inline_hook::protect_executable(code, size);
 }
 
-// ---------------------------------------------------------------- inline hook installation
-// A hook is a 12-byte absolute jump, so the displaced prologue is replayed from a stub. The
-// prologue is decoded first: the install is refused unless a whole-instruction boundary is
-// reached within the patch and every displaced instruction is one the decoder knows. A
-// relative branch or rip-relative operand is re-based onto the stub because its displacement
-// depends on where the instruction sits. A branch that ends the prefix (thunk jump, ret)
-// stops the copy early; the resume jump after the stub is then dead but harmless.
-
-std::uintptr_t hs_moduleBase();
-
-struct hs_decodedInstruction {
-    std::size_t length;
-    std::size_t ripDisp;     // offset of a rip-relative disp32 within the instruction, or hs_noOffset
-    std::size_t branchDisp;  // offset of a relative disp32 within the instruction, or hs_noOffset
-    bool        terminal;    // does not fall through
-};
-
-constexpr std::size_t hs_noOffset = static_cast<std::size_t>(-1);
-
-// One instruction's length, or 0 when the shape is unknown. Covers compiler prologues and
-// prologue-adjacent forms; anything outside that set is refused rather than guessed.
-std::size_t hs_decodeInstruction(std::uint8_t const* code, hs_decodedInstruction& out)
-{
-    out = {0, hs_noOffset, hs_noOffset, false};
-    std::size_t cursor = 0;
-    for (std::size_t prefixes = 0; prefixes < 4; ++prefixes) {
-        switch (code[cursor]) {
-        case 0x66: case 0x67: case 0xF0: case 0xF2: case 0xF3:
-        case 0x2E: case 0x36: case 0x3E: case 0x26: case 0x64: case 0x65:
-            ++cursor;
-            continue;
-        default:
-            break;
-        }
-        break;
-    }
-    bool wide = false;
-    if ((code[cursor] & 0xF0) == 0x40) {
-        wide = (code[cursor] & 0x08) != 0;
-        ++cursor;
-    }
-
-    auto const op = code[cursor++];
-    auto modRm = [&]() -> bool {
-        auto const modrm = code[cursor++];
-        auto const mod = static_cast<std::uint8_t>(modrm >> 6);
-        auto const rm = static_cast<std::uint8_t>(modrm & 0x07);
-        if (mod == 3) { return true; }
-        if (rm == 4) {
-            auto const sib = code[cursor++];
-            if (mod == 0 && (sib & 0x07) == 5) { cursor += 4; }
-        } else if (rm == 5 && mod == 0) {
-            out.ripDisp = cursor;
-            cursor += 4;
-            return true;
-        }
-        if (mod == 1) { cursor += 1; }
-        if (mod == 2) { cursor += 4; }
-        return true;
-    };
-
-    if (op == 0x0F) {
-        auto const op2 = code[cursor++];
-        if (op2 >= 0x80 && op2 <= 0x8F) {
-            out.branchDisp = cursor;
-            cursor += 4;
-        } else {
-            bool const hasModRm =
-                (op2 >= 0x10 && op2 <= 0x17) || (op2 >= 0x28 && op2 <= 0x2F)
-                || (op2 >= 0x40 && op2 <= 0x6F) || op2 == 0x70 || op2 == 0x74 || op2 == 0x75
-                || op2 == 0x76 || op2 == 0x7E || op2 == 0x7F || (op2 >= 0x90 && op2 <= 0x9F)
-                || op2 == 0xA3 || op2 == 0xA4 || op2 == 0xA5 || op2 == 0xAB || op2 == 0xAC
-                || op2 == 0xAF || (op2 >= 0xB0 && op2 <= 0xBF) || op2 == 0xC0 || op2 == 0xC1
-                || op2 == 0xC7 || op2 == 0xD6 || op2 == 0xEF || op2 == 0x1F;
-            if (!hasModRm || !modRm()) { return 0; }
-            if (op2 == 0x70 || (op2 >= 0x71 && op2 <= 0x73) || op2 == 0xC0 || op2 == 0xC1
-                || op2 == 0xC7 || op2 == 0xBA) {
-                cursor += 1;
-            }
-        }
-    } else if (op >= 0x50 && op <= 0x5F) {
-        // push/pop r64
-    } else if (op >= 0x90 && op <= 0x97) {
-        // nop / xchg eax, r
-    } else if (op >= 0xB0 && op <= 0xB7) {
-        cursor += 1;
-    } else if (op >= 0xB8 && op <= 0xBF) {
-        cursor += wide ? 8 : 4;
-    } else if (op >= 0x04 && op <= 0x3C && (op & 0x07) == 4) {
-        cursor += 1;  // AL, imm8
-    } else if (op >= 0x05 && op <= 0x3D && (op & 0x07) == 5) {
-        cursor += wide ? 4 : 4;  // eAX, imm
-    } else if (op == 0x68) {
-        cursor += 4;
-    } else if (op == 0x6A) {
-        cursor += 1;
-    } else if (op == 0xA8) {
-        cursor += 1;
-    } else if (op == 0xA9) {
-        cursor += 4;
-    } else if (op == 0xE8) {
-        out.branchDisp = cursor;
-        cursor += 4;
-    } else if (op == 0xE9) {
-        out.branchDisp = cursor;
-        cursor += 4;
-        out.terminal = true;
-    } else if (op == 0xC3 || op == 0xCC) {
-        out.terminal = true;
-    } else if (op == 0xF6 || op == 0xF7) {
-        auto const start = cursor;
-        if (!modRm()) { return 0; }
-        if (((code[start] >> 3) & 0x07) < 2) { cursor += op == 0xF6 ? 1 : 4; }
-    } else {
-        switch (op) {
-        case 0x01: case 0x03: case 0x09: case 0x0B: case 0x21: case 0x23:
-        case 0x29: case 0x2B: case 0x31: case 0x33: case 0x38: case 0x39:
-        case 0x3B: case 0x63: case 0x84: case 0x85: case 0x86: case 0x87:
-        case 0x88: case 0x89: case 0x8A: case 0x8B: case 0x8C: case 0x8D:
-        case 0x8E: case 0x8F: case 0xD1: case 0xD3: case 0xFE: case 0xFF:
-            if (!modRm()) { return 0; }
-            break;
-        case 0x69:
-            if (!modRm()) { return 0; }
-            cursor += 4;
-            break;
-        case 0x6B:
-            if (!modRm()) { return 0; }
-            cursor += 1;
-            break;
-        case 0x80: case 0x83: case 0xC6:
-            if (!modRm()) { return 0; }
-            cursor += 1;
-            break;
-        case 0x81: case 0xC7:
-            if (!modRm()) { return 0; }
-            cursor += 4;
-            break;
-        default:
-            return 0;
-        }
-    }
-
-    if (cursor > 15) { return 0; }
-    out.length = cursor;
-    return cursor;
-}
-
-// Decodes until `saved` bytes are covered or the prefix stops falling through.
-bool hs_planPrologue(
-    std::uint8_t const*         target,
-    std::size_t                 saved,
-    hs_decodedInstruction*      plan,
-    std::size_t&                count,
-    std::size_t&                covered
-)
-{
-    count = 0;
-    covered = 0;
-    while (covered < saved) {
-        if (count == 8) { return false; }
-        auto const length = hs_decodeInstruction(target + covered, plan[count]);
-        if (length == 0) { return false; }
-        covered += length;
-        ++count;
-        if (plan[count - 1].terminal) { break; }
-    }
-    return count > 0 && covered <= 32;
-}
-
+// Command/UI hooks install through the shared inline patcher (inline_hook.h). This wrapper keeps
+// the historical RVA form: it resolves against the module base and patches in one go.
 bool hs_installInlineHook(std::uintptr_t rva, void const* detour, void** trampoline, char const* label)
 {
     auto const base = hs_moduleBase();
@@ -318,116 +125,20 @@ bool hs_installInlineHook(std::uintptr_t rva, void const* detour, void** trampol
         setLastError("bedrock_server is not loaded");
         return false;
     }
-
-    constexpr std::size_t saved = 12;
-    auto* target = reinterpret_cast<std::uint8_t*>(base + rva);
-    if (target[0] == 0xE9 || (target[0] == 0xFF && target[1] == 0x25)) {
-        target = static_cast<std::uint8_t*>(hs_unwrapJump(target));
-    }
-
-    hs_decodedInstruction plan[8];
-    std::size_t count = 0;
-    std::size_t covered = 0;
-    if (!hs_planPrologue(target, saved, plan, count, covered)) {
-        std::string message = "prologue of ";
-        message += label;
-        message += " is not relocatable";
-        setLastError(message.c_str());
+    auto* const target = reinterpret_cast<void*>(base + rva);
+    hosihikari::inline_hook::installation state{};
+    std::string error;
+    if (!hosihikari::inline_hook::prepare_installation(target, detour, state, label, error)) {
+        setLastError(error.c_str());
         return false;
     }
-
-    constexpr std::size_t resumeSize = 12;
-    auto* const stub = static_cast<std::uint8_t*>(hs_allocExecutable(covered + resumeSize));
-    if (stub == nullptr) {
-        setLastError("execute memory allocation failed");
+    if (!hosihikari::inline_hook::commit_patch(state, false)) {
+        setLastError("patch write failed");
         return false;
     }
-    auto const targetAddress = reinterpret_cast<std::uintptr_t>(target);
-    auto const stubAddress = reinterpret_cast<std::uintptr_t>(stub);
-    std::memcpy(stub, target, covered);
-
-    auto const relocate = [&](std::size_t fieldOffset, std::size_t instructionEnd) {
-        std::int32_t displacement;
-        std::memcpy(&displacement, stub + fieldOffset, sizeof(displacement));
-        auto const destination = static_cast<std::int64_t>(targetAddress + instructionEnd + displacement);
-        auto const patched = destination - static_cast<std::int64_t>(stubAddress + instructionEnd);
-        if (patched < INT32_MIN || patched > INT32_MAX) { return false; }
-        auto const narrowed = static_cast<std::int32_t>(patched);
-        std::memcpy(stub + fieldOffset, &narrowed, sizeof(narrowed));
-        return true;
-    };
-
-    std::size_t offset = 0;
-    for (std::size_t index = 0; index < count; ++index) {
-        auto const& instruction = plan[index];
-        auto const instructionEnd = offset + instruction.length;
-        if (instruction.ripDisp != hs_noOffset
-            && !relocate(offset + instruction.ripDisp, instructionEnd)) {
-            setLastError("rip displacement does not fit the stub");
-            return false;
-        }
-        if (instruction.branchDisp != hs_noOffset
-            && !relocate(offset + instruction.branchDisp, instructionEnd)) {
-            setLastError("branch displacement does not fit the stub");
-            return false;
-        }
-        offset = instructionEnd;
-    }
-
-    auto const resume = targetAddress + covered;
-    std::size_t cursor = covered;
-    stub[cursor++] = 0x48;
-    stub[cursor++] = 0xB8;
-    std::memcpy(stub + cursor, &resume, sizeof(resume));
-    cursor += sizeof(resume);
-    stub[cursor++] = 0xFF;
-    stub[cursor++] = 0xE0;
-    hs_protectExecutable(stub, covered + resumeSize);
-    *trampoline = stub;
-
-    std::uint8_t patch[saved];
-    std::size_t patchCursor = 0;
-    patch[patchCursor++] = 0x48;
-    patch[patchCursor++] = 0xB8;
-    auto entry = reinterpret_cast<std::uintptr_t>(detour);
-    std::memcpy(patch + patchCursor, &entry, sizeof(entry));
-    patchCursor += sizeof(entry);
-    patch[patchCursor++] = 0xFF;
-    patch[patchCursor++] = 0xE0;
-
-#if defined(_WIN32)
-    DWORD previous;
-    if (::VirtualProtect(target, saved, PAGE_EXECUTE_READWRITE, &previous) == 0) {
-        setLastError("VirtualProtect failed");
-        return false;
-    }
-    std::memcpy(target, patch, patchCursor);
-    ::VirtualProtect(target, saved, previous, &previous);
-    ::FlushInstructionCache(::GetCurrentProcess(), target, saved);
-#else
-    auto const pageSize = static_cast<std::uintptr_t>(::sysconf(_SC_PAGESIZE));
-    auto const first = reinterpret_cast<std::uintptr_t>(target) & ~(pageSize - 1);
-    auto const last = (reinterpret_cast<std::uintptr_t>(target) + saved - 1) & ~(pageSize - 1);
-    if (::mprotect(
-            reinterpret_cast<void*>(first),
-            last - first + pageSize,
-            PROT_READ | PROT_WRITE | PROT_EXEC
-        )
-        != 0) {
-        setLastError("mprotect failed");
-        return false;
-    }
-    std::memcpy(target, patch, patchCursor);
-    __builtin___clear_cache(
-        reinterpret_cast<char*>(target),
-        reinterpret_cast<char*>(target + saved)
-    );
-    ::mprotect(reinterpret_cast<void*>(first), last - first + pageSize, PROT_READ | PROT_EXEC);
-#endif
-
+    *trampoline = state.trampoline;
     return true;
 }
-
 // Registry capture.
 //
 // The runtime exposes no accessor for the CommandRegistry instance, but every command setup
@@ -442,48 +153,7 @@ constexpr std::uintptr_t hs_captureRva = 13961584;  // ?registerCommand@CommandR
 constexpr std::uintptr_t hs_captureRva = 94774528;  // _ZN15CommandRegistry15registerCommand...
 #endif
 
-std::uintptr_t hs_moduleBase()
-{
-#if defined(_WIN32)
-    static std::uintptr_t const base = [] {
-        HMODULE module = ::GetModuleHandleW(L"bedrock_server");
-        if (module == nullptr) {
-            module = ::GetModuleHandleW(L"bedrock_server.exe");
-        }
-        if (module == nullptr) {
-            module = ::GetModuleHandleW(L"bedrock_server.dll");
-        }
-        if (module == nullptr) {
-            module = ::GetModuleHandleW(nullptr);
-        }
-        return reinterpret_cast<std::uintptr_t>(module);
-    }();
-    return base;
-#else
-    struct hs_moduleContext {
-        std::uintptr_t base;
-    };
-    static std::uintptr_t const base = [] {
-        hs_moduleContext context{0};
-        ::dl_iterate_phdr(
-            [](struct dl_phdr_info* info, std::size_t, void* data) {
-                char const* name = info->dlpi_name != nullptr ? info->dlpi_name : "";
-                char const* slash = std::strrchr(name, '/');
-                char const* baseName = slash != nullptr ? slash + 1 : name;
-                if (*baseName == '\0' || std::strcmp(baseName, "bedrock_server") == 0) {
-                    static_cast<hs_moduleContext*>(data)->base =
-                        static_cast<std::uintptr_t>(info->dlpi_addr);
-                    return 1;
-                }
-                return 0;
-            },
-            &context
-        );
-        return context.base;
-    }();
-    return base;
-#endif
-}
+std::uintptr_t hs_moduleBase() { return hosihikari::inline_hook::module_base(); }
 
 // bedrock_runtime.dll does not exist on the monolithic server build, and the exe exports
 // nothing, so both halves of the delay-load are answered from here: the dll "handle" is the

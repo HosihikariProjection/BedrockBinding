@@ -36,3 +36,27 @@ The same header declares `hosihikari_bedrock_player_send_packet`: the projected 
 
 A hook is a 12-byte absolute jump. The displaced prologue is decoded first and the install is refused unless a whole-instruction boundary falls within the patch and every displaced instruction is a shape the decoder knows; relative branches and rip-relative operands are re-based onto the trampoline. Adding a hook means adding its RVA below and, on Windows, its imported symbol to `command_resolver.inc` when the body calls it directly.
 
+
+## General hook bridge and server tick
+
+`inline_hook.{h,cpp}` carries the shared patcher (decoder, prologue relocation, executable
+stubs, page-scoped protection changes, Windows thread suspension). `command_director.cpp` keeps
+its two historical hooks on top of it.
+
+`hook_bridge.cpp` exports a general detour service under `hosihikari_bedrock_hook_*` and a single
+server-tick hook under `hosihikari_bedrock_tick_*` (backing the managed async adapter). Detours on
+one target form a chain ordered by priority; the entry patch targets a head stub and every
+head/next stub is `jmp [rip+2]` plus an atomic pointer slot, so a later hook is reachable, removal
+rewrites only slots, and the target bytes are restored when the chain empties. `prepare` builds
+the node without activating it (the caller stores `Original` first) and `commit` links it;
+`unhook` takes the handle. Trampolines and stubs are process-lifetime allocations.
+
+The tick target is `Level::tick`. `ServerInstance::onTick` (RVA 775120 win / 91311952 linux)
+resolves to the shared empty `ret` stub — ICF-folded with `Player::sendNetworkPacket` and
+referenced from thousands of vtables — so a hook there also fires off the server thread;
+`Level::tick` (28080944 / 119555392) is a real function called once per tick on the server thread.
+Its prologue was disassembled from the shipped 1.21.3.01 PDB before pinning.
+
+`-TestHookBridge` builds and runs `hook_tests.cpp`, a standalone harness over the bridge (order,
+tail and middle inserts, out-of-order and duplicate unhook, restore, prepare rollback, foreign
+jump thunk, endbr64/short-Jcc shapes, refusals).
