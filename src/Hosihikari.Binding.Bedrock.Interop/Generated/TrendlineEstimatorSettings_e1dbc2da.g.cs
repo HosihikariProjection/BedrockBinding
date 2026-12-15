@@ -46,7 +46,7 @@ public sealed unsafe partial class TrendlineEstimatorSettings : global::System.I
 
     public static TrendlineEstimatorSettings? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_427a1f18();
+        var handle = NativeMethods.TablePtr->C6.hs_create_427a1f18();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class TrendlineEstimatorSettings : global::System.I
 
     public static TrendlineEstimatorSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TrendlineEstimatorSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_cc82fbd8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_cc82fbd8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,42 +79,42 @@ public sealed unsafe partial class TrendlineEstimatorSettings : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3c0e2c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_42a94a6c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_42a94a6c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9bba9f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_42149af2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_42149af2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka61f5b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d302783c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d302783c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb683e6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c68d145e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c68d145e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkefee6c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_cc44a95c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_cc44a95c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfc7466_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7de12306((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7de12306((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TrendlineEstimatorSettings? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TrendlineEstimatorSettings arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6a9b8c1f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6a9b8c1f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class TrendlineEstimatorSettings : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e1dbc2da((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e1dbc2da((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

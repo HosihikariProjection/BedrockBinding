@@ -1,7 +1,7 @@
 {
   "irVersion": "1.8.0",
   "configuration": "win-x64-server",
-  "declarationsBound": 21224,
+  "declarationsBound": 21306,
   "membersBound": 147689,
-  "functions": 182055
+  "functions": 182136
 }
