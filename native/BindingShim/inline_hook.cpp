@@ -450,7 +450,7 @@ bool is_executable(void const* address)
         PAGE_EXECUTE | PAGE_EXECUTE_READ | PAGE_EXECUTE_READWRITE | PAGE_EXECUTE_WRITECOPY;
     return (info.Protect & executable) != 0;
 #else
-    auto const value = static_cast<std::uintptr_t>(address);
+    auto const value = reinterpret_cast<std::uintptr_t>(address);
     struct query {
         std::uintptr_t address;
         bool*          result;
