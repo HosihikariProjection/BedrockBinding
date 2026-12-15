@@ -456,6 +456,7 @@ bool is_executable(void const* address)
         bool*          result;
     };
     bool found = false;
+    query lookup{value, &found};
     ::dl_iterate_phdr(
         [](struct dl_phdr_info* info, std::size_t, void* data) {
             auto* q = static_cast<query*>(data);
@@ -477,7 +478,7 @@ bool is_executable(void const* address)
             }
             return 0;
         },
-        &query{value, &found}
+        &lookup
     );
     return found;
 #endif
