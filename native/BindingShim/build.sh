@@ -105,6 +105,7 @@ if [ -n "$levilamina_root" ]; then
     # There is no fmt library to import on this platform; compile it into the object.
     defines+=(-DFMT_HEADER_ONLY)
     sources+=("$script_root/command_director.cpp")
+    sources+=("$script_root/event_bridge.cpp")
 fi
 sources+=("$script_root/inline_hook.cpp")
 sources+=("$script_root/hook_bridge.cpp")
@@ -131,6 +132,10 @@ if command -v nm >/dev/null 2>&1; then
     done
     if [ -n "$levilamina_root" ] && ! printf '%s\n' "$exports" | grep -q 'hosihikari_bedrock_command_register'; then
         echo "The built shim does not export hosihikari_bedrock_command_register." >&2
+        exit 1
+    fi
+    if [ -n "$levilamina_root" ] && ! printf '%s\n' "$exports" | grep -q 'hosihikari_bedrock_event_attach'; then
+        echo "The built shim does not export hosihikari_bedrock_event_attach." >&2
         exit 1
     fi
 fi

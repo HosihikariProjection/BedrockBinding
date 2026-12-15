@@ -85,6 +85,7 @@ $IncludeArgs = ($Includes | ForEach-Object { "`"$_`"" }) -join " "
 
 $TableObject = [System.IO.Path]::ChangeExtension($Output, ".table.obj")
 $CommandObject = [System.IO.Path]::ChangeExtension($Output, ".command.obj")
+$EventObject = [System.IO.Path]::ChangeExtension($Output, ".event_bridge.obj")
 $Compile = "`"$ClangCl`" $CommonFlags /c `"$ShimSource`" /I `"$ShimDirectory`" /Fo:`"$TableObject`""
 & cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $Compile"
 if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the shim." }
@@ -106,6 +107,11 @@ if (-not $SkipCommandDirector) {
     & cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $Compile"
     if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the command director." }
     $Objects += $CommandObject
+    $EventObject = [System.IO.Path]::ChangeExtension($Output, ".event_bridge.obj")
+    $Compile = "`"$ClangCl`" $CommonFlags /c `"$(Join-Path $PSScriptRoot 'event_bridge.cpp')`" /I `"$ShimDirectory`" $IncludeArgs /Fo:`"$EventObject`""
+    & cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $Compile"
+    if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the event bridge." }
+    $Objects += $EventObject
 }
 
 if ([string]::IsNullOrWhiteSpace($BedrockRuntimeData)) {
@@ -193,7 +199,7 @@ for ($Attempt = 1; $Attempt -le 8; $Attempt++) {
 }
 
 Remove-Item $LinkLog -Force -ErrorAction SilentlyContinue
-Remove-Item $TableObject, $CommandObject -Force -ErrorAction SilentlyContinue
+Remove-Item $TableObject, $CommandObject, $EventObject -Force -ErrorAction SilentlyContinue
 
 if ($TestHookBridge) {
     $TestObject = [System.IO.Path]::ChangeExtension($Output, ".hook_tests.obj")

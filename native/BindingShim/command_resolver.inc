@@ -21,6 +21,7 @@
     {"?isIntegral@Value@Json@@QEBA_NXZ", 0x27A3310},
     {"?error@CommandOutput@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV?$vector@VCommandOutputParameter@@V?$allocator@VCommandOutputParameter@@@std@@@3@@Z", 0xCC4D50},
     {"?findCommand@CommandRegistry@@QEAAPEAUSignature@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z", 0xD49E00},
+    {"?getName@Player@@QEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ", 0x19DF2A0},
     {"?registerCommand@CommandRegistry@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEBDW4CommandPermissionLevel@@UCommandFlag@@3@Z", 0xD50970},
     {"?registerOverloadInternal@CommandRegistry@@QEAAXAEAUSignature@1@AEAUOverload@1@@Z", 0xD511D0},
     {"?_getServerPlayer@ServerNetworkHandler@@EEAAPEAVServerPlayer@@AEBVNetworkIdentifier@@W4SubClientId@@@Z", 0x870C50},
