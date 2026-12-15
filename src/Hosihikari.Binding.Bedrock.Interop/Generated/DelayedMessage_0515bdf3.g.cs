@@ -50,7 +50,7 @@ public sealed unsafe partial class DelayedMessage : global::System.IDisposable
 
     public static DelayedMessage? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_20040aac();
+        var handle = NativeMethods.TablePtr->C6.hs_create_20040aac();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class DelayedMessage : global::System.IDisposable
 
     public static DelayedMessage? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread_Nested.DelayedMessage arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0baea053((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_0baea053((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,13 +79,13 @@ public sealed unsafe partial class DelayedMessage : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk102547_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b110eaa4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b110eaa4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7c7279_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d31a8f43((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d31a8f43((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
@@ -122,7 +122,7 @@ public sealed unsafe partial class DelayedMessage : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_0515bdf3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_0515bdf3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

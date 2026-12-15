@@ -134,7 +134,7 @@ public sealed unsafe partial class StunAddressAttribute : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf43ab9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0514a3b9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0514a3b9((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()

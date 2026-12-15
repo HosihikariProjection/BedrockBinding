@@ -505,13 +505,13 @@ public sealed unsafe partial class Fish : global::System.IDisposable
     public float mShadowOffset
     {
         get => NativeMethods.TablePtr->C1.hs_get_7df63d7a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_7df63d7a((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C2.hs_set_7df63d7a((void*)__hosihikari_shim_handle, value);
     }
 
     public int mShakeTime
     {
-        get => NativeMethods.TablePtr->C1.hs_get_fd09ecea((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_fd09ecea((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_fd09ecea((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_fd09ecea((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSoundVolume

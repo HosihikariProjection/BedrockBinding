@@ -43,12 +43,12 @@ public sealed unsafe partial class CurrentThreadSetter : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk543d91_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b043d080((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b043d080((void*)__hosihikari_shim_handle);
     }
 
     public static CurrentThreadSetter? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b6054996();
+        var handle = NativeMethods.TablePtr->C6.hs_create_b6054996();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,7 +60,7 @@ public sealed unsafe partial class CurrentThreadSetter : global::System.IDisposa
 
     public static CurrentThreadSetter? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread_Nested.CurrentThreadSetter arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a5d5b373((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a5d5b373((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,18 +73,18 @@ public sealed unsafe partial class CurrentThreadSetter : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3cc2b9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c55f4367((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c55f4367((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkdac9f8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1e828204((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1e828204((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread_Nested.CurrentThreadSetter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread_Nested.CurrentThreadSetter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9aa0566d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9aa0566d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class CurrentThreadSetter : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d57965b9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d57965b9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -66,7 +66,7 @@ public sealed unsafe partial class StunRequestManager : global::System.IDisposab
 
     public static StunRequestManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_086d2094();
+        var handle = NativeMethods.TablePtr->C6.hs_create_086d2094();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class StunRequestManager : global::System.IDisposab
 
     public static StunRequestManager? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunRequestManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a7a01d90((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a7a01d90((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,24 +95,24 @@ public sealed unsafe partial class StunRequestManager : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4715f3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8e217b04((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8e217b04((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6a6f11_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_3d3c1a4a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_3d3c1a4a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk743f6c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_54d9ffab((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_54d9ffab((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunRequestManager? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StunRequestManager arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8f3168fe((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_8f3168fe((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class StunRequestManager : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_ddb847a7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_ddb847a7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

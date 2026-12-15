@@ -42,20 +42,20 @@ public sealed unsafe partial class TextBoxSelection : global::System.IDisposable
 
     public int end
     {
-        get => NativeMethods.TablePtr->C4.hs_get_c4835087((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_c4835087((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_c4835087((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_c4835087((void*)__hosihikari_shim_handle, value);
     }
 
     public bool isForward
     {
-        get => NativeMethods.TablePtr->C4.hs_get_d30a92aa((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_d30a92aa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_d30a92aa((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_d30a92aa((void*)__hosihikari_shim_handle, value);
     }
 
     public int start
     {
-        get => NativeMethods.TablePtr->C4.hs_get_59e0cca8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_59e0cca8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_59e0cca8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_59e0cca8((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -64,7 +64,7 @@ public sealed unsafe partial class TextBoxSelection : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_fa921da7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_fa921da7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

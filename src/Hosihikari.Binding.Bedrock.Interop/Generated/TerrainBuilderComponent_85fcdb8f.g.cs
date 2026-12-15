@@ -50,7 +50,7 @@ public sealed unsafe partial class TerrainBuilderComponent : global::System.IDis
 
     public static TerrainBuilderComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.TerrainBuilderComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_89800a89((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_89800a89((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,13 +63,13 @@ public sealed unsafe partial class TerrainBuilderComponent : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mSubsurfaceBuilderData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a5aecb44((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a5aecb44((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSurfaceBuilderData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4c7064b2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4c7064b2((void*)__hosihikari_shim_handle);
     }
 
 
@@ -79,7 +79,7 @@ public sealed unsafe partial class TerrainBuilderComponent : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_85fcdb8f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_85fcdb8f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

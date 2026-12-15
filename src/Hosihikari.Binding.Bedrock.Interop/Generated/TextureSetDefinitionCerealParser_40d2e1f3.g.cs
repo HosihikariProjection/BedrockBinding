@@ -43,12 +43,12 @@ public sealed unsafe partial class TextureSetDefinitionCerealParser : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_f4c97044((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_f4c97044((void*)__hosihikari_shim_handle);
     }
 
     public static TextureSetDefinitionCerealParser? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_51885ecf();
+        var handle = NativeMethods.TablePtr->C5.hs_create_51885ecf();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,7 +60,7 @@ public sealed unsafe partial class TextureSetDefinitionCerealParser : global::Sy
 
     public static TextureSetDefinitionCerealParser? Create(global::Hosihikari.Binding.Bedrock.Interop.TextureSetHelpers.TextureSetDefinitionCerealParser arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_8b33ca82((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_8b33ca82((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,12 +73,12 @@ public sealed unsafe partial class TextureSetDefinitionCerealParser : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk37e669_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_cff5708c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_cff5708c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.TextureSetHelpers.TextureSetDefinitionCerealParser? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.TextureSetHelpers.TextureSetDefinitionCerealParser arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_29a0750a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_29a0750a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,7 +94,7 @@ public sealed unsafe partial class TextureSetDefinitionCerealParser : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_40d2e1f3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_40d2e1f3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
