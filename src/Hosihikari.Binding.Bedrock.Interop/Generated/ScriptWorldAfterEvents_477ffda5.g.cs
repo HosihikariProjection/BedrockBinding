@@ -342,7 +342,7 @@ public sealed unsafe partial class ScriptWorldAfterEvents : global::System.IDisp
 
     public static ScriptWorldAfterEvents? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7239fd9c();
+        var handle = NativeMethods.TablePtr->C4.hs_create_7239fd9c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -370,7 +370,7 @@ public sealed unsafe partial class ScriptWorldAfterEvents : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.Level? getLevel()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b6359e09((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b6359e09((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -382,432 +382,432 @@ public sealed unsafe partial class ScriptWorldAfterEvents : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorItemDropEventDataMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b90878d8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b90878d8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mActorItemPickupEventDataMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a5ec974d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a5ec974d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4e05bc6f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4e05bc6f((void*)__hosihikari_shim_handle);
     }
 
     public nint mGlobalEventListeners
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a421e7a9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a421e7a9((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a421e7a9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a421e7a9((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_96800037((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_96800037((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnActorEntityAdded_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f1db07d3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f1db07d3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnPackSettingChange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d0301515((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d0301515((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnTrackedSoundCompleted_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3fc8f6a3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3fc8f6a3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c2405a1d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c2405a1d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScriptDeferredEventListener_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0354be04((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0354be04((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mServerModuleVersion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fae03135((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fae03135((void*)__hosihikari_shim_handle);
     }
 
     public void onActivateLever(global::Hosihikari.Binding.Abi.SharedHandle? leverEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_535d8193((void*)__hosihikari_shim_handle, leverEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_535d8193((void*)__hosihikari_shim_handle, leverEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActivatePiston(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_f9be6f5a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_f9be6f5a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorAddEffect(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_5c11936a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_5c11936a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorContainerClosed(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_e0dd39cd((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_e0dd39cd((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorContainerOpened(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_bfac7dcb((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_bfac7dcb((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorDie(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_9729d85d((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_9729d85d((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorHeal(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_20ab274f((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_20ab274f((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorHealthChanged(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_b1885d13((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_b1885d13((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorHitBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_01df6584((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_01df6584((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorHitEntity(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_45d03a1a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_45d03a1a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorHurt(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_c074b2d6((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_c074b2d6((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorItemDrop(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_21b5139c((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_21b5139c((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorItemPickup(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_cdb9a837((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_cdb9a837((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorLoad(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_a05083e4((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_a05083e4((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorRemoved(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_6d93dcc0((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_6d93dcc0((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorSpawn(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_9b64d98a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_9b64d98a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorStartSneaking(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_3619be43((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_3619be43((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorStopSneaking(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_cf9de204((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_cf9de204((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorTamed(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_929572b7((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_929572b7((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onActorUpgrade(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_0992d7ef((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_0992d7ef((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onBlockContainerClosed(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_4a10ac4a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_4a10ac4a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onBlockContainerOpened(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_b894e062((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_b894e062((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onChat(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_f3cfb9d8((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_f3cfb9d8((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onDataDrivenActorEventSend(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_7cc4450d((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_7cc4450d((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onExplodeBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_beb67585((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_beb67585((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onExplosion(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_4055a34e((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_4055a34e((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onGameRuleChange(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_850da1b8((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_850da1b8((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onHitTargetBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_09381231((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_09381231((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemCompleteUse(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_337453b5((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_337453b5((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemReleaseUse(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_948734bb((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_948734bb((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemStartUse(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_dedc40ab((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_dedc40ab((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemStartUseOn(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_1ac0c299((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_1ac0c299((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemStopUse(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_de194a0c((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_de194a0c((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemStopUseOn(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_e5cbc94c((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_e5cbc94c((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemUse(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_b3530013((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_b3530013((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onItemUseOn(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_60b0b87f((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_60b0b87f((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPackSettingChange(global::Hosihikari.Binding.Abi.SharedHandle? packSettingChangeEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_9b9daf0c((void*)__hosihikari_shim_handle, packSettingChangeEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_9b9daf0c((void*)__hosihikari_shim_handle, packSettingChangeEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerBreakBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_4b1f36c7((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_4b1f36c7((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerButtonInput(global::Hosihikari.Binding.Abi.SharedHandle? inputEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_24792e9c((void*)__hosihikari_shim_handle, inputEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_24792e9c((void*)__hosihikari_shim_handle, inputEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerCancelBreakingBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_8a78de86((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_8a78de86((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerCraftRecipe(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_55624c86((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_55624c86((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerCursorItemGrab(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_1bae2716((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_1bae2716((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerCursorItemRelease(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_ef39559d((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_ef39559d((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerDimensionChange(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_4150f44b((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_4150f44b((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerEmote(global::Hosihikari.Binding.Abi.SharedHandle? emoteEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_1859c783((void*)__hosihikari_shim_handle, emoteEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_1859c783((void*)__hosihikari_shim_handle, emoteEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerGameModeChange(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_c10c8feb((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_c10c8feb((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerHotbarSelectedSlotChange(global::Hosihikari.Binding.Abi.SharedHandle? hotbarEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_3cbcba8c((void*)__hosihikari_shim_handle, hotbarEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_3cbcba8c((void*)__hosihikari_shim_handle, hotbarEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerInputModeChange(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_a3fed76b((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_a3fed76b((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerInputPermissionCategoryChange(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_e49e396a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_e49e396a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerInteractWithBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_c3af5ecd((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_c3af5ecd((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerInteractWithEntity(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_f3aed950((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_f3aed950((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerInventoryItemChange(global::Hosihikari.Binding.Abi.SharedHandle? inventoryEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_22d3b99b((void*)__hosihikari_shim_handle, inventoryEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_22d3b99b((void*)__hosihikari_shim_handle, inventoryEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerJoin(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_bdcd6ffc((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_bdcd6ffc((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerLeave(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_8fc76f02((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_8fc76f02((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerPlaceBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_019af2ec((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_019af2ec((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerSpawn(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_c8f8fef1((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_c8f8fef1((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerStartBreakingBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_a77fd1b8((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_a77fd1b8((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerSwingStart(global::Hosihikari.Binding.Abi.SharedHandle? playerSwingStartEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_ddfe4620((void*)__hosihikari_shim_handle, playerSwingStartEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_ddfe4620((void*)__hosihikari_shim_handle, playerSwingStartEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPlayerUseNameTag(global::Hosihikari.Binding.Abi.SharedHandle? useNameTagEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_4e1b454b((void*)__hosihikari_shim_handle, useNameTagEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_4e1b454b((void*)__hosihikari_shim_handle, useNameTagEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPopPressurePlate(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_8cc2f43a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_8cc2f43a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onProjectileHitBlock(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_79fd8eca((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_79fd8eca((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onProjectileHitEntity(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_ba96d9d9((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_ba96d9d9((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPushButton(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_62870cd1((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_62870cd1((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onPushPressurePlate(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_04b81365((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_04b81365((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onServerMessage(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_574a6a6b((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_574a6a6b((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onSoundCompleted(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_d147697a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_d147697a((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onTripTripWire(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_b525a53c((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_b525a53c((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onWeatherChanged(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_3bc77d33((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_3bc77d33((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onWorldClockPaused(global::Hosihikari.Binding.Abi.SharedHandle? clockPausedEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_5f835443((void*)__hosihikari_shim_handle, clockPausedEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_5f835443((void*)__hosihikari_shim_handle, clockPausedEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onWorldClockResumed(global::Hosihikari.Binding.Abi.SharedHandle? clockResumedEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_0406013b((void*)__hosihikari_shim_handle, clockResumedEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_0406013b((void*)__hosihikari_shim_handle, clockResumedEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onWorldClockTimeMarker(global::Hosihikari.Binding.Abi.SharedHandle? clockTimeMarkerEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_5933c0fe((void*)__hosihikari_shim_handle, clockTimeMarkerEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_5933c0fe((void*)__hosihikari_shim_handle, clockTimeMarkerEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onWorldClockTimeModified(global::Hosihikari.Binding.Abi.SharedHandle? clockTimeModifiedEvent)
     {
-        NativeMethods.TablePtr->C3.hs_method_12969a57((void*)__hosihikari_shim_handle, clockTimeModifiedEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_12969a57((void*)__hosihikari_shim_handle, clockTimeModifiedEvent?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     public void onWorldInitialize(global::Hosihikari.Binding.Abi.SharedHandle? eventData)
     {
-        NativeMethods.TablePtr->C3.hs_method_8397f5eb((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
+        NativeMethods.TablePtr->C4.hs_method_8397f5eb((void*)__hosihikari_shim_handle, eventData?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -821,7 +821,7 @@ public sealed unsafe partial class ScriptWorldAfterEvents : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_477ffda5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_477ffda5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

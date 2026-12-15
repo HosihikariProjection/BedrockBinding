@@ -66,7 +66,7 @@ public sealed unsafe partial class MultifaceSpreader : global::System.IDisposabl
 
     public static MultifaceSpreader? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fd733c81();
+        var handle = NativeMethods.TablePtr->C3.hs_create_fd733c81();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class MultifaceSpreader : global::System.IDisposabl
 
     public static MultifaceSpreader? Create(global::Hosihikari.Binding.Bedrock.Interop.MultifaceSpreader arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_41704016((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_41704016((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,17 +98,17 @@ public sealed unsafe partial class MultifaceSpreader : global::System.IDisposabl
 
     public bool _canSpreadFrom(global::Hosihikari.Binding.Bedrock.Interop.Block block, byte facing)
     {
-        return NativeMethods.TablePtr->C2.hs_method_42c90220((void*)__hosihikari_shim_handle, (void*)block.Handle, facing) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_42c90220((void*)__hosihikari_shim_handle, (void*)block.Handle, facing) != 0;
     }
 
     public bool _canSpreadInto(global::Hosihikari.Binding.Bedrock.Interop.IBlockWorldGenAPI target, global::Hosihikari.Binding.Bedrock.Interop.Block self, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, byte placementDirection)
     {
-        return NativeMethods.TablePtr->C2.hs_method_edf96f43((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)self.Handle, (void*)pos.Handle, placementDirection) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_edf96f43((void*)__hosihikari_shim_handle, (void*)target.Handle, (void*)self.Handle, (void*)pos.Handle, placementDirection) != 0;
     }
 
     public bool _isOtherBlockValidAsSource(global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C2.hs_method_1cc2a5f9((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_1cc2a5f9((void*)__hosihikari_shim_handle, (void*)block.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: optional return type 'std::pair<const BlockPos, const unsigned char>' is not supported.", false)]
@@ -118,7 +118,7 @@ public sealed unsafe partial class MultifaceSpreader : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mSpreadTypes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_4c91c87a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_4c91c87a((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -144,7 +144,7 @@ public sealed unsafe partial class MultifaceSpreader : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_1067991f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_1067991f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

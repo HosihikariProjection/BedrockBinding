@@ -50,12 +50,12 @@ public sealed unsafe partial class TransformedFrameCallback : global::System.IDi
 
     public void StartShortCircuiting()
     {
-        NativeMethods.TablePtr->C5.hs_method_8a72e2cc((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_8a72e2cc((void*)__hosihikari_shim_handle);
     }
 
     public static TransformedFrameCallback? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransformedFrameCallback arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_29cf5bf4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_29cf5bf4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -72,7 +72,7 @@ public sealed unsafe partial class TransformedFrameCallback : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_55f5d687((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_55f5d687((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

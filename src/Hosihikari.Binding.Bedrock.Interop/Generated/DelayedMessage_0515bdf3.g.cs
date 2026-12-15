@@ -97,12 +97,12 @@ public sealed unsafe partial class DelayedMessage : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf1dfe7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_71b394be((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_71b394be((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread_Nested.DelayedMessage? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Thread_Nested.DelayedMessage arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0519852f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0519852f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

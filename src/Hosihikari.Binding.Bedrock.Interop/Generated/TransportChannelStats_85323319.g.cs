@@ -63,60 +63,60 @@ public sealed unsafe partial class TransportChannelStats : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1c941c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_91fb65d9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_91fb65d9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk23ccf0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e0e6a74a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e0e6a74a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk334233_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5fa41ffb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5fa41ffb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk36c16d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4e250037((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4e250037((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7f8a25_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c3559899((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c3559899((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb7ea17_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_aef154ec((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_aef154ec((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc80a1f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_3e08a752((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_3e08a752((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc82170_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4d8604a6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4d8604a6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkef1bb9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_3c573842((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_3c573842((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportChannelStats? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TransportChannelStats arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_010eaf71((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_010eaf71((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -132,7 +132,7 @@ public sealed unsafe partial class TransportChannelStats : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_85323319((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_85323319((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

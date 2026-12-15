@@ -46,6 +46,6 @@ public sealed unsafe partial class ScriptWorldAfterEventsDeferredEventListener
 
     public void onFlushWorldAfterEvents(nint deferredTracker)
     {
-        NativeMethods.TablePtr->C3.hs_method_b0d29bc0((void*)__hosihikari_shim_handle, (void*)deferredTracker);
+        NativeMethods.TablePtr->C4.hs_method_b0d29bc0((void*)__hosihikari_shim_handle, (void*)deferredTracker);
     }
 }

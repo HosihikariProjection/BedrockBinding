@@ -46,7 +46,7 @@ public sealed unsafe partial class MultiplayerAppearanceCreationRelay : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_390e97f1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_390e97f1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

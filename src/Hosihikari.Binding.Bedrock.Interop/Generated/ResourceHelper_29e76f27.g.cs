@@ -46,7 +46,7 @@ public sealed unsafe partial class ResourceHelper : global::System.IDisposable
 
     public static ResourceHelper? Create(global::Hosihikari.Binding.Bedrock.Interop.TextureSetHelpers.TextureSetDefinitionLoader_Nested.ResourceHelper arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6f087c3f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_6f087c3f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ResourceHelper : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.ResourceLocation? getBackCompatResourceLocation(global::Hosihikari.Binding.Bedrock.Interop.ResourceLocation resourceLocation)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_7764d446((void*)__hosihikari_shim_handle, (void*)resourceLocation.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7764d446((void*)__hosihikari_shim_handle, (void*)resourceLocation.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,14 +70,14 @@ public sealed unsafe partial class ResourceHelper : global::System.IDisposable
     public uint? getPackStackIndexOfNoExtensionOrImage(global::Hosihikari.Binding.Bedrock.Interop.ResourceLocation resourceLocation)
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C4.hs_method_9e6d15da((void*)__hosihikari_shim_handle, (void*)resourceLocation.Handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C5.hs_method_9e6d15da((void*)__hosihikari_shim_handle, (void*)resourceLocation.Handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (uint?)null;
     }
 
     public uint? getPackStackIndexOfTextureSet(global::Hosihikari.Binding.Bedrock.Interop.ResourceLocation resourceLocation)
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C4.hs_method_2ba8cabd((void*)__hosihikari_shim_handle, (void*)resourceLocation.Handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C5.hs_method_2ba8cabd((void*)__hosihikari_shim_handle, (void*)resourceLocation.Handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (uint?)null;
     }
 
@@ -96,7 +96,7 @@ public sealed unsafe partial class ResourceHelper : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(buffer, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            return NativeMethods.TablePtr->C4.hs_method_3a130834((void*)__hosihikari_shim_handle, (void*)@out, __hs_stringData1, (nuint)__hs_stringByteCount1) != 0;
+            return NativeMethods.TablePtr->C5.hs_method_3a130834((void*)__hosihikari_shim_handle, (void*)@out, __hs_stringData1, (nuint)__hs_stringByteCount1) != 0;
         }
     }
 
@@ -115,7 +115,7 @@ public sealed unsafe partial class ResourceHelper : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(buffer, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            return NativeMethods.TablePtr->C4.hs_method_ba352f80((void*)__hosihikari_shim_handle, @out?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), __hs_stringData1, (nuint)__hs_stringByteCount1, (void*)resourceLocationPair, alphaUsage, (void*)desiredImageFormat) != 0;
+            return NativeMethods.TablePtr->C5.hs_method_ba352f80((void*)__hosihikari_shim_handle, @out?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), __hs_stringData1, (nuint)__hs_stringByteCount1, (void*)resourceLocationPair, alphaUsage, (void*)desiredImageFormat) != 0;
         }
     }
 
@@ -137,7 +137,7 @@ public sealed unsafe partial class ResourceHelper : global::System.IDisposable
         {
             try
             {
-                return NativeMethods.TablePtr->C4.hs_method_1d8620ca((void*)__hosihikari_shim_handle, (void*)resourceLocation.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C5.hs_method_1d8620ca((void*)__hosihikari_shim_handle, (void*)resourceLocation.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -184,7 +184,7 @@ public sealed unsafe partial class ResourceHelper : global::System.IDisposable
             {
                 try
                 {
-                    return NativeMethods.TablePtr->C4.hs_method_83c2528d((void*)__hosihikari_shim_handle, (void*)resourceLocationPair, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_vectorData2, (nuint)(extensions?.Length ?? 0), &__hs_strOut0) != 0;
+                    return NativeMethods.TablePtr->C5.hs_method_83c2528d((void*)__hosihikari_shim_handle, (void*)resourceLocationPair, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_vectorData2, (nuint)(extensions?.Length ?? 0), &__hs_strOut0) != 0;
                 }
                 finally
                 {
@@ -197,7 +197,7 @@ public sealed unsafe partial class ResourceHelper : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mImageResourceLoader_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_33af0a30((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_33af0a30((void*)__hosihikari_shim_handle);
     }
 
 

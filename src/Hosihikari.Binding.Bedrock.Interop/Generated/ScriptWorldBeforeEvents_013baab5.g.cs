@@ -138,7 +138,7 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
 
     public static ScriptWorldBeforeEvents? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_be99624b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_be99624b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -158,7 +158,7 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
 
     public static ScriptWorldBeforeEvents? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptWorldBeforeEvents arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c287d055((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c287d055((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -179,103 +179,103 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeActorHealEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2411419a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2411419a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeActorHurtEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5b95ff8a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5b95ff8a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeActorItemPickupEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d85c2549((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d85c2549((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeActorRemoveEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b3fe9fa7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b3fe9fa7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeActorTamedEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_43e109d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_43e109d4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeChatSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_39c7719b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_39c7719b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeEffectAddEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_73742ab8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_73742ab8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeExplosionSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f9259fb3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f9259fb3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeItemUseEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e59bf082((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e59bf082((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeItemUseOnEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eb91d51a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eb91d51a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforePlayerBreakBlockEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_22ef56d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_22ef56d1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforePlayerGameModeChangeEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_655e7411((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_655e7411((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforePlayerInteractWithBlockEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e4d7ebdc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e4d7ebdc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforePlayerInteractWithEntityEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c308489d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c308489d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforePlayerItemAttackEntityEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ee20687e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ee20687e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforePlayerLeaveEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_57443f96((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_57443f96((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforePlayerPlaceBlockEventSignal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e8be0a50((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e8be0a50((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
@@ -429,7 +429,7 @@ public sealed unsafe partial class ScriptWorldBeforeEvents : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_013baab5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_013baab5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

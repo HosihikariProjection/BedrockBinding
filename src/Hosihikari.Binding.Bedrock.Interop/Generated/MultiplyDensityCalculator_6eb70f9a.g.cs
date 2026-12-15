@@ -42,7 +42,7 @@ public sealed unsafe partial class MultiplyDensityCalculator : global::System.ID
 
     public static MultiplyDensityCalculator? Create(global::Hosihikari.Binding.Bedrock.Interop.MultiplyDensityCalculator arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_4eff351b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_4eff351b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class MultiplyDensityCalculator : global::System.ID
 
     public void fill(global::Hosihikari.Binding.Bedrock.Interop.DensityVolume arg0, global::Hosihikari.Binding.Bedrock.Interop.DensityAllocator arg1, global::Hosihikari.Binding.Bedrock.Interop.DensityCalculators arg2)
     {
-        NativeMethods.TablePtr->C2.hs_method_a98d2d48((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle);
+        NativeMethods.TablePtr->C3.hs_method_a98d2d48((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle, (void*)arg2.Handle);
     }
 
     public ushort mInputA
     {
-        get => NativeMethods.TablePtr->C2.hs_get_02966414((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_02966414((void*)__hosihikari_shim_handle);
         set => NativeMethods.TablePtr->C3.hs_set_02966414((void*)__hosihikari_shim_handle, value);
     }
 
@@ -76,7 +76,7 @@ public sealed unsafe partial class MultiplyDensityCalculator : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_6eb70f9a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_6eb70f9a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
