@@ -85,7 +85,7 @@ public sealed unsafe partial class ScriptPressurePlatePushAfterEventIntermediate
     public int mRedstonePower
     {
         get => NativeMethods.TablePtr->C3.hs_get_d5c4ab33((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_d5c4ab33((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C4.hs_set_d5c4ab33((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.

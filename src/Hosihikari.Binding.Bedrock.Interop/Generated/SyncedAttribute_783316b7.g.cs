@@ -61,7 +61,7 @@ public sealed unsafe partial class SyncedAttribute : global::System.IDisposable
     public float mMaxValue
     {
         get => NativeMethods.TablePtr->C4.hs_get_414eb60b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_414eb60b((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C5.hs_set_414eb60b((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMinValue
