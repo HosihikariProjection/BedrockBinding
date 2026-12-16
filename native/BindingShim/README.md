@@ -6,7 +6,7 @@ Generated C ABI projection for the Bedrock (MCAPI) surface.
 
 ## Command director
 
-`command_director.cpp` is the one hand-written translation unit: the command registry has no public accessor, so it includes the carrier headers and calls a handful of registry members. On split builds those are ordinary `bedrock_runtime.dll` delay imports. The monolithic 1.21.3 server exports nothing and ships no runtime dll, so `DllMain` fills the delay slots directly from `command_resolver.inc` (import name to RVA, recovered from the server's public PDB as offset plus `0x1000` and cross-checked against the generated table). The same map backs a delay-load hook for any slot the prefill leaves behind.
+`command_director.cpp` is one of the hand-written translation units: the command registry has no public accessor, so it includes the carrier headers and calls a handful of registry members. On split builds those are ordinary `bedrock_runtime.dll` delay imports. The monolithic 1.21.3 server exports nothing and ships no runtime dll, so `DllMain` fills the delay slots directly from `command_resolver.inc` (import name to RVA, recovered from the server's public PDB as offset plus `0x1000` and cross-checked against the generated table). The same map backs a delay-load hook for any slot the prefill leaves behind.
 
 ## Build
 
@@ -30,7 +30,7 @@ The shared table is one versioned `HosihikariBindingTableV1`. Field names are st
 
 ## Command director and form responses
 
-`command_director.cpp` is the only header-bound translation unit. It installs two inline hooks at first use: `CommandRegistry::registerCommand` (to capture the registry) and `ServerNetworkHandler::handle(NetworkIdentifier const&, ModalFormResponsePacket const&)` (to surface form responses to the managed UI adapter, declared in `ui_bridge.h`).
+`command_director.cpp` and `event_bridge.cpp` are the header-bound translation units; both compile only when a carrier header root is supplied and call game members through the delay imports mapped by `command_resolver.inc`. `command_director.cpp` installs two inline hooks at first use: `CommandRegistry::registerCommand` (to capture the registry) and `ServerNetworkHandler::handle(NetworkIdentifier const&, ModalFormResponsePacket const&)` (to surface form responses to the managed UI adapter, declared in `ui_bridge.h`).
 
 The same header declares `hosihikari_bedrock_player_send_packet`: the projected `Player::sendNetworkPacket` is an empty stub on this server, so the shim makes that call through the player's virtual slot. The response decoder reaches `Json::Value` through delay imports, so those accessors sit in `command_resolver.inc` too.
 
@@ -60,3 +60,31 @@ Its prologue was disassembled from the shipped 1.21.3.01 PDB before pinning.
 `-TestHookBridge` builds and runs `hook_tests.cpp`, a standalone harness over the bridge (order,
 tail and middle inserts, out-of-order and duplicate unhook, restore, prepare rollback, foreign
 jump thunk, endbr64/short-Jcc shapes, refusals).
+
+## Player events
+
+`event_bridge.{h,cpp}` exports `hosihikari_bedrock_event_attach`, `hosihikari_bedrock_event_detach`
+and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Three detours on
+`ServerNetworkHandler` installed through `hook_bridge` feed it: `handle(NetworkIdentifier const&,
+TextPacket const&)` (chat, RVA 8989008 win / 79097792 linux), `handle(NetworkIdentifier const&,
+SetLocalPlayerAsInitializedPacket const&)` (join, 8981248 / 79115040), and `onDisconnect`
+(leave, 8991872 / 79119488). `Player::getName()` is a delay import
+(`?getName@Player@@QEBAAEBV?$basic_string@...@@XZ`, RVA 0x19DF2A0 in `command_resolver.inc`);
+`Player::getXuid()` is called by its pinned address (27131264 / 109759584) with the generated
+table's ABI, because the header supplement's virtual layout is not trusted here. All three
+prologues were disassembled from the shipped 1.21.3.01 image before pinning.
+
+Attach is single-owner and transactional: the three targets are prepared before any commit, a
+failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
+closes an admission gate, removes the hooks, then waits (bounded) for in-flight callbacks to
+drain before forgetting the callback. The event record (`HosihikariEvent`, version 1) carries
+`size`/`version`, player pointer (borrowed for the callback), UTF-8 name/xuid/message views, a
+4096-byte rewrite buffer and an action out-field (allow, cancel, rewrite; chat only).
+
+Join fires after the vanilla handler ran and only once per tracked `NetworkIdentifier` (a
+duplicate initialization packet is ignored). Leave fires before `onDisconnect` using the identity
+cached at join time, once per connection that joined; connections that never sent the
+initialization packet do not produce a leave. Chat covers player `TextPacket(Chat)` only; a
+cancel skips the vanilla handler and its broadcast, and a rewrite swaps `mMessage` around the
+synchronous vanilla call and restores the original text afterwards. Windows is the verified
+surface; Linux still ships no managed carrier payload.
