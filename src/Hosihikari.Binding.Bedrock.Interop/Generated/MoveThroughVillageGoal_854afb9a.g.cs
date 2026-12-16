@@ -129,30 +129,30 @@ public sealed unsafe partial class MoveThroughVillageGoal : global::System.IDisp
 
     public bool canUse()
     {
-        return NativeMethods.TablePtr->C2.hs_method_f461bbe0((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_f461bbe0((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMob_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5588255b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5588255b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_66da9d7b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_66da9d7b((void*)__hosihikari_shim_handle);
     }
 
     public float mSpeedModifier
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a658e702((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_a658e702((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a658e702((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_a658e702((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MoveThroughVillageGoal? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MoveThroughVillageGoal arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4b311c57((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4b311c57((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -163,12 +163,12 @@ public sealed unsafe partial class MoveThroughVillageGoal : global::System.IDisp
 
     public void start()
     {
-        NativeMethods.TablePtr->C2.hs_method_bc5f3ed2((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_bc5f3ed2((void*)__hosihikari_shim_handle);
     }
 
     public void stop()
     {
-        NativeMethods.TablePtr->C2.hs_method_674e5fff((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_674e5fff((void*)__hosihikari_shim_handle);
     }
 
 

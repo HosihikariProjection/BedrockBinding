@@ -58,7 +58,7 @@ public sealed unsafe partial class RemoteDescriptionOperation : global::System.I
 
     public static RemoteDescriptionOperation? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2fff9d57();
+        var handle = NativeMethods.TablePtr->C6.hs_create_2fff9d57();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class RemoteDescriptionOperation : global::System.I
 
     public static RemoteDescriptionOperation? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.RemoteDescriptionOperation arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f64a42be((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_f64a42be((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,60 +99,60 @@ public sealed unsafe partial class RemoteDescriptionOperation : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2e176c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a040a34b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a040a34b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk38d8f1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8a6eb52d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8a6eb52d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk557ac8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_cc99eba7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_cc99eba7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk83a877_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_433ca2c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_433ca2c6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk86d150_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4bf8d13b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4bf8d13b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk870953_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fba7eab1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fba7eab1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk938da2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_836979bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_836979bd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbd8877_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_67c4c2b3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_67c4c2b3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc659ff_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4d8e22ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4d8e22ff((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.RemoteDescriptionOperation? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.RemoteDescriptionOperation arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1acbefe7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_1acbefe7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -167,7 +167,7 @@ public sealed unsafe partial class RemoteDescriptionOperation : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e88b1346((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e88b1346((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

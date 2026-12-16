@@ -43,19 +43,19 @@ public sealed unsafe partial class MoveTowardsHomeRestrictionGoal : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3914a794((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3914a794((void*)__hosihikari_shim_handle);
     }
 
     public int mRequiredControlFlags
     {
-        get => NativeMethods.TablePtr->C2.hs_get_725bbcde((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_725bbcde((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_725bbcde((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_725bbcde((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mTypeId
     {
-        get => NativeMethods.TablePtr->C2.hs_get_b9fd4ef4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_b9fd4ef4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_b9fd4ef4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_b9fd4ef4((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,7 +72,7 @@ public sealed unsafe partial class MoveTowardsHomeRestrictionGoal : global::Syst
 
     public static MoveTowardsHomeRestrictionGoal? Create(global::Hosihikari.Binding.Bedrock.Interop.MoveTowardsHomeRestrictionGoal arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_f55a4482((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_f55a4482((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,33 +97,33 @@ public sealed unsafe partial class MoveTowardsHomeRestrictionGoal : global::Syst
         global::System.Text.Encoding.UTF8.GetBytes(str, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_view = NativeMethods.TablePtr->C2.hs_method_56568bf6((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_view = NativeMethods.TablePtr->C3.hs_method_56568bf6((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
         }
     }
 
     public bool canUse()
     {
-        return NativeMethods.TablePtr->C2.hs_method_87a4f63d((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_87a4f63d((void*)__hosihikari_shim_handle) != 0;
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMob_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a07eb237((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a07eb237((void*)__hosihikari_shim_handle);
     }
 
     public float mSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d448928e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d448928e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d448928e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d448928e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWantedPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ebb56caf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ebb56caf((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -132,7 +132,7 @@ public sealed unsafe partial class MoveTowardsHomeRestrictionGoal : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8c2ce642((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8c2ce642((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

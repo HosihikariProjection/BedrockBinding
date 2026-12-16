@@ -54,7 +54,7 @@ public sealed unsafe partial class SdpAudioFormat : global::System.IDisposable
 
     public static SdpAudioFormat? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_fbae084a();
+        var handle = NativeMethods.TablePtr->C6.hs_create_fbae084a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class SdpAudioFormat : global::System.IDisposable
 
     public static SdpAudioFormat? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpAudioFormat arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d3a9a745((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d3a9a745((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,30 +87,30 @@ public sealed unsafe partial class SdpAudioFormat : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk17c8f6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8fe689e1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8fe689e1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk36545d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f46dd0e9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f46dd0e9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6b719a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e580ca35((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e580ca35((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkeffbf1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d28702c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d28702c9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpAudioFormat? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpAudioFormat arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4cd86c07((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_4cd86c07((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class SdpAudioFormat : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_399312dd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_399312dd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

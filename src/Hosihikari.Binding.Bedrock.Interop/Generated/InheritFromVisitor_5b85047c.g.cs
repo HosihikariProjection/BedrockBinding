@@ -42,7 +42,7 @@ public sealed unsafe partial class InheritFromVisitor : global::System.IDisposab
 
     public static InheritFromVisitor? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d43a60c3();
+        var handle = NativeMethods.TablePtr->C3.hs_create_d43a60c3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class InheritFromVisitor : global::System.IDisposab
 
     public static InheritFromVisitor? Create(global::Hosihikari.Binding.Bedrock.Interop.MovementAbilitiesExt.InheritFromVisitor arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b8206a8e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_b8206a8e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class InheritFromVisitor : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk44a2ca_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d850feee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d850feee((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkde6ac1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_12fa4614((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_12fa4614((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkea36c6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3bbbc610((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3bbbc610((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MovementAbilitiesExt.InheritFromVisitor? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MovementAbilitiesExt.InheritFromVisitor arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ab15d667((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ab15d667((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class InheritFromVisitor : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_5b85047c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_5b85047c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class MovementAttributeEntry : global::System.IDisp
 
     public static MovementAttributeEntry? Create(global::Hosihikari.Binding.Bedrock.Interop.MovementAttributeEntry arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5547d799((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_5547d799((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,26 +54,26 @@ public sealed unsafe partial class MovementAttributeEntry : global::System.IDisp
 
     public byte mAccess
     {
-        get => NativeMethods.TablePtr->C2.hs_get_fccee6a1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_fccee6a1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_fccee6a1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_fccee6a1((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttribute_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a187164a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a187164a((void*)__hosihikari_shim_handle);
     }
 
     public byte mCorrectionMode
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1f7ab9c7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_1f7ab9c7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1f7ab9c7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_1f7ab9c7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMovementAttribute_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3b6c57e3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3b6c57e3((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class MovementAttributeEntry : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_0121db10((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_0121db10((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -110,7 +110,7 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? CloseChannel(int channel_id)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_25e37c4d((void*)__hosihikari_shim_handle, channel_id);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_25e37c4d((void*)__hosihikari_shim_handle, channel_id);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -121,7 +121,7 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransportInformation? Information()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6eb81dd2((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6eb81dd2((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -132,12 +132,12 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public bool IsReadyToSend()
     {
-        return NativeMethods.TablePtr->C5.hs_method_ec0378ed((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_ec0378ed((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? OpenChannel(int channel_id, global::Hosihikari.Binding.Bedrock.Interop.webrtc.PriorityValue priority)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_dca00a76((void*)__hosihikari_shim_handle, channel_id, (void*)priority.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_dca00a76((void*)__hosihikari_shim_handle, channel_id, (void*)priority.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -148,12 +148,12 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public void RegisterObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransportObserverInterface? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_999db1c7((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_999db1c7((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
     public static SctpTransport? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_bf237ee6();
+        var handle = NativeMethods.TablePtr->C6.hs_create_bf237ee6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -165,7 +165,7 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public static SctpTransport? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransport arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3625ec23((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_3625ec23((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -181,7 +181,7 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SendData(int channel_id, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SendDataParams @params, global::Hosihikari.Binding.Bedrock.Interop.webrtc.CopyOnWriteBuffer buffer)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e109b8b1((void*)__hosihikari_shim_handle, channel_id, (void*)@params.Handle, (void*)buffer.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_e109b8b1((void*)__hosihikari_shim_handle, channel_id, (void*)@params.Handle, (void*)buffer.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -192,12 +192,12 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public void SetBufferedAmountLowThreshold(int channel_id, ulong bytes)
     {
-        NativeMethods.TablePtr->C5.hs_method_f1e8f8e9((void*)__hosihikari_shim_handle, channel_id, bytes);
+        NativeMethods.TablePtr->C6.hs_method_f1e8f8e9((void*)__hosihikari_shim_handle, channel_id, bytes);
     }
 
     public void SetDataSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataChannelSink? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_c632fb5f((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_c632fb5f((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -206,7 +206,7 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public void UnregisterObserver()
     {
-        NativeMethods.TablePtr->C5.hs_method_95f9bef9((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_95f9bef9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -215,12 +215,12 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
 
     public ulong buffered_amount(int channel_id)
     {
-        return NativeMethods.TablePtr->C5.hs_method_1580bf2a((void*)__hosihikari_shim_handle, channel_id);
+        return NativeMethods.TablePtr->C6.hs_method_1580bf2a((void*)__hosihikari_shim_handle, channel_id);
     }
 
     public ulong buffered_amount_low_threshold(int channel_id)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a9258eab((void*)__hosihikari_shim_handle, channel_id);
+        return NativeMethods.TablePtr->C6.hs_method_a9258eab((void*)__hosihikari_shim_handle, channel_id);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::DtlsTransportInterface>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -230,36 +230,36 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1fa385_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_172d9056((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_172d9056((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk494399_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0226f443((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0226f443((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4ed708_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6d1a9b11((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6d1a9b11((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5d91c0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e161c08d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e161c08d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9854a3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5502ddbc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5502ddbc((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransport? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransport arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1d554f83((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_1d554f83((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -275,7 +275,7 @@ public sealed unsafe partial class SctpTransport : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d3b94cd4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d3b94cd4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

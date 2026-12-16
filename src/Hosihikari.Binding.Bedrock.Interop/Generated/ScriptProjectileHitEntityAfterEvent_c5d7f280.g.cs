@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptProjectileHitEntityAfterEvent : global:
 
     public static ScriptProjectileHitEntityAfterEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e9d6c106();
+        var handle = NativeMethods.TablePtr->C4.hs_create_e9d6c106();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class ScriptProjectileHitEntityAfterEvent : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityHitInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c37c3cb3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c37c3cb3((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -90,37 +90,37 @@ public sealed unsafe partial class ScriptProjectileHitEntityAfterEvent : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_de1ace8d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_de1ace8d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHitVector_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ebecf8f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ebecf8f1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_17058caf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_17058caf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProjectile_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aceb7c9e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aceb7c9e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_099b3cfa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_099b3cfa((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSurfaceHitNormal_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0f11782a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0f11782a((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -129,7 +129,7 @@ public sealed unsafe partial class ScriptProjectileHitEntityAfterEvent : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c5d7f280((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c5d7f280((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

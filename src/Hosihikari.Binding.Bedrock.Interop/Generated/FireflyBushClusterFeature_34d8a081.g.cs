@@ -43,13 +43,13 @@ public sealed unsafe partial class FireflyBushClusterFeature : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlacerID_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_d3c0108d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d3c0108d((void*)__hosihikari_shim_handle);
     }
 
     public nint mTransaction
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_56e8c76a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_56e8c76a((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_56e8c76a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_56e8c76a((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class FireflyBushClusterFeature : global::System.ID
 
     public static FireflyBushClusterFeature? Create(global::Hosihikari.Binding.Bedrock.Interop.FireflyBushClusterFeature arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b01b598f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b01b598f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,26 +74,26 @@ public sealed unsafe partial class FireflyBushClusterFeature : global::System.ID
 
     public bool mNeedsAdjacentWater
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c73d049d((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_c73d049d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c73d049d((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_c73d049d((void*)__hosihikari_shim_handle, value);
     }
 
     public bool place(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BlockPos pos, global::Hosihikari.Binding.Bedrock.Interop.Random random)
     {
-        return NativeMethods.TablePtr->C1.hs_method_5f912f3e((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_5f912f3e((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)pos.Handle, (void*)random.Handle) != 0;
     }
 
 
     public bool mCanUseInternalFeature
     {
-        get => NativeMethods.TablePtr->C1.hs_get_929aa571((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_929aa571((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_929aa571((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_929aa571((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mInternal
     {
-        get => NativeMethods.TablePtr->C1.hs_get_8b348cc6((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_8b348cc6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_8b348cc6((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_8b348cc6((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -102,7 +102,7 @@ public sealed unsafe partial class FireflyBushClusterFeature : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_34d8a081((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_34d8a081((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

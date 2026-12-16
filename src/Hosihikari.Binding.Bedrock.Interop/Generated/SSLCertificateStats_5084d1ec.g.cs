@@ -54,7 +54,7 @@ public sealed unsafe partial class SSLCertificateStats : global::System.IDisposa
 
     public static SSLCertificateStats? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_e9aff49c();
+        var handle = NativeMethods.TablePtr->C6.hs_create_e9aff49c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class SSLCertificateStats : global::System.IDisposa
 
     public static SSLCertificateStats? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertificateStats arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0f1ebc8d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_0f1ebc8d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,30 +83,30 @@ public sealed unsafe partial class SSLCertificateStats : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk25e2e5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_790d4510((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_790d4510((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk26f1a5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d036a37c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d036a37c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk762633_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ad089d51((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ad089d51((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk882738_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_de1ec68f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_de1ec68f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertificateStats? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertificateStats arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6b1915a7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6b1915a7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class SSLCertificateStats : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_5084d1ec((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_5084d1ec((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

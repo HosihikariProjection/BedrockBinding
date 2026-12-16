@@ -42,7 +42,7 @@ public sealed unsafe partial class SSLCertificate : global::System.IDisposable
 
     public long CertificateExpirationTime()
     {
-        return NativeMethods.TablePtr->C5.hs_method_26b4f8fc((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_26b4f8fc((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'webrtc::SSLCertificate' has no accessible destructor.", false)]
@@ -64,13 +64,13 @@ public sealed unsafe partial class SSLCertificate : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(algorithm, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C5.hs_method_65239414((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)digest) != 0;
+            return NativeMethods.TablePtr->C6.hs_method_65239414((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)digest) != 0;
         }
     }
 
     public bool GetSignatureDigestAlgorithm(nint algorithm)
     {
-        return NativeMethods.TablePtr->C5.hs_method_7419d1ba((void*)__hosihikari_shim_handle, (void*)algorithm) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_7419d1ba((void*)__hosihikari_shim_handle, (void*)algorithm) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -79,7 +79,7 @@ public sealed unsafe partial class SSLCertificate : global::System.IDisposable
 
     public static SSLCertificate? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertificate arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_ccae1a3a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_ccae1a3a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,12 +91,12 @@ public sealed unsafe partial class SSLCertificate : global::System.IDisposable
 
     public void ToDER(nint der_buffer)
     {
-        NativeMethods.TablePtr->C5.hs_method_0489116f((void*)__hosihikari_shim_handle, (void*)der_buffer);
+        NativeMethods.TablePtr->C6.hs_method_0489116f((void*)__hosihikari_shim_handle, (void*)der_buffer);
     }
 
     public string ToPEMString()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_b4b8a841((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_b4b8a841((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -107,7 +107,7 @@ public sealed unsafe partial class SSLCertificate : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_64922197((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_64922197((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptScoreboardListener : global::System.IDi
 
     public static ScriptScoreboardListener? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptScoreboardListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_978c63b3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_978c63b3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ScriptScoreboardListener : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mScoreboardHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_29dbf09c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_29dbf09c((void*)__hosihikari_shim_handle);
     }
 
     public int onObjectiveRemoved(string objective)
@@ -81,13 +81,13 @@ public sealed unsafe partial class ScriptScoreboardListener : global::System.IDi
         global::System.Text.Encoding.UTF8.GetBytes(objective, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C3.hs_method_12fe9365((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            return NativeMethods.TablePtr->C4.hs_method_12fe9365((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
         }
     }
 
     public int onScoreboardIdentityRemoved(global::Hosihikari.Binding.Bedrock.Interop.ScoreboardId id)
     {
-        return NativeMethods.TablePtr->C3.hs_method_65fa4483((void*)__hosihikari_shim_handle, (void*)id.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_65fa4483((void*)__hosihikari_shim_handle, (void*)id.Handle);
     }
 
 
@@ -97,7 +97,7 @@ public sealed unsafe partial class ScriptScoreboardListener : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5bb0092a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5bb0092a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

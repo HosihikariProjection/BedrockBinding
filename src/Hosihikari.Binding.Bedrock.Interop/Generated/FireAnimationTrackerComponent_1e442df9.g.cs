@@ -42,8 +42,8 @@ public sealed unsafe partial class FireAnimationTrackerComponent : global::Syste
 
     public int mFireStartTick
     {
-        get => NativeMethods.TablePtr->C1.hs_get_1344c21f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_1344c21f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_1344c21f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_1344c21f((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class FireAnimationTrackerComponent : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_1e442df9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_1e442df9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

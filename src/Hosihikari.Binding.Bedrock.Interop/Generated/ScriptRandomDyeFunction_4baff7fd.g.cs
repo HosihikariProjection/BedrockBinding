@@ -43,13 +43,13 @@ public sealed unsafe partial class ScriptRandomDyeFunction : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ab35276a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ab35276a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_164c66de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_164c66de((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptRandomDyeFunction : global::System.IDis
 
     public static ScriptRandomDyeFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a6c1a59a();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a6c1a59a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptRandomDyeFunction : global::System.IDis
 
     public static ScriptRandomDyeFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomDyeFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_05a327e7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_05a327e7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class ScriptRandomDyeFunction : global::System.IDis
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_be1c62b1((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_be1c62b1((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,12 +102,12 @@ public sealed unsafe partial class ScriptRandomDyeFunction : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d2ae0d48((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d2ae0d48((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomDyeFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomDyeFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_74ba2d46((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_74ba2d46((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptRandomDyeFunction : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4baff7fd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4baff7fd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

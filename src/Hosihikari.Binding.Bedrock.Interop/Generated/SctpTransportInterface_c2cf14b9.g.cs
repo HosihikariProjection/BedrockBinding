@@ -46,7 +46,7 @@ public sealed unsafe partial class SctpTransportInterface : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransportInformation? Information()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_63b59e1d((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_63b59e1d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -57,12 +57,12 @@ public sealed unsafe partial class SctpTransportInterface : global::System.IDisp
 
     public void RegisterObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransportObserverInterface? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_aae3af58((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_aae3af58((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
     public static SctpTransportInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransportInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_daf61046((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_daf61046((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class SctpTransportInterface : global::System.IDisp
 
     public void UnregisterObserver()
     {
-        NativeMethods.TablePtr->C5.hs_method_820e12d2((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_820e12d2((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::DtlsTransportInterface>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -88,7 +88,7 @@ public sealed unsafe partial class SctpTransportInterface : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_c2cf14b9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_c2cf14b9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

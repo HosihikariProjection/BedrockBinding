@@ -58,7 +58,7 @@ public sealed unsafe partial class SctpSidAllocator : global::System.IDisposable
 
     public static SctpSidAllocator? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6fc756ec();
+        var handle = NativeMethods.TablePtr->C6.hs_create_6fc756ec();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class SctpSidAllocator : global::System.IDisposable
 
     public static SctpSidAllocator? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpSidAllocator arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_4120e120((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_4120e120((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,18 +83,18 @@ public sealed unsafe partial class SctpSidAllocator : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk18ea77_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e7b60452((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e7b60452((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkeb1dce_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6c91286c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6c91286c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpSidAllocator? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpSidAllocator arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d6e9b757((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d6e9b757((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class SctpSidAllocator : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_4fda9197((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_4fda9197((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

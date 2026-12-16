@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptScriptingGlobalEventListener : global::
 
     public static ScriptScriptingGlobalEventListener? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptScriptingGlobalEventListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7918523f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7918523f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,12 +63,12 @@ public sealed unsafe partial class ScriptScriptingGlobalEventListener : global::
     // The native field type is not projected; this is the address of the field storage.
     public nint mListeners_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f8ec9797((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f8ec9797((void*)__hosihikari_shim_handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.ScriptCommandMessageEvent scriptCommandMessageEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_45004813((void*)__hosihikari_shim_handle, (void*)scriptCommandMessageEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_45004813((void*)__hosihikari_shim_handle, (void*)scriptCommandMessageEvent.Handle);
     }
 
 
@@ -78,7 +78,7 @@ public sealed unsafe partial class ScriptScriptingGlobalEventListener : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_66e2954c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_66e2954c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

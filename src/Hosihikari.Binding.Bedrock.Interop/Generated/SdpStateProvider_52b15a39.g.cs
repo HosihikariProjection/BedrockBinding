@@ -64,7 +64,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(mid, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_value = NativeMethods.TablePtr->C5.hs_method_5b1148fa((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, &__hs_hasValue);
+            var __hs_value = NativeMethods.TablePtr->C6.hs_method_5b1148fa((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, &__hs_hasValue);
             return __hs_hasValue ? __hs_value : (int?)null;
         }
     }
@@ -84,7 +84,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(content_name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C5.hs_method_31200afd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C6.hs_method_31200afd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -103,13 +103,13 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(content_name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C5.hs_method_1fe85e4e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C6.hs_method_1fe85e4e((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
     public static SdpStateProvider? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpStateProvider arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d05a4a26((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d05a4a26((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -121,7 +121,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? current_local_description()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a7131b83((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_a7131b83((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -132,7 +132,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? current_remote_description()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7f72685e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_7f72685e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -143,7 +143,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? local_description()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9f844a30((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9f844a30((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -154,7 +154,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? pending_local_description()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_df73e725((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_df73e725((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -165,7 +165,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? pending_remote_description()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0bf140e9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0bf140e9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -176,7 +176,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? remote_description()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6ce8f1b4((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6ce8f1b4((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -187,7 +187,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
 
     public int signaling_state()
     {
-        return NativeMethods.TablePtr->C5.hs_method_f0418309((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_f0418309((void*)__hosihikari_shim_handle);
     }
 
 
@@ -197,7 +197,7 @@ public sealed unsafe partial class SdpStateProvider : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_52b15a39((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_52b15a39((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

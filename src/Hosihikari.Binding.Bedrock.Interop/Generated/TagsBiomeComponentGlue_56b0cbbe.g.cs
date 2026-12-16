@@ -50,7 +50,7 @@ public sealed unsafe partial class TagsBiomeComponentGlue : global::System.IDisp
 
     public static TagsBiomeComponentGlue? Create(global::Hosihikari.Binding.Bedrock.Interop.TagsBiomeComponentGlue arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_3e0fd0f5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_3e0fd0f5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,12 +62,12 @@ public sealed unsafe partial class TagsBiomeComponentGlue : global::System.IDisp
 
     public void applyToBiome(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, nint biomeJsonComponent)
     {
-        NativeMethods.TablePtr->C4.hs_method_8f57295c((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)biomeJsonComponent);
+        NativeMethods.TablePtr->C5.hs_method_8f57295c((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)biomeJsonComponent);
     }
 
     public bool resolveAndValidate(nint arg0, global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry arg1)
     {
-        return NativeMethods.TablePtr->C4.hs_method_27be3c68((void*)__hosihikari_shim_handle, (void*)arg0, (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_27be3c68((void*)__hosihikari_shim_handle, (void*)arg0, (void*)arg1.Handle) != 0;
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class TagsBiomeComponentGlue : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_56b0cbbe((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_56b0cbbe((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

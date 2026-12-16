@@ -50,7 +50,7 @@ public sealed unsafe partial class LocalIceCredentialsToReplace : global::System
 
     public static LocalIceCredentialsToReplace? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_535fe56e();
+        var handle = NativeMethods.TablePtr->C6.hs_create_535fe56e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class LocalIceCredentialsToReplace : global::System
 
     public static LocalIceCredentialsToReplace? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.LocalIceCredentialsToReplace arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_501f37c3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_501f37c3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,12 +79,12 @@ public sealed unsafe partial class LocalIceCredentialsToReplace : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk67736f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ceca0509((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ceca0509((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.LocalIceCredentialsToReplace? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.LocalIceCredentialsToReplace arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c38fadaf((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c38fadaf((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class LocalIceCredentialsToReplace : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_4e72f199((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_4e72f199((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

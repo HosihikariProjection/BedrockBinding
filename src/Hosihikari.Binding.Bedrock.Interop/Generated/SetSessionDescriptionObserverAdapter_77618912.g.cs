@@ -62,17 +62,17 @@ public sealed unsafe partial class SetSessionDescriptionObserverAdapter : global
 
     public void OnSetLocalDescriptionComplete(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError error)
     {
-        NativeMethods.TablePtr->C5.hs_method_46286f69((void*)__hosihikari_shim_handle, (void*)error.Handle);
+        NativeMethods.TablePtr->C6.hs_method_46286f69((void*)__hosihikari_shim_handle, (void*)error.Handle);
     }
 
     public void OnSetRemoteDescriptionComplete(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError error)
     {
-        NativeMethods.TablePtr->C5.hs_method_f6fe4330((void*)__hosihikari_shim_handle, (void*)error.Handle);
+        NativeMethods.TablePtr->C6.hs_method_f6fe4330((void*)__hosihikari_shim_handle, (void*)error.Handle);
     }
 
     public static SetSessionDescriptionObserverAdapter? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_61853ef0();
+        var handle = NativeMethods.TablePtr->C6.hs_create_61853ef0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,7 +84,7 @@ public sealed unsafe partial class SetSessionDescriptionObserverAdapter : global
 
     public static SetSessionDescriptionObserverAdapter? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.SetSessionDescriptionObserverAdapter arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_561ba4db((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_561ba4db((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,18 +97,18 @@ public sealed unsafe partial class SetSessionDescriptionObserverAdapter : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk609451_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0461def6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0461def6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd32ec5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0d26b3bc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0d26b3bc((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.SetSessionDescriptionObserverAdapter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.SetSessionDescriptionObserverAdapter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c24d58c5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c24d58c5((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class SetSessionDescriptionObserverAdapter : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_77618912((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_77618912((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

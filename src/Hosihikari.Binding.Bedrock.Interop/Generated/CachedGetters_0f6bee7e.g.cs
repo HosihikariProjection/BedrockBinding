@@ -42,7 +42,7 @@ public sealed unsafe partial class CachedGetters : global::System.IDisposable
 
     public static CachedGetters? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_c2358bbb();
+        var handle = NativeMethods.TablePtr->C6.hs_create_c2358bbb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class CachedGetters : global::System.IDisposable
 
     public static CachedGetters? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpDataChannel_Nested.ObserverAdapter_Nested.CachedGetters arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_402dc20e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_402dc20e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class CachedGetters : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk62ccd6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_cff62e27((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_cff62e27((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkab083b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fec59097((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fec59097((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke9c609_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a2886246((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a2886246((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkeb9e32_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ed60e43b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ed60e43b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpDataChannel_Nested.ObserverAdapter_Nested.CachedGetters? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpDataChannel_Nested.ObserverAdapter_Nested.CachedGetters arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_811f554e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_811f554e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class CachedGetters : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_0f6bee7e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_0f6bee7e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

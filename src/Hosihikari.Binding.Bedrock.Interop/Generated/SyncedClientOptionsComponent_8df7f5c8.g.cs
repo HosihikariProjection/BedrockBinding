@@ -42,7 +42,7 @@ public sealed unsafe partial class SyncedClientOptionsComponent : global::System
 
     public static SyncedClientOptionsComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.SyncedClientOptionsComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_72c06058((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_72c06058((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,38 +54,38 @@ public sealed unsafe partial class SyncedClientOptionsComponent : global::System
 
     public bool mFilterProfanity
     {
-        get => NativeMethods.TablePtr->C4.hs_get_a7255578((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_a7255578((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_a7255578((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_a7255578((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mGraphicsMode
     {
-        get => NativeMethods.TablePtr->C4.hs_get_5ee77471((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_5ee77471((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_5ee77471((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_5ee77471((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxViewDistance
     {
-        get => NativeMethods.TablePtr->C4.hs_get_87c44af2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_87c44af2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_87c44af2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_87c44af2((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMemoryTier
     {
-        get => NativeMethods.TablePtr->C4.hs_get_20b77904((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_20b77904((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_20b77904((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_20b77904((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextFilteringDebugTimeoutMilliSeconds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_1358e394((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_1358e394((void*)__hosihikari_shim_handle);
     }
 
     public int mUIProfile
     {
-        get => NativeMethods.TablePtr->C4.hs_get_8a8ba211((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_8a8ba211((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_8a8ba211((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_8a8ba211((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -95,7 +95,7 @@ public sealed unsafe partial class SyncedClientOptionsComponent : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_8df7f5c8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_8df7f5c8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

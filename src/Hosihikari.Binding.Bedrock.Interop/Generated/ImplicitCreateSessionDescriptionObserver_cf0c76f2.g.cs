@@ -58,7 +58,7 @@ public sealed unsafe partial class ImplicitCreateSessionDescriptionObserver : gl
 
     public static ImplicitCreateSessionDescriptionObserver? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_c0814e2f();
+        var handle = NativeMethods.TablePtr->C6.hs_create_c0814e2f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class ImplicitCreateSessionDescriptionObserver : gl
 
     public static ImplicitCreateSessionDescriptionObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.ImplicitCreateSessionDescriptionObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1f9d16df((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_1f9d16df((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,41 +82,41 @@ public sealed unsafe partial class ImplicitCreateSessionDescriptionObserver : gl
 
     public void OnFailure(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError error)
     {
-        NativeMethods.TablePtr->C5.hs_method_1021957e((void*)__hosihikari_shim_handle, (void*)error.Handle);
+        NativeMethods.TablePtr->C6.hs_method_1021957e((void*)__hosihikari_shim_handle, (void*)error.Handle);
     }
 
     public void OnSuccess(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SessionDescriptionInterface? desc_ptr)
     {
-        NativeMethods.TablePtr->C5.hs_method_5c053bca((void*)__hosihikari_shim_handle, (void*)(desc_ptr?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_5c053bca((void*)__hosihikari_shim_handle, (void*)(desc_ptr?.Handle ?? 0));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1972e1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a8fccb28((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a8fccb28((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk801993_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5069aefd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5069aefd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8d5e92_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_288f238a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_288f238a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcb15ee_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0e256dd9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0e256dd9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.ImplicitCreateSessionDescriptionObserver? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SdpOfferAnswerHandler_Nested.ImplicitCreateSessionDescriptionObserver arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e0145552((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_e0145552((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -132,7 +132,7 @@ public sealed unsafe partial class ImplicitCreateSessionDescriptionObserver : gl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_cf0c76f2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_cf0c76f2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

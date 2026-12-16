@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptServerMessageAfterEvent : global::Syste
 
     public static ScriptServerMessageAfterEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8677e754();
+        var handle = NativeMethods.TablePtr->C4.hs_create_8677e754();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,19 +79,19 @@ public sealed unsafe partial class ScriptServerMessageAfterEvent : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_06f3d8bc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_06f3d8bc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d89923b6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d89923b6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_41351aee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_41351aee((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -100,7 +100,7 @@ public sealed unsafe partial class ScriptServerMessageAfterEvent : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptServerMessageAfterEvent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptServerMessageAfterEvent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b08ee066((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_b08ee066((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -116,7 +116,7 @@ public sealed unsafe partial class ScriptServerMessageAfterEvent : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_37d4599d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_37d4599d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

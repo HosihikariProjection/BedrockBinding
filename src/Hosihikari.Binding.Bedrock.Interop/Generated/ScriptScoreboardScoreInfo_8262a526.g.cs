@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptScoreboardScoreInfo : global::System.ID
 
     public static ScriptScoreboardScoreInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptScoreboardScoreInfo arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_169ccbdf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_169ccbdf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class ScriptScoreboardScoreInfo : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4fabebdd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4fabebdd((void*)__hosihikari_shim_handle);
     }
 
     public int mScore
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0f2c8493((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0f2c8493((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0f2c8493((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0f2c8493((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class ScriptScoreboardScoreInfo : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8262a526((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8262a526((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

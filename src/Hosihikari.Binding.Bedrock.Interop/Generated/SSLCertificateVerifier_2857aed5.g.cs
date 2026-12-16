@@ -42,7 +42,7 @@ public sealed unsafe partial class SSLCertificateVerifier : global::System.IDisp
 
     public static SSLCertificateVerifier? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertificateVerifier arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_02850755((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_02850755((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class SSLCertificateVerifier : global::System.IDisp
 
     public bool Verify(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertificate arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_61c132a8((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_61c132a8((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
 
@@ -64,7 +64,7 @@ public sealed unsafe partial class SSLCertificateVerifier : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_2857aed5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_2857aed5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

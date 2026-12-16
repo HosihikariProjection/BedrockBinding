@@ -113,7 +113,7 @@ public sealed unsafe partial class ScriptSoundInstance : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8c25ede8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8c25ede8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
