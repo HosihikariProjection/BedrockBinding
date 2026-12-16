@@ -42,19 +42,19 @@ public sealed unsafe partial class StreamStatistician : global::System.IDisposab
 
     public uint BitrateReceived()
     {
-        return NativeMethods.TablePtr->C5.hs_method_69fc0200((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_69fc0200((void*)__hosihikari_shim_handle);
     }
 
     public int? GetFractionLostInPercent()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_c9f41dff((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_c9f41dff((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (int?)null;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamDataCounters? GetReceiveStreamDataCounters()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c78ac446((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c78ac446((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class StreamStatistician : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpReceiveStats? GetStats()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3fd64fcc((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_3fd64fcc((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class StreamStatistician : global::System.IDisposab
 
     public static StreamStatistician? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamStatistician arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6062a1b9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_6062a1b9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class StreamStatistician : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_49dae41c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_49dae41c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

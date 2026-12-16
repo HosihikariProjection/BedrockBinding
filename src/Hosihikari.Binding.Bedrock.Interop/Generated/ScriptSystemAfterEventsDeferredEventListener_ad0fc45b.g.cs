@@ -46,6 +46,6 @@ public sealed unsafe partial class ScriptSystemAfterEventsDeferredEventListener
 
     public void onFlushSystemAfterEvents(nint deferredTracker)
     {
-        NativeMethods.TablePtr->C3.hs_method_42581432((void*)__hosihikari_shim_handle, (void*)deferredTracker);
+        NativeMethods.TablePtr->C4.hs_method_42581432((void*)__hosihikari_shim_handle, (void*)deferredTracker);
     }
 }

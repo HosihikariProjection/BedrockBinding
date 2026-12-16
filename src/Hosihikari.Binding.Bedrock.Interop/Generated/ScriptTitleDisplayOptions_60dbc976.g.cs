@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptTitleDisplayOptions : global::System.ID
 
     public static ScriptTitleDisplayOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTitleDisplayOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f2a3a51d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f2a3a51d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,26 +58,26 @@ public sealed unsafe partial class ScriptTitleDisplayOptions : global::System.ID
 
     public int mFadeInTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c2e8df46((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c2e8df46((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c2e8df46((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c2e8df46((void*)__hosihikari_shim_handle, value);
     }
 
     public int mFadeOutTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b8590c48((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b8590c48((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b8590c48((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b8590c48((void*)__hosihikari_shim_handle, value);
     }
 
     public int mStayTime
     {
-        get => NativeMethods.TablePtr->C3.hs_get_931030f1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_931030f1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_931030f1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_931030f1((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSubtitle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_58a4c9a9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_58a4c9a9((void*)__hosihikari_shim_handle);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class ScriptTitleDisplayOptions : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_60dbc976((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_60dbc976((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

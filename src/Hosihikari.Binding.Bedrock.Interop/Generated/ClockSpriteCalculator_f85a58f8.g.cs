@@ -42,20 +42,20 @@ public sealed unsafe partial class ClockSpriteCalculator : global::System.IDispo
 
     public int mFrame
     {
-        get => NativeMethods.TablePtr->C0.hs_get_d5efabcd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_d5efabcd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_d5efabcd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_d5efabcd((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRot
     {
-        get => NativeMethods.TablePtr->C0.hs_get_c0a6ca0b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_c0a6ca0b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_c0a6ca0b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_c0a6ca0b((void*)__hosihikari_shim_handle, value);
     }
 
     public float mRotA
     {
-        get => NativeMethods.TablePtr->C0.hs_get_43be6d60((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_43be6d60((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_43be6d60((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_43be6d60((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -68,7 +68,7 @@ public sealed unsafe partial class ClockSpriteCalculator : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_f85a58f8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_f85a58f8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,12 +46,12 @@ public sealed unsafe partial class SetLocalDescriptionObserverInterface : global
 
     public void OnSetLocalDescriptionComplete(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError error)
     {
-        NativeMethods.TablePtr->C5.hs_method_48c6ffeb((void*)__hosihikari_shim_handle, (void*)error.Handle);
+        NativeMethods.TablePtr->C6.hs_method_48c6ffeb((void*)__hosihikari_shim_handle, (void*)error.Handle);
     }
 
     public static SetLocalDescriptionObserverInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SetLocalDescriptionObserverInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d2b6fe41((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d2b6fe41((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class SetLocalDescriptionObserverInterface : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_9cc38839((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_9cc38839((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

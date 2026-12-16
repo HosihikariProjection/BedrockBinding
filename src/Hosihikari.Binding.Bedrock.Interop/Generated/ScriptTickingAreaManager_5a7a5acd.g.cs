@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptTickingAreaManager : global::System.IDi
 
     public static ScriptTickingAreaManager? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptTickingAreaManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_21a1d296((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_21a1d296((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,36 +75,36 @@ public sealed unsafe partial class ScriptTickingAreaManager : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7271ffd5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7271ffd5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLimitPolicy_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f19d5a9c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f19d5a9c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPromiseContexts_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e44b2850((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e44b2850((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_317c3bd6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_317c3bd6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTickingChunksCache_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3d5b9a66((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3d5b9a66((void*)__hosihikari_shim_handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.LevelTickingAreaFinishedLoadingEvent @event)
     {
-        return NativeMethods.TablePtr->C3.hs_method_6dc9f33f((void*)__hosihikari_shim_handle, (void*)@event.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_6dc9f33f((void*)__hosihikari_shim_handle, (void*)@event.Handle);
     }
 
 
@@ -114,7 +114,7 @@ public sealed unsafe partial class ScriptTickingAreaManager : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5a7a5acd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5a7a5acd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

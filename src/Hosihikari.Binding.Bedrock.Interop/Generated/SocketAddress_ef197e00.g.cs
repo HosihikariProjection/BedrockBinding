@@ -58,7 +58,7 @@ public sealed unsafe partial class SocketAddress : global::System.IDisposable
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C5.hs_method_8dc977e4((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_8dc977e4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,13 +75,13 @@ public sealed unsafe partial class SocketAddress : global::System.IDisposable
 
     public string HostAsURIString()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_1b99bccb((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_1b99bccb((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public bool IsAnyIP()
     {
-        return NativeMethods.TablePtr->C5.hs_method_03a2c95c((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_03a2c95c((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -90,7 +90,7 @@ public sealed unsafe partial class SocketAddress : global::System.IDisposable
 
     public bool IsNil()
     {
-        return NativeMethods.TablePtr->C5.hs_method_5b0205e5((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_5b0205e5((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -156,13 +156,13 @@ public sealed unsafe partial class SocketAddress : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint hostname__Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ce6f2515((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ce6f2515((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint ip__Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_72ebd174((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_72ebd174((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -171,8 +171,8 @@ public sealed unsafe partial class SocketAddress : global::System.IDisposable
 
     public bool literal_
     {
-        get => NativeMethods.TablePtr->C5.hs_get_979da4e4((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C5.hs_set_979da4e4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C6.hs_get_979da4e4((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C6.hs_set_979da4e4((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -189,19 +189,19 @@ public sealed unsafe partial class SocketAddress : global::System.IDisposable
 
     public ushort port()
     {
-        return NativeMethods.TablePtr->C5.hs_method_38486005((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_38486005((void*)__hosihikari_shim_handle);
     }
 
     public ushort port_
     {
-        get => NativeMethods.TablePtr->C5.hs_get_ff039a4b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C5.hs_set_ff039a4b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C6.hs_get_ff039a4b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C6.hs_set_ff039a4b((void*)__hosihikari_shim_handle, value);
     }
 
     public int scope_id_
     {
-        get => NativeMethods.TablePtr->C5.hs_get_f96d195d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C5.hs_set_f96d195d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C6.hs_get_f96d195d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C6.hs_set_f96d195d((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -211,7 +211,7 @@ public sealed unsafe partial class SocketAddress : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_ef197e00((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_ef197e00((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

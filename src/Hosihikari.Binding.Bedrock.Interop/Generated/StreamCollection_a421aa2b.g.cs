@@ -83,7 +83,7 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(id, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_10aa32cd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C6.hs_method_10aa32cd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(id, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3ccac864((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C6.hs_method_3ccac864((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
 
     public static StreamCollection? Create_3d3649af()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3d3649af();
+        var handle = NativeMethods.TablePtr->C6.hs_create_3d3649af();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,7 +136,7 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
 
     public static StreamCollection? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamCollection arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d90a964c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d90a964c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -148,7 +148,7 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaStreamInterface? at(ulong index)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f4e8793b((void*)__hosihikari_shim_handle, index);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_f4e8793b((void*)__hosihikari_shim_handle, index);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -159,7 +159,7 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
 
     public ulong count()
     {
-        return NativeMethods.TablePtr->C5.hs_method_389da6ba((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_389da6ba((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.MediaStreamInterface? find(string id)
@@ -177,7 +177,7 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(id, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4f6ec18b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_handle = NativeMethods.TablePtr->C6.hs_method_4f6ec18b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -190,12 +190,12 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8374a1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f216b92d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f216b92d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamCollection? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamCollection arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ba89b535((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_ba89b535((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -211,7 +211,7 @@ public sealed unsafe partial class StreamCollection : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a421aa2b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a421aa2b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

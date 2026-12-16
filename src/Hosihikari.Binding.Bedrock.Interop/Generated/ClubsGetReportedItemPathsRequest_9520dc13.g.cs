@@ -46,7 +46,7 @@ public sealed unsafe partial class ClubsGetReportedItemPathsRequest : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_9520dc13((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_9520dc13((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

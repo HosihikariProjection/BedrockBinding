@@ -42,7 +42,7 @@ public sealed unsafe partial class MovementPackets : global::System.IDisposable
 
     public static MovementPackets? Create(global::Hosihikari.Binding.Bedrock.Interop.MovementPackets arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_50badd44((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_50badd44((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,19 +55,19 @@ public sealed unsafe partial class MovementPackets : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mInput_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_71dbc21d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_71dbc21d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInteraction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_83fb52aa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_83fb52aa((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTransactions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a3577276((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a3577276((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class MovementPackets : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f4eb8c93((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f4eb8c93((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

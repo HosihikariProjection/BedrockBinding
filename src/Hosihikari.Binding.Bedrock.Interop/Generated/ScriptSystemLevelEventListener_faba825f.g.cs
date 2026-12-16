@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptSystemLevelEventListener : global::Syst
 
     public static ScriptSystemLevelEventListener? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSystemLevelEventListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_63aa63de((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_63aa63de((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,18 +59,18 @@ public sealed unsafe partial class ScriptSystemLevelEventListener : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c39144ce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c39144ce((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScriptSystemEventsHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb672774((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cb672774((void*)__hosihikari_shim_handle);
     }
 
     public void onRunSystemTick(nint deferredTracker)
     {
-        NativeMethods.TablePtr->C3.hs_method_afa5eeb2((void*)__hosihikari_shim_handle, (void*)deferredTracker);
+        NativeMethods.TablePtr->C4.hs_method_afa5eeb2((void*)__hosihikari_shim_handle, (void*)deferredTracker);
     }
 
 
@@ -80,7 +80,7 @@ public sealed unsafe partial class ScriptSystemLevelEventListener : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_faba825f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_faba825f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

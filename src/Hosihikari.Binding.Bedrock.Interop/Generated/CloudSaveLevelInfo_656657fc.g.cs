@@ -50,7 +50,7 @@ public sealed unsafe partial class CloudSaveLevelInfo : global::System.IDisposab
 
     public static CloudSaveLevelInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_6c6d2374();
+        var handle = NativeMethods.TablePtr->C1.hs_create_6c6d2374();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,37 +67,37 @@ public sealed unsafe partial class CloudSaveLevelInfo : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mCTag_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_f852c8c0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_f852c8c0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDriveItemId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_0c35f3e7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_0c35f3e7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFileName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_d2eeab47((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_d2eeab47((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastUpdated_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_9146463a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_9146463a((void*)__hosihikari_shim_handle);
     }
 
     public bool mNeedsUpload
     {
-        get => NativeMethods.TablePtr->C0.hs_get_9417b8be((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_9417b8be((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_9417b8be((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_9417b8be((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUserId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_80a5e047((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_80a5e047((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -115,7 +115,7 @@ public sealed unsafe partial class CloudSaveLevelInfo : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_656657fc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_656657fc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,8 +42,8 @@ public sealed unsafe partial class MovementSpeedComponent : global::System.IDisp
 
     public float mValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_97f316e1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_97f316e1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_97f316e1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_97f316e1((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class MovementSpeedComponent : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_507b8d1f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_507b8d1f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

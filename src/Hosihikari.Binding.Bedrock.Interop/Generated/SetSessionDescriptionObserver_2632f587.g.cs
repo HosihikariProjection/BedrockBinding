@@ -42,17 +42,17 @@ public sealed unsafe partial class SetSessionDescriptionObserver : global::Syste
 
     public void OnFailure(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_2be55904((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_2be55904((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public void OnSuccess()
     {
-        NativeMethods.TablePtr->C5.hs_method_27f48afe((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_27f48afe((void*)__hosihikari_shim_handle);
     }
 
     public static SetSessionDescriptionObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SetSessionDescriptionObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_ce3bcc18((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_ce3bcc18((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,7 +69,7 @@ public sealed unsafe partial class SetSessionDescriptionObserver : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_2632f587((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_2632f587((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

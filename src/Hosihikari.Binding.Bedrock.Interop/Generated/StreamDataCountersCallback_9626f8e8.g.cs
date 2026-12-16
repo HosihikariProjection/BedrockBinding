@@ -42,12 +42,12 @@ public sealed unsafe partial class StreamDataCountersCallback : global::System.I
 
     public void DataCountersUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamDataCounters arg0, uint arg1)
     {
-        NativeMethods.TablePtr->C5.hs_method_027e47ce((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
+        NativeMethods.TablePtr->C6.hs_method_027e47ce((void*)__hosihikari_shim_handle, (void*)arg0.Handle, arg1);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamDataCounters? GetDataCounters(uint arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_56e50261((void*)__hosihikari_shim_handle, arg0);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_56e50261((void*)__hosihikari_shim_handle, arg0);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class StreamDataCountersCallback : global::System.I
 
     public static StreamDataCountersCallback? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamDataCountersCallback arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0f906a09((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_0f906a09((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class StreamDataCountersCallback : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_9626f8e8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_9626f8e8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

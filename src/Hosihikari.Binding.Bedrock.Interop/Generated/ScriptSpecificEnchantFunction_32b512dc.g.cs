@@ -43,13 +43,13 @@ public sealed unsafe partial class ScriptSpecificEnchantFunction : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_44f7f563((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_44f7f563((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7605a147((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7605a147((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptSpecificEnchantFunction : global::Syste
 
     public static ScriptSpecificEnchantFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1a09f5fa();
+        var handle = NativeMethods.TablePtr->C4.hs_create_1a09f5fa();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptSpecificEnchantFunction : global::Syste
 
     public static ScriptSpecificEnchantFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSpecificEnchantFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3935ea34((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3935ea34((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class ScriptSpecificEnchantFunction : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_88bbf584((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_88bbf584((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,18 +102,18 @@ public sealed unsafe partial class ScriptSpecificEnchantFunction : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mEnchants_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6bbeab95((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6bbeab95((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b43572e8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b43572e8((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSpecificEnchantFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSpecificEnchantFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_69589329((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_69589329((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class ScriptSpecificEnchantFunction : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_32b512dc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_32b512dc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

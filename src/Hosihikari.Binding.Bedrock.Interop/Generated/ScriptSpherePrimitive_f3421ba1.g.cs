@@ -42,140 +42,140 @@ public sealed unsafe partial class ScriptSpherePrimitive : global::System.IDispo
 
     public bool mAttachedEntityWasUnloaded
     {
-        get => NativeMethods.TablePtr->C3.hs_get_4c9c4392((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_4c9c4392((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_4c9c4392((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_4c9c4392((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttachedTo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f265c9fb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f265c9fb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttachedToId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0de27e92((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0de27e92((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eb3a8e63((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eb3a8e63((void*)__hosihikari_shim_handle);
     }
 
     public bool mDefaultVisibleToAll
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6a420e65((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_6a420e65((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6a420e65((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_6a420e65((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_14b119c7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_14b119c7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6e586031((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6e586031((void*)__hosihikari_shim_handle);
     }
 
     public bool mExistsInWorld
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e23cb68c((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_e23cb68c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_e23cb68c((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_e23cb68c((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mFlags
     {
-        get => NativeMethods.TablePtr->C3.hs_get_af65978c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_af65978c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_af65978c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_af65978c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHiddenFrom_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_544416ca((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_544416ca((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHiddenFromClients_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_34228cbc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_34228cbc((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsDebugShape
     {
-        get => NativeMethods.TablePtr->C3.hs_get_029033be((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_029033be((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_029033be((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_029033be((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_efc96dc3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_efc96dc3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaxRenderDistance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ccb3e9e7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ccb3e9e7((void*)__hosihikari_shim_handle);
     }
 
     public ulong mNetworkId
     {
-        get => NativeMethods.TablePtr->C3.hs_get_86cebd26((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_86cebd26((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_86cebd26((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_86cebd26((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRotationDegrees_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1bf54877((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1bf54877((void*)__hosihikari_shim_handle);
     }
 
     public float mScale
     {
-        get => NativeMethods.TablePtr->C3.hs_get_41fcd2f5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_41fcd2f5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_41fcd2f5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_41fcd2f5((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSentToClients_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2c04e684((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2c04e684((void*)__hosihikari_shim_handle);
     }
 
     public byte mShapeType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_435c607b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_435c607b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_435c607b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_435c607b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTimeLeftSec_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_138e775c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_138e775c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTimeLeftTotalSec_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d3f17661((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d3f17661((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVisibleTo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bd1cb458((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bd1cb458((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVisibleToClients_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6d59ae5b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6d59ae5b((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -192,7 +192,7 @@ public sealed unsafe partial class ScriptSpherePrimitive : global::System.IDispo
 
     public static ScriptSpherePrimitive? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSpherePrimitive arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a604a29b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a604a29b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -204,7 +204,7 @@ public sealed unsafe partial class ScriptSpherePrimitive : global::System.IDispo
 
     public void applyUpdatedData(global::Hosihikari.Binding.Bedrock.Interop.PrimitiveShapeDataPayload existing)
     {
-        NativeMethods.TablePtr->C3.hs_method_be8737e6((void*)__hosihikari_shim_handle, (void*)existing.Handle);
+        NativeMethods.TablePtr->C4.hs_method_be8737e6((void*)__hosihikari_shim_handle, (void*)existing.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -213,13 +213,13 @@ public sealed unsafe partial class ScriptSpherePrimitive : global::System.IDispo
 
     public int mSegments
     {
-        get => NativeMethods.TablePtr->C3.hs_get_7c32f54f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_7c32f54f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_7c32f54f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_7c32f54f((void*)__hosihikari_shim_handle, value);
     }
 
     public void populatePacketData(global::Hosihikari.Binding.Bedrock.Interop.PrimitiveShapeDataPayload packetShapeData)
     {
-        NativeMethods.TablePtr->C3.hs_method_5804223e((void*)__hosihikari_shim_handle, (void*)packetShapeData.Handle);
+        NativeMethods.TablePtr->C4.hs_method_5804223e((void*)__hosihikari_shim_handle, (void*)packetShapeData.Handle);
     }
 
 
@@ -229,7 +229,7 @@ public sealed unsafe partial class ScriptSpherePrimitive : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f3421ba1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f3421ba1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

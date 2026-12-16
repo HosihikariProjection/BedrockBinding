@@ -43,13 +43,13 @@ public sealed unsafe partial class StreamInterfaceChannel : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk815c2f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_eae9ae30((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_eae9ae30((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka4dcb5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_da621be9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_da621be9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -78,17 +78,17 @@ public sealed unsafe partial class StreamInterfaceChannel : global::System.IDisp
 
     public void Close()
     {
-        NativeMethods.TablePtr->C5.hs_method_6286434f((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_6286434f((void*)__hosihikari_shim_handle);
     }
 
     public bool Flush()
     {
-        return NativeMethods.TablePtr->C5.hs_method_ea9c6b56((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_ea9c6b56((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int GetState()
     {
-        return NativeMethods.TablePtr->C5.hs_method_13bad67e((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_13bad67e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::ArrayView<unsigned char>' is not a known bindable declaration.", false)]
@@ -97,7 +97,7 @@ public sealed unsafe partial class StreamInterfaceChannel : global::System.IDisp
 
     public static StreamInterfaceChannel? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_292b6a19();
+        var handle = NativeMethods.TablePtr->C6.hs_create_292b6a19();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -109,7 +109,7 @@ public sealed unsafe partial class StreamInterfaceChannel : global::System.IDisp
 
     public static StreamInterfaceChannel? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamInterfaceChannel arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d10c577d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d10c577d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,30 +126,30 @@ public sealed unsafe partial class StreamInterfaceChannel : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk29ebf1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5dea0868((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5dea0868((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2c7749_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5852f6fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5852f6fd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5cadb8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b22a6547((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b22a6547((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6cfde3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_447b2a22((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_447b2a22((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamInterfaceChannel? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamInterfaceChannel arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b6b5b9ad((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_b6b5b9ad((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -165,7 +165,7 @@ public sealed unsafe partial class StreamInterfaceChannel : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_111552fb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_111552fb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class MovementEffectPacketPayload : global::System.
 
     public static MovementEffectPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.MovementEffectPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_2f1fcb30((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_2f1fcb30((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,26 +54,26 @@ public sealed unsafe partial class MovementEffectPacketPayload : global::System.
 
     public int mEffectDuration
     {
-        get => NativeMethods.TablePtr->C2.hs_get_8b477bce((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_8b477bce((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_8b477bce((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_8b477bce((void*)__hosihikari_shim_handle, value);
     }
 
     public int mEffectType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a2514ace((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_a2514ace((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a2514ace((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_a2514ace((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRuntimeId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ff2aa37f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ff2aa37f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTick_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c489038f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c489038f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class MovementEffectPacketPayload : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_4b5102cc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_4b5102cc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
