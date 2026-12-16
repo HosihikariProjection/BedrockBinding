@@ -1,11 +1,11 @@
 {
   "generator": "Hosihikari.Binding.Generator 0.3.0 (IR 1.8.0)",
   "irVersion": "1.8.0",
-  "irManifestSha256": "sha256:8c36baee1f44ba166ea467cfd500651e81007bb9b74c719176ff5ac6c83edf45",
-  "coverageManifestSha256": "sha256:84951a755072e91142400e5d31f961886cc4f3946765db71f9b3c3b77a574d7e",
+  "irManifestSha256": "sha256:6c243e6dda0a9904868d45d92293d95991440fc9ae38b41fc39e970f05f401fc",
+  "coverageManifestSha256": "sha256:6b2ab9e3ddfbf2189e1a799e66d00df5740db5615a2e1d266d3c3f30f0ce85ba",
   "carrier": "LeviLamina 9a5a19c926acf78118e0bb93c5e02276d64f114b (BDS 1.26.60.6)",
   "carrierCommit": "9a5a19c926acf78118e0bb93c5e02276d64f114b",
-  "headers": 15938,
+  "headers": 15989,
   "surface": "bedrock",
   "configurations": [
     "win-x64-server"
@@ -14,5 +14,5 @@
   "resolution": "pl_resolve_symbol",
   "targetModule": "bedrock_server",
   "tableVersion": 1,
-  "functions": 183908
+  "functions": 183959
 }
