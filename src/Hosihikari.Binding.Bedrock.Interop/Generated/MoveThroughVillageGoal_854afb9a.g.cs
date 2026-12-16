@@ -124,7 +124,7 @@ public sealed unsafe partial class MoveThroughVillageGoal : global::System.IDisp
 
     public bool canContinueToUse()
     {
-        return NativeMethods.TablePtr->C2.hs_method_198c157c((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_198c157c((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canUse()
