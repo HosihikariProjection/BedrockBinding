@@ -43,13 +43,13 @@ public sealed unsafe partial class ScriptSetArmorTrimFunction : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dcd3424b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dcd3424b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0282f5a4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0282f5a4((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptSetArmorTrimFunction : global::System.I
 
     public static ScriptSetArmorTrimFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3eb73e4b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_3eb73e4b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptSetArmorTrimFunction : global::System.I
 
     public static ScriptSetArmorTrimFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSetArmorTrimFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f0d9dbeb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f0d9dbeb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class ScriptSetArmorTrimFunction : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0ebde3be((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0ebde3be((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,12 +102,12 @@ public sealed unsafe partial class ScriptSetArmorTrimFunction : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8900ef8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8900ef8b((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSetArmorTrimFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSetArmorTrimFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_85393069((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_85393069((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptSetArmorTrimFunction : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_72883b63((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_72883b63((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

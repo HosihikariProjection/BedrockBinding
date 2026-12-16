@@ -42,7 +42,7 @@ public sealed unsafe partial class Views : global::System.IDisposable
 
     public static Views? Create(global::Hosihikari.Binding.Bedrock.Interop.MoveTowardsClosestSpaceSystemImpl_Nested.Views arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_0f28ea3f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_0f28ea3f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,19 +55,19 @@ public sealed unsafe partial class Views : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fc43949e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fc43949e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCollisionViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5b769be7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5b769be7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mView_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_86de52f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_86de52f5((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class Views : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_16748e42((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_16748e42((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

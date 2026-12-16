@@ -54,6 +54,6 @@ public sealed unsafe partial class ScriptRidingComponentFactory
 
     public bool hasComponent(global::Hosihikari.Binding.Bedrock.Interop.WeakEntityRef entity)
     {
-        return NativeMethods.TablePtr->C3.hs_method_1a7fa7c7((void*)__hosihikari_shim_handle, (void*)entity.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_1a7fa7c7((void*)__hosihikari_shim_handle, (void*)entity.Handle) != 0;
     }
 }

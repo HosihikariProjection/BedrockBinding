@@ -42,7 +42,7 @@ public sealed unsafe partial class SSLAdapterFactory : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLAdapter? CreateAdapter(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket? arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_84ed94c4((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_84ed94c4((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class SSLAdapterFactory : global::System.IDisposabl
 
     public static SSLAdapterFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLAdapterFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_43ef2084((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_43ef2084((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class SSLAdapterFactory : global::System.IDisposabl
 
     public void SetCertVerifier(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertificateVerifier? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_61ceef96((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_61ceef96((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the parameter needs a generated C++ type.", false)]
@@ -74,17 +74,17 @@ public sealed unsafe partial class SSLAdapterFactory : global::System.IDisposabl
 
     public void SetIgnoreBadCert(bool arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_3f5cbda3((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_3f5cbda3((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void SetMode(int arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_8ae19128((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_8ae19128((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void SetRole(int arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_6adda64e((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_6adda64e((void*)__hosihikari_shim_handle, arg0);
     }
 
 
@@ -94,7 +94,7 @@ public sealed unsafe partial class SSLAdapterFactory : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_33d50d63((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_33d50d63((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

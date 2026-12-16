@@ -62,19 +62,19 @@ public sealed unsafe partial class SSLIdentity : global::System.IDisposable
 
     public string PrivateKeyToPEMString()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_c2187810((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_c2187810((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public string PublicKeyToPEMString()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_59f897c8((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_59f897c8((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public static SSLIdentity? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLIdentity arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6701dc26((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_6701dc26((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class SSLIdentity : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertChain? cert_chain()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_02dc325c((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_02dc325c((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class SSLIdentity : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLCertificate? certificate()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b7f42670((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_b7f42670((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -113,7 +113,7 @@ public sealed unsafe partial class SSLIdentity : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_44dd30e7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_44dd30e7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

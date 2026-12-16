@@ -54,7 +54,7 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
 
     public bool ExportSrtpKeyingMaterial(nint keying_material)
     {
-        return NativeMethods.TablePtr->C5.hs_method_47868b6c((void*)__hosihikari_shim_handle, (void*)keying_material) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_47868b6c((void*)__hosihikari_shim_handle, (void*)keying_material) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -63,12 +63,12 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
 
     public bool GetDtlsSrtpCryptoSuite(nint crypto_suite)
     {
-        return NativeMethods.TablePtr->C5.hs_method_edae9c05((void*)__hosihikari_shim_handle, (void*)crypto_suite) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_edae9c05((void*)__hosihikari_shim_handle, (void*)crypto_suite) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLIdentity? GetIdentityForTesting()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ee1a26fe((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_ee1a26fe((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,49 +83,49 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
 
     public ushort GetPeerSignatureAlgorithm()
     {
-        return NativeMethods.TablePtr->C5.hs_method_613836d5((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_613836d5((void*)__hosihikari_shim_handle);
     }
 
     public int GetRetransmissionCount()
     {
-        return NativeMethods.TablePtr->C5.hs_method_d5dde5d3((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_d5dde5d3((void*)__hosihikari_shim_handle);
     }
 
     public bool GetSslCipherSuite(nint cipher_suite)
     {
-        return NativeMethods.TablePtr->C5.hs_method_1f012873((void*)__hosihikari_shim_handle, (void*)cipher_suite) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_1f012873((void*)__hosihikari_shim_handle, (void*)cipher_suite) != 0;
     }
 
     public ushort GetSslGroupId()
     {
-        return NativeMethods.TablePtr->C5.hs_method_a5e15db8((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_a5e15db8((void*)__hosihikari_shim_handle);
     }
 
     public int GetSslVersion()
     {
-        return NativeMethods.TablePtr->C5.hs_method_dd2b7dd1((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_dd2b7dd1((void*)__hosihikari_shim_handle);
     }
 
     public bool GetSslVersionBytes(nint version)
     {
-        return NativeMethods.TablePtr->C5.hs_method_923ced93((void*)__hosihikari_shim_handle, (void*)version) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_923ced93((void*)__hosihikari_shim_handle, (void*)version) != 0;
     }
 
     public string? GetTlsCipherSuiteName()
     {
         var __hs_hasValue = false;
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_f672b550((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_f672b550((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size)) : null;
     }
 
     public bool IsTlsConnected()
     {
-        return NativeMethods.TablePtr->C5.hs_method_69f9eef7((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_69f9eef7((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static SSLStreamAdapter? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_78e4a3bd();
+        var handle = NativeMethods.TablePtr->C6.hs_create_78e4a3bd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -137,7 +137,7 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
 
     public static SSLStreamAdapter? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLStreamAdapter arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_7322d7b4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_7322d7b4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -151,7 +151,7 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
     {
         fixed (int* __hs_vectorData0 = ciphers)
         {
-            return NativeMethods.TablePtr->C5.hs_method_48101df6((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(ciphers?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C6.hs_method_48101df6((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(ciphers?.Length ?? 0)) != 0;
         }
     }
 
@@ -161,22 +161,22 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
 
     public void SetInitialRetransmissionTimeout(int timeout_ms)
     {
-        NativeMethods.TablePtr->C5.hs_method_bd7789de((void*)__hosihikari_shim_handle, timeout_ms);
+        NativeMethods.TablePtr->C6.hs_method_bd7789de((void*)__hosihikari_shim_handle, timeout_ms);
     }
 
     public void SetMTU(int mtu)
     {
-        NativeMethods.TablePtr->C5.hs_method_e7c66cf3((void*)__hosihikari_shim_handle, mtu);
+        NativeMethods.TablePtr->C6.hs_method_e7c66cf3((void*)__hosihikari_shim_handle, mtu);
     }
 
     public void SetMaxProtocolVersion(int version)
     {
-        NativeMethods.TablePtr->C5.hs_method_cfd4c283((void*)__hosihikari_shim_handle, version);
+        NativeMethods.TablePtr->C6.hs_method_cfd4c283((void*)__hosihikari_shim_handle, version);
     }
 
     public void SetMode(int mode)
     {
-        NativeMethods.TablePtr->C5.hs_method_cd4eb5a8((void*)__hosihikari_shim_handle, mode);
+        NativeMethods.TablePtr->C6.hs_method_cd4eb5a8((void*)__hosihikari_shim_handle, mode);
     }
 
     public bool SetPeerCertificateDigest(string digest_alg, nint digest_val, ulong digest_len, nint error)
@@ -194,7 +194,7 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(digest_alg, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C5.hs_method_efc27fcd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)digest_val, digest_len, (void*)error) != 0;
+            return NativeMethods.TablePtr->C6.hs_method_efc27fcd((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)digest_val, digest_len, (void*)error) != 0;
         }
     }
 
@@ -204,31 +204,31 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
 
     public void SetServerRole(int role)
     {
-        NativeMethods.TablePtr->C5.hs_method_870b6e4a((void*)__hosihikari_shim_handle, role);
+        NativeMethods.TablePtr->C6.hs_method_870b6e4a((void*)__hosihikari_shim_handle, role);
     }
 
     public bool SetSslGroupIds(ushort[] groups)
     {
         fixed (ushort* __hs_vectorData0 = groups)
         {
-            return NativeMethods.TablePtr->C5.hs_method_575d6df7((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(groups?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C6.hs_method_575d6df7((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(groups?.Length ?? 0)) != 0;
         }
     }
 
     public int StartSSL()
     {
-        return NativeMethods.TablePtr->C5.hs_method_fe9fd942((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_fe9fd942((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8b60a6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c22a08de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c22a08de((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLStreamAdapter? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLStreamAdapter arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5f61fc21((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_5f61fc21((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -241,13 +241,13 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk815c2f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_262ac69d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_262ac69d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka4dcb5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f9008708((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f9008708((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -256,7 +256,7 @@ public sealed unsafe partial class SSLStreamAdapter : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a51c6fcc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a51c6fcc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

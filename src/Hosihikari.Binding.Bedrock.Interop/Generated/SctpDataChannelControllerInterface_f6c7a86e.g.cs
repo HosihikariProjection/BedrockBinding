@@ -50,22 +50,22 @@ public sealed unsafe partial class SctpDataChannelControllerInterface : global::
 
     public void AddSctpDataStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamId sid, global::Hosihikari.Binding.Bedrock.Interop.webrtc.PriorityValue priority)
     {
-        NativeMethods.TablePtr->C5.hs_method_70d0719b((void*)__hosihikari_shim_handle, (void*)sid.Handle, (void*)priority.Handle);
+        NativeMethods.TablePtr->C6.hs_method_70d0719b((void*)__hosihikari_shim_handle, (void*)sid.Handle, (void*)priority.Handle);
     }
 
     public void OnChannelStateChanged(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpDataChannel? channel, int state)
     {
-        NativeMethods.TablePtr->C5.hs_method_bfc8c5fd((void*)__hosihikari_shim_handle, (void*)(channel?.Handle ?? 0), state);
+        NativeMethods.TablePtr->C6.hs_method_bfc8c5fd((void*)__hosihikari_shim_handle, (void*)(channel?.Handle ?? 0), state);
     }
 
     public void RemoveSctpDataStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamId sid)
     {
-        NativeMethods.TablePtr->C5.hs_method_e99289da((void*)__hosihikari_shim_handle, (void*)sid.Handle);
+        NativeMethods.TablePtr->C6.hs_method_e99289da((void*)__hosihikari_shim_handle, (void*)sid.Handle);
     }
 
     public static SctpDataChannelControllerInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpDataChannelControllerInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a3d312e0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a3d312e0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class SctpDataChannelControllerInterface : global::
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SendData(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamId sid, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SendDataParams @params, global::Hosihikari.Binding.Bedrock.Interop.webrtc.CopyOnWriteBuffer payload)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4cfce88e((void*)__hosihikari_shim_handle, (void*)sid.Handle, (void*)@params.Handle, (void*)payload.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_4cfce88e((void*)__hosihikari_shim_handle, (void*)sid.Handle, (void*)@params.Handle, (void*)payload.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -88,17 +88,17 @@ public sealed unsafe partial class SctpDataChannelControllerInterface : global::
 
     public void SetBufferedAmountLowThreshold(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamId sid, ulong bytes)
     {
-        NativeMethods.TablePtr->C5.hs_method_ef088dd1((void*)__hosihikari_shim_handle, (void*)sid.Handle, bytes);
+        NativeMethods.TablePtr->C6.hs_method_ef088dd1((void*)__hosihikari_shim_handle, (void*)sid.Handle, bytes);
     }
 
     public ulong buffered_amount(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamId sid)
     {
-        return NativeMethods.TablePtr->C5.hs_method_6dfa0cc8((void*)__hosihikari_shim_handle, (void*)sid.Handle);
+        return NativeMethods.TablePtr->C6.hs_method_6dfa0cc8((void*)__hosihikari_shim_handle, (void*)sid.Handle);
     }
 
     public ulong buffered_amount_low_threshold(global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamId sid)
     {
-        return NativeMethods.TablePtr->C5.hs_method_c1f79bb6((void*)__hosihikari_shim_handle, (void*)sid.Handle);
+        return NativeMethods.TablePtr->C6.hs_method_c1f79bb6((void*)__hosihikari_shim_handle, (void*)sid.Handle);
     }
 
 
@@ -108,7 +108,7 @@ public sealed unsafe partial class SctpDataChannelControllerInterface : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_f6c7a86e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_f6c7a86e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

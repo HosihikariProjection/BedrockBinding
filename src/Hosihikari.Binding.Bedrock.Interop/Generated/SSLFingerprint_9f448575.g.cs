@@ -66,7 +66,7 @@ public sealed unsafe partial class SSLFingerprint : global::System.IDisposable
 
     public static SSLFingerprint? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_48082b82();
+        var handle = NativeMethods.TablePtr->C6.hs_create_48082b82();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class SSLFingerprint : global::System.IDisposable
 
     public static SSLFingerprint? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLFingerprint arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_bdba679c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_bdba679c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,18 +99,18 @@ public sealed unsafe partial class SSLFingerprint : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3db7e7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2a85b5fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2a85b5fd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4130b5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0d399142((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0d399142((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLFingerprint? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SSLFingerprint arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8e0a32a7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_8e0a32a7((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class SSLFingerprint : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_9f448575((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_9f448575((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

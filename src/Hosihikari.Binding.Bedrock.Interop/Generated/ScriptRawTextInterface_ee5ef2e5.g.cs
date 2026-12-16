@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptRawTextInterface : global::System.IDisp
 
     public static ScriptRawTextInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRawTextInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ca4f8bb6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ca4f8bb6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class ScriptRawTextInterface : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint rawtext_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b4f7d846((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b4f7d846((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class ScriptRawTextInterface : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ee5ef2e5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ee5ef2e5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class SctpTransportInformation : global::System.IDi
 
     public static SctpTransportInformation? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_42f48d58();
+        var handle = NativeMethods.TablePtr->C6.hs_create_42f48d58();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,25 +75,25 @@ public sealed unsafe partial class SctpTransportInformation : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk65d332_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_521752b1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_521752b1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk835d12_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ef8c5192((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ef8c5192((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk952b61_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_22095358((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_22095358((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkda0b33_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_41ae0e85((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_41ae0e85((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -107,7 +107,7 @@ public sealed unsafe partial class SctpTransportInformation : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d7f0864f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d7f0864f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

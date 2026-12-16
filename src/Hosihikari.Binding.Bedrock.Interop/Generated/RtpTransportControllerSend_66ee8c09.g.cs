@@ -712,12 +712,12 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf715ad_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ac79c6e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ac79c6e4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkStateEstimateObserver? network_state_estimate_observer()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6c2504df((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6c2504df((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -728,7 +728,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransportControllerSend? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransportControllerSend arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_765481f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_765481f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -739,7 +739,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PacketRouter? packet_router()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ccde52df((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_ccde52df((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -750,7 +750,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketSender? packet_sender()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ea3da43b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_ea3da43b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

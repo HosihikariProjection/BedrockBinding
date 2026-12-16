@@ -42,7 +42,7 @@ public sealed unsafe partial class SctpOptions : global::System.IDisposable
 
     public static SctpOptions? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0e415d8c();
+        var handle = NativeMethods.TablePtr->C6.hs_create_0e415d8c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class SctpOptions : global::System.IDisposable
 
     public static SctpOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_403717cf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_403717cf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class SctpOptions : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3fc7d9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_68ff266a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_68ff266a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf10e07_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_78a5b7af((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_78a5b7af((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf768c1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_bd530527((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_bd530527((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpOptions? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpOptions arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_78594570((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_78594570((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class SctpOptions : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_6644abc8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_6644abc8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

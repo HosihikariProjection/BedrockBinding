@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptRandomChanceWithSpecialModifierConditio
 
     public static ScriptRandomChanceWithSpecialModifierCondition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c012ae37();
+        var handle = NativeMethods.TablePtr->C4.hs_create_c012ae37();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptRandomChanceWithSpecialModifierConditio
 
     public static ScriptRandomChanceWithSpecialModifierCondition? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomChanceWithSpecialModifierCondition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_238e8929((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_238e8929((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,12 +71,12 @@ public sealed unsafe partial class ScriptRandomChanceWithSpecialModifierConditio
     // The native field type is not projected; this is the address of the field storage.
     public nint mCondition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bbebe839((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bbebe839((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomChanceWithSpecialModifierCondition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomChanceWithSpecialModifierCondition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8a7426ef((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8a7426ef((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class ScriptRandomChanceWithSpecialModifierConditio
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9f3d4b1b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9f3d4b1b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

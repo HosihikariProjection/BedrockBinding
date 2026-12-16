@@ -55,37 +55,37 @@ public sealed unsafe partial class ScriptScoreboard : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentities_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_73792ed7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_73792ed7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f95e8551((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f95e8551((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mObjectives_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8610cb31((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8610cb31((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_31dabf70((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_31dabf70((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScoreboard_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_58ef6f7d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_58ef6f7d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScoreboardListener_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9d6df16e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9d6df16e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -99,7 +99,7 @@ public sealed unsafe partial class ScriptScoreboard : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_58049ad5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_58049ad5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

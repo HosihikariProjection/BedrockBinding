@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptRandomDifficultyChanceCondition : globa
 
     public static ScriptRandomDifficultyChanceCondition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d9fed448();
+        var handle = NativeMethods.TablePtr->C4.hs_create_d9fed448();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptRandomDifficultyChanceCondition : globa
 
     public static ScriptRandomDifficultyChanceCondition? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomDifficultyChanceCondition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_475f88b2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_475f88b2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,12 +71,12 @@ public sealed unsafe partial class ScriptRandomDifficultyChanceCondition : globa
     // The native field type is not projected; this is the address of the field storage.
     public nint mCondition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0bf3742c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0bf3742c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomDifficultyChanceCondition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomDifficultyChanceCondition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_d5ae82d4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_d5ae82d4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class ScriptRandomDifficultyChanceCondition : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_0d14a0a6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_0d14a0a6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

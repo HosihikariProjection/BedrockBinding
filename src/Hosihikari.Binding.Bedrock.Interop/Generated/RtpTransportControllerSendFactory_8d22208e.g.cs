@@ -54,7 +54,7 @@ public sealed unsafe partial class RtpTransportControllerSendFactory : global::S
 
     public static RtpTransportControllerSendFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransportControllerSendFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b2079759((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b2079759((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class RtpTransportControllerSendFactory : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_8d22208e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_8d22208e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

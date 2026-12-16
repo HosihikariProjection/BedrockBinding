@@ -46,7 +46,7 @@ public sealed unsafe partial class MoveTowardsClosestSpaceSystemImpl : global::S
 
     public static MoveTowardsClosestSpaceSystemImpl? Create(global::Hosihikari.Binding.Bedrock.Interop.MoveTowardsClosestSpaceSystemImpl arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_65346ba7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_65346ba7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,19 +62,19 @@ public sealed unsafe partial class MoveTowardsClosestSpaceSystemImpl : global::S
 
     public bool mIsClientSide
     {
-        get => NativeMethods.TablePtr->C2.hs_get_3d93782e((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_3d93782e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_3d93782e((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_3d93782e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e04a2ee7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e04a2ee7((void*)__hosihikari_shim_handle);
     }
 
     public void tick(nint context)
     {
-        NativeMethods.TablePtr->C2.hs_method_e4966d81((void*)__hosihikari_shim_handle, (void*)context);
+        NativeMethods.TablePtr->C3.hs_method_e4966d81((void*)__hosihikari_shim_handle, (void*)context);
     }
 
 
@@ -84,7 +84,7 @@ public sealed unsafe partial class MoveTowardsClosestSpaceSystemImpl : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e0676389((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e0676389((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

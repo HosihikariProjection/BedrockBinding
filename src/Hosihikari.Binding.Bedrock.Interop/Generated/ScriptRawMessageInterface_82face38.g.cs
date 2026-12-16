@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptRawMessageInterface : global::System.ID
 
     public static ScriptRawMessageInterface? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2218919f();
+        var handle = NativeMethods.TablePtr->C4.hs_create_2218919f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class ScriptRawMessageInterface : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint rawtext_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c479cba6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c479cba6((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -113,13 +113,13 @@ public sealed unsafe partial class ScriptRawMessageInterface : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint score_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8ff75612((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8ff75612((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint text_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c6969db9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c6969db9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -137,13 +137,13 @@ public sealed unsafe partial class ScriptRawMessageInterface : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint translate_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b9cf30b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b9cf30b8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint with_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1e44419f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1e44419f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -153,7 +153,7 @@ public sealed unsafe partial class ScriptRawMessageInterface : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_82face38((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_82face38((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

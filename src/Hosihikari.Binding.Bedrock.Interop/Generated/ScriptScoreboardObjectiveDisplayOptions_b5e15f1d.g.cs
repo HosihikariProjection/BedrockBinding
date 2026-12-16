@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptScoreboardObjectiveDisplayOptions : glo
 
     public static ScriptScoreboardObjectiveDisplayOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptScoreboardObjectiveDisplayOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d877db16((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d877db16((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class ScriptScoreboardObjectiveDisplayOptions : glo
     // The native field type is not projected; this is the address of the field storage.
     public nint mObjective_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_82b14d49((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_82b14d49((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSortOrder_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c40a9286((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c40a9286((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class ScriptScoreboardObjectiveDisplayOptions : glo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b5e15f1d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b5e15f1d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

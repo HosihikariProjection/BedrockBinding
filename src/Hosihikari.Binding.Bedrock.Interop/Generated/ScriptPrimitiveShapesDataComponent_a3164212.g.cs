@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPrimitiveShapesDataComponent : global::
 
     public static ScriptPrimitiveShapesDataComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPrimitiveShapesDataComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f50f21d4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f50f21d4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,19 +55,19 @@ public sealed unsafe partial class ScriptPrimitiveShapesDataComponent : global::
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastUpdate_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_abf1131f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_abf1131f((void*)__hosihikari_shim_handle);
     }
 
     public nint mLevel
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_df22066c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_df22066c((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_df22066c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_df22066c((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mShapes_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5d1d6905((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5d1d6905((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class ScriptPrimitiveShapesDataComponent : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a3164212((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a3164212((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

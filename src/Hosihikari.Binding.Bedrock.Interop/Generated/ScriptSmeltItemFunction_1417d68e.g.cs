@@ -43,13 +43,13 @@ public sealed unsafe partial class ScriptSmeltItemFunction : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9cd610e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9cd610e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6f495c9e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6f495c9e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptSmeltItemFunction : global::System.IDis
 
     public static ScriptSmeltItemFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b35a12fc();
+        var handle = NativeMethods.TablePtr->C4.hs_create_b35a12fc();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptSmeltItemFunction : global::System.IDis
 
     public static ScriptSmeltItemFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSmeltItemFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_af4dd636((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_af4dd636((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class ScriptSmeltItemFunction : global::System.IDis
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_38cee8fe((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_38cee8fe((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,12 +102,12 @@ public sealed unsafe partial class ScriptSmeltItemFunction : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_682da3b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_682da3b8((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSmeltItemFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptSmeltItemFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_91960714((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_91960714((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptSmeltItemFunction : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1417d68e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1417d68e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

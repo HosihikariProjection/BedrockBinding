@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptRandomChanceCondition : global::System.
 
     public static ScriptRandomChanceCondition? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4e02ea58();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4e02ea58();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptRandomChanceCondition : global::System.
 
     public static ScriptRandomChanceCondition? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomChanceCondition arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_94f507a7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_94f507a7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,12 +71,12 @@ public sealed unsafe partial class ScriptRandomChanceCondition : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mCondition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a707f065((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a707f065((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomChanceCondition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptRandomChanceCondition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8e5434e9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8e5434e9((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class ScriptRandomChanceCondition : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4584d8ec((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4584d8ec((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,12 +42,12 @@ public sealed unsafe partial class SctpTransportObserverInterface : global::Syst
 
     public void OnStateChange(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransportInformation arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_d38f4d59((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_d38f4d59((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public static SctpTransportObserverInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SctpTransportObserverInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_89446062((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_89446062((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class SctpTransportObserverInterface : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_767a1d5d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_767a1d5d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

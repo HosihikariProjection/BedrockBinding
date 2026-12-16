@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptShapeQueryOptions : global::System.IDis
 
     public static ScriptShapeQueryOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptShapeQueryOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9709e062((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9709e062((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,25 +59,25 @@ public sealed unsafe partial class ScriptShapeQueryOptions : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttachedTo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b2e5dc94((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b2e5dc94((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMaxDistance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1246dedc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1246dedc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMinDistance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eff2ac2a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eff2ac2a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0b58843f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0b58843f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class ScriptShapeQueryOptions : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_248c2d3b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_248c2d3b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

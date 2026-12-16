@@ -43,7 +43,7 @@ public sealed unsafe partial class ScriptSimpleBlockVolume : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockVolumeBase_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9a37e8b2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9a37e8b2((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptSimpleBlockVolume : global::System.IDis
 
     public bool containsBlock(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptChunkValidator chunkValidator, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptBlockFilter filter)
     {
-        return NativeMethods.TablePtr->C3.hs_method_40dfaac3((void*)__hosihikari_shim_handle, (void*)chunkValidator.Handle, (void*)region.Handle, (void*)filter.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_40dfaac3((void*)__hosihikari_shim_handle, (void*)chunkValidator.Handle, (void*)region.Handle, (void*)filter.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'BaseBlockLocationIterator' has no accessible destructor.", false)]
@@ -89,7 +89,7 @@ public sealed unsafe partial class ScriptSimpleBlockVolume : global::System.IDis
 
     public global::Hosihikari.Binding.Bedrock.Interop.Vec3[] getFoundBlocks(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptChunkValidator chunkValidator, global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptBlockFilter filter)
     {
-        var __hs_view = NativeMethods.TablePtr->C3.hs_method_2730cc8e((void*)__hosihikari_shim_handle, (void*)chunkValidator.Handle, (void*)region.Handle, (void*)filter.Handle);
+        var __hs_view = NativeMethods.TablePtr->C4.hs_method_2730cc8e((void*)__hosihikari_shim_handle, (void*)chunkValidator.Handle, (void*)region.Handle, (void*)filter.Handle);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.Vec3>() : new global::Hosihikari.Binding.Bedrock.Interop.Vec3[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -114,7 +114,7 @@ public sealed unsafe partial class ScriptSimpleBlockVolume : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_6391ac39((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_6391ac39((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

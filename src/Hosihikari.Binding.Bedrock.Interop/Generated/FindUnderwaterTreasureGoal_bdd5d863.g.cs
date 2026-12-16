@@ -146,72 +146,72 @@ public sealed unsafe partial class FindUnderwaterTreasureGoal : global::System.I
 
     public bool canUse()
     {
-        return NativeMethods.TablePtr->C1.hs_method_0347070b((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_0347070b((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int mBlocksCounter
     {
-        get => NativeMethods.TablePtr->C1.hs_get_50fe459f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_50fe459f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_50fe459f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_50fe459f((void*)__hosihikari_shim_handle, value);
     }
 
     public int mBlocksToTravel
     {
-        get => NativeMethods.TablePtr->C1.hs_get_3d9b8cb4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_3d9b8cb4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_3d9b8cb4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_3d9b8cb4((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDestination_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8fdc734a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8fdc734a((void*)__hosihikari_shim_handle);
     }
 
     public int mFailedPathing
     {
-        get => NativeMethods.TablePtr->C1.hs_get_e7eca8b7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_e7eca8b7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_e7eca8b7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_e7eca8b7((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLastPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_90926d2c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_90926d2c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMob_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_877f335f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_877f335f((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchArea
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f1884b3c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f1884b3c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f1884b3c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f1884b3c((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSpeed
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c700763d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_c700763d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c700763d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_c700763d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTimeToRecalcPath
     {
-        get => NativeMethods.TablePtr->C1.hs_get_0eb65b0d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_0eb65b0d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_0eb65b0d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_0eb65b0d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTotalFailedPathing
     {
-        get => NativeMethods.TablePtr->C1.hs_get_07ef75e7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_07ef75e7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_07ef75e7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_07ef75e7((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FindUnderwaterTreasureGoal? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FindUnderwaterTreasureGoal arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_668d1963((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_668d1963((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -222,17 +222,17 @@ public sealed unsafe partial class FindUnderwaterTreasureGoal : global::System.I
 
     public void start()
     {
-        NativeMethods.TablePtr->C1.hs_method_76daf0c9((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_76daf0c9((void*)__hosihikari_shim_handle);
     }
 
     public void stop()
     {
-        NativeMethods.TablePtr->C1.hs_method_f0a7b175((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_f0a7b175((void*)__hosihikari_shim_handle);
     }
 
     public void tick()
     {
-        NativeMethods.TablePtr->C1.hs_method_a41b7fef((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_a41b7fef((void*)__hosihikari_shim_handle);
     }
 
 

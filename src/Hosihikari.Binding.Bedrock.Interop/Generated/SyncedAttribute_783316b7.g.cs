@@ -66,14 +66,14 @@ public sealed unsafe partial class SyncedAttribute : global::System.IDisposable
 
     public float mMinValue
     {
-        get => NativeMethods.TablePtr->C4.hs_get_ee895c85((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_ee895c85((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_ee895c85((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_ee895c85((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7adc627a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7adc627a((void*)__hosihikari_shim_handle);
     }
 
 
