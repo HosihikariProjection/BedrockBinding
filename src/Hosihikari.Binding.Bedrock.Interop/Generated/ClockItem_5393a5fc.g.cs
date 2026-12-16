@@ -71,51 +71,51 @@ public sealed unsafe partial class ClockItem : global::System.IDisposable
 
     public int mAtlasHeight
     {
-        get => NativeMethods.TablePtr->C0.hs_get_c87097c9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_c87097c9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_c87097c9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_c87097c9((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAtlasWidth
     {
-        get => NativeMethods.TablePtr->C0.hs_get_ade6a845((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_ade6a845((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_ade6a845((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_ade6a845((void*)__hosihikari_shim_handle, value);
     }
 
 
     public byte mAllowOffhand
     {
-        get => NativeMethods.TablePtr->C0.hs_get_2cebf4c4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_2cebf4c4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_2cebf4c4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_2cebf4c4((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mAnimatesInToolbar
     {
-        get => NativeMethods.TablePtr->C0.hs_get_0c1d0188((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_0c1d0188((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_0c1d0188((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_0c1d0188((void*)__hosihikari_shim_handle, value);
     }
 
     public int mAtlasFrame
     {
-        get => NativeMethods.TablePtr->C0.hs_get_d00296ba((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_d00296ba((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_d00296ba((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_d00296ba((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAtlasName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_994780c6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_994780c6((void*)__hosihikari_shim_handle);
     }
 
     public int mAtlasTotalFrames
     {
-        get => NativeMethods.TablePtr->C0.hs_get_ffcd03ab((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_ffcd03ab((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_ffcd03ab((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_ffcd03ab((void*)__hosihikari_shim_handle, value);
     }
 
     public int mBaseRarity
     {
-        get => NativeMethods.TablePtr->C0.hs_get_02653eef((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_02653eef((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_02653eef((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_02653eef((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mBlockType

@@ -42,7 +42,7 @@ public sealed unsafe partial class AddTimeMarkerData : global::System.IDisposabl
 
     public static AddTimeMarkerData? Create(global::Hosihikari.Binding.Bedrock.Interop.SyncWorldClocksPacketPayload_Nested.AddTimeMarkerData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_53fbb062((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_53fbb062((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class AddTimeMarkerData : global::System.IDisposabl
 
     public ulong mClockId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_d64bf3aa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_d64bf3aa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_d64bf3aa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_d64bf3aa((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTimeMarkers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d4c896fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d4c896fd((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -75,7 +75,7 @@ public sealed unsafe partial class AddTimeMarkerData : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_96cd24c1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_96cd24c1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

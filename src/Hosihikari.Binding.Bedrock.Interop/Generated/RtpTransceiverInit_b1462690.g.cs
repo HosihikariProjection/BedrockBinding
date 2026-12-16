@@ -54,7 +54,7 @@ public sealed unsafe partial class RtpTransceiverInit : global::System.IDisposab
 
     public static RtpTransceiverInit? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransceiverInit arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2134d070((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_2134d070((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class RtpTransceiverInit : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd2a1da_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6058be96((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6058be96((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke8a7c9_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_50a1dbdc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_50a1dbdc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf28dc1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_68a84d7e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_68a84d7e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransceiverInit? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransceiverInit arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_478a6772((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_478a6772((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class RtpTransceiverInit : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_b1462690((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_b1462690((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

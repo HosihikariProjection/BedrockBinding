@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerUseNameTagIntermediateData : glob
 
     public static ScriptPlayerUseNameTagIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerUseNameTagIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a32d2246((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a32d2246((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,25 +55,25 @@ public sealed unsafe partial class ScriptPlayerUseNameTagIntermediateData : glob
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityNamed_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7039521c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7039521c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNewName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_92c82d22((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_92c82d22((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_85a76151((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_85a76151((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPreviousName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5ca671a5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5ca671a5((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class ScriptPlayerUseNameTagIntermediateData : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d3e52b4e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d3e52b4e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

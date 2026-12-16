@@ -95,7 +95,7 @@ public sealed unsafe partial class ScriptPlayerInventoryComponentContainer : glo
 
     public global::Hosihikari.Binding.Bedrock.Interop.Container? _tryGetContainer()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_39df552d((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_39df552d((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

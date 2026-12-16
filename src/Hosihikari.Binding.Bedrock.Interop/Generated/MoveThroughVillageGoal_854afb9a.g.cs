@@ -43,19 +43,19 @@ public sealed unsafe partial class MoveThroughVillageGoal : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9b5f758a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9b5f758a((void*)__hosihikari_shim_handle);
     }
 
     public int mRequiredControlFlags
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e2948f02((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_e2948f02((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_e2948f02((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_e2948f02((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mTypeId
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e9975a35((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_e9975a35((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_e9975a35((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_e9975a35((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -80,7 +80,7 @@ public sealed unsafe partial class MoveThroughVillageGoal : global::System.IDisp
 
     public static MoveThroughVillageGoal? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b6849f7b();
+        var handle = NativeMethods.TablePtr->C3.hs_create_b6849f7b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,7 +92,7 @@ public sealed unsafe partial class MoveThroughVillageGoal : global::System.IDisp
 
     public static MoveThroughVillageGoal? Create(global::Hosihikari.Binding.Bedrock.Interop.MoveThroughVillageGoal arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_2956d9b4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_2956d9b4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -117,7 +117,7 @@ public sealed unsafe partial class MoveThroughVillageGoal : global::System.IDisp
         global::System.Text.Encoding.UTF8.GetBytes(str, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_view = NativeMethods.TablePtr->C2.hs_method_5bf52bac((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_view = NativeMethods.TablePtr->C3.hs_method_5bf52bac((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
         }
     }
@@ -178,7 +178,7 @@ public sealed unsafe partial class MoveThroughVillageGoal : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_854afb9a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_854afb9a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -62,7 +62,7 @@ public sealed unsafe partial class RtpTransceiverInterface : global::System.IDis
 
     public static RtpTransceiverInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpTransceiverInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_c8ebe0a0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_c8ebe0a0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,12 +78,12 @@ public sealed unsafe partial class RtpTransceiverInterface : global::System.IDis
 
     public void SetDirection(int new_direction)
     {
-        NativeMethods.TablePtr->C5.hs_method_1b928007((void*)__hosihikari_shim_handle, new_direction);
+        NativeMethods.TablePtr->C6.hs_method_1b928007((void*)__hosihikari_shim_handle, new_direction);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? SetDirectionWithError(int new_direction)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0c0c35cf((void*)__hosihikari_shim_handle, new_direction);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0c0c35cf((void*)__hosihikari_shim_handle, new_direction);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,17 +98,17 @@ public sealed unsafe partial class RtpTransceiverInterface : global::System.IDis
 
     public void Stop()
     {
-        NativeMethods.TablePtr->C5.hs_method_8ebf37ac((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_8ebf37ac((void*)__hosihikari_shim_handle);
     }
 
     public void StopInternal()
     {
-        NativeMethods.TablePtr->C5.hs_method_43718f2f((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_43718f2f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCError? StopStandard()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_30502ffe((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_30502ffe((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,31 +124,31 @@ public sealed unsafe partial class RtpTransceiverInterface : global::System.IDis
     public int? current_direction()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_cbc6d23b((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_cbc6d23b((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (int?)null;
     }
 
     public int direction()
     {
-        return NativeMethods.TablePtr->C5.hs_method_82e274f5((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_82e274f5((void*)__hosihikari_shim_handle);
     }
 
     public int? fired_direction()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_88cb7a99((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_88cb7a99((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (int?)null;
     }
 
     public int media_type()
     {
-        return NativeMethods.TablePtr->C5.hs_method_ebe986bc((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_ebe986bc((void*)__hosihikari_shim_handle);
     }
 
     public string? mid()
     {
         var __hs_hasValue = false;
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_d505cb8e((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_d505cb8e((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size)) : null;
     }
 
@@ -162,12 +162,12 @@ public sealed unsafe partial class RtpTransceiverInterface : global::System.IDis
 
     public bool stopped()
     {
-        return NativeMethods.TablePtr->C5.hs_method_233d980b((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_233d980b((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool stopping()
     {
-        return NativeMethods.TablePtr->C5.hs_method_c7d8201e((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_c7d8201e((void*)__hosihikari_shim_handle) != 0;
     }
 
 
@@ -177,7 +177,7 @@ public sealed unsafe partial class RtpTransceiverInterface : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_daee5c63((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_daee5c63((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

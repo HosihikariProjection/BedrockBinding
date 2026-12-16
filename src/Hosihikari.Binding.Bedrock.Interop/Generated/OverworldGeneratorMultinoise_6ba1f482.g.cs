@@ -238,9 +238,9 @@ public sealed unsafe partial class OverworldGeneratorMultinoise : global::System
         return new OverworldGeneratorMultinoise((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'TerrainInfo' requires --link-carrier or --virtual-dispatch.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'DividedPos2d<4>' is not a known bindable declaration.", false)]
     public static nint _attenuateOffsetAndFactor(nint worldQuartPos, nint defaultTerrainInfo, nint testFixedChunkBlender, nint chunkBlenderFactory) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'TerrainInfo' requires --link-carrier or --virtual-dispatch.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'DividedPos2d<4>' is not a known bindable declaration.");
 
     public void _clearBlendingCache()
     {

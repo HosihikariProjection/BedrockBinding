@@ -188,7 +188,7 @@ public sealed unsafe partial class FindCoverGoal : global::System.IDisposable
 
     public void stop()
     {
-        NativeMethods.TablePtr->C1.hs_method_0003c0e6((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_0003c0e6((void*)__hosihikari_shim_handle);
     }
 
 

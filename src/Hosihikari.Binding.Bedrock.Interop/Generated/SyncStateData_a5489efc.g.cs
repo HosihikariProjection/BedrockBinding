@@ -42,7 +42,7 @@ public sealed unsafe partial class SyncStateData : global::System.IDisposable
 
     public static SyncStateData? Create(global::Hosihikari.Binding.Bedrock.Interop.SyncWorldClocksPacketPayload_Nested.SyncStateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6095c8ce((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_6095c8ce((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class SyncStateData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mClockData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_a6f5d4e6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_a6f5d4e6((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class SyncStateData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_a5489efc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_a5489efc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

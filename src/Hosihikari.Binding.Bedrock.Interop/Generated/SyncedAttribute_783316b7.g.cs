@@ -42,7 +42,7 @@ public sealed unsafe partial class SyncedAttribute : global::System.IDisposable
 
     public static SyncedAttribute? Create(global::Hosihikari.Binding.Bedrock.Interop.SyncedAttribute arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_01bc7637((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_01bc7637((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,13 +54,13 @@ public sealed unsafe partial class SyncedAttribute : global::System.IDisposable
 
     public float mCurrentValue
     {
-        get => NativeMethods.TablePtr->C4.hs_get_836b4c46((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_836b4c46((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_836b4c46((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_836b4c46((void*)__hosihikari_shim_handle, value);
     }
 
     public float mMaxValue
     {
-        get => NativeMethods.TablePtr->C4.hs_get_414eb60b((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C5.hs_get_414eb60b((void*)__hosihikari_shim_handle);
         set => NativeMethods.TablePtr->C5.hs_set_414eb60b((void*)__hosihikari_shim_handle, value);
     }
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class SyncedAttribute : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_783316b7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_783316b7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
