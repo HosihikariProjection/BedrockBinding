@@ -88,25 +88,25 @@ public sealed unsafe partial class MoveDefinition : global::System.IDisposable
     public int mNumberOfTicksToMove
     {
         get => NativeMethods.TablePtr->C2.hs_get_06cd6883((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_06cd6883((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C3.hs_set_06cd6883((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNumberOfTicksToMoveId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_5f5872fb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_5f5872fb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSecondDirectionToMove_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_20309dd7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_20309dd7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSecondDirectionToMoveId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3a541039((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3a541039((void*)__hosihikari_shim_handle);
     }
 
 

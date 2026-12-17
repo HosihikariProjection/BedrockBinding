@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerInputPermissionCategoryChangeInte
 
     public static ScriptPlayerInputPermissionCategoryChangeIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerInputPermissionCategoryChangeIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6ea78695((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6ea78695((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class ScriptPlayerInputPermissionCategoryChangeInte
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_563b90c9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_563b90c9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
