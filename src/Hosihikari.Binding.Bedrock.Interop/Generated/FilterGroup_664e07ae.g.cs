@@ -42,17 +42,17 @@ public sealed unsafe partial class FilterGroup : global::System.IDisposable
 
     public bool __setupContext(global::Hosihikari.Binding.Bedrock.Interop.FilterTest test, nint context)
     {
-        return NativeMethods.TablePtr->C1.hs_method_a21dd727((void*)__hosihikari_shim_handle, (void*)test.Handle, (void*)context) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_a21dd727((void*)__hosihikari_shim_handle, (void*)test.Handle, (void*)context) != 0;
     }
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C1.hs_method_2be3defc((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_2be3defc((void*)__hosihikari_shim_handle);
     }
 
     public bool _parse(global::Hosihikari.Binding.Bedrock.Interop.Json.Value jsonVal)
     {
-        return NativeMethods.TablePtr->C1.hs_method_c79d873a((void*)__hosihikari_shim_handle, (void*)jsonVal.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_c79d873a((void*)__hosihikari_shim_handle, (void*)jsonVal.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -61,7 +61,7 @@ public sealed unsafe partial class FilterGroup : global::System.IDisposable
 
     public static FilterGroup? Create(global::Hosihikari.Binding.Bedrock.Interop.FilterGroup arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_3e7e126b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_3e7e126b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,7 +73,7 @@ public sealed unsafe partial class FilterGroup : global::System.IDisposable
 
     public global::Hosihikari.Binding.Abi.SharedHandle? _createSubgroup(byte type)
     {
-        var __hs_shared = NativeMethods.TablePtr->C1.hs_method_5669853b((void*)__hosihikari_shim_handle, type);
+        var __hs_shared = NativeMethods.TablePtr->C2.hs_method_5669853b((void*)__hosihikari_shim_handle, type);
         return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
     }
 
@@ -91,7 +91,7 @@ public sealed unsafe partial class FilterGroup : global::System.IDisposable
 
     public bool _setupContext(global::Hosihikari.Binding.Bedrock.Interop.FilterTest test, nint context)
     {
-        return NativeMethods.TablePtr->C1.hs_method_dd57cbd4((void*)__hosihikari_shim_handle, (void*)test.Handle, (void*)context) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_dd57cbd4((void*)__hosihikari_shim_handle, (void*)test.Handle, (void*)context) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -109,24 +109,24 @@ public sealed unsafe partial class FilterGroup : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mChildren_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_577dfd9f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_577dfd9f((void*)__hosihikari_shim_handle);
     }
 
     public byte mCollectionType
     {
-        get => NativeMethods.TablePtr->C1.hs_get_73e11fd9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_73e11fd9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_73e11fd9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_73e11fd9((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMembers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_07a422c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_07a422c2((void*)__hosihikari_shim_handle);
     }
 
     public bool parse(global::Hosihikari.Binding.Bedrock.Interop.Json.Value jsonVal)
     {
-        return NativeMethods.TablePtr->C1.hs_method_526bdbe7((void*)__hosihikari_shim_handle, (void*)jsonVal.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_526bdbe7((void*)__hosihikari_shim_handle, (void*)jsonVal.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -140,7 +140,7 @@ public sealed unsafe partial class FilterGroup : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_664e07ae((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_664e07ae((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

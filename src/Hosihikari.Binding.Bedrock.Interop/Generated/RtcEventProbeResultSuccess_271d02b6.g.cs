@@ -43,7 +43,7 @@ public sealed unsafe partial class RtcEventProbeResultSuccess : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3a47c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b2ba705c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b2ba705c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,17 +64,17 @@ public sealed unsafe partial class RtcEventProbeResultSuccess : global::System.I
 
     public uint GetType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_f8be74b6((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_f8be74b6((void*)__hosihikari_shim_handle);
     }
 
     public bool IsConfigEvent()
     {
-        return NativeMethods.TablePtr->C5.hs_method_24478ed3((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_24478ed3((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static RtcEventProbeResultSuccess? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5604a72a();
+        var handle = NativeMethods.TablePtr->C6.hs_create_5604a72a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class RtcEventProbeResultSuccess : global::System.I
 
     public static RtcEventProbeResultSuccess? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventProbeResultSuccess arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_42d9ebf3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_42d9ebf3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,18 +103,18 @@ public sealed unsafe partial class RtcEventProbeResultSuccess : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1d2c2c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7dc3df7b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7dc3df7b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk551a8c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_719592ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_719592ae((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventProbeResultSuccess? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventProbeResultSuccess arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_59ccbb09((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_59ccbb09((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -130,7 +130,7 @@ public sealed unsafe partial class RtcEventProbeResultSuccess : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_271d02b6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_271d02b6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

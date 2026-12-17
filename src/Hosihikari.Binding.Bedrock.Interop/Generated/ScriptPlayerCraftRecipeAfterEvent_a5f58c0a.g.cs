@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptPlayerCraftRecipeAfterEvent : global::S
 
     public static ScriptPlayerCraftRecipeAfterEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_82e7c50d();
+        var handle = NativeMethods.TablePtr->C4.hs_create_82e7c50d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptPlayerCraftRecipeAfterEvent : global::S
 
     public static ScriptPlayerCraftRecipeAfterEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerCraftRecipeAfterEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5b83d1d7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5b83d1d7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,19 +79,19 @@ public sealed unsafe partial class ScriptPlayerCraftRecipeAfterEvent : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_25962ac0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_25962ac0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStack_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6a9e83f7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6a9e83f7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_86cec8e6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_86cec8e6((void*)__hosihikari_shim_handle);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class ScriptPlayerCraftRecipeAfterEvent : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a5f58c0a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a5f58c0a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

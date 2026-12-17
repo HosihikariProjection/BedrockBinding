@@ -42,7 +42,7 @@ public sealed unsafe partial class PayloadSizeLimits : global::System.IDisposabl
 
     public static PayloadSizeLimits? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0f49aa46();
+        var handle = NativeMethods.TablePtr->C6.hs_create_0f49aa46();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class PayloadSizeLimits : global::System.IDisposabl
 
     public static PayloadSizeLimits? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizer_Nested.PayloadSizeLimits arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_c0d7535c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_c0d7535c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class PayloadSizeLimits : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk632476_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b1c9a2d3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b1c9a2d3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk97dacf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_39b77a66((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_39b77a66((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkee9980_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5594f836((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5594f836((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfd4fba_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_372f4517((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_372f4517((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizer_Nested.PayloadSizeLimits? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizer_Nested.PayloadSizeLimits arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_aa92a122((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_aa92a122((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class PayloadSizeLimits : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_29fe935b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_29fe935b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

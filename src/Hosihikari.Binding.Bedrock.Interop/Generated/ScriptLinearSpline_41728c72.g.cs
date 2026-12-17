@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptLinearSpline : global::System.IDisposab
 
     public static ScriptLinearSpline? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLinearSpline arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_acfe73e9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_acfe73e9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class ScriptLinearSpline : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlPoints_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_86650cea((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_86650cea((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class ScriptLinearSpline : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_41728c72((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_41728c72((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

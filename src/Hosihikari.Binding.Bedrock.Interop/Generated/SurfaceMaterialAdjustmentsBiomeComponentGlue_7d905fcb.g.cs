@@ -50,7 +50,7 @@ public sealed unsafe partial class SurfaceMaterialAdjustmentsBiomeComponentGlue 
 
     public static SurfaceMaterialAdjustmentsBiomeComponentGlue? Create(global::Hosihikari.Binding.Bedrock.Interop.SurfaceMaterialAdjustmentsBiomeComponentGlue arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e57ac024((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e57ac024((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,18 +62,18 @@ public sealed unsafe partial class SurfaceMaterialAdjustmentsBiomeComponentGlue 
 
     public void applyToBiome(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, nint biomeJsonComponent)
     {
-        NativeMethods.TablePtr->C4.hs_method_1bcdaab9((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)biomeJsonComponent);
+        NativeMethods.TablePtr->C5.hs_method_1bcdaab9((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)biomeJsonComponent);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAdjustments_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8e3051f7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8e3051f7((void*)__hosihikari_shim_handle);
     }
 
     public bool resolveAndValidate(nint biomeJsonComponent, global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry arg1)
     {
-        return NativeMethods.TablePtr->C4.hs_method_7f2f9e57((void*)__hosihikari_shim_handle, (void*)biomeJsonComponent, (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_7f2f9e57((void*)__hosihikari_shim_handle, (void*)biomeJsonComponent, (void*)arg1.Handle) != 0;
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class SurfaceMaterialAdjustmentsBiomeComponentGlue 
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_7d905fcb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_7d905fcb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,25 +43,25 @@ public sealed unsafe partial class ScriptNpcComponent : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRef_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e75103b1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e75103b1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7b16c27b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7b16c27b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_07a6e227((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_07a6e227((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5c6ede52((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5c6ede52((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptNpcComponent : global::System.IDisposab
 
     public static ScriptNpcComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptNpcComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ef181f03((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ef181f03((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class ScriptNpcComponent : global::System.IDisposab
 
     public bool _isValid()
     {
-        return NativeMethods.TablePtr->C3.hs_method_74d41d9f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_74d41d9f((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -116,7 +116,7 @@ public sealed unsafe partial class ScriptNpcComponent : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_94d2abdb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_94d2abdb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

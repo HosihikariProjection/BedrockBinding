@@ -42,7 +42,7 @@ public sealed unsafe partial class ClockItem : global::System.IDisposable
 
     public int _getAnimationFrameFor(global::Hosihikari.Binding.Bedrock.Interop.Mob? holder, bool arg1, global::Hosihikari.Binding.Bedrock.Interop.ItemStack? arg2, bool arg3)
     {
-        return NativeMethods.TablePtr->C0.hs_method_3873f0b7((void*)__hosihikari_shim_handle, (void*)(holder?.Handle ?? 0), arg1, (void*)(arg2?.Handle ?? 0), arg3);
+        return NativeMethods.TablePtr->C1.hs_method_3873f0b7((void*)__hosihikari_shim_handle, (void*)(holder?.Handle ?? 0), arg1, (void*)(arg2?.Handle ?? 0), arg3);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -55,12 +55,12 @@ public sealed unsafe partial class ClockItem : global::System.IDisposable
 
     public int getAnimationFrameFor(global::Hosihikari.Binding.Bedrock.Interop.Mob? holder, bool arg1, global::Hosihikari.Binding.Bedrock.Interop.ItemStack? arg2, bool arg3)
     {
-        return NativeMethods.TablePtr->C0.hs_method_138e0c61((void*)__hosihikari_shim_handle, (void*)(holder?.Handle ?? 0), arg1, (void*)(arg2?.Handle ?? 0), arg3);
+        return NativeMethods.TablePtr->C1.hs_method_138e0c61((void*)__hosihikari_shim_handle, (void*)(holder?.Handle ?? 0), arg1, (void*)(arg2?.Handle ?? 0), arg3);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ResolvedItemIconInfo? getIconInfo(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, int newAnimationFrame, bool inInventoryPane)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_1916d76b((void*)__hosihikari_shim_handle, (void*)item.Handle, newAnimationFrame, inInventoryPane);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_1916d76b((void*)__hosihikari_shim_handle, (void*)item.Handle, newAnimationFrame, inInventoryPane);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -351,7 +351,7 @@ public sealed unsafe partial class ClockItem : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_5393a5fc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_5393a5fc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

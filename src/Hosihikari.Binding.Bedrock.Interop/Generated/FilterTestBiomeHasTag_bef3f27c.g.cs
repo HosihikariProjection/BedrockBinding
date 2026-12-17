@@ -43,19 +43,19 @@ public sealed unsafe partial class FilterTestBiomeHasTag : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk20eb73_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e98290ff((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e98290ff((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4242cc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_90da880d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_90da880d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk995088_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ba90c0fc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ba90c0fc((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,7 +72,7 @@ public sealed unsafe partial class FilterTestBiomeHasTag : global::System.IDispo
 
     public static FilterTestBiomeHasTag? Create(global::Hosihikari.Binding.Bedrock.Interop.FilterTestBiomeHasTag arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_4e815de8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_4e815de8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,17 +84,17 @@ public sealed unsafe partial class FilterTestBiomeHasTag : global::System.IDispo
 
     public bool evaluate(nint context)
     {
-        return NativeMethods.TablePtr->C1.hs_method_c679c3bb((void*)__hosihikari_shim_handle, (void*)context) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_c679c3bb((void*)__hosihikari_shim_handle, (void*)context) != 0;
     }
 
     public void finalizeParsedValue(global::Hosihikari.Binding.Bedrock.Interop.IWorldRegistriesProvider registries)
     {
-        NativeMethods.TablePtr->C1.hs_method_045852dd((void*)__hosihikari_shim_handle, (void*)registries.Handle);
+        NativeMethods.TablePtr->C2.hs_method_045852dd((void*)__hosihikari_shim_handle, (void*)registries.Handle);
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_c151406f((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_c151406f((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -102,13 +102,13 @@ public sealed unsafe partial class FilterTestBiomeHasTag : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8ca676_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3143c227((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3143c227((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb87619_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c23e03ce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c23e03ce((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -117,7 +117,7 @@ public sealed unsafe partial class FilterTestBiomeHasTag : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_bef3f27c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_bef3f27c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class Flexfec : global::System.IDisposable
 
     public static Flexfec? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_e2ff2714();
+        var handle = NativeMethods.TablePtr->C6.hs_create_e2ff2714();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class Flexfec : global::System.IDisposable
 
     public static Flexfec? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpConfig_Nested.Flexfec arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_9dbee2ca((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_9dbee2ca((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class Flexfec : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk124f43_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4386aa1d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4386aa1d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk75bd38_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_756bbe77((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_756bbe77((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka37e51_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_eaedddbc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_eaedddbc((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpConfig_Nested.Flexfec? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpConfig_Nested.Flexfec arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_be35738b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_be35738b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class Flexfec : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_c8719a95((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_c8719a95((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

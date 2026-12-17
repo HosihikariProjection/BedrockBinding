@@ -42,7 +42,7 @@ public sealed unsafe partial class Registry : global::System.IDisposable
 
     public static Registry? Create(global::Hosihikari.Binding.Bedrock.Interop.Motif_Nested.Registry arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c3c2d7db((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c3c2d7db((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class Registry : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.Motif_Nested.Registry? get()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_7385dfe3();
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7385dfe3();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,19 +65,19 @@ public sealed unsafe partial class Registry : global::System.IDisposable
 
     public void init(global::Hosihikari.Binding.Bedrock.Interop.BaseGameVersion baseGameVersion)
     {
-        NativeMethods.TablePtr->C2.hs_method_f9a75b36((void*)__hosihikari_shim_handle, (void*)baseGameVersion.Handle);
+        NativeMethods.TablePtr->C3.hs_method_f9a75b36((void*)__hosihikari_shim_handle, (void*)baseGameVersion.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMotifs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_36061461((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_36061461((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSplitMeshMotifs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_10500b6b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_10500b6b((void*)__hosihikari_shim_handle);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class Registry : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f30f0bbb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f30f0bbb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

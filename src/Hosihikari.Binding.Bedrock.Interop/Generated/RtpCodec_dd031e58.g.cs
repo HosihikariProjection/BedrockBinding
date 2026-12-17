@@ -75,37 +75,37 @@ public sealed unsafe partial class RtpCodec : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk32c47b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_382bf595((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_382bf595((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3e7364_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_31620142((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_31620142((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk692631_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1f41b885((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1f41b885((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9494d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d7a314cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d7a314cb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbfd2af_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d9a1376e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d9a1376e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfe7756_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b1181383((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b1181383((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -127,7 +127,7 @@ public sealed unsafe partial class RtpCodec : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_dd031e58((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_dd031e58((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

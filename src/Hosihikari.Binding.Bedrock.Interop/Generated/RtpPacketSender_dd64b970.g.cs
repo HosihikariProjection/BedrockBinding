@@ -46,12 +46,12 @@ public sealed unsafe partial class RtpPacketSender : global::System.IDisposable
 
     public void RemovePacketsForSsrc(uint ssrc)
     {
-        NativeMethods.TablePtr->C5.hs_method_5be2d1a8((void*)__hosihikari_shim_handle, ssrc);
+        NativeMethods.TablePtr->C6.hs_method_5be2d1a8((void*)__hosihikari_shim_handle, ssrc);
     }
 
     public static RtpPacketSender? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketSender arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_4936e311((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_4936e311((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class RtpPacketSender : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_dd64b970((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_dd64b970((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

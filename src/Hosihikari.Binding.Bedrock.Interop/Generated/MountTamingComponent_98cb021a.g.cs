@@ -46,7 +46,7 @@ public sealed unsafe partial class MountTamingComponent : global::System.IDispos
 
     public static MountTamingComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_35e81bde();
+        var handle = NativeMethods.TablePtr->C3.hs_create_35e81bde();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class MountTamingComponent : global::System.IDispos
 
     public static MountTamingComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.MountTamingComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ce16a1f4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_ce16a1f4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,43 +79,43 @@ public sealed unsafe partial class MountTamingComponent : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mAutoRejectItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_cd5aee58((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_cd5aee58((void*)__hosihikari_shim_handle);
     }
 
     public int mCounter
     {
-        get => NativeMethods.TablePtr->C2.hs_get_77dabf44((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_77dabf44((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_77dabf44((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_77dabf44((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFeedItems_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_c7637ad4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_c7637ad4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnTame_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_61d3ddbc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_61d3ddbc((void*)__hosihikari_shim_handle);
     }
 
     public int mTemper
     {
-        get => NativeMethods.TablePtr->C2.hs_get_39058fa7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_39058fa7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_39058fa7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_39058fa7((void*)__hosihikari_shim_handle, value);
     }
 
     public int mTemperMod
     {
-        get => NativeMethods.TablePtr->C2.hs_get_2ba1a4a7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_2ba1a4a7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_2ba1a4a7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_2ba1a4a7((void*)__hosihikari_shim_handle, value);
     }
 
     public int mWaitCount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d77f354e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d77f354e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d77f354e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d77f354e((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -124,7 +124,7 @@ public sealed unsafe partial class MountTamingComponent : global::System.IDispos
 
     public void tameToPlayer(global::Hosihikari.Binding.Bedrock.Interop.Actor owner, global::Hosihikari.Binding.Bedrock.Interop.Player player, bool tamingParticles)
     {
-        NativeMethods.TablePtr->C2.hs_method_e7956afb((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)player.Handle, tamingParticles);
+        NativeMethods.TablePtr->C3.hs_method_e7956afb((void*)__hosihikari_shim_handle, (void*)owner.Handle, (void*)player.Handle, tamingParticles);
     }
 
 
@@ -134,7 +134,7 @@ public sealed unsafe partial class MountTamingComponent : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_98cb021a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_98cb021a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

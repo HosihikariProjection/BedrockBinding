@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptPackSettingChangeAfterEvent : global::S
 
     public static ScriptPackSettingChangeAfterEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a15022a6();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a15022a6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,18 +79,18 @@ public sealed unsafe partial class ScriptPackSettingChangeAfterEvent : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mSettingName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_909c8936((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_909c8936((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSettingValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3e3fc1a2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3e3fc1a2((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPackSettingChangeAfterEvent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPackSettingChangeAfterEvent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e2fc310a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_e2fc310a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class ScriptPackSettingChangeAfterEvent : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b9d9e50d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b9d9e50d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

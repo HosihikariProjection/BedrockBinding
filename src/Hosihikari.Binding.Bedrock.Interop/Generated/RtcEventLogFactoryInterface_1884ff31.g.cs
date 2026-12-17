@@ -46,7 +46,7 @@ public sealed unsafe partial class RtcEventLogFactoryInterface : global::System.
 
     public static RtcEventLogFactoryInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventLogFactoryInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_df81ebe7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_df81ebe7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class RtcEventLogFactoryInterface : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_1884ff31((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_1884ff31((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

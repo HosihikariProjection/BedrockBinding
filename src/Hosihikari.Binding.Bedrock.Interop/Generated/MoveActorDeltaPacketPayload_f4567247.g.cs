@@ -42,7 +42,7 @@ public sealed unsafe partial class MoveActorDeltaPacketPayload : global::System.
 
     public static MoveActorDeltaPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.MoveActorDeltaPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5ec6b0c0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_5ec6b0c0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class MoveActorDeltaPacketPayload : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mMoveData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2e38ca5d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2e38ca5d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class MoveActorDeltaPacketPayload : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f4567247((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f4567247((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

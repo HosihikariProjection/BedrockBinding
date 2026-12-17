@@ -42,7 +42,7 @@ public sealed unsafe partial class RtpExtensionSize : global::System.IDisposable
 
     public static RtpExtensionSize? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6aa15112();
+        var handle = NativeMethods.TablePtr->C6.hs_create_6aa15112();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class RtpExtensionSize : global::System.IDisposable
 
     public static RtpExtensionSize? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpExtensionSize arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2ca8c2f7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_2ca8c2f7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class RtpExtensionSize : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcd89e0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_c2461d44((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_c2461d44((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkce5ecd_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4e611f5c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4e611f5c((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpExtensionSize? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpExtensionSize arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b3431595((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_b3431595((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class RtpExtensionSize : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a15db98e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a15db98e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

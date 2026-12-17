@@ -50,7 +50,7 @@ public sealed unsafe partial class ClimateBiomeComponentGlue : global::System.ID
 
     public static ClimateBiomeComponentGlue? Create(global::Hosihikari.Binding.Bedrock.Interop.ClimateBiomeComponentGlue arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_448e229d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_448e229d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,12 +62,12 @@ public sealed unsafe partial class ClimateBiomeComponentGlue : global::System.ID
 
     public void applyToBiome(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, nint biomeJsonComponent)
     {
-        NativeMethods.TablePtr->C0.hs_method_73f168a2((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)biomeJsonComponent);
+        NativeMethods.TablePtr->C1.hs_method_73f168a2((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)biomeJsonComponent);
     }
 
     public bool resolveAndValidate(nint biomeJsonComponent, global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry arg1)
     {
-        return NativeMethods.TablePtr->C0.hs_method_41856432((void*)__hosihikari_shim_handle, (void*)biomeJsonComponent, (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_41856432((void*)__hosihikari_shim_handle, (void*)biomeJsonComponent, (void*)arg1.Handle) != 0;
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class ClimateBiomeComponentGlue : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_bfeabe3a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_bfeabe3a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

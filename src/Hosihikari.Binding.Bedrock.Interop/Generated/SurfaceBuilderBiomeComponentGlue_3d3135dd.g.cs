@@ -50,7 +50,7 @@ public sealed unsafe partial class SurfaceBuilderBiomeComponentGlue : global::Sy
 
     public static SurfaceBuilderBiomeComponentGlue? Create(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderBiomeComponentGlue arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_0ac2dccc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_0ac2dccc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,112 +62,112 @@ public sealed unsafe partial class SurfaceBuilderBiomeComponentGlue : global::Sy
 
     public void applyToBiome(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, nint component)
     {
-        NativeMethods.TablePtr->C4.hs_method_63d14b5b((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)component);
+        NativeMethods.TablePtr->C5.hs_method_63d14b5b((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)component);
     }
 
     public nint mBeachMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_86f273fc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_86f273fc((void*)__hosihikari_shim_handle);
     }
 
     public bool mBrycePillars
     {
-        get => NativeMethods.TablePtr->C4.hs_get_b25041dd((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_b25041dd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_b25041dd((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_b25041dd((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mBuilderType
     {
-        get => NativeMethods.TablePtr->C4.hs_get_2de7b68e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_2de7b68e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_2de7b68e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_2de7b68e((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCeilingMaterialBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c0884505((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c0884505((void*)__hosihikari_shim_handle);
     }
 
     public nint mClayMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_df157c15((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_df157c15((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFloorMaterialBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_9b06ded3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_9b06ded3((void*)__hosihikari_shim_handle);
     }
 
     public nint mFoundationMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_4a2a2199((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_4a2a2199((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mGradientBlockRanges_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_cf20ee98((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_cf20ee98((void*)__hosihikari_shim_handle);
     }
 
     public nint mHardClayMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_11caa033((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_11caa033((void*)__hosihikari_shim_handle);
     }
 
     public bool mHasForest
     {
-        get => NativeMethods.TablePtr->C4.hs_get_f99863ba((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C4.hs_set_f99863ba((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_f99863ba((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C5.hs_set_f99863ba((void*)__hosihikari_shim_handle, value);
     }
 
     public int mMaxPuddleDepthBelowSeaLevel
     {
-        get => NativeMethods.TablePtr->C4.hs_get_6078dc82((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_6078dc82((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_6078dc82((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_6078dc82((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mMidMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_c245b7c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_c245b7c9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNoiseDescriptor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_bf60f5d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_bf60f5d2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNonReplaceableBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_60781a0c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_60781a0c((void*)__hosihikari_shim_handle);
     }
 
     public int mSeaFloorDepth
     {
-        get => NativeMethods.TablePtr->C4.hs_get_e1208351((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_e1208351((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_e1208351((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_e1208351((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mSeaFloorMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_0d6c692e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_0d6c692e((void*)__hosihikari_shim_handle);
     }
 
     public nint mSeaMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_8bb212b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_8bb212b8((void*)__hosihikari_shim_handle);
     }
 
     public nint mTopMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_00499fbc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_00499fbc((void*)__hosihikari_shim_handle);
     }
 
     public bool resolveAndValidate(nint component, global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry arg1)
     {
-        return NativeMethods.TablePtr->C4.hs_method_b0e18666((void*)__hosihikari_shim_handle, (void*)component, (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_b0e18666((void*)__hosihikari_shim_handle, (void*)component, (void*)arg1.Handle) != 0;
     }
 
 
@@ -177,7 +177,7 @@ public sealed unsafe partial class SurfaceBuilderBiomeComponentGlue : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_3d3135dd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_3d3135dd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

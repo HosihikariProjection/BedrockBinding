@@ -42,12 +42,12 @@ public sealed unsafe partial class LocalRegistry : global::System.IDisposable
 
     public nint mCobblestone
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_94b547d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_94b547d2((void*)__hosihikari_shim_handle);
     }
 
     public nint mMossyCobblestone
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e849289f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e849289f((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -56,7 +56,7 @@ public sealed unsafe partial class LocalRegistry : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e99871ae((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e99871ae((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

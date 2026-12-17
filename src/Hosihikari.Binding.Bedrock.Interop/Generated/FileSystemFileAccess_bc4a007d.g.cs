@@ -43,7 +43,7 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_26f6d826((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_26f6d826((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -84,7 +84,7 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
 
     public static FileSystemFileAccess? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9cec308f();
+        var handle = NativeMethods.TablePtr->C2.hs_create_9cec308f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
 
     public static FileSystemFileAccess? Create(global::Hosihikari.Binding.Bedrock.Interop.FileSystemFileAccess arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_83a85897((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_83a85897((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
 
     public int fclose(nint file)
     {
-        return NativeMethods.TablePtr->C1.hs_method_59fc8aad((void*)__hosihikari_shim_handle, (void*)file);
+        return NativeMethods.TablePtr->C2.hs_method_59fc8aad((void*)__hosihikari_shim_handle, (void*)file);
     }
 
     public nint? fopen(global::Hosihikari.Binding.Bedrock.Interop.Core.PathView filePath, string mode)
@@ -130,7 +130,7 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
         global::System.Text.Encoding.UTF8.GetBytes(mode, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            var __hs_handle = NativeMethods.TablePtr->C1.hs_method_e6fe7772((void*)__hosihikari_shim_handle, (void*)filePath.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            var __hs_handle = NativeMethods.TablePtr->C2.hs_method_e6fe7772((void*)__hosihikari_shim_handle, (void*)filePath.Handle, __hs_stringData1, (nuint)__hs_stringByteCount1);
             if (__hs_handle == null)
             {
                 NativeMethods.GetLastError();
@@ -142,17 +142,17 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
 
     public int fseek(nint file, long offset, int origin)
     {
-        return NativeMethods.TablePtr->C1.hs_method_747b674d((void*)__hosihikari_shim_handle, (void*)file, offset, origin);
+        return NativeMethods.TablePtr->C2.hs_method_747b674d((void*)__hosihikari_shim_handle, (void*)file, offset, origin);
     }
 
     public long ftell(nint file)
     {
-        return NativeMethods.TablePtr->C1.hs_method_e1b4b05b((void*)__hosihikari_shim_handle, (void*)file);
+        return NativeMethods.TablePtr->C2.hs_method_e1b4b05b((void*)__hosihikari_shim_handle, (void*)file);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.IFileReadAccess? getReadInterface()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ceced8a9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ceced8a9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -163,7 +163,7 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.IFileWriteAccess? getWriteInterface()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_4f1fea59((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4f1fea59((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -175,24 +175,24 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1845b8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9fb1066e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9fb1066e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd7988c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_dbab3f21((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_dbab3f21((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfe4141_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ef0683cf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ef0683cf((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FileSystemFileAccess? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FileSystemFileAccess arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_906361f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_906361f0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -203,7 +203,7 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
 
     public void unload()
     {
-        NativeMethods.TablePtr->C1.hs_method_da16cb11((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_da16cb11((void*)__hosihikari_shim_handle);
     }
 
 
@@ -213,7 +213,7 @@ public sealed unsafe partial class FileSystemFileAccess : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_bc4a007d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_bc4a007d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

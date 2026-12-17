@@ -42,12 +42,12 @@ public sealed unsafe partial class RtpReceiverObserverInterface : global::System
 
     public void OnFirstPacketReceived(int arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_f52744aa((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_f52744aa((void*)__hosihikari_shim_handle, arg0);
     }
 
     public static RtpReceiverObserverInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpReceiverObserverInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_507ef823((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_507ef823((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class RtpReceiverObserverInterface : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_57364407((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_57364407((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

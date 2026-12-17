@@ -118,7 +118,7 @@ public sealed unsafe partial class ScriptPlayerGlobalEventListener : global::Sys
 
     public static ScriptPlayerGlobalEventListener? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerGlobalEventListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_41d14942((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_41d14942((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -135,28 +135,28 @@ public sealed unsafe partial class ScriptPlayerGlobalEventListener : global::Sys
     // The native field type is not projected; this is the address of the field storage.
     public nint mContainerCloseContextDataMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_64dbd919((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_64dbd919((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mListeners_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f6abebb7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f6abebb7((void*)__hosihikari_shim_handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerClosedContainerEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_7a1ffbcf((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_7a1ffbcf((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerCraftRecipeAfterEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_45c6ddd7((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_45c6ddd7((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerCursorItemGrabEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_12d25ad5((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_12d25ad5((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerCursorItemReleaseEvent e)
@@ -246,7 +246,7 @@ public sealed unsafe partial class ScriptPlayerGlobalEventListener : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e1cdfd21((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e1cdfd21((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

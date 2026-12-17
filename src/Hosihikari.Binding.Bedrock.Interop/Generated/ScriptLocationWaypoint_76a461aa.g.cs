@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptLocationWaypoint : global::System.IDisp
 
     public static ScriptLocationWaypoint? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLocationWaypoint arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5b449aac((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5b449aac((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,50 +78,50 @@ public sealed unsafe partial class ScriptLocationWaypoint : global::System.IDisp
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C3.hs_method_45fc95c6((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_45fc95c6((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_13eaa321((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_13eaa321((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_257cdde2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_257cdde2((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsEnabled
     {
-        get => NativeMethods.TablePtr->C3.hs_get_df2796de((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_df2796de((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_df2796de((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_df2796de((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRemoveEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_715e5994((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_715e5994((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSetPropertyEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7cb7dbdd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7cb7dbdd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_31cb4984((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_31cb4984((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextureSelector_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d8bde290((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d8bde290((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -130,7 +130,7 @@ public sealed unsafe partial class ScriptLocationWaypoint : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_76a461aa((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_76a461aa((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

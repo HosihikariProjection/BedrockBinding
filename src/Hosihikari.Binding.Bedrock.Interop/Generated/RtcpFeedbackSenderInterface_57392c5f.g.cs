@@ -42,7 +42,7 @@ public sealed unsafe partial class RtcpFeedbackSenderInterface : global::System.
 
     public static RtcpFeedbackSenderInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpFeedbackSenderInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f509c4d4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_f509c4d4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class RtcpFeedbackSenderInterface : global::System.
 
     public void UnsetRemb()
     {
-        NativeMethods.TablePtr->C5.hs_method_0a00dfe8((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_0a00dfe8((void*)__hosihikari_shim_handle);
     }
 
 
@@ -72,7 +72,7 @@ public sealed unsafe partial class RtcpFeedbackSenderInterface : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_57392c5f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_57392c5f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

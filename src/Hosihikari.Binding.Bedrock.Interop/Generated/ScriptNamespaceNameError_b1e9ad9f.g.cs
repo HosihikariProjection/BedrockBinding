@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptNamespaceNameError : global::System.IDi
 
     public static ScriptNamespaceNameError? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4fd23a3e();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4fd23a3e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptNamespaceNameError : global::System.IDi
 
     public static ScriptNamespaceNameError? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptNamespaceNameError arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_69006cff((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_69006cff((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,8 +82,8 @@ public sealed unsafe partial class ScriptNamespaceNameError : global::System.IDi
 
     public int mReason
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0ce0bad5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_0ce0bad5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0ce0bad5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_0ce0bad5((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -94,43 +94,43 @@ public sealed unsafe partial class ScriptNamespaceNameError : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1599d8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_35cbbf58((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_35cbbf58((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk364254_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cecd2115((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cecd2115((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk724204_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2fd72cb0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2fd72cb0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7b9e22_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eb7d5e36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eb7d5e36((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka1db66_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3fd0216f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3fd0216f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkacfaf5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f42b6f87((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f42b6f87((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaf2820_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dc92f7ee((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dc92f7ee((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -139,7 +139,7 @@ public sealed unsafe partial class ScriptNamespaceNameError : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b1e9ad9f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b1e9ad9f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,31 +43,31 @@ public sealed unsafe partial class ScriptLavaMovementComponent : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mSharedAttribute_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a80528b3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a80528b3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRef_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1e35d606((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1e35d606((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_eef8d4e5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_eef8d4e5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0785db8c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0785db8c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_85204739((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_85204739((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptLavaMovementComponent : global::System.
 
     public static ScriptLavaMovementComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLavaMovementComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f04751ed((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f04751ed((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class ScriptLavaMovementComponent : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a1820221((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a1820221((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

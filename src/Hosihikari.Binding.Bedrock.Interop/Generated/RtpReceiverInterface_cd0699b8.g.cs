@@ -54,7 +54,7 @@ public sealed unsafe partial class RtpReceiverInterface : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters? GetParameters()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_97941902((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_97941902((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class RtpReceiverInterface : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[] GetSources()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_b2060860((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_b2060860((void*)__hosihikari_shim_handle);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSource[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -77,7 +77,7 @@ public sealed unsafe partial class RtpReceiverInterface : global::System.IDispos
 
     public static RtpReceiverInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpReceiverInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6741c8e5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_6741c8e5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,17 +101,17 @@ public sealed unsafe partial class RtpReceiverInterface : global::System.IDispos
 
     public void SetJitterBufferMinimumDelay(double? a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_824c9dfd((void*)__hosihikari_shim_handle, a1 ?? default(double), a1.HasValue);
+        NativeMethods.TablePtr->C6.hs_method_824c9dfd((void*)__hosihikari_shim_handle, a1 ?? default(double), a1.HasValue);
     }
 
     public void SetObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpReceiverObserverInterface? a1)
     {
-        NativeMethods.TablePtr->C5.hs_method_f75ba38c((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_f75ba38c((void*)__hosihikari_shim_handle, (void*)(a1?.Handle ?? 0));
     }
 
     public bool SetParameters(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpParameters arg0)
     {
-        return NativeMethods.TablePtr->C5.hs_method_b166c42a((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_b166c42a((void*)__hosihikari_shim_handle, (void*)arg0.Handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'webrtc::scoped_refptr<webrtc::DtlsTransportInterface>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -120,18 +120,18 @@ public sealed unsafe partial class RtpReceiverInterface : global::System.IDispos
 
     public string id()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_823f5407((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_823f5407((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public int media_type()
     {
-        return NativeMethods.TablePtr->C5.hs_method_c2ee4c77((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_c2ee4c77((void*)__hosihikari_shim_handle);
     }
 
     public string[] stream_ids()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_9413d7bf((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_9413d7bf((void*)__hosihikari_shim_handle);
         var __hs_items = (global::Hosihikari.Binding.Abi.StringView*)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<string>() : new string[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -156,7 +156,7 @@ public sealed unsafe partial class RtpReceiverInterface : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_cd0699b8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_cd0699b8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

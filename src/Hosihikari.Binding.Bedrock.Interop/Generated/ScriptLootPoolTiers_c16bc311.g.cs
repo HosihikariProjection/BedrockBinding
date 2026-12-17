@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptLootPoolTiers : global::System.IDisposa
 
     public static ScriptLootPoolTiers? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3c8cd5a6();
+        var handle = NativeMethods.TablePtr->C4.hs_create_3c8cd5a6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptLootPoolTiers : global::System.IDisposa
 
     public static ScriptLootPoolTiers? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootPoolTiers arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5e96b451((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5e96b451((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,18 +71,18 @@ public sealed unsafe partial class ScriptLootPoolTiers : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_54b5674b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_54b5674b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTiers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b95ec1fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b95ec1fe((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootPoolTiers? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootPoolTiers arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_08ba9839((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_08ba9839((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class ScriptLootPoolTiers : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c16bc311((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c16bc311((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

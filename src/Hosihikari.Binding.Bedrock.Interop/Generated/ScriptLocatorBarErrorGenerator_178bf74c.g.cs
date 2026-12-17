@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptLocatorBarErrorGenerator : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_178bf74c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_178bf74c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

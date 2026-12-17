@@ -46,17 +46,17 @@ public sealed unsafe partial class RtpPacketizer : global::System.IDisposable
 
     public bool NextPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketToSend? rtp_packet)
     {
-        return NativeMethods.TablePtr->C5.hs_method_af0de165((void*)__hosihikari_shim_handle, (void*)(rtp_packet?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_af0de165((void*)__hosihikari_shim_handle, (void*)(rtp_packet?.Handle ?? 0)) != 0;
     }
 
     public ulong NumPackets()
     {
-        return NativeMethods.TablePtr->C5.hs_method_fcb705a2((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_fcb705a2((void*)__hosihikari_shim_handle);
     }
 
     public static RtpPacketizer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_dcb9b1e3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_dcb9b1e3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class RtpPacketizer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_3c082a12((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_3c082a12((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

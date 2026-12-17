@@ -58,7 +58,7 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
 
     public static FilterTest? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_ee254b1b();
+        var handle = NativeMethods.TablePtr->C2.hs_create_ee254b1b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
 
     public static FilterTest? Create(global::Hosihikari.Binding.Bedrock.Interop.FilterTest arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_15c56a68((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_15c56a68((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? _serializeDomain()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_3b3ecd34((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_3b3ecd34((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? _serializeValue()
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_4107ca9f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_4107ca9f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,12 +104,12 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
 
     public bool evaluate(nint context)
     {
-        return NativeMethods.TablePtr->C1.hs_method_695c54e9((void*)__hosihikari_shim_handle, (void*)context) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_695c54e9((void*)__hosihikari_shim_handle, (void*)context) != 0;
     }
 
     public void finalizeParsedValue(global::Hosihikari.Binding.Bedrock.Interop.IWorldRegistriesProvider registries)
     {
-        NativeMethods.TablePtr->C1.hs_method_c7f67b9d((void*)__hosihikari_shim_handle, (void*)registries.Handle);
+        NativeMethods.TablePtr->C2.hs_method_c7f67b9d((void*)__hosihikari_shim_handle, (void*)registries.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: variants and callable wrappers are not supported by symbol dispatch.", false)]
@@ -118,7 +118,7 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_1cb99fd9((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_1cb99fd9((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -129,24 +129,24 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk20eb73_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_750fa039((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_750fa039((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4242cc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_86f04b93((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_86f04b93((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk995088_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_27d31566((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_27d31566((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FilterTest? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FilterTest arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b6ca7e72((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b6ca7e72((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -161,7 +161,7 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
 
     public bool setup(global::Hosihikari.Binding.Bedrock.Interop.FilterTest_Nested.Definition definition, global::Hosihikari.Binding.Bedrock.Interop.FilterInputs inputs)
     {
-        return NativeMethods.TablePtr->C1.hs_method_52d0233d((void*)__hosihikari_shim_handle, (void*)definition.Handle, (void*)inputs.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_52d0233d((void*)__hosihikari_shim_handle, (void*)definition.Handle, (void*)inputs.Handle) != 0;
     }
 
 
@@ -171,7 +171,7 @@ public sealed unsafe partial class FilterTest : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_3209ff78((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_3209ff78((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

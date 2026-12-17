@@ -42,17 +42,17 @@ public sealed unsafe partial class RtcEventLogOutput : global::System.IDisposabl
 
     public void Flush()
     {
-        NativeMethods.TablePtr->C5.hs_method_fef287f0((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_fef287f0((void*)__hosihikari_shim_handle);
     }
 
     public bool IsActive()
     {
-        return NativeMethods.TablePtr->C5.hs_method_d9e7f1c0((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_d9e7f1c0((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static RtcEventLogOutput? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventLogOutput arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_af76fb75((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_af76fb75((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class RtcEventLogOutput : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C5.hs_method_c7b8106b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C6.hs_method_c7b8106b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -88,7 +88,7 @@ public sealed unsafe partial class RtcEventLogOutput : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_75abcac0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_75abcac0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

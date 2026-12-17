@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerCursorItemReleaseAfterEvent : glo
 
     public static ScriptPlayerCursorItemReleaseAfterEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerCursorItemReleaseAfterEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_49cca932((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_49cca932((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class ScriptPlayerCursorItemReleaseAfterEvent : glo
     // The native field type is not projected; this is the address of the field storage.
     public nint mItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9d2c250e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9d2c250e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_73c3c828((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_73c3c828((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class ScriptPlayerCursorItemReleaseAfterEvent : glo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_76fee99c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_76fee99c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

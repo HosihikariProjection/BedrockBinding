@@ -42,7 +42,7 @@ public sealed unsafe partial class SurfaceBuilderData : global::System.IDisposab
 
     public static SurfaceBuilderData? Create(global::Hosihikari.Binding.Bedrock.Interop.SurfaceBuilderData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_ec2f591d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_ec2f591d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class SurfaceBuilderData : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mComponentStorage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_cd5dff06((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_cd5dff06((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class SurfaceBuilderData : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_1af90248((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_1af90248((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

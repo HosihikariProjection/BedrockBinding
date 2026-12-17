@@ -42,12 +42,12 @@ public sealed unsafe partial class RtcpIntraFrameObserver : global::System.IDisp
 
     public void OnReceivedIntraFrameRequest(uint arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_c321aa03((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_c321aa03((void*)__hosihikari_shim_handle, arg0);
     }
 
     public static RtcpIntraFrameObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpIntraFrameObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_37346e79((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_37346e79((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class RtcpIntraFrameObserver : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a4f449d4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a4f449d4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

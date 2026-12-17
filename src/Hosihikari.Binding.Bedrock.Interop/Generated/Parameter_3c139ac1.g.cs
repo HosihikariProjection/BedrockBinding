@@ -42,7 +42,7 @@ public sealed unsafe partial class Parameter : global::System.IDisposable
 
     public nint? _ctor(nint min, nint max)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_5db49eff((void*)__hosihikari_shim_handle, (void*)min, (void*)max);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_5db49eff((void*)__hosihikari_shim_handle, (void*)min, (void*)max);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -57,7 +57,7 @@ public sealed unsafe partial class Parameter : global::System.IDisposable
 
     public static Parameter? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_300abcf3();
+        var handle = NativeMethods.TablePtr->C1.hs_create_300abcf3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,7 +69,7 @@ public sealed unsafe partial class Parameter : global::System.IDisposable
 
     public static Parameter? Create(nint min, nint max)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_151a6b5a((void*)min, (void*)max);
+        var handle = NativeMethods.TablePtr->C1.hs_create_151a6b5a((void*)min, (void*)max);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -85,14 +85,14 @@ public sealed unsafe partial class Parameter : global::System.IDisposable
 
     public long mMax
     {
-        get => NativeMethods.TablePtr->C0.hs_get_07fba4be((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_07fba4be((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_07fba4be((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_07fba4be((void*)__hosihikari_shim_handle, value);
     }
 
     public long mMin
     {
-        get => NativeMethods.TablePtr->C0.hs_get_e923be66((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_e923be66((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_e923be66((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_e923be66((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -101,7 +101,7 @@ public sealed unsafe partial class Parameter : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_3c139ac1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_3c139ac1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

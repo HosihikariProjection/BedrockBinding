@@ -50,7 +50,7 @@ public sealed unsafe partial class MountainParametersBiomeComponentGlue : global
 
     public static MountainParametersBiomeComponentGlue? Create(global::Hosihikari.Binding.Bedrock.Interop.MountainParametersBiomeComponentGlue arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ff14fa38((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_ff14fa38((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,17 +62,17 @@ public sealed unsafe partial class MountainParametersBiomeComponentGlue : global
 
     public void applyToBiome(global::Hosihikari.Binding.Bedrock.Interop.Biome biome, nint biomeJsonComponent)
     {
-        NativeMethods.TablePtr->C2.hs_method_acc74b62((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)biomeJsonComponent);
+        NativeMethods.TablePtr->C3.hs_method_acc74b62((void*)__hosihikari_shim_handle, (void*)biome.Handle, (void*)biomeJsonComponent);
     }
 
     public nint mSteepMaterialAdjustmentBlock
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b05c9f97((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b05c9f97((void*)__hosihikari_shim_handle);
     }
 
     public bool resolveAndValidate(nint biomeJsonComponent, global::Hosihikari.Binding.Bedrock.Interop.BiomeRegistry arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_4d920cc4((void*)__hosihikari_shim_handle, (void*)biomeJsonComponent, (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_4d920cc4((void*)__hosihikari_shim_handle, (void*)biomeJsonComponent, (void*)arg1.Handle) != 0;
     }
 
 
@@ -82,7 +82,7 @@ public sealed unsafe partial class MountainParametersBiomeComponentGlue : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_052d98c6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_052d98c6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

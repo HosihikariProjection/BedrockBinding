@@ -58,7 +58,7 @@ public sealed unsafe partial class RtcpFeedback : global::System.IDisposable
 
     public static RtcpFeedback? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f2fa0d52();
+        var handle = NativeMethods.TablePtr->C6.hs_create_f2fa0d52();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,18 +83,18 @@ public sealed unsafe partial class RtcpFeedback : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2bca73_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9683fc4c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9683fc4c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd6f38a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1028a219((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1028a219((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpFeedback? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpFeedback arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0ece8080((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0ece8080((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class RtcpFeedback : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_5f344e81((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_5f344e81((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

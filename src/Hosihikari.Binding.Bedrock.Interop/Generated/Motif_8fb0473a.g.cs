@@ -46,7 +46,7 @@ public sealed unsafe partial class Motif : global::System.IDisposable
 
     public static Motif? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_27fc0100();
+        var handle = NativeMethods.TablePtr->C3.hs_create_27fc0100();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class Motif : global::System.IDisposable
 
     public static Motif? Create(global::Hosihikari.Binding.Bedrock.Interop.Motif arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c4dcebbb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c4dcebbb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class Motif : global::System.IDisposable
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_8e955565((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_8e955565((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -172,7 +172,7 @@ public sealed unsafe partial class Motif : global::System.IDisposable
 
     public int mHeight
     {
-        get => NativeMethods.TablePtr->C2.hs_get_182a4319((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_182a4319((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -181,12 +181,12 @@ public sealed unsafe partial class Motif : global::System.IDisposable
 
     public bool mIsPublic
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cbad4bbd((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C3.hs_get_cbad4bbd((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool mIsSplitMeshPainting
     {
-        get => NativeMethods.TablePtr->C2.hs_get_3a8c3593((void*)__hosihikari_shim_handle) != 0;
+        get => NativeMethods.TablePtr->C3.hs_get_3a8c3593((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -208,7 +208,7 @@ public sealed unsafe partial class Motif : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_533c12f2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_533c12f2((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -278,7 +278,7 @@ public sealed unsafe partial class Motif : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUVs_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_56b8129f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_56b8129f((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -303,7 +303,7 @@ public sealed unsafe partial class Motif : global::System.IDisposable
 
     public int mWidth
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a1f15aa1((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_a1f15aa1((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -321,7 +321,7 @@ public sealed unsafe partial class Motif : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8fb0473a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8fb0473a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

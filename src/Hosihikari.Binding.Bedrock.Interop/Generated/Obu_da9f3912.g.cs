@@ -42,7 +42,7 @@ public sealed unsafe partial class Obu : global::System.IDisposable
 
     public static Obu? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_03600c5a();
+        var handle = NativeMethods.TablePtr->C6.hs_create_03600c5a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class Obu : global::System.IDisposable
 
     public static Obu? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerAv1_Nested.Obu arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_22686291((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_22686291((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class Obu : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk22da0a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6de1a170((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6de1a170((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk460320_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1cf2cdc3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1cf2cdc3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6f91f4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9fc74100((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9fc74100((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7a6ef0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d26a4943((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d26a4943((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerAv1_Nested.Obu? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerAv1_Nested.Obu arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_15d33b65((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_15d33b65((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class Obu : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_da9f3912((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_da9f3912((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

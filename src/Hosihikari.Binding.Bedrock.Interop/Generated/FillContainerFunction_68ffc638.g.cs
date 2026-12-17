@@ -50,7 +50,7 @@ public sealed unsafe partial class FillContainerFunction : global::System.IDispo
 
     public static FillContainerFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.FillContainerFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_345d3862((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_345d3862((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,25 +62,25 @@ public sealed unsafe partial class FillContainerFunction : global::System.IDispo
 
     public void applyPreVersion(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item, global::Hosihikari.Binding.Bedrock.Interop.Random random, global::Hosihikari.Binding.Bedrock.Interop.LootTableContext context)
     {
-        NativeMethods.TablePtr->C1.hs_method_430e4008((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)context.Handle);
+        NativeMethods.TablePtr->C2.hs_method_430e4008((void*)__hosihikari_shim_handle, (void*)item.Handle, (void*)random.Handle, (void*)context.Handle);
     }
 
     public int getFunctionType()
     {
-        return NativeMethods.TablePtr->C1.hs_method_9a7e7f8d((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_9a7e7f8d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLootTable_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a5a1ca2b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a5a1ca2b((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPredicates_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c02fd221((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c02fd221((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -89,7 +89,7 @@ public sealed unsafe partial class FillContainerFunction : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_68ffc638((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_68ffc638((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

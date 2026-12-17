@@ -42,7 +42,7 @@ public sealed unsafe partial class ClimateParameters : global::System.IDisposabl
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter temperature, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter humidity, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter continentalness, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter erosion, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter depth, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter weirdness, float offset)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_bc77fc87((void*)__hosihikari_shim_handle, (void*)temperature.Handle, (void*)humidity.Handle, (void*)continentalness.Handle, (void*)erosion.Handle, (void*)depth.Handle, (void*)weirdness.Handle, offset);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_bc77fc87((void*)__hosihikari_shim_handle, (void*)temperature.Handle, (void*)humidity.Handle, (void*)continentalness.Handle, (void*)erosion.Handle, (void*)depth.Handle, (void*)weirdness.Handle, offset);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class ClimateParameters : global::System.IDisposabl
 
     public static ClimateParameters? Create()
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_0e4ea8e0();
+        var handle = NativeMethods.TablePtr->C1.hs_create_0e4ea8e0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class ClimateParameters : global::System.IDisposabl
 
     public static ClimateParameters? Create(global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter temperature, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter humidity, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter continentalness, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter erosion, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter depth, global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.Parameter weirdness, float offset)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_5cefcad3((void*)temperature.Handle, (void*)humidity.Handle, (void*)continentalness.Handle, (void*)erosion.Handle, (void*)depth.Handle, (void*)weirdness.Handle, offset);
+        var handle = NativeMethods.TablePtr->C1.hs_create_5cefcad3((void*)temperature.Handle, (void*)humidity.Handle, (void*)continentalness.Handle, (void*)erosion.Handle, (void*)depth.Handle, (void*)weirdness.Handle, offset);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class ClimateParameters : global::System.IDisposabl
 
     public static ClimateParameters? Create(global::Hosihikari.Binding.Bedrock.Interop.ClimateParameters arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_f3de6dde((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_f3de6dde((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,49 +90,49 @@ public sealed unsafe partial class ClimateParameters : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mContinentalness_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_16fdae86((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_16fdae86((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDepth_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_ad3a60f3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_ad3a60f3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mErosion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_dfa6e5df((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_dfa6e5df((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHumidity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_6d8f21cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_6d8f21cb((void*)__hosihikari_shim_handle);
     }
 
     public long mOffset
     {
-        get => NativeMethods.TablePtr->C0.hs_get_4e40f1ff((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_4e40f1ff((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_4e40f1ff((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_4e40f1ff((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mParameterSpace_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_bf292ede((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_bf292ede((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTemperature_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_60dde62e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_60dde62e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWeirdness_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_0d560987((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_0d560987((void*)__hosihikari_shim_handle);
     }
 
 
@@ -142,7 +142,7 @@ public sealed unsafe partial class ClimateParameters : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_83ad485c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_83ad485c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
