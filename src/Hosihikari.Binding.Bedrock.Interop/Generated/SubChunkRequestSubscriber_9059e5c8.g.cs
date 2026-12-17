@@ -42,7 +42,7 @@ public sealed unsafe partial class SubChunkRequestSubscriber : global::System.ID
 
     public static SubChunkRequestSubscriber? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_970903d3();
+        var handle = NativeMethods.TablePtr->C5.hs_create_970903d3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class SubChunkRequestSubscriber : global::System.ID
 
     public static SubChunkRequestSubscriber? Create(global::Hosihikari.Binding.Bedrock.Interop.SubChunkRequestSubscriber arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_31af0201((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_31af0201((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class SubChunkRequestSubscriber : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_cc006e55((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_cc006e55((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7e62fe49((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7e62fe49((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.SubChunkRequestSubscriber? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.SubChunkRequestSubscriber arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_86b0d5a0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_86b0d5a0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -94,7 +94,7 @@ public sealed unsafe partial class SubChunkRequestSubscriber : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_9059e5c8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_9059e5c8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

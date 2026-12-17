@@ -42,14 +42,14 @@ public sealed unsafe partial class MolangVariableSettings : global::System.IDisp
 
     public int mAccessSpecifier
     {
-        get => NativeMethods.TablePtr->C2.hs_get_7ffa5bc5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_7ffa5bc5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_7ffa5bc5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_7ffa5bc5((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mIndex
     {
-        get => NativeMethods.TablePtr->C2.hs_get_0c58cbb4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_0c58cbb4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_0c58cbb4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_0c58cbb4((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class MolangVariableSettings : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_7b1be707((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_7b1be707((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

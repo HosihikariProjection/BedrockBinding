@@ -43,7 +43,7 @@ public sealed unsafe partial class RtcEventDtlsWritableState : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3a47c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_58e0be01((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_58e0be01((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -64,17 +64,17 @@ public sealed unsafe partial class RtcEventDtlsWritableState : global::System.ID
 
     public uint GetType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_0fb4b24b((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_0fb4b24b((void*)__hosihikari_shim_handle);
     }
 
     public bool IsConfigEvent()
     {
-        return NativeMethods.TablePtr->C5.hs_method_b6618d5a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_b6618d5a((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static RtcEventDtlsWritableState? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_0aeedf6c();
+        var handle = NativeMethods.TablePtr->C6.hs_create_0aeedf6c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class RtcEventDtlsWritableState : global::System.ID
 
     public static RtcEventDtlsWritableState? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventDtlsWritableState arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_48ce1be4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_48ce1be4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,12 +103,12 @@ public sealed unsafe partial class RtcEventDtlsWritableState : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb7615a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a8f55535((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a8f55535((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventDtlsWritableState? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventDtlsWritableState arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bb31e6a8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_bb31e6a8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class RtcEventDtlsWritableState : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_4c6446c3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_4c6446c3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

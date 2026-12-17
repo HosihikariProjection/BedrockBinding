@@ -141,7 +141,7 @@ public sealed unsafe partial class MolangVariableMap : global::System.IDisposabl
 
     public void setMolangVariable(ulong variableNameHash, nint variableName, global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg value, bool allowSpecialCharacters)
     {
-        NativeMethods.TablePtr->C2.hs_method_f89ecde8((void*)__hosihikari_shim_handle, variableNameHash, (void*)variableName, (void*)value.Handle, allowSpecialCharacters);
+        NativeMethods.TablePtr->C3.hs_method_f89ecde8((void*)__hosihikari_shim_handle, variableNameHash, (void*)variableName, (void*)value.Handle, allowSpecialCharacters);
     }
 
 

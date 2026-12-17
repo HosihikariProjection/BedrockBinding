@@ -54,7 +54,7 @@ public sealed unsafe partial class RouteEndpoint : global::System.IDisposable
 
     public static RouteEndpoint? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RouteEndpoint arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a692a448((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a692a448((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,30 +67,30 @@ public sealed unsafe partial class RouteEndpoint : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk42973d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_99a5b4c0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_99a5b4c0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5725c7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_970d0342((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_970d0342((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk83ef19_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a95bd86b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a95bd86b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka8a48a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_57a143f7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_57a143f7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RouteEndpoint? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RouteEndpoint arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_dd413663((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_dd413663((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
