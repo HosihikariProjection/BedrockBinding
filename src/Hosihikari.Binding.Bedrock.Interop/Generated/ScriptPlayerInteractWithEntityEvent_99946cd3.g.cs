@@ -43,12 +43,12 @@ public sealed unsafe partial class ScriptPlayerInteractWithEntityEvent : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a88b164e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a88b164e((void*)__hosihikari_shim_handle);
     }
 
     public static ScriptPlayerInteractWithEntityEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerInteractWithEntityEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a48abdae((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a48abdae((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -61,7 +61,7 @@ public sealed unsafe partial class ScriptPlayerInteractWithEntityEvent : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mTarget_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_640899f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_640899f0((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ScriptPlayerInteractWithEntityEvent : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_99946cd3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_99946cd3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

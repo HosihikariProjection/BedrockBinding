@@ -134,22 +134,22 @@ public sealed unsafe partial class SwiftSneakEnchant : global::System.IDisposabl
 
     public int getMaxLevel()
     {
-        return NativeMethods.TablePtr->C4.hs_method_fb8522ad((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_fb8522ad((void*)__hosihikari_shim_handle);
     }
 
     public int getMinCost(int level)
     {
-        return NativeMethods.TablePtr->C4.hs_method_a9508e98((void*)__hosihikari_shim_handle, level);
+        return NativeMethods.TablePtr->C5.hs_method_a9508e98((void*)__hosihikari_shim_handle, level);
     }
 
     public bool isDiscoverable()
     {
-        return NativeMethods.TablePtr->C4.hs_method_457a2bbc((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_457a2bbc((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isTreasureOnly()
     {
-        return NativeMethods.TablePtr->C4.hs_method_60e6ccc2((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_60e6ccc2((void*)__hosihikari_shim_handle) != 0;
     }
 
 

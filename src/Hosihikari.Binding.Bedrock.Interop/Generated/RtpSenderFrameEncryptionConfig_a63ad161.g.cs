@@ -73,12 +73,12 @@ public sealed unsafe partial class RtpSenderFrameEncryptionConfig : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1f3892_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d530e54d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d530e54d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSenderFrameEncryptionConfig? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSenderFrameEncryptionConfig arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e9bfca20((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_e9bfca20((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
