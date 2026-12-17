@@ -43,19 +43,19 @@ public sealed unsafe partial class FindCoverGoal : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_f16c5f0f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_f16c5f0f((void*)__hosihikari_shim_handle);
     }
 
     public int mRequiredControlFlags
     {
-        get => NativeMethods.TablePtr->C1.hs_get_79067665((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_79067665((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_79067665((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_79067665((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mTypeId
     {
-        get => NativeMethods.TablePtr->C1.hs_get_b837cbe4((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_b837cbe4((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_b837cbe4((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_b837cbe4((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -84,7 +84,7 @@ public sealed unsafe partial class FindCoverGoal : global::System.IDisposable
 
     public static FindCoverGoal? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2024b36e();
+        var handle = NativeMethods.TablePtr->C2.hs_create_2024b36e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class FindCoverGoal : global::System.IDisposable
 
     public static FindCoverGoal? Create(global::Hosihikari.Binding.Bedrock.Interop.FindCoverGoal arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_3e5c728e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_3e5c728e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -121,19 +121,19 @@ public sealed unsafe partial class FindCoverGoal : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(str, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_view = NativeMethods.TablePtr->C1.hs_method_d6b8507a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_view = NativeMethods.TablePtr->C2.hs_method_d6b8507a((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
         }
     }
 
     public bool canContinueToUse()
     {
-        return NativeMethods.TablePtr->C1.hs_method_88b45442((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_88b45442((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canUse()
     {
-        return NativeMethods.TablePtr->C1.hs_method_0f5981d5((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_0f5981d5((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -142,37 +142,37 @@ public sealed unsafe partial class FindCoverGoal : global::System.IDisposable
 
     public int mCooldownTicks
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f2f6944b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f2f6944b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f2f6944b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f2f6944b((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCooldownTimer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6dff359a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6dff359a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMob_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_17b7df3e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_17b7df3e((void*)__hosihikari_shim_handle);
     }
 
     public float mSpeed
     {
-        get => NativeMethods.TablePtr->C1.hs_get_8ac5d21c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_8ac5d21c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_8ac5d21c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_8ac5d21c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWantedPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_064597dc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_064597dc((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FindCoverGoal? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FindCoverGoal arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ef349dac((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_ef349dac((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -183,7 +183,7 @@ public sealed unsafe partial class FindCoverGoal : global::System.IDisposable
 
     public void start()
     {
-        NativeMethods.TablePtr->C1.hs_method_8b45b42a((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_8b45b42a((void*)__hosihikari_shim_handle);
     }
 
     public void stop()
@@ -198,7 +198,7 @@ public sealed unsafe partial class FindCoverGoal : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_34bfe633((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_34bfe633((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

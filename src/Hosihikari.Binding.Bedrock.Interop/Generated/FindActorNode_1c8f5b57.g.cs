@@ -101,24 +101,24 @@ public sealed unsafe partial class FindActorNode : global::System.IDisposable
 
     public void initializeFromDefinition(global::Hosihikari.Binding.Bedrock.Interop.Actor owner)
     {
-        NativeMethods.TablePtr->C1.hs_method_0d3a034d((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        NativeMethods.TablePtr->C2.hs_method_0d3a034d((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
     public int mActorType
     {
-        get => NativeMethods.TablePtr->C1.hs_get_cc28d2a8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_cc28d2a8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_cc28d2a8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_cc28d2a8((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSearchRadius
     {
-        get => NativeMethods.TablePtr->C1.hs_get_6bbf8799((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_6bbf8799((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_6bbf8799((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_6bbf8799((void*)__hosihikari_shim_handle, value);
     }
 
     public int tick(global::Hosihikari.Binding.Bedrock.Interop.Actor owner)
     {
-        return NativeMethods.TablePtr->C1.hs_method_4ca29632((void*)__hosihikari_shim_handle, (void*)owner.Handle);
+        return NativeMethods.TablePtr->C2.hs_method_4ca29632((void*)__hosihikari_shim_handle, (void*)owner.Handle);
     }
 
 

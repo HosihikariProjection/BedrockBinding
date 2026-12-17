@@ -43,13 +43,13 @@ public sealed unsafe partial class FindBlockDefinition : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e9388553((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e9388553((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_61b5e9d6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_61b5e9d6((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class FindBlockDefinition : global::System.IDisposa
 
     public static FindBlockDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.FindBlockDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_359c8418((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_359c8418((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,31 +70,31 @@ public sealed unsafe partial class FindBlockDefinition : global::System.IDisposa
 
     public void load(global::Hosihikari.Binding.Bedrock.Interop.Json.Value value, global::Hosihikari.Binding.Bedrock.Interop.BehaviorFactory factory)
     {
-        NativeMethods.TablePtr->C1.hs_method_4164866c((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
+        NativeMethods.TablePtr->C2.hs_method_4164866c((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a7e28566((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a7e28566((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockNameId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_55b9cc25((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_55b9cc25((void*)__hosihikari_shim_handle);
     }
 
     public int mSearchRadius
     {
-        get => NativeMethods.TablePtr->C1.hs_get_f1a8a7da((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_f1a8a7da((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_f1a8a7da((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_f1a8a7da((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSearchRadiusId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_311f9458((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_311f9458((void*)__hosihikari_shim_handle);
     }
 
 
@@ -104,7 +104,7 @@ public sealed unsafe partial class FindBlockDefinition : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_72e3265f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_72e3265f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

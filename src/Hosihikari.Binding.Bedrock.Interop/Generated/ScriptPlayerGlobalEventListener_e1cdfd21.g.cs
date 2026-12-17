@@ -161,82 +161,82 @@ public sealed unsafe partial class ScriptPlayerGlobalEventListener : global::Sys
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerCursorItemReleaseEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_e900d30f((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_e900d30f((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerDimensionChangeAfterEvent playerDimensionChangeEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_21256d7f((void*)__hosihikari_shim_handle, (void*)playerDimensionChangeEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_21256d7f((void*)__hosihikari_shim_handle, (void*)playerDimensionChangeEvent.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerEmoteEvent playerEmoteEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_d3e71ad0((void*)__hosihikari_shim_handle, (void*)playerEmoteEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_d3e71ad0((void*)__hosihikari_shim_handle, (void*)playerEmoteEvent.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerGameModeChangeEvent playerGameModeChangeEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_456de149((void*)__hosihikari_shim_handle, (void*)playerGameModeChangeEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_456de149((void*)__hosihikari_shim_handle, (void*)playerGameModeChangeEvent.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerHotbarSelectedSlotChangeEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_d1e99380((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_d1e99380((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerInitialSpawnEvent initialSpawnEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_c048af09((void*)__hosihikari_shim_handle, (void*)initialSpawnEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_c048af09((void*)__hosihikari_shim_handle, (void*)initialSpawnEvent.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerInputModeChangeEvent playerInputModeChangeEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_b5f4c95e((void*)__hosihikari_shim_handle, (void*)playerInputModeChangeEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_b5f4c95e((void*)__hosihikari_shim_handle, (void*)playerInputModeChangeEvent.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerInputPermissionCategoryChangeEvent @event)
     {
-        return NativeMethods.TablePtr->C3.hs_method_37911744((void*)__hosihikari_shim_handle, (void*)@event.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_37911744((void*)__hosihikari_shim_handle, (void*)@event.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerInteractWithBlockAfterEvent playerInteractWithBlockEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_b0a7aa62((void*)__hosihikari_shim_handle, (void*)playerInteractWithBlockEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_b0a7aa62((void*)__hosihikari_shim_handle, (void*)playerInteractWithBlockEvent.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerInteractWithEntityAfterEvent playerInteractWithEntityEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_67d14bad((void*)__hosihikari_shim_handle, (void*)playerInteractWithEntityEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_67d14bad((void*)__hosihikari_shim_handle, (void*)playerInteractWithEntityEvent.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerInventoryItemChangeEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_911f5395((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_911f5395((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerOpenedContainerEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_393347bd((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_393347bd((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerRespawnEvent respawnEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_8d8f25ea((void*)__hosihikari_shim_handle, (void*)respawnEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_8d8f25ea((void*)__hosihikari_shim_handle, (void*)respawnEvent.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerScriptInputEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_dc70f59b((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_dc70f59b((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerSwingStartEvent e)
     {
-        return NativeMethods.TablePtr->C3.hs_method_3954c6f9((void*)__hosihikari_shim_handle, (void*)e.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_3954c6f9((void*)__hosihikari_shim_handle, (void*)e.Handle);
     }
 
     public int onEvent(global::Hosihikari.Binding.Bedrock.Interop.PlayerUseNameTagEvent nameTagEvent)
     {
-        return NativeMethods.TablePtr->C3.hs_method_fc099deb((void*)__hosihikari_shim_handle, (void*)nameTagEvent.Handle);
+        return NativeMethods.TablePtr->C4.hs_method_fc099deb((void*)__hosihikari_shim_handle, (void*)nameTagEvent.Handle);
     }
 
 

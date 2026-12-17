@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerHotbarSelectedSlotChangeAfterEven
 
     public static ScriptPlayerHotbarSelectedSlotChangeAfterEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerHotbarSelectedSlotChangeAfterEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_f650c5b1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_f650c5b1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,25 +59,25 @@ public sealed unsafe partial class ScriptPlayerHotbarSelectedSlotChangeAfterEven
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStack_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c50b8ecb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c50b8ecb((void*)__hosihikari_shim_handle);
     }
 
     public int mNewSlotSelected
     {
-        get => NativeMethods.TablePtr->C3.hs_get_2a294597((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_2a294597((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_2a294597((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_2a294597((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ea1dceb6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ea1dceb6((void*)__hosihikari_shim_handle);
     }
 
     public int mPreviousSlotSelected
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a09517df((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_a09517df((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_a09517df((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_a09517df((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class ScriptPlayerHotbarSelectedSlotChangeAfterEven
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a9324948((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a9324948((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
