@@ -134,7 +134,7 @@ public sealed unsafe partial class RateStatistics : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateStatistics? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateStatistics arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bd4f63ef((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_bd4f63ef((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

@@ -61,12 +61,12 @@ public sealed unsafe partial class ScriptItemDyeableComponent : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f587b91d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f587b91d((void*)__hosihikari_shim_handle);
     }
 
     public static ScriptItemDyeableComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemDyeableComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_432eacb2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_432eacb2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();

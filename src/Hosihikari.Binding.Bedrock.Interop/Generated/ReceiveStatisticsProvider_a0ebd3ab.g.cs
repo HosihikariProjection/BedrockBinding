@@ -42,7 +42,7 @@ public sealed unsafe partial class ReceiveStatisticsProvider : global::System.ID
 
     public static ReceiveStatisticsProvider? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ReceiveStatisticsProvider arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_57021eba((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_57021eba((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ReceiveStatisticsProvider : global::System.ID
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ReportBlock[] RtcpReportBlocks(ulong arg0)
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_b7fddad2((void*)__hosihikari_shim_handle, arg0);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_b7fddad2((void*)__hosihikari_shim_handle, arg0);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ReportBlock>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.ReportBlock[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -71,7 +71,7 @@ public sealed unsafe partial class ReceiveStatisticsProvider : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a0ebd3ab((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a0ebd3ab((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

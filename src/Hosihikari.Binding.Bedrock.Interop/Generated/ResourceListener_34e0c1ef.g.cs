@@ -46,7 +46,7 @@ public sealed unsafe partial class ResourceListener : global::System.IDisposable
 
     public static ResourceListener? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ResourceListener arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3d93b089((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_3d93b089((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ResourceListener : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_34e0c1ef((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_34e0c1ef((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

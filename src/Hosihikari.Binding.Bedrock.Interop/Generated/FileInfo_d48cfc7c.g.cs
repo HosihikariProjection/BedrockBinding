@@ -50,7 +50,7 @@ public sealed unsafe partial class FileInfo : global::System.IDisposable
 
     public static FileInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9a445ba0();
+        var handle = NativeMethods.TablePtr->C2.hs_create_9a445ba0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class FileInfo : global::System.IDisposable
 
     public static FileInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.FileInfo arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_3f9196f2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_3f9196f2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,24 +79,24 @@ public sealed unsafe partial class FileInfo : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4fa44b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_cd8038b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_cd8038b8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk73a9a3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_db58fa87((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_db58fa87((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf751a1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3d698967((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3d698967((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FileInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FileInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_2808cbba((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_2808cbba((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -112,7 +112,7 @@ public sealed unsafe partial class FileInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_d48cfc7c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_d48cfc7c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

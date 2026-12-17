@@ -42,7 +42,7 @@ public sealed unsafe partial class WorldConverterExportSettings : global::System
 
     public static WorldConverterExportSettings? Create(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver_Nested.WorldConverterExportSettings arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_02a75d5b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_02a75d5b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class WorldConverterExportSettings : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mKeepPlayerData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_99a4e830((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_99a4e830((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class WorldConverterExportSettings : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_91e23f16((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_91e23f16((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

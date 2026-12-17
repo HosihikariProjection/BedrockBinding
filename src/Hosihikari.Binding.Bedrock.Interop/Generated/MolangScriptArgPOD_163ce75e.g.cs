@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public static MolangScriptArgPOD? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_55b0373b();
+        var handle = NativeMethods.TablePtr->C3.hs_create_55b0373b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public static MolangScriptArgPOD? Create(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID val)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_a3b3a16e((void*)val.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_a3b3a16e((void*)val.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public static MolangScriptArgPOD? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangLoopBreak val)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_e1120d28((void*)val.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_e1120d28((void*)val.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public static MolangScriptArgPOD? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangLoopContinue val)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_4c5333fe((void*)val.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_4c5333fe((void*)val.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public static MolangScriptArgPOD? Create(global::Hosihikari.Binding.Bedrock.Interop.Actor? val)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_23ff407d((void*)(val?.Handle ?? 0));
+        var handle = NativeMethods.TablePtr->C3.hs_create_23ff407d((void*)(val?.Handle ?? 0));
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public static MolangScriptArgPOD? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase? val)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_74bf4c64((void*)(val?.Handle ?? 0));
+        var handle = NativeMethods.TablePtr->C3.hs_create_74bf4c64((void*)(val?.Handle ?? 0));
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public static MolangScriptArgPOD? Create(float val)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_bbda53a0(val);
+        var handle = NativeMethods.TablePtr->C3.hs_create_bbda53a0(val);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public static MolangScriptArgPOD? Create(ulong val)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_3679e556(val);
+        var handle = NativeMethods.TablePtr->C3.hs_create_3679e556(val);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -138,60 +138,60 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public ulong _mData
     {
-        get => NativeMethods.TablePtr->C2.hs_get_6d69ec70((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_6d69ec70((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_6d69ec70((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_6d69ec70((void*)__hosihikari_shim_handle, value);
     }
 
     public void clear()
     {
-        NativeMethods.TablePtr->C2.hs_method_7a122d74((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_7a122d74((void*)__hosihikari_shim_handle);
     }
 
     public long mActorId
     {
-        get => NativeMethods.TablePtr->C2.hs_get_fb76c16f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_fb76c16f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_fb76c16f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_fb76c16f((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mActorPtr
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8adfe7f7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_8adfe7f7((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8adfe7f7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_8adfe7f7((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public float mFloat
     {
-        get => NativeMethods.TablePtr->C2.hs_get_05578405((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_05578405((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_05578405((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_05578405((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mHashType64
     {
-        get => NativeMethods.TablePtr->C2.hs_get_dbd02a91((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_dbd02a91((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_dbd02a91((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_dbd02a91((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mItemStackBasePtr
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_741cffaf((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_741cffaf((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_741cffaf((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_741cffaf((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLoopBreak_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a9e2003c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a9e2003c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLoopContinue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1c673070((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1c673070((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArgPOD? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArgPOD other)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_52d82156((void*)__hosihikari_shim_handle, (void*)other.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_52d82156((void*)__hosihikari_shim_handle, (void*)other.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -202,7 +202,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
 
     public bool operator_equal(global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArgPOD rhs)
     {
-        return NativeMethods.TablePtr->C2.hs_method_eaef9dab((void*)__hosihikari_shim_handle, (void*)rhs.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_eaef9dab((void*)__hosihikari_shim_handle, (void*)rhs.Handle) != 0;
     }
 
 
@@ -212,7 +212,7 @@ public sealed unsafe partial class MolangScriptArgPOD : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_163ce75e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_163ce75e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

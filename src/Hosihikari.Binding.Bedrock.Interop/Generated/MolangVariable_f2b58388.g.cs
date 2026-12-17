@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangVariable : global::System.IDisposable
 
     public static MolangVariable? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangVariable rhs)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9a2fd9a7((void*)rhs.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_9a2fd9a7((void*)rhs.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class MolangVariable : global::System.IDisposable
 
     public static ushort _findOrAddVariableIndex(ulong nameHash, nint name, bool allowSpecialCharacters)
     {
-        return NativeMethods.TablePtr->C2.hs_method_4beb2799(nameHash, (void*)name, allowSpecialCharacters);
+        return NativeMethods.TablePtr->C3.hs_method_4beb2799(nameHash, (void*)name, allowSpecialCharacters);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -67,7 +67,7 @@ public sealed unsafe partial class MolangVariable : global::System.IDisposable
 
     public static ushort getVariableIndex(ulong nameHash)
     {
-        return NativeMethods.TablePtr->C2.hs_method_5cab2aac(nameHash);
+        return NativeMethods.TablePtr->C3.hs_method_5cab2aac(nameHash);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -93,19 +93,19 @@ public sealed unsafe partial class MolangVariable : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mPublicValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e1c78fa9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e1c78fa9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSettings_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b79562f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b79562f5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9b0aaf49((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9b0aaf49((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -123,7 +123,7 @@ public sealed unsafe partial class MolangVariable : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f2b58388((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f2b58388((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

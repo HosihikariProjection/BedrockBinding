@@ -42,14 +42,14 @@ public sealed unsafe partial class MolangResourceOffset : global::System.IDispos
 
     public uint mOffset
     {
-        get => NativeMethods.TablePtr->C2.hs_get_0f2ed5c6((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_0f2ed5c6((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_0f2ed5c6((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_0f2ed5c6((void*)__hosihikari_shim_handle, value);
     }
 
     public short mResourceOp
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1f196f1b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_1f196f1b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1f196f1b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_1f196f1b((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class MolangResourceOffset : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e55a7ec9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e55a7ec9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

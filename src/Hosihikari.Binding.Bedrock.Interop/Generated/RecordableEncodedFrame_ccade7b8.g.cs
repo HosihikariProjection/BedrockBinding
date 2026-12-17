@@ -42,7 +42,7 @@ public sealed unsafe partial class RecordableEncodedFrame : global::System.IDisp
 
     public static RecordableEncodedFrame? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RecordableEncodedFrame arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3ef224f3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_3ef224f3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,13 +54,13 @@ public sealed unsafe partial class RecordableEncodedFrame : global::System.IDisp
 
     public int codec()
     {
-        return NativeMethods.TablePtr->C5.hs_method_2e158808((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_2e158808((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.ColorSpace? color_space()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d67f74ac((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d67f74ac((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,12 +75,12 @@ public sealed unsafe partial class RecordableEncodedFrame : global::System.IDisp
 
     public bool is_key_frame()
     {
-        return NativeMethods.TablePtr->C5.hs_method_33154c58((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_33154c58((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? render_time()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_cbdafdf7((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_cbdafdf7((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -91,7 +91,7 @@ public sealed unsafe partial class RecordableEncodedFrame : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RecordableEncodedFrame_Nested.EncodedResolution? resolution()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_431dc59b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_431dc59b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class RecordableEncodedFrame : global::System.IDisp
     public int? video_rotation()
     {
         var __hs_hasValue = false;
-        var __hs_value = NativeMethods.TablePtr->C5.hs_method_7c906e48((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_value = NativeMethods.TablePtr->C6.hs_method_7c906e48((void*)__hosihikari_shim_handle, &__hs_hasValue);
         return __hs_hasValue ? __hs_value : (int?)null;
     }
 
@@ -114,7 +114,7 @@ public sealed unsafe partial class RecordableEncodedFrame : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_ccade7b8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_ccade7b8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

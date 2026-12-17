@@ -43,25 +43,25 @@ public sealed unsafe partial class ScriptItemPotionComponent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8f671902((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8f671902((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_340edeb6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_340edeb6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStackHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_aa43ac9b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_aa43ac9b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ab7373de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ab7373de((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptItemPotionComponent : global::System.ID
 
     public static ScriptItemPotionComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fe5d6423();
+        var handle = NativeMethods.TablePtr->C4.hs_create_fe5d6423();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class ScriptItemPotionComponent : global::System.ID
 
     public static ScriptItemPotionComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemPotionComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_617029ee((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_617029ee((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -115,7 +115,7 @@ public sealed unsafe partial class ScriptItemPotionComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2e2e311a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2e2e311a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

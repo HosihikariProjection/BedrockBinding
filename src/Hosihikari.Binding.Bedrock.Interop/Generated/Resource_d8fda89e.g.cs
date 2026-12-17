@@ -42,13 +42,13 @@ public sealed unsafe partial class Resource : global::System.IDisposable
 
     public string Name()
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_edb96813((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_edb96813((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public static Resource? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Resource arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_50cef9d0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_50cef9d0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,7 +60,7 @@ public sealed unsafe partial class Resource : global::System.IDisposable
 
     public void SetResourceListener(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ResourceListener? arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_9a3e026b((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_9a3e026b((void*)__hosihikari_shim_handle, (void*)(arg0?.Handle ?? 0));
     }
 
 
@@ -70,7 +70,7 @@ public sealed unsafe partial class Resource : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d8fda89e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d8fda89e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

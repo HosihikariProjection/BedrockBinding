@@ -42,20 +42,20 @@ public sealed unsafe partial class FileChunkInfo : global::System.IDisposable
 
     public int chunkID
     {
-        get => NativeMethods.TablePtr->C1.hs_get_b28caef3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_b28caef3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_b28caef3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_b28caef3((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong endByte
     {
-        get => NativeMethods.TablePtr->C1.hs_get_dd398a59((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_dd398a59((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_dd398a59((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_dd398a59((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong startByte
     {
-        get => NativeMethods.TablePtr->C1.hs_get_20d1584d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_20d1584d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_20d1584d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_20d1584d((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -64,7 +64,7 @@ public sealed unsafe partial class FileChunkInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_7f8cd3ca((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_7f8cd3ca((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class RelayCredentials : global::System.IDisposable
 
     public static RelayCredentials? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3968c032();
+        var handle = NativeMethods.TablePtr->C6.hs_create_3968c032();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class RelayCredentials : global::System.IDisposable
 
     public static RelayCredentials? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RelayCredentials arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_43241e1f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_43241e1f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,18 +71,18 @@ public sealed unsafe partial class RelayCredentials : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk20328c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_990b5d78((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_990b5d78((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk97803e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fe717286((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fe717286((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RelayCredentials? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RelayCredentials arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3130fd2e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_3130fd2e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class RelayCredentials : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e7e238e1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e7e238e1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

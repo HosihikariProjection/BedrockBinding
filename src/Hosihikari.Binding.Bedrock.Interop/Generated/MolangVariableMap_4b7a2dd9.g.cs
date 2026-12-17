@@ -42,12 +42,12 @@ public sealed unsafe partial class MolangVariableMap : global::System.IDisposabl
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C2.hs_method_bc9b2f0e((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_bc9b2f0e((void*)__hosihikari_shim_handle);
     }
 
     public static MolangVariableMap? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_6c09e373();
+        var handle = NativeMethods.TablePtr->C3.hs_create_6c09e373();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class MolangVariableMap : global::System.IDisposabl
 
     public static MolangVariableMap? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangVariableMap rhs)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_6fdfb2b4((void*)rhs.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_6fdfb2b4((void*)rhs.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class MolangVariableMap : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangVariable? _getOrAddMolangVariable(ushort molangVariableIndex)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_22fa8dfc((void*)__hosihikari_shim_handle, molangVariableIndex);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_22fa8dfc((void*)__hosihikari_shim_handle, molangVariableIndex);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class MolangVariableMap : global::System.IDisposabl
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangVariableMap? clear()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_a782edfd((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a782edfd((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,20 +97,20 @@ public sealed unsafe partial class MolangVariableMap : global::System.IDisposabl
 
     public bool mHasPublicVariables
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d193f6dd((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_d193f6dd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d193f6dd((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_d193f6dd((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMapFromVariableIndexToVariableArrayOffset_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fa399c89((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fa399c89((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mVariables_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d3d0ad15((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d3d0ad15((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -131,12 +131,12 @@ public sealed unsafe partial class MolangVariableMap : global::System.IDisposabl
 
     public void setMolangVariable(ushort molangVariableIndex, global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg value)
     {
-        NativeMethods.TablePtr->C2.hs_method_c2e66c09((void*)__hosihikari_shim_handle, molangVariableIndex, (void*)value.Handle);
+        NativeMethods.TablePtr->C3.hs_method_c2e66c09((void*)__hosihikari_shim_handle, molangVariableIndex, (void*)value.Handle);
     }
 
     public void setMolangVariable(global::Hosihikari.Binding.Bedrock.Interop.HashedString variableName, global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg value)
     {
-        NativeMethods.TablePtr->C2.hs_method_56567323((void*)__hosihikari_shim_handle, (void*)variableName.Handle, (void*)value.Handle);
+        NativeMethods.TablePtr->C3.hs_method_56567323((void*)__hosihikari_shim_handle, (void*)variableName.Handle, (void*)value.Handle);
     }
 
     public void setMolangVariable(ulong variableNameHash, nint variableName, global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg value, bool allowSpecialCharacters)
@@ -151,7 +151,7 @@ public sealed unsafe partial class MolangVariableMap : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_4b7a2dd9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_4b7a2dd9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

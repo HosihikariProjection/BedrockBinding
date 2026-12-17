@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangQueryFunctionPtr : global::System.IDisp
 
     public static MolangQueryFunctionPtr? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangQueryFunctionPtr arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b42ad24c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_b42ad24c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,18 +55,18 @@ public sealed unsafe partial class MolangQueryFunctionPtr : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_368c7809((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_368c7809((void*)__hosihikari_shim_handle);
     }
 
     public nint mQueryFunctionPtr
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_49144bde((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_49144bde((void*)__hosihikari_shim_handle);
     }
 
     public ulong mReturnType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_b3b18ab1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_b3b18ab1((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_b3b18ab1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_b3b18ab1((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -76,7 +76,7 @@ public sealed unsafe partial class MolangQueryFunctionPtr : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e8f50d91((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e8f50d91((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangParseConfig : global::System.IDisposabl
 
     public static MolangParseConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangParseConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7efa3960((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_7efa3960((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,31 +59,31 @@ public sealed unsafe partial class MolangParseConfig : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mAllowedOperations_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_25fd04b2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_25fd04b2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAllowedQuerySets_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_bdb81118((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_bdb81118((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAllowedSpecificQueries_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7bc34bdd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7bc34bdd((void*)__hosihikari_shim_handle);
     }
 
     public bool mPreserveSource
     {
-        get => NativeMethods.TablePtr->C2.hs_get_53da75b0((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_53da75b0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_53da75b0((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_53da75b0((void*)__hosihikari_shim_handle, value);
     }
 
     public short mVersion
     {
-        get => NativeMethods.TablePtr->C2.hs_get_f41a978f((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_f41a978f((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_f41a978f((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_f41a978f((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -93,7 +93,7 @@ public sealed unsafe partial class MolangParseConfig : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_9c166191((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_9c166191((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

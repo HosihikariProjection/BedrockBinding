@@ -46,7 +46,7 @@ public sealed unsafe partial class FileImageRequest : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_27e4ea15((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_27e4ea15((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
