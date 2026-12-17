@@ -54,17 +54,17 @@ public sealed unsafe partial class RtcEvent : global::System.IDisposable
 
     public uint GetGroupKey()
     {
-        return NativeMethods.TablePtr->C5.hs_method_c9c7359a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_c9c7359a((void*)__hosihikari_shim_handle);
     }
 
     public uint GetType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_8b125ea1((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_8b125ea1((void*)__hosihikari_shim_handle);
     }
 
     public bool IsConfigEvent()
     {
-        return NativeMethods.TablePtr->C5.hs_method_409062b3((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_409062b3((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -73,7 +73,7 @@ public sealed unsafe partial class RtcEvent : global::System.IDisposable
 
     public static RtcEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b435972b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b435972b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,12 +86,12 @@ public sealed unsafe partial class RtcEvent : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3a47c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_887be05d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_887be05d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEvent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEvent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a7960d89((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_a7960d89((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,7 +107,7 @@ public sealed unsafe partial class RtcEvent : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_33e826f9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_33e826f9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

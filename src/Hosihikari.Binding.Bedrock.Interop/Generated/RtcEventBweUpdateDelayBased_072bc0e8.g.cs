@@ -43,7 +43,7 @@ public sealed unsafe partial class RtcEventBweUpdateDelayBased : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3a47c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7ce15a62((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7ce15a62((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -68,17 +68,17 @@ public sealed unsafe partial class RtcEventBweUpdateDelayBased : global::System.
 
     public uint GetType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_e6155d86((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_e6155d86((void*)__hosihikari_shim_handle);
     }
 
     public bool IsConfigEvent()
     {
-        return NativeMethods.TablePtr->C5.hs_method_c7612c2f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_c7612c2f((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static RtcEventBweUpdateDelayBased? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_dd86c725();
+        var handle = NativeMethods.TablePtr->C6.hs_create_dd86c725();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class RtcEventBweUpdateDelayBased : global::System.
 
     public static RtcEventBweUpdateDelayBased? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventBweUpdateDelayBased arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6204c921((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_6204c921((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,18 +107,18 @@ public sealed unsafe partial class RtcEventBweUpdateDelayBased : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8938f0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2fa448ed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2fa448ed((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkad11b4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_22b86c13((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_22b86c13((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventBweUpdateDelayBased? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventBweUpdateDelayBased arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_85d9786b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_85d9786b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -134,7 +134,7 @@ public sealed unsafe partial class RtcEventBweUpdateDelayBased : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_072bc0e8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_072bc0e8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

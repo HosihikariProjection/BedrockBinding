@@ -43,7 +43,7 @@ public sealed unsafe partial class RtcEventBweUpdateLossBased : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3a47c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b439bb2e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b439bb2e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -68,17 +68,17 @@ public sealed unsafe partial class RtcEventBweUpdateLossBased : global::System.I
 
     public uint GetType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_df88ea3e((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_df88ea3e((void*)__hosihikari_shim_handle);
     }
 
     public bool IsConfigEvent()
     {
-        return NativeMethods.TablePtr->C5.hs_method_ab8876ef((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_ab8876ef((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static RtcEventBweUpdateLossBased? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1f0dcf03();
+        var handle = NativeMethods.TablePtr->C6.hs_create_1f0dcf03();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class RtcEventBweUpdateLossBased : global::System.I
 
     public static RtcEventBweUpdateLossBased? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventBweUpdateLossBased arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_a113c764((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_a113c764((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,24 +107,24 @@ public sealed unsafe partial class RtcEventBweUpdateLossBased : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7700a1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4cd431d6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4cd431d6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaa36f2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_632d7740((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_632d7740((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd13f4d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_aca6717a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_aca6717a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventBweUpdateLossBased? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventBweUpdateLossBased arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_591bb251((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_591bb251((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -140,7 +140,7 @@ public sealed unsafe partial class RtcEventBweUpdateLossBased : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_24e3a5b7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_24e3a5b7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

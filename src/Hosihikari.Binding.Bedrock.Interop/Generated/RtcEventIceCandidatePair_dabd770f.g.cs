@@ -43,7 +43,7 @@ public sealed unsafe partial class RtcEventIceCandidatePair : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3a47c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7178e575((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7178e575((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -68,17 +68,17 @@ public sealed unsafe partial class RtcEventIceCandidatePair : global::System.IDi
 
     public uint GetType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_1f0c596f((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_1f0c596f((void*)__hosihikari_shim_handle);
     }
 
     public bool IsConfigEvent()
     {
-        return NativeMethods.TablePtr->C5.hs_method_64bbd719((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_64bbd719((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static RtcEventIceCandidatePair? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_26d008c1();
+        var handle = NativeMethods.TablePtr->C6.hs_create_26d008c1();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class RtcEventIceCandidatePair : global::System.IDi
 
     public static RtcEventIceCandidatePair? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventIceCandidatePair arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b7e82873((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b7e82873((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,13 +107,13 @@ public sealed unsafe partial class RtcEventIceCandidatePair : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk574913_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_36e95df2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_36e95df2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8f56d4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_989ac985((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_989ac985((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
@@ -140,7 +140,7 @@ public sealed unsafe partial class RtcEventIceCandidatePair : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_dabd770f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_dabd770f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
