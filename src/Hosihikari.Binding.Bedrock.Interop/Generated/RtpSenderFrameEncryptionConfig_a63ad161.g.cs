@@ -42,7 +42,7 @@ public sealed unsafe partial class RtpSenderFrameEncryptionConfig : global::Syst
 
     public static RtpSenderFrameEncryptionConfig? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1c18b5b0();
+        var handle = NativeMethods.TablePtr->C6.hs_create_1c18b5b0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class RtpSenderFrameEncryptionConfig : global::Syst
 
     public static RtpSenderFrameEncryptionConfig? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSenderFrameEncryptionConfig arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f7818673((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_f7818673((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,7 +67,7 @@ public sealed unsafe partial class RtpSenderFrameEncryptionConfig : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk187121_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_7f92e824((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_7f92e824((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
@@ -93,7 +93,7 @@ public sealed unsafe partial class RtpSenderFrameEncryptionConfig : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a63ad161((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a63ad161((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
