@@ -42,7 +42,7 @@ public sealed unsafe partial class RemoveTimeMarkerData : global::System.IDispos
 
     public static RemoveTimeMarkerData? Create(global::Hosihikari.Binding.Bedrock.Interop.SyncWorldClocksPacketPayload_Nested.RemoveTimeMarkerData arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e3360f8f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e3360f8f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class RemoveTimeMarkerData : global::System.IDispos
 
     public ulong mClockId
     {
-        get => NativeMethods.TablePtr->C4.hs_get_4b44d380((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_4b44d380((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_4b44d380((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_4b44d380((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTimeMarkerIds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_e78dba9b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_e78dba9b((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class RemoveTimeMarkerData : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_12cb18f1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_12cb18f1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

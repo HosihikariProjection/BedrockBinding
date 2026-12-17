@@ -46,8 +46,8 @@ public sealed unsafe partial class ScriptPotionDeliveryType : global::System.IDi
 
     public int mPotionType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_06f582b7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_06f582b7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_06f582b7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_06f582b7((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,7 +60,7 @@ public sealed unsafe partial class ScriptPotionDeliveryType : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5bc43c9b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5bc43c9b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

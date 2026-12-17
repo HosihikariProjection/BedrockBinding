@@ -120,7 +120,7 @@ public sealed unsafe partial class RtpSenderObservers : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSenderObservers? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpSenderObservers arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_65999296((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_65999296((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

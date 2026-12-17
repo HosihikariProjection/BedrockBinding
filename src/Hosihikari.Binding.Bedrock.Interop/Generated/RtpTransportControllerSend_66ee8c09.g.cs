@@ -210,7 +210,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public void AccountForAudioPacketsInPacedSender(bool account_for_audio)
     {
-        NativeMethods.TablePtr->C5.hs_method_c1f2acd9((void*)__hosihikari_shim_handle, account_for_audio);
+        NativeMethods.TablePtr->C6.hs_method_c1f2acd9((void*)__hosihikari_shim_handle, account_for_audio);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::scoped_refptr<webrtc::FrameTransformerInterface>' is not a known bindable declaration.", false)]
@@ -219,33 +219,33 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public void DeRegisterSendingRtpStream(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpRtcpInterface rtp_module)
     {
-        NativeMethods.TablePtr->C5.hs_method_5bcc2265((void*)__hosihikari_shim_handle, (void*)rtp_module.Handle);
+        NativeMethods.TablePtr->C6.hs_method_5bcc2265((void*)__hosihikari_shim_handle, (void*)rtp_module.Handle);
     }
 
     public void DestroyRtpVideoSender(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpVideoSenderInterface? rtp_video_sender)
     {
-        NativeMethods.TablePtr->C5.hs_method_ac5266bb((void*)__hosihikari_shim_handle, (void*)(rtp_video_sender?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_ac5266bb((void*)__hosihikari_shim_handle, (void*)(rtp_video_sender?.Handle ?? 0));
     }
 
     public void EnableCongestionControlFeedbackAccordingToRfc8888()
     {
-        NativeMethods.TablePtr->C5.hs_method_9ed9c4c8((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_9ed9c4c8((void*)__hosihikari_shim_handle);
     }
 
     public void EnablePeriodicAlrProbing(bool enable)
     {
-        NativeMethods.TablePtr->C5.hs_method_22fd62a3((void*)__hosihikari_shim_handle, enable);
+        NativeMethods.TablePtr->C6.hs_method_22fd62a3((void*)__hosihikari_shim_handle, enable);
     }
 
     public void EnsureStarted()
     {
-        NativeMethods.TablePtr->C5.hs_method_04027f5e((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_04027f5e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp? GetFirstPacketTime()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_ca8963db((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_ca8963db((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -256,7 +256,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkControllerInterface? GetNetworkController()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_24015d16((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_24015d16((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -267,12 +267,12 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public long GetPacerQueuingDelayMs()
     {
-        return NativeMethods.TablePtr->C5.hs_method_925fbd1f((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_925fbd1f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkLinkRtcpObserver? GetRtcpObserver()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c148187b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c148187b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -283,7 +283,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.StreamFeedbackProvider? GetStreamFeedbackProvider()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_3ec90710((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_3ec90710((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -298,7 +298,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public void IncludeOverheadInPacedSender()
     {
-        NativeMethods.TablePtr->C5.hs_method_491498d0((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_491498d0((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -307,12 +307,12 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public void OnCongestionControlFeedback(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp receive_time, global::Hosihikari.Binding.Bedrock.Interop.webrtc.rtcp.CongestionControlFeedback feedback)
     {
-        NativeMethods.TablePtr->C5.hs_method_77ec8eda((void*)__hosihikari_shim_handle, (void*)receive_time.Handle, (void*)feedback.Handle);
+        NativeMethods.TablePtr->C6.hs_method_77ec8eda((void*)__hosihikari_shim_handle, (void*)receive_time.Handle, (void*)feedback.Handle);
     }
 
     public void OnNetworkAvailability(bool network_available)
     {
-        NativeMethods.TablePtr->C5.hs_method_16826d70((void*)__hosihikari_shim_handle, network_available);
+        NativeMethods.TablePtr->C6.hs_method_16826d70((void*)__hosihikari_shim_handle, network_available);
     }
 
     public void OnNetworkRouteChanged(string transport_name, global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkRoute network_route)
@@ -330,23 +330,23 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
         global::System.Text.Encoding.UTF8.GetBytes(transport_name, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C5.hs_method_30497b6d((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)network_route.Handle);
+            NativeMethods.TablePtr->C6.hs_method_30497b6d((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)network_route.Handle);
         }
     }
 
     public void OnReceivedPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ReceivedPacket packet_msg)
     {
-        NativeMethods.TablePtr->C5.hs_method_44159308((void*)__hosihikari_shim_handle, (void*)packet_msg.Handle);
+        NativeMethods.TablePtr->C6.hs_method_44159308((void*)__hosihikari_shim_handle, (void*)packet_msg.Handle);
     }
 
     public void OnReceiverEstimatedMaxBitrate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp receive_time, global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataRate bitrate)
     {
-        NativeMethods.TablePtr->C5.hs_method_e6e6779b((void*)__hosihikari_shim_handle, (void*)receive_time.Handle, (void*)bitrate.Handle);
+        NativeMethods.TablePtr->C6.hs_method_e6e6779b((void*)__hosihikari_shim_handle, (void*)receive_time.Handle, (void*)bitrate.Handle);
     }
 
     public void OnRemoteNetworkEstimate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.NetworkStateEstimate estimate)
     {
-        NativeMethods.TablePtr->C5.hs_method_231cfe8e((void*)__hosihikari_shim_handle, (void*)estimate.Handle);
+        NativeMethods.TablePtr->C6.hs_method_231cfe8e((void*)__hosihikari_shim_handle, (void*)estimate.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameter 'webrtc::ArrayView<const webrtc::ReportBlockData>' is not a known bindable declaration.", false)]
@@ -355,7 +355,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
 
     public void OnRttUpdate(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp receive_time, global::Hosihikari.Binding.Bedrock.Interop.webrtc.TimeDelta rtt)
     {
-        NativeMethods.TablePtr->C5.hs_method_284ff836((void*)__hosihikari_shim_handle, (void*)receive_time.Handle, (void*)rtt.Handle);
+        NativeMethods.TablePtr->C6.hs_method_284ff836((void*)__hosihikari_shim_handle, (void*)receive_time.Handle, (void*)rtt.Handle);
     }
 
     public void OnSentPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SentPacketInfo sent_packet)
@@ -766,7 +766,7 @@ public sealed unsafe partial class RtpTransportControllerSend : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_66ee8c09((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_66ee8c09((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptPlayerUseNameTagAfterEvent : global::Sy
 
     public static ScriptPlayerUseNameTagAfterEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_aa8bdddd();
+        var handle = NativeMethods.TablePtr->C4.hs_create_aa8bdddd();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,25 +79,25 @@ public sealed unsafe partial class ScriptPlayerUseNameTagAfterEvent : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityNamed_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_12333df0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_12333df0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mNewName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_55f19a14((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_55f19a14((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0a0b2bad((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a0b2bad((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPreviousName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_12354692((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_12354692((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -111,7 +111,7 @@ public sealed unsafe partial class ScriptPlayerUseNameTagAfterEvent : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4ebff803((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4ebff803((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

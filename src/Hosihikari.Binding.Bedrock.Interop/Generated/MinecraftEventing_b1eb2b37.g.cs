@@ -2909,9 +2909,9 @@ public sealed unsafe partial class MinecraftEventing : global::System.IDisposabl
         }
     }
 
-    public void fireEventDBStorageSizeSnapshot(global::Hosihikari.Binding.Bedrock.Interop.LevelStorageEventingContext context, nint folderWatcher, byte kind)
+    public void fireEventDBStorageSizeSnapshot(global::Hosihikari.Binding.Bedrock.Interop.LevelStorageEventingContext context, global::Hosihikari.Binding.Bedrock.Interop.DBStorageFolderWatcher folderWatcher, byte kind)
     {
-        NativeMethods.TablePtr->C2.hs_method_cc566fc4((void*)__hosihikari_shim_handle, (void*)context.Handle, (void*)folderWatcher, kind);
+        NativeMethods.TablePtr->C2.hs_method_cc566fc4((void*)__hosihikari_shim_handle, (void*)context.Handle, (void*)folderWatcher.Handle, kind);
     }
 
     public void fireEventDedicatedServerDiscoveryResponse(int retryAttempt, int? errorStatus, string? errorMessage, string? errorCode)
@@ -3452,9 +3452,9 @@ public sealed unsafe partial class MinecraftEventing : global::System.IDisposabl
         NativeMethods.TablePtr->C2.hs_method_7f0bc2a6((void*)__hosihikari_shim_handle, isClientSide);
     }
 
-    public void fireEventLevelDBPerformanceData(global::Hosihikari.Binding.Bedrock.Interop.LevelStorageEventingContext context, nint perfData)
+    public void fireEventLevelDBPerformanceData(global::Hosihikari.Binding.Bedrock.Interop.LevelStorageEventingContext context, global::Hosihikari.Binding.Bedrock.Interop.DBStoragePerformanceTelemetryData perfData)
     {
-        NativeMethods.TablePtr->C2.hs_method_0ba0f52f((void*)__hosihikari_shim_handle, (void*)context.Handle, (void*)perfData);
+        NativeMethods.TablePtr->C2.hs_method_0ba0f52f((void*)__hosihikari_shim_handle, (void*)context.Handle, (void*)perfData.Handle);
     }
 
     public void fireEventLevelDatLoadFailed(string reason, string worldID, bool isFatal)

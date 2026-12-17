@@ -42,7 +42,7 @@ public sealed unsafe partial class MovePriorityQueue_BlockTickingQueue__BlockTic
 
     public static MovePriorityQueue_BlockTickingQueue__BlockTick__std__greater_BlockTickingQueue__BlockTick__? Create(global::Hosihikari.Binding.Bedrock.Interop.MovePriorityQueue_BlockTickingQueue__BlockTick__std__greater_BlockTickingQueue__BlockTick__ arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_8438e85a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_8438e85a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,12 +62,12 @@ public sealed unsafe partial class MovePriorityQueue_BlockTickingQueue__BlockTic
 
     public void clear()
     {
-        NativeMethods.TablePtr->C2.hs_method_6ec681f4((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_6ec681f4((void*)__hosihikari_shim_handle);
     }
 
     public bool empty()
     {
-        return NativeMethods.TablePtr->C2.hs_method_961c80c1((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_961c80c1((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<BlockTickingQueue::BlockTick>>>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -80,7 +80,7 @@ public sealed unsafe partial class MovePriorityQueue_BlockTickingQueue__BlockTic
 
     public nint? getInternalContainer()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_e98b2bc0((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_e98b2bc0((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,12 +92,12 @@ public sealed unsafe partial class MovePriorityQueue_BlockTickingQueue__BlockTic
     // The native field type is not projected; this is the address of the field storage.
     public nint mC_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d9d6d5d4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d9d6d5d4((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockTickingQueue_Nested.BlockTick? pop()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_84e74fcd((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_84e74fcd((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,17 +108,17 @@ public sealed unsafe partial class MovePriorityQueue_BlockTickingQueue__BlockTic
 
     public void resort()
     {
-        NativeMethods.TablePtr->C2.hs_method_85d5c536((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_85d5c536((void*)__hosihikari_shim_handle);
     }
 
     public ulong size()
     {
-        return NativeMethods.TablePtr->C2.hs_method_00faff90((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_00faff90((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockTickingQueue_Nested.BlockTick? top_2f65d4fc()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_2f65d4fc((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2f65d4fc((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class MovePriorityQueue_BlockTickingQueue__BlockTic
 
     public global::Hosihikari.Binding.Bedrock.Interop.BlockTickingQueue_Nested.BlockTick? top_2d8ff382()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_2d8ff382((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2d8ff382((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -145,7 +145,7 @@ public sealed unsafe partial class MovePriorityQueue_BlockTickingQueue__BlockTic
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_ed07c3f2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_ed07c3f2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

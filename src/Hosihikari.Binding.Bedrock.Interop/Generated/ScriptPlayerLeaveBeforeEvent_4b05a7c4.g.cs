@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerLeaveBeforeEvent : global::System
 
     public static ScriptPlayerLeaveBeforeEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerLeaveBeforeEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_daca5c3b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_daca5c3b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class ScriptPlayerLeaveBeforeEvent : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_405fe08f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_405fe08f((void*)__hosihikari_shim_handle);
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class ScriptPlayerLeaveBeforeEvent : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4b05a7c4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4b05a7c4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

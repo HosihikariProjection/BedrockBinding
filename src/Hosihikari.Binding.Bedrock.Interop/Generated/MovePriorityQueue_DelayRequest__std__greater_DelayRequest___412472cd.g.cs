@@ -42,7 +42,7 @@ public sealed unsafe partial class MovePriorityQueue_DelayRequest__std__greater_
 
     public static MovePriorityQueue_DelayRequest__std__greater_DelayRequest__? Create(global::Hosihikari.Binding.Bedrock.Interop.MovePriorityQueue_DelayRequest__std__greater_DelayRequest__ arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_088f7c25((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_088f7c25((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,12 +62,12 @@ public sealed unsafe partial class MovePriorityQueue_DelayRequest__std__greater_
 
     public void clear()
     {
-        NativeMethods.TablePtr->C2.hs_method_2b0ad7e3((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_2b0ad7e3((void*)__hosihikari_shim_handle);
     }
 
     public bool empty()
     {
-        return NativeMethods.TablePtr->C2.hs_method_8905dbd9((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_8905dbd9((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<DelayRequest>>>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -80,7 +80,7 @@ public sealed unsafe partial class MovePriorityQueue_DelayRequest__std__greater_
 
     public nint? getInternalContainer()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_30ad5fc4((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_30ad5fc4((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,12 +92,12 @@ public sealed unsafe partial class MovePriorityQueue_DelayRequest__std__greater_
     // The native field type is not projected; this is the address of the field storage.
     public nint mC_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ce77fc62((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ce77fc62((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.DelayRequest? pop()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_8c561a33((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8c561a33((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,17 +108,17 @@ public sealed unsafe partial class MovePriorityQueue_DelayRequest__std__greater_
 
     public void resort()
     {
-        NativeMethods.TablePtr->C2.hs_method_d680e829((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_d680e829((void*)__hosihikari_shim_handle);
     }
 
     public ulong size()
     {
-        return NativeMethods.TablePtr->C2.hs_method_9b0ae94e((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_9b0ae94e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.DelayRequest? top_604abe9e()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_604abe9e((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_604abe9e((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class MovePriorityQueue_DelayRequest__std__greater_
 
     public global::Hosihikari.Binding.Bedrock.Interop.DelayRequest? top_74fd4f70()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_74fd4f70((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_74fd4f70((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -145,7 +145,7 @@ public sealed unsafe partial class MovePriorityQueue_DelayRequest__std__greater_
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_412472cd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_412472cd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

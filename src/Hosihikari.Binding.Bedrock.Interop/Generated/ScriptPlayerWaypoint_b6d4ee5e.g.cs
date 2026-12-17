@@ -43,13 +43,13 @@ public sealed unsafe partial class ScriptPlayerWaypoint : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7130bbbb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7130bbbb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6bb2f361((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6bb2f361((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptPlayerWaypoint : global::System.IDispos
 
     public static ScriptPlayerWaypoint? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerWaypoint arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_52f64499((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_52f64499((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,44 +79,44 @@ public sealed unsafe partial class ScriptPlayerWaypoint : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayerRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_280bafcb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_280bafcb((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_49133d71((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_49133d71((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsEnabled
     {
-        get => NativeMethods.TablePtr->C3.hs_get_0821e128((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_0821e128((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_0821e128((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_0821e128((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRemoveEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1e5c664a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1e5c664a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSetPropertyEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5072ee96((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5072ee96((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_162539c5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_162539c5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextureSelector_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2004f3c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2004f3c3((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -125,7 +125,7 @@ public sealed unsafe partial class ScriptPlayerWaypoint : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b6d4ee5e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b6d4ee5e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

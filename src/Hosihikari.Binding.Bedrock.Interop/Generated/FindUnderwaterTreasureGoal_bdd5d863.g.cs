@@ -43,19 +43,19 @@ public sealed unsafe partial class FindUnderwaterTreasureGoal : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6074bf60((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6074bf60((void*)__hosihikari_shim_handle);
     }
 
     public int mRequiredControlFlags
     {
-        get => NativeMethods.TablePtr->C1.hs_get_eb1a52b5((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_eb1a52b5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_eb1a52b5((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_eb1a52b5((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mTypeId
     {
-        get => NativeMethods.TablePtr->C1.hs_get_19e5c534((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_19e5c534((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_19e5c534((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_19e5c534((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -92,7 +92,7 @@ public sealed unsafe partial class FindUnderwaterTreasureGoal : global::System.I
 
     public static FindUnderwaterTreasureGoal? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_ac02f774();
+        var handle = NativeMethods.TablePtr->C2.hs_create_ac02f774();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class FindUnderwaterTreasureGoal : global::System.I
 
     public static FindUnderwaterTreasureGoal? Create(global::Hosihikari.Binding.Bedrock.Interop.FindUnderwaterTreasureGoal arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d16d01d6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_d16d01d6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,19 +129,19 @@ public sealed unsafe partial class FindUnderwaterTreasureGoal : global::System.I
         global::System.Text.Encoding.UTF8.GetBytes(str, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            var __hs_view = NativeMethods.TablePtr->C1.hs_method_492d5b02((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
+            var __hs_view = NativeMethods.TablePtr->C2.hs_method_492d5b02((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0);
             return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
         }
     }
 
     public bool canBeInterrupted()
     {
-        return NativeMethods.TablePtr->C1.hs_method_fa9b0c69((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_fa9b0c69((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canContinueToUse()
     {
-        return NativeMethods.TablePtr->C1.hs_method_a6b9d89a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_a6b9d89a((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool canUse()
@@ -242,7 +242,7 @@ public sealed unsafe partial class FindUnderwaterTreasureGoal : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_bdd5d863((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_bdd5d863((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

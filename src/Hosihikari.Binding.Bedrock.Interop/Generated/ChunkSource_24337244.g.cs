@@ -250,9 +250,9 @@ public sealed unsafe partial class ChunkSource : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_f73d6f26((void*)__hosihikari_shim_handle, (void*)neighborhood.Handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'BlendingDataProvider' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'BlendingDataProvider' has no accessible destructor.", false)]
     public nint _tryGetBlendingDataProvider() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'BlendingDataProvider' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'BlendingDataProvider' has no accessible destructor.");
 
     public bool _verifyChunkNeedsNeighborAwareUpgrade(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk lc)
     {
@@ -572,9 +572,9 @@ public sealed unsafe partial class ChunkSource : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_606142f7((void*)__hosihikari_shim_handle, (void*)neighborhood.Handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'BlendingDataProvider' is not a known bindable declaration.", false)]
+    [global::System.Obsolete("BindingShim cannot project this member: unique_ptr return type 'BlendingDataProvider' has no accessible destructor.", false)]
     public nint tryGetBlendingDataProvider() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'BlendingDataProvider' is not a known bindable declaration.");
+        throw new global::System.NotSupportedException("BindingShim cannot project this member: unique_ptr return type 'BlendingDataProvider' has no accessible destructor.");
 
     public bool verifyChunkNeedsNeighborAwareUpgrade(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk lc)
     {

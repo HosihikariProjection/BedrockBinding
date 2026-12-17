@@ -42,14 +42,14 @@ public sealed unsafe partial class MovePlayerTeleportData : global::System.IDisp
 
     public int mCause
     {
-        get => NativeMethods.TablePtr->C2.hs_get_fadf954d((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_fadf954d((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_fadf954d((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_fadf954d((void*)__hosihikari_shim_handle, value);
     }
 
     public int mSourceEntityType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_3b940868((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_3b940868((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_3b940868((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_3b940868((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -58,7 +58,7 @@ public sealed unsafe partial class MovePlayerTeleportData : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_2d87e509((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_2d87e509((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
