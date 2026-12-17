@@ -51,12 +51,12 @@ public sealed unsafe partial class MonsterAiStepSystem : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6ef7892b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ef7892b((void*)__hosihikari_shim_handle);
     }
 
     public void tick(nint strictContext)
     {
-        NativeMethods.TablePtr->C2.hs_method_803c1534((void*)__hosihikari_shim_handle, (void*)strictContext);
+        NativeMethods.TablePtr->C3.hs_method_803c1534((void*)__hosihikari_shim_handle, (void*)strictContext);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -70,7 +70,7 @@ public sealed unsafe partial class MonsterAiStepSystem : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_9e8adc9c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_9e8adc9c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

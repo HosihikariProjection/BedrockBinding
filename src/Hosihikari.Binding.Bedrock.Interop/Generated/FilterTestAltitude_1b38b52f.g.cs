@@ -43,19 +43,19 @@ public sealed unsafe partial class FilterTestAltitude : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk20eb73_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c5fd2331((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c5fd2331((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4242cc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3d052d36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3d052d36((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk995088_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2fc0087c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2fc0087c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -68,7 +68,7 @@ public sealed unsafe partial class FilterTestAltitude : global::System.IDisposab
 
     public static FilterTestAltitude? Create(global::Hosihikari.Binding.Bedrock.Interop.FilterTestAltitude arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_457baa70((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_457baa70((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,12 +80,12 @@ public sealed unsafe partial class FilterTestAltitude : global::System.IDisposab
 
     public bool evaluate(nint context)
     {
-        return NativeMethods.TablePtr->C1.hs_method_ab0d4ea5((void*)__hosihikari_shim_handle, (void*)context) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_ab0d4ea5((void*)__hosihikari_shim_handle, (void*)context) != 0;
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_5076ba0a((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_5076ba0a((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -93,7 +93,7 @@ public sealed unsafe partial class FilterTestAltitude : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8e0558_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bf6a7b74((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bf6a7b74((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -102,7 +102,7 @@ public sealed unsafe partial class FilterTestAltitude : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_1b38b52f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_1b38b52f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

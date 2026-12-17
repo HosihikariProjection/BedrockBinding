@@ -42,37 +42,37 @@ public sealed unsafe partial class FindActorNode : global::System.IDisposable
 
     public nint mComponent
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_51c00772((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_51c00772((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_51c00772((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_51c00772((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public nint mNodeDefinition
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_93bff2a2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_93bff2a2((void*)__hosihikari_shim_handle);
     }
 
     public nint mParent
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_34a964a7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_34a964a7((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_34a964a7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_34a964a7((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public int mStatus
     {
-        get => NativeMethods.TablePtr->C1.hs_get_d1684c91((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_d1684c91((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_d1684c91((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_d1684c91((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mTreeData
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e198849b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_e198849b((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e198849b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_e198849b((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_77f6d4f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_77f6d4f1((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -89,7 +89,7 @@ public sealed unsafe partial class FindActorNode : global::System.IDisposable
 
     public static FindActorNode? Create(global::Hosihikari.Binding.Bedrock.Interop.FindActorNode arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_d1a1a1de((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_d1a1a1de((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class FindActorNode : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_1c8f5b57((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_1c8f5b57((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

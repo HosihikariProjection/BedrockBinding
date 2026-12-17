@@ -43,7 +43,7 @@ public sealed unsafe partial class RtcEventRemoteEstimate : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3a47c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5c26e3a2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5c26e3a2((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -60,17 +60,17 @@ public sealed unsafe partial class RtcEventRemoteEstimate : global::System.IDisp
 
     public uint GetType()
     {
-        return NativeMethods.TablePtr->C5.hs_method_60e524a4((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_60e524a4((void*)__hosihikari_shim_handle);
     }
 
     public bool IsConfigEvent()
     {
-        return NativeMethods.TablePtr->C5.hs_method_76fbad02((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_76fbad02((void*)__hosihikari_shim_handle) != 0;
     }
 
     public static RtcEventRemoteEstimate? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_740fcba3();
+        var handle = NativeMethods.TablePtr->C6.hs_create_740fcba3();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class RtcEventRemoteEstimate : global::System.IDisp
 
     public static RtcEventRemoteEstimate? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventRemoteEstimate arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f2adb4b6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_f2adb4b6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -95,18 +95,18 @@ public sealed unsafe partial class RtcEventRemoteEstimate : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9beed8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1a6b616b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1a6b616b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke4ec3b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4f39d9dd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4f39d9dd((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventRemoteEstimate? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventRemoteEstimate arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_1d84a0b3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_1d84a0b3((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -122,7 +122,7 @@ public sealed unsafe partial class RtcEventRemoteEstimate : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_c78fd7c3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_c78fd7c3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

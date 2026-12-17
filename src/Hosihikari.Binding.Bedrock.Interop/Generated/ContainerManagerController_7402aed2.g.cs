@@ -52,9 +52,16 @@ public sealed unsafe partial class ContainerManagerController : global::System.I
         return new ContainerManagerController((nint)handle);
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'CreateContainerItemScope' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint _makeCreateItemScope(nint srcSlot, nint takeAmount) =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'CreateContainerItemScope' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.CreateContainerItemScope? _makeCreateItemScope(global::Hosihikari.Binding.Bedrock.Interop.SlotData srcSlot, nint takeAmount)
+    {
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_12d2a2a7((void*)__hosihikari_shim_handle, (void*)srcSlot.Handle, (void*)takeAmount);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.CreateContainerItemScope((nint)__hs_handle);
+    }
 
     public void _onContainerScreenAction(nint result)
     {
@@ -81,9 +88,9 @@ public sealed unsafe partial class ContainerManagerController : global::System.I
         NativeMethods.TablePtr->C1.hs_method_139d4394((void*)__hosihikari_shim_handle, (void*)stack.Handle, (void*)dstSlot.Handle);
     }
 
-    public void _updateItemStackRequest(byte arg0, nint arg1, nint arg2)
+    public void _updateItemStackRequest(byte arg0, nint arg1, global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestScope arg2)
     {
-        NativeMethods.TablePtr->C1.hs_method_a76aa3e0((void*)__hosihikari_shim_handle, arg0, (void*)arg1, (void*)arg2);
+        NativeMethods.TablePtr->C1.hs_method_a76aa3e0((void*)__hosihikari_shim_handle, arg0, (void*)arg1, (void*)arg2.Handle);
     }
 
     public void closeContainers()
@@ -193,9 +200,9 @@ public sealed unsafe partial class ContainerManagerController : global::System.I
     public bool handleDrop(nint srcSlot, nint transferAmount) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value record parameter 'ItemTransferAmount' is not a known bindable declaration.");
 
-    public bool handlePlaceAll(nint selected, global::Hosihikari.Binding.Bedrock.Interop.SlotData dstSlot)
+    public bool handlePlaceAll(global::Hosihikari.Binding.Bedrock.Interop.SelectedSlotInfo selected, global::Hosihikari.Binding.Bedrock.Interop.SlotData dstSlot)
     {
-        return NativeMethods.TablePtr->C1.hs_method_092c3916((void*)__hosihikari_shim_handle, (void*)selected, (void*)dstSlot.Handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_092c3916((void*)__hosihikari_shim_handle, (void*)selected.Handle, (void*)dstSlot.Handle) != 0;
     }
 
     public bool handlePlaceAmount(global::Hosihikari.Binding.Bedrock.Interop.SlotData srcSlot, int amount, global::Hosihikari.Binding.Bedrock.Interop.SlotData dstSlot)
@@ -208,9 +215,9 @@ public sealed unsafe partial class ContainerManagerController : global::System.I
         return NativeMethods.TablePtr->C1.hs_method_964a7eea((void*)__hosihikari_shim_handle, (void*)srcSlot.Handle, (void*)dstSlot.Handle) != 0;
     }
 
-    public void handleSplitMultiple(nint selected, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance itemTemplate, global::Hosihikari.Binding.Bedrock.Interop.SlotData dstSlot)
+    public void handleSplitMultiple(global::Hosihikari.Binding.Bedrock.Interop.SelectedSlotInfo selected, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance itemTemplate, global::Hosihikari.Binding.Bedrock.Interop.SlotData dstSlot)
     {
-        NativeMethods.TablePtr->C1.hs_method_e4e5b4df((void*)__hosihikari_shim_handle, (void*)selected, (void*)itemTemplate.Handle, (void*)dstSlot.Handle);
+        NativeMethods.TablePtr->C1.hs_method_e4e5b4df((void*)__hosihikari_shim_handle, (void*)selected.Handle, (void*)itemTemplate.Handle, (void*)dstSlot.Handle);
     }
 
     public void handleSplitMultiple(global::Hosihikari.Binding.Bedrock.Interop.SlotData selected, global::Hosihikari.Binding.Bedrock.Interop.ItemInstance itemTemplate, global::Hosihikari.Binding.Bedrock.Interop.SlotData dstSlot)

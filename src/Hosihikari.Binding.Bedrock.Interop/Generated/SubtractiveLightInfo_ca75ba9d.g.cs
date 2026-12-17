@@ -49,7 +49,7 @@ public sealed unsafe partial class SubtractiveLightInfo
 
     public ulong mData
     {
-        get => NativeMethods.TablePtr->C4.hs_get_bbc28294((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_bbc28294((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_bbc28294((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_bbc28294((void*)__hosihikari_shim_handle, value);
     }
 }

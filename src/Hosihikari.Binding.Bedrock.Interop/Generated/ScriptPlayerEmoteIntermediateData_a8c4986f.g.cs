@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerEmoteIntermediateData : global::S
 
     public static ScriptPlayerEmoteIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerEmoteIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bade2d49((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_bade2d49((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class ScriptPlayerEmoteIntermediateData : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mEmotePieceId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a8546e87((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a8546e87((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9bbe9e94((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9bbe9e94((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ScriptPlayerEmoteIntermediateData : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a8c4986f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a8c4986f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

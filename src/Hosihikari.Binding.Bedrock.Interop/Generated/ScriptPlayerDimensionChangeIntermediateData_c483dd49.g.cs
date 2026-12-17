@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerDimensionChangeIntermediateData :
 
     public static ScriptPlayerDimensionChangeIntermediateData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5fe8514e();
+        var handle = NativeMethods.TablePtr->C4.hs_create_5fe8514e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptPlayerDimensionChangeIntermediateData :
 
     public static ScriptPlayerDimensionChangeIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerDimensionChangeIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_937386ef((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_937386ef((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,42 +67,42 @@ public sealed unsafe partial class ScriptPlayerDimensionChangeIntermediateData :
     // The native field type is not projected; this is the address of the field storage.
     public nint mFromDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0d5576a9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0d5576a9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFromLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b4714f8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b4714f8b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0762226d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0762226d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7059fa70((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7059fa70((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f337821a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f337821a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_870e486a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_870e486a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerDimensionChangeIntermediateData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerDimensionChangeIntermediateData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2a862ad8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_2a862ad8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class ScriptPlayerDimensionChangeIntermediateData :
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c483dd49((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c483dd49((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

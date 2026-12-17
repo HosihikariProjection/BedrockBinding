@@ -66,12 +66,12 @@ public sealed unsafe partial class RtpPacketizerH264 : global::System.IDisposabl
 
     public bool NextPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketToSend? rtp_packet)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a8d36266((void*)__hosihikari_shim_handle, (void*)(rtp_packet?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_a8d36266((void*)__hosihikari_shim_handle, (void*)(rtp_packet?.Handle ?? 0)) != 0;
     }
 
     public ulong NumPackets()
     {
-        return NativeMethods.TablePtr->C5.hs_method_4f2e6a22((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_4f2e6a22((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -84,7 +84,7 @@ public sealed unsafe partial class RtpPacketizerH264 : global::System.IDisposabl
 
     public static RtpPacketizerH264? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3f1b9dc5();
+        var handle = NativeMethods.TablePtr->C6.hs_create_3f1b9dc5();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -96,7 +96,7 @@ public sealed unsafe partial class RtpPacketizerH264 : global::System.IDisposabl
 
     public static RtpPacketizerH264? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerH264 arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_c10b3809((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_c10b3809((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -113,30 +113,30 @@ public sealed unsafe partial class RtpPacketizerH264 : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk24da15_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_cb71a520((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_cb71a520((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5e670c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1bc4e251((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1bc4e251((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk658d84_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fdada395((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fdada395((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbf7a86_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_062101a3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_062101a3((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerH264? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerH264 arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8c0f10bd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_8c0f10bd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -152,7 +152,7 @@ public sealed unsafe partial class RtpPacketizerH264 : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a3b1fa55((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a3b1fa55((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -46,7 +46,7 @@ public sealed unsafe partial class ClientboundTextureShiftPacketPayload : global
 
     public static ClientboundTextureShiftPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.ClientboundTextureShiftPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_44b8654a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_44b8654a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,50 +58,50 @@ public sealed unsafe partial class ClientboundTextureShiftPacketPayload : global
 
     public byte mAction
     {
-        get => NativeMethods.TablePtr->C0.hs_get_ca3b5151((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_ca3b5151((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_ca3b5151((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_ca3b5151((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAllSteps_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_3d8cfd8e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_3d8cfd8e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCollectionName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_8fff9057((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_8fff9057((void*)__hosihikari_shim_handle);
     }
 
     public ulong mCurrentLengthInTicks
     {
-        get => NativeMethods.TablePtr->C0.hs_get_cd1feb43((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_cd1feb43((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_cd1feb43((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_cd1feb43((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mEnabled
     {
-        get => NativeMethods.TablePtr->C0.hs_get_b8e8af72((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C0.hs_set_b8e8af72((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_b8e8af72((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C1.hs_set_b8e8af72((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFromStep_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_8c6f73fd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_8c6f73fd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mToStep_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_f974c81e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_f974c81e((void*)__hosihikari_shim_handle);
     }
 
     public ulong mTotalLengthInTicks
     {
-        get => NativeMethods.TablePtr->C0.hs_get_d5feb126((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_d5feb126((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_d5feb126((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_d5feb126((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -111,7 +111,7 @@ public sealed unsafe partial class ClientboundTextureShiftPacketPayload : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_ea8fa747((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_ea8fa747((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

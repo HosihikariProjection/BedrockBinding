@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptNumberRange : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_405e1c67((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_405e1c67((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

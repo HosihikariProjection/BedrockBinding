@@ -42,7 +42,7 @@ public sealed unsafe partial class TargetSpace : global::System.IDisposable
 
     public static TargetSpace? Create(global::Hosihikari.Binding.Bedrock.Interop.ClimateUtils.TargetSpace arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_2561cca7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_2561cca7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class TargetSpace : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mParams_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_da4f644d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_da4f644d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class TargetSpace : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_8545fa95((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_8545fa95((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

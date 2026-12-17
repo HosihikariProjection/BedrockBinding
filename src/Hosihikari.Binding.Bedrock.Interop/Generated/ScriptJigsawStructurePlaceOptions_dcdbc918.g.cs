@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptJigsawStructurePlaceOptions : global::S
 
     public static ScriptJigsawStructurePlaceOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptJigsawStructurePlaceOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1cf1edc2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_1cf1edc2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,25 +59,25 @@ public sealed unsafe partial class ScriptJigsawStructurePlaceOptions : global::S
     // The native field type is not projected; this is the address of the field storage.
     public nint mIgnoreStartHeight_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f6dba5a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f6dba5a0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIncludeEntities_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb8bbaeb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cb8bbaeb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mKeepJigsaws_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a06ccdb6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a06ccdb6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLiquidSettings_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f7e0ca20((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f7e0ca20((void*)__hosihikari_shim_handle);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class ScriptJigsawStructurePlaceOptions : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_dcdbc918((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_dcdbc918((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

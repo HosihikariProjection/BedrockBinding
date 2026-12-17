@@ -42,7 +42,7 @@ public sealed unsafe partial class ExtensionInfo : global::System.IDisposable
 
     public static ExtensionInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1a1dab70();
+        var handle = NativeMethods.TablePtr->C6.hs_create_1a1dab70();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ExtensionInfo : global::System.IDisposable
 
     public static ExtensionInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacket_Nested.ExtensionInfo arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_d4dfbdb0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_d4dfbdb0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class ExtensionInfo : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4986b4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5ac8f860((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5ac8f860((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcecab5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_fa319c1b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_fa319c1b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkff9a06_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_868b48e9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_868b48e9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacket_Nested.ExtensionInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacket_Nested.ExtensionInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c0e14330((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c0e14330((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class ExtensionInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e786d7cd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e786d7cd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

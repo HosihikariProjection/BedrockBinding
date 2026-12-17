@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptNavigationFlyComponentFactory : global:
 
     public static ScriptNavigationFlyComponentFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptNavigationFlyComponentFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7a857ae4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_7a857ae4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ScriptNavigationFlyComponentFactory : global:
 
     public bool hasComponent(global::Hosihikari.Binding.Bedrock.Interop.WeakEntityRef entity)
     {
-        return NativeMethods.TablePtr->C3.hs_method_3afcbfe0((void*)__hosihikari_shim_handle, (void*)entity.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_3afcbfe0((void*)__hosihikari_shim_handle, (void*)entity.Handle) != 0;
     }
 
 
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptNavigationFlyComponentFactory : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_ed069198((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_ed069198((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

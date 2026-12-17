@@ -54,7 +54,7 @@ public sealed unsafe partial class RtpGenericFrameDescriptorExtension00 : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_9076f26e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_9076f26e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

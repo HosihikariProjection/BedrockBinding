@@ -43,7 +43,7 @@ public sealed unsafe partial class ScriptLootTableEntry : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ac4692bf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ac4692bf((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class ScriptLootTableEntry : global::System.IDispos
 
     public static ScriptLootTableEntry? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_17079c6b();
+        var handle = NativeMethods.TablePtr->C4.hs_create_17079c6b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class ScriptLootTableEntry : global::System.IDispos
 
     public static ScriptLootTableEntry? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootTableEntry arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2f0a693a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_2f0a693a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptLootTableEntry : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootPoolEntry? _getEntry()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_4a717ffe((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_4a717ffe((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,12 +92,12 @@ public sealed unsafe partial class ScriptLootTableEntry : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mLootTableEntry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_188bd4aa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_188bd4aa((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootTableEntry? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootTableEntry arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_57bb64f6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_57bb64f6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -113,7 +113,7 @@ public sealed unsafe partial class ScriptLootTableEntry : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2ced1147((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2ced1147((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

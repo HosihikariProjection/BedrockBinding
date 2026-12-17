@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerCraftRecipeIntermediateData : glo
 
     public static ScriptPlayerCraftRecipeIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerCraftRecipeIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ad176589((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ad176589((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,25 +55,25 @@ public sealed unsafe partial class ScriptPlayerCraftRecipeIntermediateData : glo
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e71750da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e71750da((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ca4aa3a7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ca4aa3a7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_e4f6d53a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_e4f6d53a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_08f61a56((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_08f61a56((void*)__hosihikari_shim_handle);
     }
 
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class ScriptPlayerCraftRecipeIntermediateData : glo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_c16d6290((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_c16d6290((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

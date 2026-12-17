@@ -50,7 +50,7 @@ public sealed unsafe partial class FileSystemFileWriteAccess : global::System.ID
 
     public static FileSystemFileWriteAccess? Create(global::Hosihikari.Binding.Bedrock.Interop.FileSystemFileAccess_Nested.FileSystemFileWriteAccess arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_70f5de09((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_70f5de09((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class FileSystemFileWriteAccess : global::System.ID
 
     public ulong fwrite(nint buffer, ulong size, ulong count, nint file)
     {
-        return NativeMethods.TablePtr->C1.hs_method_690ddedc((void*)__hosihikari_shim_handle, (void*)buffer, size, count, (void*)file);
+        return NativeMethods.TablePtr->C2.hs_method_690ddedc((void*)__hosihikari_shim_handle, (void*)buffer, size, count, (void*)file);
     }
 
 
@@ -72,7 +72,7 @@ public sealed unsafe partial class FileSystemFileWriteAccess : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_6f3631ce((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_6f3631ce((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

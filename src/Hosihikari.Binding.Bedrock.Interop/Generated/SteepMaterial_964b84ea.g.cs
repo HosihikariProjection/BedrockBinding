@@ -42,31 +42,31 @@ public sealed unsafe partial class SteepMaterial : global::System.IDisposable
 
     public bool mEastSlopes
     {
-        get => NativeMethods.TablePtr->C2.hs_get_09bf3686((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_09bf3686((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_09bf3686((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_09bf3686((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mNorthSlopes
     {
-        get => NativeMethods.TablePtr->C2.hs_get_09f53f81((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_09f53f81((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_09f53f81((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_09f53f81((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mSouthSlopes
     {
-        get => NativeMethods.TablePtr->C2.hs_get_89062c79((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_89062c79((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_89062c79((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_89062c79((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mSteep
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_ef0619cf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_ef0619cf((void*)__hosihikari_shim_handle);
     }
 
     public bool mWestSlopes
     {
-        get => NativeMethods.TablePtr->C2.hs_get_5ecadf02((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_5ecadf02((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_5ecadf02((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_5ecadf02((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -75,7 +75,7 @@ public sealed unsafe partial class SteepMaterial : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_964b84ea((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_964b84ea((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

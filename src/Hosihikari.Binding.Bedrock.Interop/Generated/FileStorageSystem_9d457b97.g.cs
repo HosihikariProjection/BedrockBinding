@@ -50,7 +50,7 @@ public sealed unsafe partial class FileStorageSystem : global::System.IDisposabl
 
     public static FileStorageSystem? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_f42f4451();
+        var handle = NativeMethods.TablePtr->C2.hs_create_f42f4451();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class FileStorageSystem : global::System.IDisposabl
 
     public static FileStorageSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.FileSecureStorage_Nested.FileStorageSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e9af1e21((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_e9af1e21((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class FileStorageSystem : global::System.IDisposabl
         {
             try
             {
-                return NativeMethods.TablePtr->C1.hs_method_f58d445b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)path.Handle, &__hs_strOut0) != 0;
+                return NativeMethods.TablePtr->C2.hs_method_f58d445b((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)path.Handle, &__hs_strOut0) != 0;
             }
             finally
             {
@@ -102,12 +102,12 @@ public sealed unsafe partial class FileStorageSystem : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk915657_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8dd8cbcf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8dd8cbcf((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FileSecureStorage_Nested.FileStorageSystem? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FileSecureStorage_Nested.FileStorageSystem arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_68040214((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_68040214((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class FileStorageSystem : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(data, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_5d9fb625((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)path.Handle);
+            NativeMethods.TablePtr->C2.hs_method_5d9fb625((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)path.Handle);
         }
     }
 
@@ -142,7 +142,7 @@ public sealed unsafe partial class FileStorageSystem : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_9d457b97((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_9d457b97((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

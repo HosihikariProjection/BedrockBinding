@@ -42,12 +42,12 @@ public sealed unsafe partial class RtcpRttStats : global::System.IDisposable
 
     public void OnRttUpdate(long arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_36cd91f7((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_36cd91f7((void*)__hosihikari_shim_handle, arg0);
     }
 
     public static RtcpRttStats? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpRttStats arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2572ad36((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_2572ad36((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class RtcpRttStats : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_1442eec0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_1442eec0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

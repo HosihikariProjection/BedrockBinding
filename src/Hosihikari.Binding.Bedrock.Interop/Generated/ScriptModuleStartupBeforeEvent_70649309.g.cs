@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptModuleStartupBeforeEvent : global::Syst
 
     public static ScriptModuleStartupBeforeEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_7494566e();
+        var handle = NativeMethods.TablePtr->C4.hs_create_7494566e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,42 +75,42 @@ public sealed unsafe partial class ScriptModuleStartupBeforeEvent : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockComponentRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_58b138fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_58b138fe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCustomCommandRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_63686adc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_63686adc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimensionRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_058e2382((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_058e2382((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemComponentRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d4465706((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d4465706((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSpawnRulesRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bb46b1e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bb46b1e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWorldClockRegistry_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9f38a8a7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9f38a8a7((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptModuleStartupBeforeEvent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptModuleStartupBeforeEvent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a2d22a06((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a2d22a06((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class ScriptModuleStartupBeforeEvent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_70649309((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_70649309((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

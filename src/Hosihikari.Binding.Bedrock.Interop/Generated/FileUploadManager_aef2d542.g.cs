@@ -62,7 +62,7 @@ public sealed unsafe partial class FileUploadManager : global::System.IDisposabl
 
     public static FileUploadManager? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_79958410();
+        var handle = NativeMethods.TablePtr->C2.hs_create_79958410();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class FileUploadManager : global::System.IDisposabl
 
     public static FileUploadManager? Create(global::Hosihikari.Binding.Bedrock.Interop.FileUploadManager arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_9dd5563b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_9dd5563b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,85 +124,85 @@ public sealed unsafe partial class FileUploadManager : global::System.IDisposabl
         {
             fixed (byte* __hs_stringData3 = __hs_stringBytes3)
             {
-                NativeMethods.TablePtr->C1.hs_method_a07d4a4f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)worldID.Handle, slotIndex, __hs_stringData3, (nuint)__hs_stringByteCount3);
+                NativeMethods.TablePtr->C2.hs_method_a07d4a4f((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)worldID.Handle, slotIndex, __hs_stringData3, (nuint)__hs_stringByteCount3);
             }
         }
     }
 
     public float getUploadProgress()
     {
-        return NativeMethods.TablePtr->C1.hs_method_8f8dd72d((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C2.hs_method_8f8dd72d((void*)__hosihikari_shim_handle);
     }
 
     public bool mContinueOnReception
     {
-        get => NativeMethods.TablePtr->C1.hs_get_ce9d8776((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_ce9d8776((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_ce9d8776((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_ce9d8776((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFile_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_32b08660((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_32b08660((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFileArchiver_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_95f112e9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_95f112e9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilePicker_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_17aedb10((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_17aedb10((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFileUploader_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_29e964f3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_29e964f3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIOTaskGroup_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_e0d0dc58((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_e0d0dc58((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMultiPartHelper_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_eede31b5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_eede31b5((void*)__hosihikari_shim_handle);
     }
 
     public int mState
     {
-        get => NativeMethods.TablePtr->C1.hs_get_8100b664((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_8100b664((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_8100b664((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_8100b664((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mUploadAllAtOnce
     {
-        get => NativeMethods.TablePtr->C1.hs_get_13217afe((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_13217afe((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_13217afe((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_13217afe((void*)__hosihikari_shim_handle, value);
     }
 
     public int mUploadError
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c33317dd((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_c33317dd((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c33317dd((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_c33317dd((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mUseStream
     {
-        get => NativeMethods.TablePtr->C1.hs_get_38d6a28b((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_38d6a28b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_38d6a28b((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_38d6a28b((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FileUploadManager? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FileUploadManager arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_502f8a4c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_502f8a4c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -230,7 +230,7 @@ public sealed unsafe partial class FileUploadManager : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(uploadId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C1.hs_method_1966ee36((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)path.Handle, slotIndex);
+            NativeMethods.TablePtr->C2.hs_method_1966ee36((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)path.Handle, slotIndex);
         }
     }
 
@@ -241,7 +241,7 @@ public sealed unsafe partial class FileUploadManager : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_aef2d542((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_aef2d542((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

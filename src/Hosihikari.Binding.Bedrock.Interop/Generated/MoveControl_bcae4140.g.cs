@@ -58,7 +58,7 @@ public sealed unsafe partial class MoveControl : global::System.IDisposable
 
     public static MoveControl? Create(global::Hosihikari.Binding.Bedrock.Interop.MoveControl arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7d334e69((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_7d334e69((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,12 +78,12 @@ public sealed unsafe partial class MoveControl : global::System.IDisposable
 
     public void initializeInternal(global::Hosihikari.Binding.Bedrock.Interop.Mob mob, global::Hosihikari.Binding.Bedrock.Interop.SharedTypes.v1_26_60.MoveControlComponentDefinition? description)
     {
-        NativeMethods.TablePtr->C2.hs_method_c699c6ba((void*)__hosihikari_shim_handle, (void*)mob.Handle, (void*)(description?.Handle ?? 0));
+        NativeMethods.TablePtr->C3.hs_method_c699c6ba((void*)__hosihikari_shim_handle, (void*)mob.Handle, (void*)(description?.Handle ?? 0));
     }
 
     public void setWantedPosition(global::Hosihikari.Binding.Bedrock.Interop.MoveControlComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob, global::Hosihikari.Binding.Bedrock.Interop.Vec3 pos, float speed)
     {
-        NativeMethods.TablePtr->C2.hs_method_06b10934((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle, (void*)pos.Handle, speed);
+        NativeMethods.TablePtr->C3.hs_method_06b10934((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle, (void*)pos.Handle, speed);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -92,7 +92,7 @@ public sealed unsafe partial class MoveControl : global::System.IDisposable
 
     public void tick(global::Hosihikari.Binding.Bedrock.Interop.MoveControlComponent parent, global::Hosihikari.Binding.Bedrock.Interop.Mob mob)
     {
-        NativeMethods.TablePtr->C2.hs_method_f88041ae((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
+        NativeMethods.TablePtr->C3.hs_method_f88041ae((void*)__hosihikari_shim_handle, (void*)parent.Handle, (void*)mob.Handle);
     }
 
 
@@ -102,7 +102,7 @@ public sealed unsafe partial class MoveControl : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_bcae4140((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_bcae4140((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

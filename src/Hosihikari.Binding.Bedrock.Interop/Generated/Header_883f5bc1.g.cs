@@ -42,32 +42,32 @@ public sealed unsafe partial class Header : global::System.IDisposable
 
     public bool mForceCompletion
     {
-        get => NativeMethods.TablePtr->C2.hs_get_f0f11dc5((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_f0f11dc5((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_f0f11dc5((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_f0f11dc5((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mForceMove
     {
-        get => NativeMethods.TablePtr->C2.hs_get_26a8b5e7((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_26a8b5e7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_26a8b5e7((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_26a8b5e7((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mForceMoveLocalEntity
     {
-        get => NativeMethods.TablePtr->C2.hs_get_03196d69((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_03196d69((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_03196d69((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_03196d69((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mIsOnGround
     {
-        get => NativeMethods.TablePtr->C2.hs_get_4028d8ed((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_4028d8ed((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_4028d8ed((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_4028d8ed((void*)__hosihikari_shim_handle, value);
     }
 
     public byte mRaw
     {
-        get => NativeMethods.TablePtr->C2.hs_get_11a9abf2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_11a9abf2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_11a9abf2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_11a9abf2((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -76,7 +76,7 @@ public sealed unsafe partial class Header : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_883f5bc1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_883f5bc1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

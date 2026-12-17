@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptLootPool : global::System.IDisposable
 
     public static ScriptLootPool? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_2083ccc8();
+        var handle = NativeMethods.TablePtr->C4.hs_create_2083ccc8();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptLootPool : global::System.IDisposable
 
     public static ScriptLootPool? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootPool arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a5daa4f2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_a5daa4f2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,30 +71,30 @@ public sealed unsafe partial class ScriptLootPool : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3227663d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3227663d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntries_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c8cf3688((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c8cf3688((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLootPool_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a9434964((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a9434964((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0b7c247a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0b7c247a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootPool? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLootPool arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_8bc1231e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_8bc1231e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class ScriptLootPool : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_4aae6080((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_4aae6080((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

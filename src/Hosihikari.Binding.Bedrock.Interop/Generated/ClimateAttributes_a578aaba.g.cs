@@ -46,7 +46,7 @@ public sealed unsafe partial class ClimateAttributes : global::System.IDisposabl
 
     public static ClimateAttributes? Create(global::Hosihikari.Binding.Bedrock.Interop.ClimateAttributes arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_fc60a491((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_fc60a491((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,26 +58,26 @@ public sealed unsafe partial class ClimateAttributes : global::System.IDisposabl
 
     public float mDownfall
     {
-        get => NativeMethods.TablePtr->C0.hs_get_7040acad((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_7040acad((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_7040acad((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_7040acad((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSnowAccumulationMax
     {
-        get => NativeMethods.TablePtr->C0.hs_get_18c82635((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_18c82635((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_18c82635((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_18c82635((void*)__hosihikari_shim_handle, value);
     }
 
     public float mSnowAccumulationMin
     {
-        get => NativeMethods.TablePtr->C0.hs_get_fe20bb88((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_fe20bb88((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_fe20bb88((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_fe20bb88((void*)__hosihikari_shim_handle, value);
     }
 
     public float mTemperature
     {
-        get => NativeMethods.TablePtr->C0.hs_get_7d096662((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_7d096662((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_7d096662((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_7d096662((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class ClimateAttributes : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_a578aaba((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_a578aaba((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

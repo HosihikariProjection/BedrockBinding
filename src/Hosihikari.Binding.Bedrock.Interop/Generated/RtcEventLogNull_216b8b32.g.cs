@@ -62,7 +62,7 @@ public sealed unsafe partial class RtcEventLogNull : global::System.IDisposable
 
     public static RtcEventLogNull? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventLogNull arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_900fac4b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_900fac4b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class RtcEventLogNull : global::System.IDisposable
 
     public void StopLogging()
     {
-        NativeMethods.TablePtr->C5.hs_method_7b5cc8e3((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_7b5cc8e3((void*)__hosihikari_shim_handle);
     }
 
 
@@ -88,7 +88,7 @@ public sealed unsafe partial class RtcEventLogNull : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_216b8b32((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_216b8b32((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

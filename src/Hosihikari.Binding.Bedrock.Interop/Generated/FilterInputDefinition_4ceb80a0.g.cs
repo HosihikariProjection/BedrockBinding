@@ -46,7 +46,7 @@ public sealed unsafe partial class FilterInputDefinition : global::System.IDispo
 
     public static FilterInputDefinition? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_e20b94ed();
+        var handle = NativeMethods.TablePtr->C2.hs_create_e20b94ed();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class FilterInputDefinition : global::System.IDispo
 
     public static FilterInputDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.FilterInputDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_1a8bcd93((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_1a8bcd93((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,18 +75,18 @@ public sealed unsafe partial class FilterInputDefinition : global::System.IDispo
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk816a3b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a5f3193b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a5f3193b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcf6759_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_05fbcb82((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_05fbcb82((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FilterInputDefinition? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FilterInputDefinition arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_b802c5c4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b802c5c4((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class FilterInputDefinition : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_4ceb80a0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_4ceb80a0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

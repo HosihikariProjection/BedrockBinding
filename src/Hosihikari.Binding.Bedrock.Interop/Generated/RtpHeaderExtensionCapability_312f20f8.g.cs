@@ -54,7 +54,7 @@ public sealed unsafe partial class RtpHeaderExtensionCapability : global::System
 
     public static RtpHeaderExtensionCapability? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_8a1be372();
+        var handle = NativeMethods.TablePtr->C6.hs_create_8a1be372();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class RtpHeaderExtensionCapability : global::System
 
     public static RtpHeaderExtensionCapability? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpHeaderExtensionCapability arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_4723acdc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_4723acdc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,30 +87,30 @@ public sealed unsafe partial class RtpHeaderExtensionCapability : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk171596_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_13b6e40b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_13b6e40b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk51b558_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4d89e0d5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4d89e0d5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk52cf04_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a7eae5b0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a7eae5b0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke13f99_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_966b8d54((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_966b8d54((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpHeaderExtensionCapability? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpHeaderExtensionCapability arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2f49b14d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2f49b14d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class RtpHeaderExtensionCapability : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_312f20f8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_312f20f8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

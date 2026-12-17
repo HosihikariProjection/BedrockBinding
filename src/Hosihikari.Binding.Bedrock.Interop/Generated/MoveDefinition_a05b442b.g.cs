@@ -43,13 +43,13 @@ public sealed unsafe partial class MoveDefinition : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3542959b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3542959b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTreeDefinition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2e399b4e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2e399b4e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -58,7 +58,7 @@ public sealed unsafe partial class MoveDefinition : global::System.IDisposable
 
     public static MoveDefinition? Create(global::Hosihikari.Binding.Bedrock.Interop.MoveDefinition arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_eccb62c9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_eccb62c9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,24 +70,24 @@ public sealed unsafe partial class MoveDefinition : global::System.IDisposable
 
     public void load(global::Hosihikari.Binding.Bedrock.Interop.Json.Value value, global::Hosihikari.Binding.Bedrock.Interop.BehaviorFactory factory)
     {
-        NativeMethods.TablePtr->C2.hs_method_f86996d7((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
+        NativeMethods.TablePtr->C3.hs_method_f86996d7((void*)__hosihikari_shim_handle, (void*)value.Handle, (void*)factory.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDirectionToMove_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_0d354dbe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_0d354dbe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDirectionToMoveId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_cfe678a1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_cfe678a1((void*)__hosihikari_shim_handle);
     }
 
     public int mNumberOfTicksToMove
     {
-        get => NativeMethods.TablePtr->C2.hs_get_06cd6883((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C3.hs_get_06cd6883((void*)__hosihikari_shim_handle);
         set => NativeMethods.TablePtr->C3.hs_set_06cd6883((void*)__hosihikari_shim_handle, value);
     }
 
@@ -116,7 +116,7 @@ public sealed unsafe partial class MoveDefinition : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a05b442b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a05b442b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

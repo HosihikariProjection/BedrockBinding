@@ -119,12 +119,12 @@ public sealed unsafe partial class RtcEventIceCandidatePair : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka93886_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f90ab521((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f90ab521((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventIceCandidatePair? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcEventIceCandidatePair arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d4fa8f94((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d4fa8f94((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();

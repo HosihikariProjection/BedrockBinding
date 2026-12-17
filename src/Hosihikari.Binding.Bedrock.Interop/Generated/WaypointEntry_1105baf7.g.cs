@@ -42,7 +42,7 @@ public sealed unsafe partial class WaypointEntry : global::System.IDisposable
 
     public static WaypointEntry? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptLocatorBar_Nested.WaypointEntry arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_b50cfd29((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_b50cfd29((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,19 +55,19 @@ public sealed unsafe partial class WaypointEntry : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRemove_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8236677c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8236677c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnWaypointSetProperty_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0d4f6667((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0d4f6667((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScriptWaypoint_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bc2a9af4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bc2a9af4((void*)__hosihikari_shim_handle);
     }
 
 
@@ -77,7 +77,7 @@ public sealed unsafe partial class WaypointEntry : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1105baf7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1105baf7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

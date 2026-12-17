@@ -43,19 +43,19 @@ public sealed unsafe partial class FilterTestMoonPhase : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk20eb73_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b5957872((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b5957872((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4242cc_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_1c9059f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_1c9059f5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk995088_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_fe6fa944((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_fe6fa944((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -68,7 +68,7 @@ public sealed unsafe partial class FilterTestMoonPhase : global::System.IDisposa
 
     public static FilterTestMoonPhase? Create(global::Hosihikari.Binding.Bedrock.Interop.FilterTestMoonPhase arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b532333b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b532333b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -80,12 +80,12 @@ public sealed unsafe partial class FilterTestMoonPhase : global::System.IDisposa
 
     public bool evaluate(nint context)
     {
-        return NativeMethods.TablePtr->C1.hs_method_d700f90a((void*)__hosihikari_shim_handle, (void*)context) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_d700f90a((void*)__hosihikari_shim_handle, (void*)context) != 0;
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C1.hs_method_ec170e01((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_ec170e01((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -93,7 +93,7 @@ public sealed unsafe partial class FilterTestMoonPhase : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk835451_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_afa811cc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_afa811cc((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -102,7 +102,7 @@ public sealed unsafe partial class FilterTestMoonPhase : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_e9eaeae1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_e9eaeae1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

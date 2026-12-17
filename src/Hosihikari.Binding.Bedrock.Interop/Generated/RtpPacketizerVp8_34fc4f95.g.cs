@@ -62,17 +62,17 @@ public sealed unsafe partial class RtpPacketizerVp8 : global::System.IDisposable
 
     public bool NextPacket(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketToSend? packet)
     {
-        return NativeMethods.TablePtr->C5.hs_method_c1917ec5((void*)__hosihikari_shim_handle, (void*)(packet?.Handle ?? 0)) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_c1917ec5((void*)__hosihikari_shim_handle, (void*)(packet?.Handle ?? 0)) != 0;
     }
 
     public ulong NumPackets()
     {
-        return NativeMethods.TablePtr->C5.hs_method_c4f87dec((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_c4f87dec((void*)__hosihikari_shim_handle);
     }
 
     public static RtpPacketizerVp8? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_ffe4092c();
+        var handle = NativeMethods.TablePtr->C6.hs_create_ffe4092c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -84,7 +84,7 @@ public sealed unsafe partial class RtpPacketizerVp8 : global::System.IDisposable
 
     public static RtpPacketizerVp8? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerVp8 arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_ef25e609((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_ef25e609((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,30 +101,30 @@ public sealed unsafe partial class RtpPacketizerVp8 : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7f1f0d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_712d402f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_712d402f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8d6496_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_56baf814((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_56baf814((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8fa4a4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_4f7f6ce9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_4f7f6ce9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd0225c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_84716c1e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_84716c1e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerVp8? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtpPacketizerVp8 arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c15daeb2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c15daeb2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -140,7 +140,7 @@ public sealed unsafe partial class RtpPacketizerVp8 : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_34fc4f95((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_34fc4f95((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,13 +43,13 @@ public sealed unsafe partial class ScriptPlayerBreakBlockAfterEvent : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a1c1a92f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a1c1a92f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDimension_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8a5a492e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8a5a492e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptPlayerBreakBlockAfterEvent : global::Sy
 
     public static ScriptPlayerBreakBlockAfterEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_769c19c6();
+        var handle = NativeMethods.TablePtr->C4.hs_create_769c19c6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,25 +87,25 @@ public sealed unsafe partial class ScriptPlayerBreakBlockAfterEvent : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mAfterBreakItemStack_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c1202d70((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c1202d70((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBeforeBreakItemStack_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9c48e564((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9c48e564((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBrokenBlockPermutation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_75a84e62((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_75a84e62((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b2fbe3ad((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b2fbe3ad((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptPlayerBreakBlockAfterEvent : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f25de2a4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f25de2a4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

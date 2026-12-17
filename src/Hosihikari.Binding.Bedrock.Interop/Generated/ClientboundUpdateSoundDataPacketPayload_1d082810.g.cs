@@ -42,7 +42,7 @@ public sealed unsafe partial class ClientboundUpdateSoundDataPacketPayload : glo
 
     public static ClientboundUpdateSoundDataPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.ClientboundUpdateSoundDataPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_e46d4d0c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_e46d4d0c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class ClientboundUpdateSoundDataPacketPayload : glo
     // The native field type is not projected; this is the address of the field storage.
     public nint mEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_031057f9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_031057f9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mServerSoundHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_501df0fa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_501df0fa((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ClientboundUpdateSoundDataPacketPayload : glo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_1d082810((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_1d082810((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -55,13 +55,13 @@ public sealed unsafe partial class RtcpCnameCallback : global::System.IDisposabl
         global::System.Text.Encoding.UTF8.GetBytes(arg1, __hs_stringBytes1);
         fixed (byte* __hs_stringData1 = __hs_stringBytes1)
         {
-            NativeMethods.TablePtr->C5.hs_method_d9a5e45f((void*)__hosihikari_shim_handle, arg0, __hs_stringData1, (nuint)__hs_stringByteCount1);
+            NativeMethods.TablePtr->C6.hs_method_d9a5e45f((void*)__hosihikari_shim_handle, arg0, __hs_stringData1, (nuint)__hs_stringByteCount1);
         }
     }
 
     public static RtcpCnameCallback? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpCnameCallback arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_920f22f7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_920f22f7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class RtcpCnameCallback : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_98d164c3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_98d164c3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class RtcpPacketTypeCounterObserver : global::Syste
 
     public static RtcpPacketTypeCounterObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpPacketTypeCounterObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_9373532b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_9373532b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class RtcpPacketTypeCounterObserver : global::Syste
 
     public void RtcpPacketTypesCounterUpdated(uint arg0, global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpPacketTypeCounter arg1)
     {
-        NativeMethods.TablePtr->C5.hs_method_d0d38119((void*)__hosihikari_shim_handle, arg0, (void*)arg1.Handle);
+        NativeMethods.TablePtr->C6.hs_method_d0d38119((void*)__hosihikari_shim_handle, arg0, (void*)arg1.Handle);
     }
 
 
@@ -64,7 +64,7 @@ public sealed unsafe partial class RtcpPacketTypeCounterObserver : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_8cabc14c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_8cabc14c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

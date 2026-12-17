@@ -42,7 +42,7 @@ public sealed unsafe partial class MonumentRoomFitter : global::System.IDisposab
 
     public static MonumentRoomFitter? Create(global::Hosihikari.Binding.Bedrock.Interop.MonumentRoomFitter arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_d4cc86e6((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_d4cc86e6((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class MonumentRoomFitter : global::System.IDisposab
 
     public bool fits(global::Hosihikari.Binding.Bedrock.Interop.RoomDefinition definition)
     {
-        return NativeMethods.TablePtr->C2.hs_method_c10c93b2((void*)__hosihikari_shim_handle, (void*)definition.Handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_c10c93b2((void*)__hosihikari_shim_handle, (void*)definition.Handle) != 0;
     }
 
 
@@ -68,7 +68,7 @@ public sealed unsafe partial class MonumentRoomFitter : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a7d442cf((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a7d442cf((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

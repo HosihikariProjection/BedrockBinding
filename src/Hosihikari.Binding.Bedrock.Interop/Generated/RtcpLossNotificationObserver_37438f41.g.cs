@@ -42,12 +42,12 @@ public sealed unsafe partial class RtcpLossNotificationObserver : global::System
 
     public void OnReceivedLossNotification(uint arg0, ushort arg1, ushort arg2, bool arg3)
     {
-        NativeMethods.TablePtr->C5.hs_method_e5953904((void*)__hosihikari_shim_handle, arg0, arg1, arg2, arg3);
+        NativeMethods.TablePtr->C6.hs_method_e5953904((void*)__hosihikari_shim_handle, arg0, arg1, arg2, arg3);
     }
 
     public static RtcpLossNotificationObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RtcpLossNotificationObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_46b14b4f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_46b14b4f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class RtcpLossNotificationObserver : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_37438f41((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_37438f41((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

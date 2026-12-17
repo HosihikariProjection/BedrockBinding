@@ -42,27 +42,27 @@ public sealed unsafe partial class SurfaceMaterialAdjustmentBlocks : global::Sys
 
     public nint mFoundationMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_2d7ac317((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_2d7ac317((void*)__hosihikari_shim_handle);
     }
 
     public nint mMidMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5b65cfeb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5b65cfeb((void*)__hosihikari_shim_handle);
     }
 
     public nint mSeaFloorMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a2d7540((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7a2d7540((void*)__hosihikari_shim_handle);
     }
 
     public nint mSeaMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_7a686735((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_7a686735((void*)__hosihikari_shim_handle);
     }
 
     public nint mTopMaterialBlock
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_28aaf3b8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_28aaf3b8((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -71,7 +71,7 @@ public sealed unsafe partial class SurfaceMaterialAdjustmentBlocks : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_c66c7ec6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_c66c7ec6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
