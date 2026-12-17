@@ -43,7 +43,7 @@ public sealed unsafe partial class ScriptPlayerInteractWithBlockEvent : global::
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_99a54eed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_99a54eed((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -52,7 +52,7 @@ public sealed unsafe partial class ScriptPlayerInteractWithBlockEvent : global::
 
     public static ScriptPlayerInteractWithBlockEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5e3c71f2();
+        var handle = NativeMethods.TablePtr->C4.hs_create_5e3c71f2();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class ScriptPlayerInteractWithBlockEvent : global::
 
     public static ScriptPlayerInteractWithBlockEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerInteractWithBlockEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_76a0c4d1((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_76a0c4d1((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -81,12 +81,12 @@ public sealed unsafe partial class ScriptPlayerInteractWithBlockEvent : global::
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0ca3e797((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0ca3e797((void*)__hosihikari_shim_handle);
     }
 
     public int mBlockFace
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c6e260cc((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_c6e260cc((void*)__hosihikari_shim_handle);
         set => NativeMethods.TablePtr->C4.hs_set_c6e260cc((void*)__hosihikari_shim_handle, value);
     }
 
@@ -115,7 +115,7 @@ public sealed unsafe partial class ScriptPlayerInteractWithBlockEvent : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_131d5b84((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_131d5b84((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

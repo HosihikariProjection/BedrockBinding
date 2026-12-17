@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptPlayerInteractEvent : global::System.ID
 
     public static ScriptPlayerInteractEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptPlayerInteractEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_5960bc2a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_5960bc2a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class ScriptPlayerInteractEvent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8d9a8d45((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8d9a8d45((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class ScriptPlayerInteractEvent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_667c08d0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_667c08d0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
