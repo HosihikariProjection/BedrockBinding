@@ -123,13 +123,13 @@ public sealed unsafe partial class RateStatistics : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb1b1b8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6f8e3eb3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6f8e3eb3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcb55b6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a72a3095((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a72a3095((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateStatistics? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateStatistics arg0)
