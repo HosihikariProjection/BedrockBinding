@@ -42,7 +42,7 @@ public sealed unsafe partial class RouteEndpoint : global::System.IDisposable
 
     public static RouteEndpoint? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_8ceaf9ca();
+        var handle = NativeMethods.TablePtr->C6.hs_create_8ceaf9ca();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -105,7 +105,7 @@ public sealed unsafe partial class RouteEndpoint : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_bebd024f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_bebd024f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

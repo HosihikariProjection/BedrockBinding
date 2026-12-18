@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangPackSettingsCache : global::System.IDis
 
     public static MolangPackSettingsCache? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangPackSettingsCache arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b5cd90da((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_b5cd90da((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,7 +55,7 @@ public sealed unsafe partial class MolangPackSettingsCache : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mNameValueMap_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a76d0356((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a76d0356((void*)__hosihikari_shim_handle);
     }
 
 
@@ -65,7 +65,7 @@ public sealed unsafe partial class MolangPackSettingsCache : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_a4004c80((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_a4004c80((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

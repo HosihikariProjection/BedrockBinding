@@ -62,7 +62,7 @@ public sealed unsafe partial class FileSecureStorage : global::System.IDisposabl
 
     public static FileSecureStorage? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_1389052c();
+        var handle = NativeMethods.TablePtr->C2.hs_create_1389052c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -314,7 +314,7 @@ public sealed unsafe partial class FileSecureStorage : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_65871908((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_65871908((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

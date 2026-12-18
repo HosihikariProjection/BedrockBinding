@@ -42,7 +42,7 @@ public sealed unsafe partial class FileChunk : global::System.IDisposable
 
     public static FileChunk? Create(global::Hosihikari.Binding.Bedrock.Interop.FileChunk arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_b659d695((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_b659d695((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,13 +55,13 @@ public sealed unsafe partial class FileChunk : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint data_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c5d1c5c2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c5d1c5c2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint info_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3aa2e846((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3aa2e846((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class FileChunk : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0d434298((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0d434298((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

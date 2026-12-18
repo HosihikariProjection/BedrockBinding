@@ -75,7 +75,7 @@ public sealed unsafe partial class RobustThroughputEstimator : global::System.ID
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataRate? PeekRate()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a2e7cfee((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_a2e7cfee((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class RobustThroughputEstimator : global::System.ID
 
     public static RobustThroughputEstimator? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_c14bb917();
+        var handle = NativeMethods.TablePtr->C6.hs_create_c14bb917();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -98,7 +98,7 @@ public sealed unsafe partial class RobustThroughputEstimator : global::System.ID
 
     public static RobustThroughputEstimator? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RobustThroughputEstimator arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_bf4621e0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_bf4621e0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,18 +114,18 @@ public sealed unsafe partial class RobustThroughputEstimator : global::System.ID
 
     public void SetAlr(bool arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_9ef41589((void*)__hosihikari_shim_handle, arg0);
+        NativeMethods.TablePtr->C6.hs_method_9ef41589((void*)__hosihikari_shim_handle, arg0);
     }
 
     public void SetAlrEndedTime(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Timestamp arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_2f09b148((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_2f09b148((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.DataRate? bitrate()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0816445f((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0816445f((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -137,24 +137,24 @@ public sealed unsafe partial class RobustThroughputEstimator : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6214d6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_f19e1ba5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_f19e1ba5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7088ea_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_452fe7be((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_452fe7be((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf83ed2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e1e4bb5d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e1e4bb5d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RobustThroughputEstimator? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RobustThroughputEstimator arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_76387967((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_76387967((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -170,7 +170,7 @@ public sealed unsafe partial class RobustThroughputEstimator : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_15a613b5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_15a613b5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

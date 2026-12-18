@@ -50,7 +50,7 @@ public sealed unsafe partial class AudioDataProxy : global::System.IDisposable
 
     public static AudioDataProxy? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_08d9afca();
+        var handle = NativeMethods.TablePtr->C6.hs_create_08d9afca();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class AudioDataProxy : global::System.IDisposable
 
     public static AudioDataProxy? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RemoteAudioSource_Nested.AudioDataProxy arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_68107b1c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_68107b1c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,18 +74,18 @@ public sealed unsafe partial class AudioDataProxy : global::System.IDisposable
 
     public void OnData(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSinkInterface_Nested.Data audio)
     {
-        NativeMethods.TablePtr->C5.hs_method_912b7110((void*)__hosihikari_shim_handle, (void*)audio.Handle);
+        NativeMethods.TablePtr->C6.hs_method_912b7110((void*)__hosihikari_shim_handle, (void*)audio.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk707b79_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_34ee2daa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_34ee2daa((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RemoteAudioSource_Nested.AudioDataProxy? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RemoteAudioSource_Nested.AudioDataProxy arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_74b0023a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_74b0023a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class AudioDataProxy : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d484e09e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d484e09e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

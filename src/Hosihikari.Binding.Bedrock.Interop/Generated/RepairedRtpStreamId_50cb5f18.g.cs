@@ -46,7 +46,7 @@ public sealed unsafe partial class RepairedRtpStreamId : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_50cb5f18((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_50cb5f18((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

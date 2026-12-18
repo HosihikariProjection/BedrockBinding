@@ -42,7 +42,7 @@ public sealed unsafe partial class EncodedResolution : global::System.IDisposabl
 
     public static EncodedResolution? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_bd9b0bab();
+        var handle = NativeMethods.TablePtr->C6.hs_create_bd9b0bab();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class EncodedResolution : global::System.IDisposabl
 
     public static EncodedResolution? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RecordableEncodedFrame_Nested.EncodedResolution arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_77e8adbc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_77e8adbc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class EncodedResolution : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5fc684_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d138e0fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d138e0fe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf36f21_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6ff351b9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6ff351b9((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RecordableEncodedFrame_Nested.EncodedResolution? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RecordableEncodedFrame_Nested.EncodedResolution arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9e67ec49((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9e67ec49((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class EncodedResolution : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_7687bd54((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_7687bd54((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

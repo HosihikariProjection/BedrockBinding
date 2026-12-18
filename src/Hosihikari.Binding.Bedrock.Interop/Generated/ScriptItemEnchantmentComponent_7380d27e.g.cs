@@ -43,25 +43,25 @@ public sealed unsafe partial class ScriptItemEnchantmentComponent : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0b46bf15((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0b46bf15((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8351cc1e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8351cc1e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStackHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9986f5ae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9986f5ae((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6edd381e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6edd381e((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -78,7 +78,7 @@ public sealed unsafe partial class ScriptItemEnchantmentComponent : global::Syst
 
     public static ScriptItemEnchantmentComponent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_04f88c7f();
+        var handle = NativeMethods.TablePtr->C4.hs_create_04f88c7f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,12 +103,12 @@ public sealed unsafe partial class ScriptItemEnchantmentComponent : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mEnchants_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_11759c47((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_11759c47((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemEnchantmentComponent? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemEnchantmentComponent arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_15f5152b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_15f5152b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class ScriptItemEnchantmentComponent : global::Syst
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7380d27e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7380d27e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

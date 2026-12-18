@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public nint? _ctor(global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg other)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_61246b96((void*)__hosihikari_shim_handle, (void*)other.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_61246b96((void*)__hosihikari_shim_handle, (void*)other.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static MolangScriptArg? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_2183f2e0();
+        var handle = NativeMethods.TablePtr->C3.hs_create_2183f2e0();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -65,7 +65,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static MolangScriptArg? Create(global::Hosihikari.Binding.Bedrock.Interop.ActorUniqueID actorId)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_6d15eb92((void*)actorId.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_6d15eb92((void*)actorId.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -77,7 +77,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static MolangScriptArg? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangLoopBreak loopBreak)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_ff969131((void*)loopBreak.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_ff969131((void*)loopBreak.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static MolangScriptArg? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangLoopContinue loopContinue)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c51fa23e((void*)loopContinue.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c51fa23e((void*)loopContinue.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,7 +101,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static MolangScriptArg? Create(global::Hosihikari.Binding.Bedrock.Interop.Actor actor)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fae4ceff((void*)actor.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_fae4ceff((void*)actor.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -113,7 +113,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static MolangScriptArg? Create(global::Hosihikari.Binding.Bedrock.Interop.ItemStackBase item)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_08e3f5fe((void*)item.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_08e3f5fe((void*)item.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,7 +125,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static MolangScriptArg? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg other)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_12215874((void*)other.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_12215874((void*)other.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -137,7 +137,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static MolangScriptArg? Create(float val)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_35db8e16(val);
+        var handle = NativeMethods.TablePtr->C3.hs_create_35db8e16(val);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -150,7 +150,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_0659e4f3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_0659e4f3((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -163,7 +163,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
 
     public static global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? mDefaultReturnValue_float0()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0abe1850();
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0abe1850();
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -191,13 +191,13 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mPOD_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_be5a4fb0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_be5a4fb0((void*)__hosihikari_shim_handle);
     }
 
     public int mType
     {
-        get => NativeMethods.TablePtr->C2.hs_get_bd7f2008((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_bd7f2008((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_bd7f2008((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_bd7f2008((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
@@ -219,7 +219,7 @@ public sealed unsafe partial class MolangScriptArg : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_cc849525((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_cc849525((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

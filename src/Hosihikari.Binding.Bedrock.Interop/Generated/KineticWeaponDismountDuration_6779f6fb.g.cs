@@ -50,7 +50,7 @@ public sealed unsafe partial class KineticWeaponDismountDuration : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_6779f6fb((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_6779f6fb((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

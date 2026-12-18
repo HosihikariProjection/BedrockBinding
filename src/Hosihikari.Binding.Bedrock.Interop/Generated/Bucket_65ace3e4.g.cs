@@ -42,7 +42,7 @@ public sealed unsafe partial class Bucket : global::System.IDisposable
 
     public static Bucket? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_23e05a5d();
+        var handle = NativeMethods.TablePtr->C6.hs_create_23e05a5d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class Bucket : global::System.IDisposable
 
     public static Bucket? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateStatistics_Nested.Bucket arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_6dee393e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_6dee393e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class Bucket : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk81b4ca_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_627b6d79((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_627b6d79((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd31e36_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_684646c8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_684646c8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf2406f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_acf0b019((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_acf0b019((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateStatistics_Nested.Bucket? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateStatistics_Nested.Bucket arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5b5d5a71((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_5b5d5a71((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class Bucket : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_65ace3e4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_65ace3e4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

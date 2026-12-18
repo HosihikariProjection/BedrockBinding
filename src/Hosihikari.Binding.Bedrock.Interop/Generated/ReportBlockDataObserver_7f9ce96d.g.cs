@@ -42,12 +42,12 @@ public sealed unsafe partial class ReportBlockDataObserver : global::System.IDis
 
     public void OnReportBlockDataUpdated(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ReportBlockData arg0)
     {
-        NativeMethods.TablePtr->C5.hs_method_85a2e8e1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C6.hs_method_85a2e8e1((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public static ReportBlockDataObserver? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ReportBlockDataObserver arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_22f4fc19((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_22f4fc19((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class ReportBlockDataObserver : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_7f9ce96d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_7f9ce96d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

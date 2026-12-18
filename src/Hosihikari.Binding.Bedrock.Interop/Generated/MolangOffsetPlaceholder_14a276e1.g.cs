@@ -55,13 +55,13 @@ public sealed unsafe partial class MolangOffsetPlaceholder : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fcd1c13d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fcd1c13d((void*)__hosihikari_shim_handle);
     }
 
     public ulong mResourceOffset
     {
-        get => NativeMethods.TablePtr->C2.hs_get_39f80a14((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_39f80a14((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_39f80a14((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_39f80a14((void*)__hosihikari_shim_handle, value);
     }
 
 

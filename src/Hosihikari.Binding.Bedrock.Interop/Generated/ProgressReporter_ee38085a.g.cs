@@ -70,7 +70,7 @@ public sealed unsafe partial class ProgressReporter : global::System.IDisposable
 
     public static ProgressReporter? Create(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver_Nested.ProgressReporter arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_eb1664f5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_eb1664f5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,25 +82,25 @@ public sealed unsafe partial class ProgressReporter : global::System.IDisposable
 
     public void clear()
     {
-        NativeMethods.TablePtr->C1.hs_method_ab8407b2((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C2.hs_method_ab8407b2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProgressLock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_10fb7f5d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_10fb7f5d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProgressMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_db836b75((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_db836b75((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProgressTitle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a83b4dd9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a83b4dd9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]

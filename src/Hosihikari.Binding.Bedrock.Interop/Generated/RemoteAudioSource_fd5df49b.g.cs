@@ -86,17 +86,17 @@ public sealed unsafe partial class RemoteAudioSource : global::System.IDisposabl
 
     public void AddSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackSinkInterface? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_a4385075((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_a4385075((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     public void RegisterAudioObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSourceInterface_Nested.AudioObserver? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_ead049f0((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_ead049f0((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
     public static RemoteAudioSource? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f2f05e7a();
+        var handle = NativeMethods.TablePtr->C6.hs_create_f2f05e7a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,7 +108,7 @@ public sealed unsafe partial class RemoteAudioSource : global::System.IDisposabl
 
     public static RemoteAudioSource? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RemoteAudioSource arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_72b560e0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_72b560e0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -124,7 +124,7 @@ public sealed unsafe partial class RemoteAudioSource : global::System.IDisposabl
 
     public void RemoveSink(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioTrackSinkInterface? sink)
     {
-        NativeMethods.TablePtr->C5.hs_method_396b068f((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_396b068f((void*)__hosihikari_shim_handle, (void*)(sink?.Handle ?? 0));
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -133,7 +133,7 @@ public sealed unsafe partial class RemoteAudioSource : global::System.IDisposabl
 
     public void SetVolume(double volume)
     {
-        NativeMethods.TablePtr->C5.hs_method_19b43e27((void*)__hosihikari_shim_handle, volume);
+        NativeMethods.TablePtr->C6.hs_method_19b43e27((void*)__hosihikari_shim_handle, volume);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -146,54 +146,54 @@ public sealed unsafe partial class RemoteAudioSource : global::System.IDisposabl
 
     public void UnregisterAudioObserver(global::Hosihikari.Binding.Bedrock.Interop.webrtc.AudioSourceInterface_Nested.AudioObserver? observer)
     {
-        NativeMethods.TablePtr->C5.hs_method_bc883d57((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_bc883d57((void*)__hosihikari_shim_handle, (void*)(observer?.Handle ?? 0));
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4dfaad_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0c0f334e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0c0f334e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk68f3f0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_002dc348((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_002dc348((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9d8e30_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a43003f5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a43003f5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka3c4c2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_3771c93c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_3771c93c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd75021_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2f03fffd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2f03fffd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf74eb3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_145a0349((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_145a0349((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf9ba77_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ef23371e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ef23371e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RemoteAudioSource? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RemoteAudioSource arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d2ced6db((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d2ced6db((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -204,12 +204,12 @@ public sealed unsafe partial class RemoteAudioSource : global::System.IDisposabl
 
     public bool remote()
     {
-        return NativeMethods.TablePtr->C5.hs_method_4e4a252a((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_4e4a252a((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int state()
     {
-        return NativeMethods.TablePtr->C5.hs_method_8e9548b9((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_8e9548b9((void*)__hosihikari_shim_handle);
     }
 
 
@@ -219,7 +219,7 @@ public sealed unsafe partial class RemoteAudioSource : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_fd5df49b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_fd5df49b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

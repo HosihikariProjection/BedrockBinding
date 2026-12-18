@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptItemEnchantmentTypes : global::System.I
 
     public static ScriptItemEnchantmentTypes? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemEnchantmentTypes arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bf8fe43e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_bf8fe43e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ScriptItemEnchantmentTypes : global::System.I
     // The native field type is not projected; this is the address of the field storage.
     public nint mEnchantments_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1d28de11((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1d28de11((void*)__hosihikari_shim_handle);
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class ScriptItemEnchantmentTypes : global::System.I
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d9daf4d3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d9daf4d3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

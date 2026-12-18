@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptItemStartUseOnIntermediateData : global
 
     public static ScriptItemStartUseOnIntermediateData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_223f7325();
+        var handle = NativeMethods.TablePtr->C4.hs_create_223f7325();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptItemStartUseOnIntermediateData : global
 
     public static ScriptItemStartUseOnIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemStartUseOnIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_41f14bf3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_41f14bf3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,35 +67,35 @@ public sealed unsafe partial class ScriptItemStartUseOnIntermediateData : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockPosition_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9c7a744c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9c7a744c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_afd24920((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_afd24920((void*)__hosihikari_shim_handle);
     }
 
     public byte mFace
     {
-        get => NativeMethods.TablePtr->C3.hs_get_9059be7a((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_9059be7a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemInstance_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7ecb9c0b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7ecb9c0b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlayer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fcf24be2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fcf24be2((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemStartUseOnIntermediateData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemStartUseOnIntermediateData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_53f50dca((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_53f50dca((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class ScriptItemStartUseOnIntermediateData : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5d01d88c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5d01d88c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
