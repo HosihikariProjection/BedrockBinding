@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangOffsetPlaceholder : global::System.IDis
 
     public static MolangOffsetPlaceholder? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangOffsetPlaceholder arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_6564a280((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_6564a280((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
