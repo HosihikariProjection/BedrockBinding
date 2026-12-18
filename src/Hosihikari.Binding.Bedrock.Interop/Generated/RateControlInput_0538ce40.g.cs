@@ -50,7 +50,7 @@ public sealed unsafe partial class RateControlInput : global::System.IDisposable
 
     public static RateControlInput? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5a55c8ac();
+        var handle = NativeMethods.TablePtr->C6.hs_create_5a55c8ac();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class RateControlInput : global::System.IDisposable
 
     public static RateControlInput? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateControlInput arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_111d52cf((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_111d52cf((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -79,18 +79,18 @@ public sealed unsafe partial class RateControlInput : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk15845d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d425b247((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d425b247((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3f7b6a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d9980760((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d9980760((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateControlInput? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RateControlInput arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_0143d95b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_0143d95b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -106,7 +106,7 @@ public sealed unsafe partial class RateControlInput : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_0538ce40((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_0538ce40((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
