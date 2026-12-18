@@ -46,17 +46,17 @@ public sealed unsafe partial class RandomGenerator : global::System.IDisposable
 
     public bool Generate(nint buf, ulong len)
     {
-        return NativeMethods.TablePtr->C5.hs_method_7e0ec59c((void*)__hosihikari_shim_handle, (void*)buf, len) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_7e0ec59c((void*)__hosihikari_shim_handle, (void*)buf, len) != 0;
     }
 
     public bool Init(nint seed, ulong len)
     {
-        return NativeMethods.TablePtr->C5.hs_method_cfaf67fa((void*)__hosihikari_shim_handle, (void*)seed, len) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_cfaf67fa((void*)__hosihikari_shim_handle, (void*)seed, len) != 0;
     }
 
     public static RandomGenerator? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RandomGenerator arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_66698ee8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_66698ee8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -73,7 +73,7 @@ public sealed unsafe partial class RandomGenerator : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_09473f10((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_09473f10((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
