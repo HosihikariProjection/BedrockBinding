@@ -43,30 +43,30 @@ public sealed unsafe partial class ScriptItemCompostableComponent : global::Syst
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bb9ca739((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bb9ca739((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_425376fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_425376fe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStackHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_70f881f0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_70f881f0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3a07bedc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3a07bedc((void*)__hosihikari_shim_handle);
     }
 
     public static ScriptItemCompostableComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemCompostableComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ecd183bc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_ecd183bc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();

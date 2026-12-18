@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptItemCustomComponentSignalCollection : g
 
     public static ScriptItemCustomComponentSignalCollection? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bb4c9825();
+        var handle = NativeMethods.TablePtr->C4.hs_create_bb4c9825();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class ScriptItemCustomComponentSignalCollection : g
 
     public static ScriptItemCustomComponentSignalCollection? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemCustomComponentSignalCollection arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_336ba1b0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_336ba1b0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class ScriptItemCustomComponentSignalCollection : g
 
     public void clear()
     {
-        NativeMethods.TablePtr->C3.hs_method_f5ff64a3((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_f5ff64a3((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -120,28 +120,28 @@ public sealed unsafe partial class ScriptItemCustomComponentSignalCollection : g
     // The native field type is not projected; this is the address of the field storage.
     public nint mAdapter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_02e96b8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_02e96b8b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mAfterEventSignals_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2ccb1645((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2ccb1645((void*)__hosihikari_shim_handle);
     }
 
     public void onFlushItemCustomComponentAfterEvents(nint deferredTracker)
     {
-        NativeMethods.TablePtr->C3.hs_method_fc09eea0((void*)__hosihikari_shim_handle, (void*)deferredTracker);
+        NativeMethods.TablePtr->C4.hs_method_fc09eea0((void*)__hosihikari_shim_handle, (void*)deferredTracker);
     }
 
     public void onPostFlushAfterEvents()
     {
-        NativeMethods.TablePtr->C3.hs_method_9612425e((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_9612425e((void*)__hosihikari_shim_handle);
     }
 
     public void onPreFlushAfterEvents()
     {
-        NativeMethods.TablePtr->C3.hs_method_c61da867((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C4.hs_method_c61da867((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]
@@ -159,7 +159,7 @@ public sealed unsafe partial class ScriptItemCustomComponentSignalCollection : g
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_db1703e9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_db1703e9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

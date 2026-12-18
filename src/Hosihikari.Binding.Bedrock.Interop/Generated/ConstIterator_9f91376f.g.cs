@@ -46,7 +46,7 @@ public sealed unsafe partial class ConstIterator : global::System.IDisposable
 
     public static ConstIterator? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_486e1e96();
+        var handle = NativeMethods.TablePtr->C6.hs_create_486e1e96();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ConstIterator : global::System.IDisposable
 
     public static ConstIterator? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCStatsReport_Nested.ConstIterator arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_618ef5fe((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_618ef5fe((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,13 +71,13 @@ public sealed unsafe partial class ConstIterator : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2f3318_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_093aaadc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_093aaadc((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka64645_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e3582635((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e3582635((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -94,7 +94,7 @@ public sealed unsafe partial class ConstIterator : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCStatsReport_Nested.ConstIterator? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCStatsReport_Nested.ConstIterator arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_a43b97f2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_a43b97f2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class ConstIterator : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_9f91376f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_9f91376f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,8 +42,8 @@ public sealed unsafe partial class MolangItemStackBasePtr : global::System.IDisp
 
     public nint mItemStackBasePtr
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_31b454e1((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_31b454e1((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_31b454e1((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_31b454e1((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class MolangItemStackBasePtr : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_975ef084((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_975ef084((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

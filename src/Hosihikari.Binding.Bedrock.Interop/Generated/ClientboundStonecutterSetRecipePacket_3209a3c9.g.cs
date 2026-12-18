@@ -102,7 +102,7 @@ public sealed unsafe partial class ClientboundStonecutterSetRecipePacket : globa
 
     public static ClientboundStonecutterSetRecipePacket? Create(global::Hosihikari.Binding.Bedrock.Interop.ClientboundStonecutterSetRecipePacket arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_e6f0e067((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_e6f0e067((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class ClientboundStonecutterSetRecipePacket : globa
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_01080470((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_01080470((void*)__hosihikari_shim_handle, (void*)stream.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,7 +125,7 @@ public sealed unsafe partial class ClientboundStonecutterSetRecipePacket : globa
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream, global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx reflectionCtx)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_64d5e9ba((void*)__hosihikari_shim_handle, (void*)stream.Handle, (void*)reflectionCtx.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_64d5e9ba((void*)__hosihikari_shim_handle, (void*)stream.Handle, (void*)reflectionCtx.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,39 +136,39 @@ public sealed unsafe partial class ClientboundStonecutterSetRecipePacket : globa
 
     public bool disallowBatching()
     {
-        return NativeMethods.TablePtr->C0.hs_method_d0b80a19((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_d0b80a19((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int getId()
     {
-        return NativeMethods.TablePtr->C0.hs_method_06adbaa1((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_06adbaa1((void*)__hosihikari_shim_handle);
     }
 
     public ulong getMaxSize()
     {
-        return NativeMethods.TablePtr->C0.hs_method_12a151b0((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_12a151b0((void*)__hosihikari_shim_handle);
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_0bb2fc0f((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_0bb2fc0f((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public int getSerializationMode()
     {
-        return NativeMethods.TablePtr->C0.hs_method_46409cfb((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_46409cfb((void*)__hosihikari_shim_handle);
     }
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C0.hs_method_36c6cf25((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_36c6cf25((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int mSerializationMode
     {
-        get => NativeMethods.TablePtr->C0.hs_get_2d4666e2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_2d4666e2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_2d4666e2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_2d4666e2((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream bitStream, global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx reflectionCtx)
@@ -274,7 +274,7 @@ public sealed unsafe partial class ClientboundStonecutterSetRecipePacket : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_3209a3c9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_3209a3c9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

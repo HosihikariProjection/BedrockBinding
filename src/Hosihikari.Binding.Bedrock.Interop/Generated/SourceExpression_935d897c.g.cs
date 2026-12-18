@@ -218,12 +218,12 @@ public sealed unsafe partial class SourceExpression : global::System.IDisposable
 
     public bool needsToCompile()
     {
-        return NativeMethods.TablePtr->C2.hs_method_7cdccc60((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_7cdccc60((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.SourceExpression? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.SourceExpression arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_7e922b2c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_7e922b2c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -238,7 +238,7 @@ public sealed unsafe partial class SourceExpression : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? toJson()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f2425390((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f2425390((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -249,7 +249,7 @@ public sealed unsafe partial class SourceExpression : global::System.IDisposable
 
     public void validateArrayVariables()
     {
-        NativeMethods.TablePtr->C2.hs_method_cde358cd((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_cde358cd((void*)__hosihikari_shim_handle);
     }
 
 

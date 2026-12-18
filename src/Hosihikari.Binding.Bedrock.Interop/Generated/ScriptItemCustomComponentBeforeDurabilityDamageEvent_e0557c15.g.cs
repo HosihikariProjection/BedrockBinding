@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptItemCustomComponentBeforeDurabilityDama
 
     public static ScriptItemCustomComponentBeforeDurabilityDamageEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemCustomComponentBeforeDurabilityDamageEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6782f677((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6782f677((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,35 +67,35 @@ public sealed unsafe partial class ScriptItemCustomComponentBeforeDurabilityDama
     // The native field type is not projected; this is the address of the field storage.
     public nint mAttackingEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_47a88987((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_47a88987((void*)__hosihikari_shim_handle);
     }
 
     public int mDurabilityDamage
     {
-        get => NativeMethods.TablePtr->C3.hs_get_14df21cc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_14df21cc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_14df21cc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_14df21cc((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHitEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_15708cce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_15708cce((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScriptItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6498a3c0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6498a3c0((void*)__hosihikari_shim_handle);
     }
 
     public bool shouldCancel()
     {
-        return NativeMethods.TablePtr->C3.hs_method_72bcd86e((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_72bcd86e((void*)__hosihikari_shim_handle) != 0;
     }
 
     public void updateEngineEvent(nint durabilityDamage, global::Hosihikari.Binding.Bedrock.Interop.ItemStack item, global::Hosihikari.Binding.Bedrock.Interop.Actor arg2, global::Hosihikari.Binding.Bedrock.Interop.Mob arg3)
     {
-        NativeMethods.TablePtr->C3.hs_method_5a54d4fe((void*)__hosihikari_shim_handle, (void*)durabilityDamage, (void*)item.Handle, (void*)arg2.Handle, (void*)arg3.Handle);
+        NativeMethods.TablePtr->C4.hs_method_5a54d4fe((void*)__hosihikari_shim_handle, (void*)durabilityDamage, (void*)item.Handle, (void*)arg2.Handle, (void*)arg3.Handle);
     }
 
 
@@ -105,7 +105,7 @@ public sealed unsafe partial class ScriptItemCustomComponentBeforeDurabilityDama
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_e0557c15((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_e0557c15((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

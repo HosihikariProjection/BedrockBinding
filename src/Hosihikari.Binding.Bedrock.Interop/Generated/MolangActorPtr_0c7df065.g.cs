@@ -42,8 +42,8 @@ public sealed unsafe partial class MolangActorPtr : global::System.IDisposable
 
     public nint mActor
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_fa14e59b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_fa14e59b((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_fa14e59b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_fa14e59b((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class MolangActorPtr : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_0c7df065((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_0c7df065((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

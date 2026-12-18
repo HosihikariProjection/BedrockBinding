@@ -66,7 +66,7 @@ public sealed unsafe partial class RTPSenderVideoFrameTransformerDelegate : glob
 
     public static RTPSenderVideoFrameTransformerDelegate? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_dc353225();
+        var handle = NativeMethods.TablePtr->C6.hs_create_dc353225();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class RTPSenderVideoFrameTransformerDelegate : glob
 
     public static RTPSenderVideoFrameTransformerDelegate? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTPSenderVideoFrameTransformerDelegate arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_72c8c36b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_72c8c36b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class RTPSenderVideoFrameTransformerDelegate : glob
 
     public void StartShortCircuiting()
     {
-        NativeMethods.TablePtr->C5.hs_method_93c42658((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_93c42658((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -120,42 +120,42 @@ public sealed unsafe partial class RTPSenderVideoFrameTransformerDelegate : glob
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1b8819_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2ca44a24((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2ca44a24((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk47aa09_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2fd631d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2fd631d1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk84f084_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9234c07c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9234c07c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk900129_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e0479834((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e0479834((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbd23c2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_589e3816((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_589e3816((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke6cf5a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1d83ed3a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1d83ed3a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTPSenderVideoFrameTransformerDelegate? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTPSenderVideoFrameTransformerDelegate arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_9f288f6a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_9f288f6a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -171,7 +171,7 @@ public sealed unsafe partial class RTPSenderVideoFrameTransformerDelegate : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_eb378086((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_eb378086((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

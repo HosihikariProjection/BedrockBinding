@@ -73,13 +73,13 @@ public sealed unsafe partial class EduCloudImportInfo : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint messUserId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_7f5f5c6b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_7f5f5c6b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint name_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_153d6e8d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_153d6e8d((void*)__hosihikari_shim_handle);
     }
 
 

@@ -46,7 +46,7 @@ public sealed unsafe partial class MolangLoopBreak : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e42a67da((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e42a67da((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -127,9 +127,16 @@ public sealed unsafe partial class BaseGoal : global::System.IDisposable
         return NativeMethods.TablePtr->C0.hs_method_19c443e1((void*)__hosihikari_shim_handle) != 0;
     }
 
-    [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'GoalId' requires --link-carrier or --virtual-dispatch.", false)]
-    public nint getGoalId() =>
-        throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'GoalId' requires --link-carrier or --virtual-dispatch.");
+    public global::Hosihikari.Binding.Bedrock.Interop.GoalId? getGoalId()
+    {
+        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_b30c09ea((void*)__hosihikari_shim_handle);
+        if (__hs_handle == null)
+        {
+            NativeMethods.GetLastError();
+            return null;
+        }
+        return new global::Hosihikari.Binding.Bedrock.Interop.GoalId((nint)__hs_handle);
+    }
 
     public bool isTargetGoal()
     {

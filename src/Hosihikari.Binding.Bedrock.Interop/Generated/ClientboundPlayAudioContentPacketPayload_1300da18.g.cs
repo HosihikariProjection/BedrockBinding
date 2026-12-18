@@ -46,7 +46,7 @@ public sealed unsafe partial class ClientboundPlayAudioContentPacketPayload : gl
 
     public static ClientboundPlayAudioContentPacketPayload? Create(global::Hosihikari.Binding.Bedrock.Interop.ClientboundPlayAudioContentPacketPayload arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_be44946b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_be44946b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,25 +59,25 @@ public sealed unsafe partial class ClientboundPlayAudioContentPacketPayload : gl
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlaySound_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_519d5e19((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_519d5e19((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPlaybackContent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_a4fc43c5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_a4fc43c5((void*)__hosihikari_shim_handle);
     }
 
     public byte mPlaybackType
     {
-        get => NativeMethods.TablePtr->C0.hs_get_b7e0db6a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_b7e0db6a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_b7e0db6a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_b7e0db6a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSharedMetadata_Address
     {
-        get => (nint)NativeMethods.TablePtr->C0.hs_get_97e77b43((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C1.hs_get_97e77b43((void*)__hosihikari_shim_handle);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class ClientboundPlayAudioContentPacketPayload : gl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_1300da18((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_1300da18((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

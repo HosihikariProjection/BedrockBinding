@@ -46,7 +46,7 @@ public sealed unsafe partial class MolangContextVariable : global::System.IDispo
 
     public static MolangContextVariable? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_e760a95e();
+        var handle = NativeMethods.TablePtr->C3.hs_create_e760a95e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,8 +62,8 @@ public sealed unsafe partial class MolangContextVariable : global::System.IDispo
 
     public ushort mMolangVariableIndex
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d5c76568((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d5c76568((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d5c76568((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d5c76568((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -72,7 +72,7 @@ public sealed unsafe partial class MolangContextVariable : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f66de574((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f66de574((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
