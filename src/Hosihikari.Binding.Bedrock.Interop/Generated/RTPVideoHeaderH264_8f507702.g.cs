@@ -81,12 +81,12 @@ public sealed unsafe partial class RTPVideoHeaderH264 : global::System.IDisposab
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkfdbedf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_95e387bb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_95e387bb((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTPVideoHeaderH264? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTPVideoHeaderH264 arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_d9b6e32f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_d9b6e32f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
