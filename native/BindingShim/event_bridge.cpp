@@ -1,10 +1,9 @@
 // Player event bridge for the Bedrock surface.
 //
-// The self-hosted carrier has no event source of its own. Three hooks on ServerNetworkHandler
-// feed the managed event capability: handle(TextPacket) for player chat,
-// handle(SetLocalPlayerAsInitializedPacket) for a player entering the world, and onDisconnect for
-// leaves. The hooks install through the shared hook bridge (hook_bridge.cpp), so other hooks on
-// the same targets chain cleanly and a detach empties the chain again.
+// The self-hosted carrier has no event source of its own. Inline hooks through the shared hook
+// bridge feed the managed event capability: ServerNetworkHandler for join, leave, chat and the
+// raw input swing; Block / BlockSource / GameMode for block and interaction events; the command
+// dispatcher, Mob/Player death entry points and Player item transfers for the rest.
 //
 // Single owner: attach fails while another callback owns the hooks. Detach closes an admission
 // gate first, then removes the hooks, then waits (bounded) for in-flight callbacks to leave
@@ -14,7 +13,20 @@
 //     connection that actually joined;
 //   - chat covers player TextPacket(Chat) only. Cancel skips the vanilla handler (so vanilla
 //     broadcast is suppressed); rewrite swaps the message around the synchronous vanilla call
-//     and restores the original text afterwards.
+//     and restores the original text afterwards;
+//   - block_break cancels by returning nullptr from Block::playerWillDestroy; block_place
+//     cancels by returning false from BlockSource::checkBlockPermissions and only fires while a
+//     GameMode::useItemOn call (the placing interaction) is on the stack;
+//   - player_interact fires LeftClickBlock from GameMode::startDestroyBlock, RightClickBlock
+//     from GameMode::useItemOn (survival overrides share a depth guard so one click fires once),
+//     RightClickAir from GameMode::baseUseItem outside a block interaction, and LeftClickAir
+//     from the MissedSwing input of PlayerAuthInputPacket (cancel clears the input bit);
+//   - player_command covers engine commands whose CommandOrigin is a player; cancel skips the
+//     vanilla execution and rewrite swaps CommandContext::mCommand around the call;
+//   - entity_death fires before Mob::die / Player::die runs (Player::die is not double-reported
+//     through Mob::die);
+//   - player_drop_item cancels Player::drop by returning false; player_pickup_item cancels
+//     Player::take by returning false for item actors only.
 //
 // RVAs are the pinned 1.21.3.01 ones, recovered from the shipped public PDB as offset + 0x1000
 // and cross-checked against the generated table.
@@ -22,12 +34,15 @@
 #include <array>
 #include <atomic>
 #include <chrono>
+#include <cmath>
 #include <condition_variable>
 #include <cstddef>
 #include <cstdint>
+#include <cstdio>
 #include <cstring>
 #include <mutex>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
@@ -37,15 +52,42 @@
 
 #include "ll/api/memory/Memory.h"
 
+#include "mc/codebuilder/MCRESULT.h"
+#include "mc/common/wrapper/InteractionResult.h"
 #include "mc/enums/SubClientId.h"
 #include "mc/enums/TextPacketType.h"
 #include "mc/enums/connection/DisconnectFailReason.h"
+#include "mc/entity/utilities/ActorDamageCause.h"
+#include "mc/math/Vec3.h"
+#include "mc/nbt/ByteTag.h"
+#include "mc/nbt/CompoundTag.h"
+#include "mc/nbt/Int64Tag.h"
+#include "mc/nbt/IntTag.h"
+#include "mc/nbt/ShortTag.h"
+#include "mc/nbt/StringTag.h"
 #include "mc/network/NetworkIdentifier.h"
 #include "mc/network/ServerNetworkHandler.h"
 #include "mc/network/packet/Packet.h"
+#include "mc/network/packet/PlayerAuthInputPacket.h"
 #include "mc/network/packet/SetLocalPlayerAsInitializedPacket.h"
 #include "mc/network/packet/TextPacket.h"
+#include "mc/server/commands/CommandContext.h"
+#include "mc/server/commands/CommandOrigin.h"
+#include "mc/server/commands/CommandOriginType.h"
+#include "mc/server/commands/MinecraftCommands.h"
+#include "mc/world/ActorUniqueID.h"
+#include "mc/world/actor/Actor.h"
+#include "mc/world/actor/ActorDamageSource.h"
+#include "mc/world/actor/ActorDefinitionIdentifier.h"
+#include "mc/world/actor/Mob.h"
+#include "mc/world/actor/item/ItemActor.h"
 #include "mc/world/actor/player/Player.h"
+#include "mc/world/gamemode/GameMode.h"
+#include "mc/world/item/ItemStackBase.h"
+#include "mc/world/item/registry/ItemStack.h"
+#include "mc/world/level/BlockPos.h"
+#include "mc/world/level/BlockSource.h"
+#include "mc/world/level/block/Block.h"
 
 // Included last: the carrier headers expect winsock/windows not to have defined min/max yet.
 #if defined(_WIN32)
@@ -69,15 +111,95 @@ constexpr std::size_t hs_rewriteCapacity = 4096;
 constexpr std::uintptr_t hs_chatRva    = 8989008;  // ?handle@ServerNetworkHandler@@UEAAXAEBVNetworkIdentifier@@AEBVTextPacket@@@Z
 constexpr std::uintptr_t hs_joinRva    = 8981248;  // ?handle@ServerNetworkHandler@@UEAAXAEBVNetworkIdentifier@@AEBVSetLocalPlayerAsInitializedPacket@@@Z
 constexpr std::uintptr_t hs_leaveRva   = 8991872;  // ?onDisconnect@ServerNetworkHandler@@UEAAXAEBVNetworkIdentifier@@W4DisconnectFailReason@Connection@@AEBV...@@_N2@Z
+constexpr std::uintptr_t hs_authInputRva = 8974160; // ?handle@ServerNetworkHandler@@UEAAXAEBVNetworkIdentifier@@AEBVPlayerAuthInputPacket@@@Z
 constexpr std::uintptr_t hs_getXuidRva = 27131264; // ?getXuid@Player@@UEBA?AV?$basic_string@...@@XZ
 constexpr std::uintptr_t hs_stringDtorRva = 753360; // ??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ
+
+constexpr std::uintptr_t hs_playerWillDestroyRva = 29063696; // ?playerWillDestroy@Block@@QEBAPEBV1@AEAVPlayer@@AEBVBlockPos@@@Z
+constexpr std::uintptr_t hs_checkBlockPermissionsRva = 28337056; // ?checkBlockPermissions@BlockSource@@UEAA_NAEAVActor@@AEBVBlockPos@@EAEBVItemStackBase@@_N@Z
+constexpr std::uintptr_t hs_useItemOnRva = 26526144; // ?useItemOn@GameMode@@UEAA?AVInteractionResult@@AEAVItemStack@@AEBVBlockPos@@EAEBVVec3@@PEBVBlock@@@Z
+constexpr std::uintptr_t hs_survivalUseItemOnRva = 26528464; // ?useItemOn@SurvivalMode@@UEAA?AVInteractionResult@@AEAVItemStack@@AEBVBlockPos@@EAEBVVec3@@PEBVBlock@@@Z
+constexpr std::uintptr_t hs_startDestroyBlockRva = 26519104; // ?startDestroyBlock@GameMode@@UEAA_NAEBVBlockPos@@EAEA_N@Z
+constexpr std::uintptr_t hs_survivalStartDestroyBlockRva = 26519968; // ?startDestroyBlock@SurvivalMode@@UEAA_NAEBVBlockPos@@EAEA_N@Z
+constexpr std::uintptr_t hs_baseUseItemRva = 26477360; // ?baseUseItem@GameMode@@QEAA_NAEAVItemStack@@@Z
+constexpr std::uintptr_t hs_executeCommandRva = 13659360; // ?executeCommand@MinecraftCommands@@QEBA?AUMCRESULT@@AEAVCommandContext@@_N@Z
+constexpr std::uintptr_t hs_playerDieRva = 27116688; // ?die@Player@@UEAAXAEBVActorDamageSource@@@Z
+constexpr std::uintptr_t hs_mobDieRva = 26271296; // ?die@Mob@@UEAAXAEBVActorDamageSource@@@Z
+constexpr std::uintptr_t hs_playerDropRva = 27118064; // ?drop@Player@@UEAA_NAEBVItemStack@@_N@Z
+constexpr std::uintptr_t hs_playerTakeRva = 27179184; // ?take@Player@@QEAA_NAEAVActor@@HH@Z
+
+constexpr std::uintptr_t hs_blockSerializationIdRva = 26496592; // ?getSerializationId@Block@@QEBAAEBVCompoundTag@@XZ
+constexpr std::uintptr_t hs_itemStackGetItemRva = 28709744; // ?getItem@ItemStackBase@@QEBAPEBVItem@@XZ
+constexpr std::uintptr_t hs_itemSerializedNameRva = 30074032; // ?getSerializedName@Item@@QEBA?AV?$basic_string@...@@XZ
+constexpr std::uintptr_t hs_itemStackGetBlockRva = 5663840; // ?getBlock@ItemStackBase@@QEBAPEBVBlock@@XZ
+constexpr std::uintptr_t hs_actorIdentifierRva = 26936048; // ?getActorIdentifier@Actor@@QEBAAEBUActorDefinitionIdentifier@@XZ
+constexpr std::uintptr_t hs_actorCanonicalNameRva = 25099536; // ?getCanonicalName@ActorDefinitionIdentifier@@QEBAAEBV?$basic_string@...@@XZ
+constexpr std::uintptr_t hs_actorPositionRva = 26953664; // ?getPosition@Actor@@QEBAAEBVVec3@@XZ
+constexpr std::uintptr_t hs_actorDimensionIdRva = 26943312; // ?getDimensionId@Actor@@QEBA?AV?$AutomaticID@VDimension@@H@@XZ
+constexpr std::uintptr_t hs_actorBlockSourceRva = 26943280; // ?getDimensionBlockSource@Actor@@QEBAAEAVBlockSource@@XZ
+constexpr std::uintptr_t hs_actorIsPlayerRva = 26976672; // ?isPlayer@Actor@@QEBA_NXZ
+constexpr std::uintptr_t hs_blockSourceGetBlockRva = 28375344; // ?getBlock@BlockSource@@UEBAAEBVBlock@@AEBVBlockPos@@@Z
+constexpr std::uintptr_t hs_actorUniqueIdRva = 26952640; // ?getOrCreateUniqueID@Actor@@QEBAAEBUActorUniqueID@@XZ
+constexpr std::uintptr_t hs_blockIsAirRva = 29037952; // ?isAir@Block@@QEBA_NXZ
+constexpr std::uintptr_t hs_authInputGetInputRva = 10649200; // ?getInput@PlayerAuthInputPacket@@QEBA_NW4InputData@1@@Z
 #else
 constexpr std::uintptr_t hs_chatRva    = 79097792;
 constexpr std::uintptr_t hs_joinRva    = 79115040;
 constexpr std::uintptr_t hs_leaveRva   = 79119488;
+constexpr std::uintptr_t hs_authInputRva = 79177280;
 constexpr std::uintptr_t hs_getXuidRva = 109759584;
 constexpr std::uintptr_t hs_stringDtorRva = 48289152;
+
+constexpr std::uintptr_t hs_playerWillDestroyRva = 121185392;
+constexpr std::uintptr_t hs_checkBlockPermissionsRva = 114728288;
+constexpr std::uintptr_t hs_useItemOnRva = 110533408;
+constexpr std::uintptr_t hs_survivalUseItemOnRva = 110541040;
+constexpr std::uintptr_t hs_startDestroyBlockRva = 110523616;
+constexpr std::uintptr_t hs_survivalStartDestroyBlockRva = 110540480;
+constexpr std::uintptr_t hs_baseUseItemRva = 110535488;
+constexpr std::uintptr_t hs_executeCommandRva = 81673040;
+constexpr std::uintptr_t hs_playerDieRva = 109681424;
+constexpr std::uintptr_t hs_mobDieRva = 109002848;
+constexpr std::uintptr_t hs_playerDropRva = 109728624;
+constexpr std::uintptr_t hs_playerTakeRva = 109697232;
+
+constexpr std::uintptr_t hs_blockSerializationIdRva = 121191440;
+constexpr std::uintptr_t hs_itemStackGetItemRva = 120102288;
+constexpr std::uintptr_t hs_itemSerializedNameRva = 119355968;
+constexpr std::uintptr_t hs_itemStackGetBlockRva = 120144640;
+constexpr std::uintptr_t hs_actorIdentifierRva = 110248912;
+constexpr std::uintptr_t hs_actorCanonicalNameRva = 104216912;
+constexpr std::uintptr_t hs_actorPositionRva = 110243392;
+constexpr std::uintptr_t hs_actorDimensionIdRva = 110234624;
+constexpr std::uintptr_t hs_actorBlockSourceRva = 110230736;
+constexpr std::uintptr_t hs_actorIsPlayerRva = 110269264;
+constexpr std::uintptr_t hs_blockSourceGetBlockRva = 114738336;
+constexpr std::uintptr_t hs_actorUniqueIdRva = 110251504;
+constexpr std::uintptr_t hs_blockIsAirRva = 121090304;
+constexpr std::uintptr_t hs_authInputGetInputRva = 78558000;
 #endif
+
+static_assert(sizeof(HosihikariEvent) == 280, "HosihikariEvent v2 layout changed");
+static_assert(offsetof(HosihikariEvent, killer) == 96, "HosihikariEvent::killer offset changed");
+static_assert(offsetof(HosihikariEvent, world) == 136, "HosihikariEvent::world offset changed");
+static_assert(offsetof(HosihikariEvent, block_type) == 168, "HosihikariEvent::block_type offset changed");
+static_assert(offsetof(HosihikariEvent, block_states) == 184, "HosihikariEvent::block_states offset changed");
+static_assert(offsetof(HosihikariEvent, item_type) == 200, "HosihikariEvent::item_type offset changed");
+static_assert(offsetof(HosihikariEvent, has_block) == 220, "HosihikariEvent::has_block offset changed");
+static_assert(offsetof(HosihikariEvent, entity_type) == 232, "HosihikariEvent::entity_type offset changed");
+static_assert(offsetof(HosihikariEvent, command) == 264, "HosihikariEvent::command offset changed");
+static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
+static_assert(sizeof(::InteractionResult) == 4, "InteractionResult must be register-returned (no sret)");
+
+template <class Fn>
+Fn hs_at(std::uintptr_t rva)
+{
+    auto const base = hosihikari::inline_hook::module_base();
+    if (base == 0) {
+        return nullptr;
+    }
+    return reinterpret_cast<Fn>(base + rva);
+}
 
 // ---------------------------------------------------------------------------- callback gate
 
@@ -144,29 +266,458 @@ void hs_invoke(HosihikariEventCallback callback, void* user_data, HosihikariEven
     }
 }
 
-void hs_fill(
-    HosihikariEvent&     event,
-    std::int32_t         kind,
-    void*                player,
-    std::string const&   name,
-    std::string const&   xuid,
-    std::string const*   message,
-    char*                rewrite,
-    std::size_t          rewrite_capacity
-)
+struct hs_depthGuard {
+    int& depth;
+    explicit hs_depthGuard(int& value) : depth(value) { ++depth; }
+    ~hs_depthGuard() { --depth; }
+    hs_depthGuard(hs_depthGuard const&)            = delete;
+    hs_depthGuard& operator=(hs_depthGuard const&) = delete;
+};
+
+HosihikariStringView hs_view(std::string const& text)
 {
-    event.size             = sizeof(HosihikariEvent);
-    event.version          = hs_event_version;
-    event.kind             = kind;
-    event.action           = hs_event_allow;
-    event.player           = player;
-    event.name             = HosihikariStringView{name.data(), name.size()};
-    event.xuid             = HosihikariStringView{xuid.data(), xuid.size()};
-    event.message          = message != nullptr ? HosihikariStringView{message->data(), message->size()}
-                                                : HosihikariStringView{nullptr, 0};
+    return HosihikariStringView{text.data(), text.size()};
+}
+
+HosihikariStringView hs_emptyView()
+{
+    return HosihikariStringView{nullptr, 0};
+}
+
+// Literal for the empty block-state JSON object; the callback may only borrow it.
+char const hs_emptyStates[] = "{}";
+HosihikariStringView hs_emptyStatesView()
+{
+    return HosihikariStringView{hs_emptyStates, sizeof(hs_emptyStates) - 1};
+}
+
+void hs_begin(HosihikariEvent& event, std::int32_t kind, void* player)
+{
+    event         = HosihikariEvent{};
+    event.size    = sizeof(HosihikariEvent);
+    event.version = hs_event_version;
+    event.kind    = kind;
+    event.action  = hs_event_allow;
+    event.player  = player;
+}
+
+void hs_setIdentity(HosihikariEvent& event, std::string const& name, std::string const& xuid)
+{
+    event.name = hs_view(name);
+    event.xuid = hs_view(xuid);
+}
+
+void hs_setMessage(HosihikariEvent& event, std::string const* message)
+{
+    event.message = message != nullptr ? hs_view(*message) : hs_emptyView();
+}
+
+void hs_setRewrite(HosihikariEvent& event, char* rewrite, std::size_t rewrite_capacity)
+{
     event.rewrite          = rewrite;
     event.rewrite_capacity = rewrite != nullptr ? rewrite_capacity : 0;
     event.rewrite_size     = 0;
+}
+
+// ---------------------------------------------------------------------------- game accessors
+
+::ActorDefinitionIdentifier const& hs_actorIdentifier(void const* actor)
+{
+    using Fn = ::ActorDefinitionIdentifier const& (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorIdentifierRva);
+    return fn(actor);
+}
+
+std::string hs_actorTypeName(void const* actor)
+{
+    if (actor == nullptr) {
+        return {};
+    }
+    using GetNameFn = std::string const& (*)(::ActorDefinitionIdentifier const*);
+    auto const getCanonical = hs_at<GetNameFn>(hs_actorCanonicalNameRva);
+    if (getCanonical == nullptr) {
+        return {};
+    }
+    try {
+        auto const& identifier = hs_actorIdentifier(actor);
+        auto const& name       = getCanonical(&identifier);
+        return std::string{name};
+    } catch (...) {
+        return {};
+    }
+}
+
+bool hs_isPlayer(void const* actor)
+{
+    if (actor == nullptr) {
+        return false;
+    }
+    using Fn = bool (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorIsPlayerRva);
+    if (fn == nullptr) {
+        return false;
+    }
+    try {
+        return fn(actor);
+    } catch (...) {
+        return false;
+    }
+}
+
+void hs_actorBlockPos(void const* actor, std::int32_t& x, std::int32_t& y, std::int32_t& z)
+{
+    x = 0;
+    y = 0;
+    z = 0;
+    if (actor == nullptr) {
+        return;
+    }
+    using Fn = ::Vec3 const& (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorPositionRva);
+    if (fn == nullptr) {
+        return;
+    }
+    try {
+        auto const& pos = fn(actor);
+        x = static_cast<std::int32_t>(std::floor(pos.x));
+        y = static_cast<std::int32_t>(std::floor(pos.y));
+        z = static_cast<std::int32_t>(std::floor(pos.z));
+    } catch (...) {
+    }
+}
+
+std::string hs_worldName(void const* actor)
+{
+    if (actor == nullptr) {
+        return {};
+    }
+    using Fn = ::DimensionType (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorDimensionIdRva);
+    if (fn == nullptr) {
+        return {};
+    }
+    try {
+        int const id = static_cast<int>(fn(actor));
+        switch (id) {
+        case 0:
+            return "Overworld";
+        case 1:
+            return "Nether";
+        case 2:
+            return "TheEnd";
+        default:
+            return std::to_string(id);
+        }
+    } catch (...) {
+        return {};
+    }
+}
+
+::BlockSource* hs_blockSourceFor(void const* actor)
+{
+    if (actor == nullptr) {
+        return nullptr;
+    }
+    using Fn = ::BlockSource& (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorBlockSourceRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return &fn(actor);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+::Block const* hs_blockAt(::BlockSource* source, ::BlockPos const& pos)
+{
+    if (source == nullptr) {
+        return nullptr;
+    }
+    using Fn = ::Block const& (*)(::BlockSource*, ::BlockPos const&);
+    auto const fn = hs_at<Fn>(hs_blockSourceGetBlockRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return &fn(source, pos);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+bool hs_blockIsAir(::Block const& block)
+{
+    using Fn = bool (*)(::Block const*);
+    auto const fn = hs_at<Fn>(hs_blockIsAirRva);
+    if (fn == nullptr) {
+        return true;
+    }
+    try {
+        return fn(&block);
+    } catch (...) {
+        return true;
+    }
+}
+
+std::string hs_jsonEscape(std::string_view input)
+{
+    std::string out;
+    out.reserve(input.size() + 2);
+    for (char const ch : input) {
+        auto const c = static_cast<unsigned char>(ch);
+        switch (c) {
+        case '"':
+            out += "\\\"";
+            break;
+        case '\\':
+            out += "\\\\";
+            break;
+        case '\b':
+            out += "\\b";
+            break;
+        case '\f':
+            out += "\\f";
+            break;
+        case '\n':
+            out += "\\n";
+            break;
+        case '\r':
+            out += "\\r";
+            break;
+        case '\t':
+            out += "\\t";
+            break;
+        default:
+            if (c < 0x20) {
+                char buffer[7];
+                std::snprintf(buffer, sizeof(buffer), "\\u%04x", static_cast<unsigned>(c));
+                out += buffer;
+            } else {
+                out += static_cast<char>(c);
+            }
+            break;
+        }
+    }
+    return out;
+}
+
+std::string hs_statesJson(::CompoundTag const& states)
+{
+    std::string out = "{";
+    bool        first = true;
+    for (auto const& entry : states.mTags) {
+        if (!first) {
+            out += ',';
+        }
+        first = false;
+        out += '"';
+        out += hs_jsonEscape(entry.first);
+        out += "\":";
+        ::Tag const& tag = entry.second.get();
+        switch (tag.getId()) {
+        case ::Tag::Type::Byte:
+            out += static_cast<::ByteTag const&>(tag).data != 0 ? "true" : "false";
+            break;
+        case ::Tag::Type::Short:
+            out += std::to_string(static_cast<int>(static_cast<::ShortTag const&>(tag).data));
+            break;
+        case ::Tag::Type::Int:
+            out += std::to_string(static_cast<::IntTag const&>(tag).data);
+            break;
+        case ::Tag::Type::Int64:
+            out += std::to_string(static_cast<::Int64Tag const&>(tag).data);
+            break;
+        case ::Tag::Type::String: {
+            std::string const& text = static_cast<::StringTag const&>(tag);
+            out += '"';
+            out += hs_jsonEscape(text);
+            out += '"';
+            break;
+        }
+        default:
+            out += "null";
+            break;
+        }
+    }
+    out += '}';
+    return out;
+}
+
+// Reads the block's serialization id (the palette entry: "name" plus "states") and returns the
+// block type name and a compact JSON object of the states. Falls back to empty type / "{}" when
+// the id is unavailable.
+void hs_readBlockInfo(::Block const& block, std::string& type, std::string& statesJson)
+{
+    type.clear();
+    statesJson = hs_emptyStates;
+    using Fn = ::CompoundTag const& (*)(::Block const*);
+    auto const fn = hs_at<Fn>(hs_blockSerializationIdRva);
+    if (fn == nullptr) {
+        return;
+    }
+    try {
+        ::CompoundTag const& id = fn(&block);
+        auto const&          tags = id.mTags;
+        auto const           nameIt = tags.find(std::string{"name"});
+        if (nameIt != tags.end()) {
+            ::Tag const& nameTag = nameIt->second.get();
+            if (nameTag.getId() == ::Tag::Type::String) {
+                std::string const& name = static_cast<::StringTag const&>(nameTag);
+                type.assign(name.data(), name.size());
+            }
+        }
+        auto const statesIt = tags.find(std::string{"states"});
+        if (statesIt != tags.end()) {
+            ::Tag const& statesTag = statesIt->second.get();
+            if (statesTag.getId() == ::Tag::Type::Compound) {
+                statesJson = hs_statesJson(static_cast<::CompoundTag const&>(statesTag));
+            }
+        }
+    } catch (...) {
+    }
+}
+
+std::string hs_itemTypeName(::ItemStackBase const& stack)
+{
+    using GetItemFn = ::Item const* (*)(::ItemStackBase const*);
+    auto const getItem = hs_at<GetItemFn>(hs_itemStackGetItemRva);
+    if (getItem == nullptr) {
+        return {};
+    }
+    ::Item const* item = nullptr;
+    try {
+        item = getItem(&stack);
+    } catch (...) {
+        return {};
+    }
+    if (item == nullptr) {
+        return {};
+    }
+    auto const base = hosihikari::inline_hook::module_base();
+    if (base == 0) {
+        return {};
+    }
+    alignas(std::string) unsigned char storage[sizeof(std::string)]{};
+#if defined(_WIN32)
+    // MSVC: a member returning a class by value takes `this` in RCX and the return storage in RDX.
+    using GetNameFn = void (*)(::Item const*, std::string*);
+    auto const fn = reinterpret_cast<GetNameFn>(base + hs_itemSerializedNameRva);
+    fn(item, reinterpret_cast<std::string*>(storage));
+#else
+    using GetNameFn = void (*)(std::string*, ::Item const*);
+    auto const fn = reinterpret_cast<GetNameFn>(base + hs_itemSerializedNameRva);
+    fn(reinterpret_cast<std::string*>(storage), item);
+#endif
+    auto* const value = reinterpret_cast<std::string*>(storage);
+    std::string result{value->data(), value->size()};
+    using DestroyFn = void (*)(std::string*);
+    reinterpret_cast<DestroyFn>(base + hs_stringDtorRva)(value);
+    return result;
+}
+
+::Block const* hs_itemBlock(::ItemStackBase const& stack)
+{
+    using Fn = ::Block const* (*)(::ItemStackBase const*);
+    auto const fn = hs_at<Fn>(hs_itemStackGetBlockRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return fn(&stack);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+// ItemActor keeps its item stack right after the Actor subobject; the carrier header carries the
+// layout, so expose the protected member through a derived accessor.
+struct hs_itemActorAccess : ::ItemActor {
+    static ::ItemStack const& stackOf(::ItemActor const& actor)
+    {
+        return static_cast<hs_itemActorAccess const&>(actor).mItem;
+    }
+};
+
+std::string hs_damageCauseName(::ActorDamageCause cause)
+{
+    switch (cause) {
+    case ::ActorDamageCause::None:
+        return "none";
+    case ::ActorDamageCause::Override:
+        return "override";
+    case ::ActorDamageCause::Contact:
+        return "contact";
+    case ::ActorDamageCause::EntityAttack:
+        return "entity_attack";
+    case ::ActorDamageCause::Projectile:
+        return "projectile";
+    case ::ActorDamageCause::Suffocation:
+        return "suffocation";
+    case ::ActorDamageCause::Fall:
+        return "fall";
+    case ::ActorDamageCause::Fire:
+        return "fire";
+    case ::ActorDamageCause::FireTick:
+        return "fire_tick";
+    case ::ActorDamageCause::Lava:
+        return "lava";
+    case ::ActorDamageCause::Drowning:
+        return "drowning";
+    case ::ActorDamageCause::BlockExplosion:
+        return "block_explosion";
+    case ::ActorDamageCause::EntityExplosion:
+        return "entity_explosion";
+    case ::ActorDamageCause::Void:
+        return "void";
+    case ::ActorDamageCause::SelfDestruct:
+        return "self_destruct";
+    case ::ActorDamageCause::Magic:
+        return "magic";
+    case ::ActorDamageCause::Wither:
+        return "wither";
+    case ::ActorDamageCause::Starve:
+        return "starve";
+    case ::ActorDamageCause::Anvil:
+        return "anvil";
+    case ::ActorDamageCause::Thorns:
+        return "thorns";
+    case ::ActorDamageCause::FallingBlock:
+        return "falling_block";
+    case ::ActorDamageCause::Piston:
+        return "piston";
+    case ::ActorDamageCause::FlyIntoWall:
+        return "fly_into_wall";
+    case ::ActorDamageCause::Magma:
+        return "magma";
+    case ::ActorDamageCause::Fireworks:
+        return "fireworks";
+    case ::ActorDamageCause::Lightning:
+        return "lightning";
+    case ::ActorDamageCause::Charging:
+        return "charging";
+    case ::ActorDamageCause::Temperature:
+        return "temperature";
+    case ::ActorDamageCause::Freezing:
+        return "freezing";
+    case ::ActorDamageCause::Stalactite:
+        return "stalactite";
+    case ::ActorDamageCause::Stalagmite:
+        return "stalagmite";
+    case ::ActorDamageCause::RamAttack:
+        return "ram_attack";
+    case ::ActorDamageCause::SonicBoom:
+        return "sonic_boom";
+    case ::ActorDamageCause::Campfire:
+        return "campfire";
+    case ::ActorDamageCause::SoulCampfire:
+        return "soul_campfire";
+    case ::ActorDamageCause::All:
+        return "all";
+    default:
+        return {};
+    }
 }
 
 // ---------------------------------------------------------------------------- player helpers
@@ -229,6 +780,7 @@ std::string hs_playerXuid(void* player)
 struct hs_joinRecord {
     alignas(::NetworkIdentifier) unsigned char identifier[sizeof(::NetworkIdentifier)];
     void*       player;
+    std::int64_t uniqueId;
     std::string name;
     std::string xuid;
 };
@@ -258,6 +810,98 @@ bool hs_sameIdentifier(::NetworkIdentifier const& left, ::NetworkIdentifier cons
     }
 }
 
+std::int64_t hs_actorUniqueId(void const* actor)
+{
+    if (actor == nullptr) {
+        return 0;
+    }
+    using Fn = ::ActorUniqueID const& (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorUniqueIdRva);
+    if (fn == nullptr) {
+        return 0;
+    }
+    try {
+        return fn(actor).id;
+    } catch (...) {
+        return 0;
+    }
+}
+
+bool hs_findJoinedByUniqueId(std::int64_t id, void*& player, std::string& name, std::string& xuid)
+{
+    if (id == 0) {
+        return false;
+    }
+    std::lock_guard lock{g_joinMutex};
+    for (auto const& record : g_joined) {
+        if (record.uniqueId == id && record.player != nullptr) {
+            player = record.player;
+            name   = record.name;
+            xuid   = record.xuid;
+            return true;
+        }
+    }
+    return false;
+}
+
+struct hs_deathFields {
+    void*        killer{nullptr};
+    std::string  killerName;
+    std::string  killerXuid;
+    std::string  world;
+    std::string  entityType;
+    std::string  damageType;
+    std::int32_t x{0};
+    std::int32_t y{0};
+    std::int32_t z{0};
+};
+
+void hs_readDeathFields(void* actor, ::ActorDamageSource const& source, hs_deathFields& fields)
+{
+    fields.world      = hs_worldName(actor);
+    fields.entityType = hs_actorTypeName(actor);
+    hs_actorBlockPos(actor, fields.x, fields.y, fields.z);
+    fields.damageType = hs_damageCauseName(source.mCause);
+    try {
+        // Prefer the attributed actor (a projectile's shooter) and fall back to the direct
+        // damaging actor, matching the other carriers' DamageSource.Actor / DamagingActor order.
+        auto const attributed = source.getEntityUniqueID();
+        if (!hs_findJoinedByUniqueId(attributed.id, fields.killer, fields.killerName, fields.killerXuid)) {
+            auto const direct = source.getDamagingEntityUniqueID();
+            hs_findJoinedByUniqueId(direct.id, fields.killer, fields.killerName, fields.killerXuid);
+        }
+    } catch (...) {
+        fields.killer = nullptr;
+        fields.killerName.clear();
+        fields.killerXuid.clear();
+    }
+}
+
+void hs_fillDeathEvent(
+    HosihikariEvent&      event,
+    void*                 player,
+    std::string const*    identityName,
+    std::string const*    identityXuid,
+    hs_deathFields const& fields
+)
+{
+    event.is_player   = player != nullptr ? 1 : 0;
+    event.world       = hs_view(fields.world);
+    event.x           = fields.x;
+    event.y           = fields.y;
+    event.z           = fields.z;
+    event.entity_type = hs_view(fields.entityType);
+    event.damage_type = hs_view(fields.damageType);
+    event.killer      = fields.killer;
+    if (fields.killer != nullptr) {
+        event.killer_name = hs_view(fields.killerName);
+        event.killer_xuid = hs_view(fields.killerXuid);
+    }
+    if (identityName != nullptr) {
+        hs_setIdentity(event, *identityName, identityXuid != nullptr ? *identityXuid : std::string{});
+    }
+}
+
 // ---------------------------------------------------------------------------- hook trampolines
 
 using hs_joinFn = void (*)(void*, ::NetworkIdentifier const&, ::SetLocalPlayerAsInitializedPacket const&);
@@ -270,13 +914,43 @@ using hs_leaveFn = void (*)(
     std::string const&
 );
 using hs_chatFn = void (*)(void*, ::NetworkIdentifier const&, ::TextPacket const&);
+using hs_authInputFn = void (*)(void*, ::NetworkIdentifier const&, ::PlayerAuthInputPacket const&);
+using hs_playerWillDestroyFn = ::Block const* (*)(::Block const*, ::Player&, ::BlockPos const&);
+using hs_checkBlockPermissionsFn =
+    bool (*)(::BlockSource*, ::Actor&, ::BlockPos const&, uchar, ::ItemStackBase const&, bool);
+using hs_useItemOnFn =
+    ::InteractionResult (*)(::GameMode*, ::ItemStack&, ::BlockPos const&, uchar, ::Vec3 const&, ::Block const*);
+using hs_startDestroyBlockFn = bool (*)(::GameMode*, ::BlockPos const&, uchar, bool&);
+using hs_baseUseItemFn = bool (*)(::GameMode*, ::ItemStack&);
+using hs_executeCommandFn = ::MCRESULT (*)(::MinecraftCommands const*, ::CommandContext&, bool);
+using hs_dieFn = void (*)(void*, ::ActorDamageSource const&);
+using hs_dropFn = bool (*)(::Player*, ::ItemStack const&, bool);
+using hs_takeFn = bool (*)(::Player*, ::Actor&, int, int);
 
 // The trampoline slot is a bridge stub pointing at the rest of the chain; stubs live for the
 // process, so the pointer is never cleared on detach (a detour already in flight may still use
 // it).
-std::atomic<hs_joinFn>  g_joinOriginal{nullptr};
-std::atomic<hs_leaveFn> g_leaveOriginal{nullptr};
-std::atomic<hs_chatFn>  g_chatOriginal{nullptr};
+std::atomic<hs_joinFn>                g_joinOriginal{nullptr};
+std::atomic<hs_leaveFn>               g_leaveOriginal{nullptr};
+std::atomic<hs_chatFn>                g_chatOriginal{nullptr};
+std::atomic<hs_authInputFn>           g_authInputOriginal{nullptr};
+std::atomic<hs_playerWillDestroyFn>   g_playerWillDestroyOriginal{nullptr};
+std::atomic<hs_checkBlockPermissionsFn> g_checkBlockPermissionsOriginal{nullptr};
+std::atomic<hs_useItemOnFn>           g_useItemOnOriginal{nullptr};
+std::atomic<hs_useItemOnFn>           g_survivalUseItemOnOriginal{nullptr};
+std::atomic<hs_startDestroyBlockFn>   g_startDestroyOriginal{nullptr};
+std::atomic<hs_startDestroyBlockFn>   g_survivalStartDestroyOriginal{nullptr};
+std::atomic<hs_baseUseItemFn>         g_baseUseItemOriginal{nullptr};
+std::atomic<hs_executeCommandFn>      g_executeCommandOriginal{nullptr};
+std::atomic<hs_dieFn>                 g_mobDieOriginal{nullptr};
+std::atomic<hs_dieFn>                 g_playerDieOriginal{nullptr};
+std::atomic<hs_dropFn>                g_dropOriginal{nullptr};
+std::atomic<hs_takeFn>                g_takeOriginal{nullptr};
+
+// Depth guards deduplicate the base/override pair (game mode and survival mode both expose
+// virtual entry points; the override may forward into the base).
+thread_local int g_useItemOnDepth    = 0;
+thread_local int g_startDestroyDepth = 0;
 
 // Swaps the packet message for the rewritten text for the duration of the synchronous vanilla
 // handler, then swaps the original back.
@@ -292,6 +966,20 @@ public:
     hs_messageScope(hs_messageScope const&)            = delete;
     hs_messageScope& operator=(hs_messageScope const&) = delete;
     ~hs_messageScope() { std::swap(packet.mMessage, original); }
+};
+
+class hs_commandScope {
+    ::CommandContext& context;
+    std::string       original;
+
+public:
+    hs_commandScope(::CommandContext& target, std::string replacement)
+        : context(target), original(std::move(replacement)) {
+        std::swap(context.mCommand, original);
+    }
+    hs_commandScope(hs_commandScope const&)            = delete;
+    hs_commandScope& operator=(hs_commandScope const&) = delete;
+    ~hs_commandScope() { std::swap(context.mCommand, original); }
 };
 
 void hs_joinDetour(
@@ -326,13 +1014,15 @@ void hs_joinDetour(
             }
             hs_joinRecord record;
             std::memcpy(record.identifier, &source, sizeof(::NetworkIdentifier));
-            record.player = player;
-            record.name   = name;
-            record.xuid   = xuid;
+            record.player   = player;
+            record.uniqueId = hs_actorUniqueId(player);
+            record.name     = name;
+            record.xuid     = xuid;
             g_joined.push_back(std::move(record));
         }
         HosihikariEvent event{};
-        hs_fill(event, hs_event_join, player, name, xuid, nullptr, nullptr, 0);
+        hs_begin(event, hs_event_join, player);
+        hs_setIdentity(event, name, xuid);
         hs_invoke(ticket.callback, ticket.user_data, event);
     } catch (...) {
     }
@@ -350,7 +1040,7 @@ void hs_leaveDetour(
     auto const original = g_leaveOriginal.load(std::memory_order_acquire);
     try {
         bool found = false;
-        hs_joinRecord record;
+        hs_joinRecord record{};
         {
             std::lock_guard lock{g_joinMutex};
             for (auto it = g_joined.begin(); it != g_joined.end(); ++it) {
@@ -367,7 +1057,8 @@ void hs_leaveDetour(
                 // The player is still alive at onDisconnect entry; the cached identity stays
                 // valid even if the player pointer were about to be cleared.
                 HosihikariEvent event{};
-                hs_fill(event, hs_event_leave, record.player, record.name, record.xuid, nullptr, nullptr, 0);
+                hs_begin(event, hs_event_leave, record.player);
+                hs_setIdentity(event, record.name, record.xuid);
                 hs_invoke(ticket.callback, ticket.user_data, event);
             }
         }
@@ -408,7 +1099,10 @@ void hs_chatDetour(void* self, ::NetworkIdentifier const& source, ::TextPacket c
         std::string const& message = const_cast<::TextPacket&>(packet).mMessage;
         std::array<char, hs_rewriteCapacity> rewrite{};
         HosihikariEvent event{};
-        hs_fill(event, hs_event_chat, player, name, xuid, &message, rewrite.data(), rewrite.size());
+        hs_begin(event, hs_event_chat, player);
+        hs_setIdentity(event, name, xuid);
+        hs_setMessage(event, &message);
+        hs_setRewrite(event, rewrite.data(), rewrite.size());
         hs_invoke(ticket.callback, ticket.user_data, event);
 
         if (event.action == hs_event_cancel) {
@@ -433,12 +1127,684 @@ void hs_chatDetour(void* self, ::NetworkIdentifier const& source, ::TextPacket c
     }
 }
 
+// ---------------------------------------------------------------------------- block events
+
+::Block const* hs_playerWillDestroyDetour(::Block const* self, ::Player& player, ::BlockPos const& pos)
+{
+    auto const original = g_playerWillDestroyOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return nullptr;
+    }
+    bool cancelled = false;
+    try {
+        if (auto ticket = hs_admit()) {
+            std::string const name  = hs_playerName(&player);
+            std::string const xuid  = hs_playerXuid(&player);
+            std::string       world = hs_worldName(&player);
+            std::string       type;
+            std::string       states;
+            if (self != nullptr) {
+                hs_readBlockInfo(*self, type, states);
+            } else {
+                states = hs_emptyStates;
+            }
+            HosihikariEvent event{};
+            hs_begin(event, hs_event_block_break, &player);
+            hs_setIdentity(event, name, xuid);
+            event.world        = hs_view(world);
+            event.x            = pos.x;
+            event.y            = pos.y;
+            event.z            = pos.z;
+            event.block_type   = hs_view(type);
+            event.block_states = hs_view(states);
+            hs_invoke(ticket.callback, ticket.user_data, event);
+            cancelled = event.action == hs_event_cancel;
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return nullptr;
+    }
+    return original(self, player, pos);
+}
+
+bool hs_checkBlockPermissionsDetour(
+    ::BlockSource*          self,
+    ::Actor&                actor,
+    ::BlockPos const&       pos,
+    uchar                   face,
+    ::ItemStackBase const&  item,
+    bool                    genParticle
+)
+{
+    auto const original = g_checkBlockPermissionsOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return false;
+    }
+    bool cancelled = false;
+    try {
+        // Placement is reached through GameMode::useItemOn; the depth guard keeps stray permission
+        // checks from surfacing as placements.
+        if (g_useItemOnDepth > 0 && hs_isPlayer(&actor)) {
+            if (auto ticket = hs_admit()) {
+                auto* const       player = static_cast<::Player*>(&actor);
+                std::string const name   = hs_playerName(player);
+                std::string const xuid   = hs_playerXuid(player);
+                std::string       world  = hs_worldName(&actor);
+                std::string       type;
+                std::string       states;
+                if (auto const* const placed = hs_itemBlock(item); placed != nullptr) {
+                    hs_readBlockInfo(*placed, type, states);
+                } else {
+                    states = hs_emptyStates;
+                    type   = hs_itemTypeName(item);
+                }
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_block_place, player);
+                hs_setIdentity(event, name, xuid);
+                event.world        = hs_view(world);
+                event.x            = pos.x;
+                event.y            = pos.y;
+                event.z            = pos.z;
+                event.block_type   = hs_view(type);
+                event.block_states = hs_view(states);
+                hs_invoke(ticket.callback, ticket.user_data, event);
+                cancelled = event.action == hs_event_cancel;
+            }
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return false;
+    }
+    return original(self, actor, pos, face, item, genParticle);
+}
+
+// ---------------------------------------------------------------------------- interaction events
+
+::InteractionResult hs_runUseItemOn(
+    ::GameMode*        self,
+    ::ItemStack&       item,
+    ::BlockPos const&  at,
+    uchar              face,
+    ::Vec3 const&      hit,
+    ::Block const*     targetBlock,
+    hs_useItemOnFn     original
+)
+{
+    if (original == nullptr) {
+        return ::InteractionResult{::InteractionResult::Result::Fail};
+    }
+    bool const owner = g_useItemOnDepth == 0;
+    hs_depthGuard depth{g_useItemOnDepth};
+    bool cancelled = false;
+    try {
+        if (owner) {
+            if (auto* const player = ll::memory::dAccess<::Player*>(self, 0x8); player != nullptr) {
+                if (auto ticket = hs_admit()) {
+                    std::string const name     = hs_playerName(player);
+                    std::string const xuid     = hs_playerXuid(player);
+                    std::string const world    = hs_worldName(player);
+                    ::Block const*    block    = targetBlock;
+                    if (block == nullptr || hs_blockIsAir(*block)) {
+                        if (auto* const source = hs_blockSourceFor(player); source != nullptr) {
+                            if (auto const* const atBlock = hs_blockAt(source, at);
+                                atBlock != nullptr && !hs_blockIsAir(*atBlock)) {
+                                block = atBlock;
+                            }
+                        }
+                    }
+                    bool const  hasBlock = block != nullptr && !hs_blockIsAir(*block);
+                    std::string type;
+                    std::string states;
+                    if (hasBlock) {
+                        hs_readBlockInfo(*block, type, states);
+                    } else {
+                        states = hs_emptyStates;
+                    }
+                    HosihikariEvent event{};
+                    hs_begin(event, hs_event_player_interact, player);
+                    hs_setIdentity(event, name, xuid);
+                    event.world           = hs_view(world);
+                    event.has_block       = hasBlock ? 1 : 0;
+                    event.interact_action = hs_interact_right_click_block;
+                    event.block_states    = hs_view(states);
+                    if (hasBlock) {
+                        event.x          = at.x;
+                        event.y          = at.y;
+                        event.z          = at.z;
+                        event.block_type = hs_view(type);
+                    }
+                    hs_invoke(ticket.callback, ticket.user_data, event);
+                    cancelled = event.action == hs_event_cancel;
+                }
+            }
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return ::InteractionResult{::InteractionResult::Result::Fail};
+    }
+    return original(self, item, at, face, hit, targetBlock);
+}
+
+::InteractionResult hs_useItemOnDetour(
+    ::GameMode*        self,
+    ::ItemStack&       item,
+    ::BlockPos const&  at,
+    uchar              face,
+    ::Vec3 const&      hit,
+    ::Block const*     targetBlock
+)
+{
+    return hs_runUseItemOn(
+        self,
+        item,
+        at,
+        face,
+        hit,
+        targetBlock,
+        g_useItemOnOriginal.load(std::memory_order_acquire)
+    );
+}
+
+::InteractionResult hs_survivalUseItemOnDetour(
+    ::GameMode*        self,
+    ::ItemStack&       item,
+    ::BlockPos const&  at,
+    uchar              face,
+    ::Vec3 const&      hit,
+    ::Block const*     targetBlock
+)
+{
+    return hs_runUseItemOn(
+        self,
+        item,
+        at,
+        face,
+        hit,
+        targetBlock,
+        g_survivalUseItemOnOriginal.load(std::memory_order_acquire)
+    );
+}
+
+bool hs_runStartDestroyBlock(
+    ::GameMode*             self,
+    ::BlockPos const&       pos,
+    uchar                   face,
+    bool&                   hasDestroyedBlock,
+    hs_startDestroyBlockFn original
+)
+{
+    if (original == nullptr) {
+        return false;
+    }
+    bool const owner = g_startDestroyDepth == 0;
+    hs_depthGuard depth{g_startDestroyDepth};
+    bool cancelled = false;
+    try {
+        if (owner) {
+            if (auto* const player = ll::memory::dAccess<::Player*>(self, 0x8); player != nullptr) {
+                if (auto ticket = hs_admit()) {
+                    std::string const name  = hs_playerName(player);
+                    std::string const xuid  = hs_playerXuid(player);
+                    std::string const world = hs_worldName(player);
+                    ::Block const*    block = nullptr;
+                    if (auto* const source = hs_blockSourceFor(player); source != nullptr) {
+                        block = hs_blockAt(source, pos);
+                    }
+                    bool const  hasBlock = block != nullptr && !hs_blockIsAir(*block);
+                    std::string type;
+                    std::string states;
+                    if (hasBlock) {
+                        hs_readBlockInfo(*block, type, states);
+                    } else {
+                        states = hs_emptyStates;
+                    }
+                    HosihikariEvent event{};
+                    hs_begin(event, hs_event_player_interact, player);
+                    hs_setIdentity(event, name, xuid);
+                    event.world           = hs_view(world);
+                    event.has_block       = hasBlock ? 1 : 0;
+                    event.interact_action = hs_interact_left_click_block;
+                    event.block_states    = hs_view(states);
+                    if (hasBlock) {
+                        event.x          = pos.x;
+                        event.y          = pos.y;
+                        event.z          = pos.z;
+                        event.block_type = hs_view(type);
+                    }
+                    hs_invoke(ticket.callback, ticket.user_data, event);
+                    cancelled = event.action == hs_event_cancel;
+                }
+            }
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return false;
+    }
+    return original(self, pos, face, hasDestroyedBlock);
+}
+
+bool hs_startDestroyBlockDetour(::GameMode* self, ::BlockPos const& pos, uchar face, bool& hasDestroyedBlock)
+{
+    return hs_runStartDestroyBlock(
+        self,
+        pos,
+        face,
+        hasDestroyedBlock,
+        g_startDestroyOriginal.load(std::memory_order_acquire)
+    );
+}
+
+bool hs_survivalStartDestroyBlockDetour(
+    ::GameMode*       self,
+    ::BlockPos const& pos,
+    uchar             face,
+    bool&             hasDestroyedBlock
+)
+{
+    return hs_runStartDestroyBlock(
+        self,
+        pos,
+        face,
+        hasDestroyedBlock,
+        g_survivalStartDestroyOriginal.load(std::memory_order_acquire)
+    );
+}
+
+bool hs_baseUseItemDetour(::GameMode* self, ::ItemStack& item)
+{
+    auto const original = g_baseUseItemOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return false;
+    }
+    bool cancelled = false;
+    try {
+        // Inside a block interaction the click is already reported as RightClickBlock.
+        if (g_useItemOnDepth == 0) {
+            if (auto* const player = ll::memory::dAccess<::Player*>(self, 0x8); player != nullptr) {
+                if (auto ticket = hs_admit()) {
+                    std::string const name  = hs_playerName(player);
+                    std::string const xuid  = hs_playerXuid(player);
+                    std::string const world = hs_worldName(player);
+                    HosihikariEvent event{};
+                    hs_begin(event, hs_event_player_interact, player);
+                    hs_setIdentity(event, name, xuid);
+                    event.world           = hs_view(world);
+                    event.has_block       = 0;
+                    event.interact_action = hs_interact_right_click_air;
+                    event.block_states    = hs_emptyStatesView();
+                    hs_invoke(ticket.callback, ticket.user_data, event);
+                    cancelled = event.action == hs_event_cancel;
+                }
+            }
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return false;
+    }
+    return original(self, item);
+}
+
+void hs_authInputDetour(void* self, ::NetworkIdentifier const& source, ::PlayerAuthInputPacket const& packet)
+{
+    auto const original = g_authInputOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    bool forwarded = false;
+    auto forward = [&]() {
+        forwarded = true;
+        original(self, source, packet);
+    };
+    try {
+        using GetInputFn = bool (*)(::PlayerAuthInputPacket const*, ::PlayerAuthInputPacket::InputData);
+        auto const getInput = hs_at<GetInputFn>(hs_authInputGetInputRva);
+        if (getInput == nullptr
+            || !getInput(&packet, ::PlayerAuthInputPacket::InputData::MissedSwing)) {
+            forward();
+            return;
+        }
+        if (auto ticket = hs_admit()) {
+            auto* const player = hs_playerFor(self, source, packet.mClientSubId);
+            if (player != nullptr) {
+                std::string const name  = hs_playerName(player);
+                std::string const xuid  = hs_playerXuid(player);
+                std::string const world = hs_worldName(player);
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_player_interact, player);
+                hs_setIdentity(event, name, xuid);
+                event.world           = hs_view(world);
+                event.has_block       = 0;
+                event.interact_action = hs_interact_left_click_air;
+                event.block_states    = hs_emptyStatesView();
+                hs_invoke(ticket.callback, ticket.user_data, event);
+                if (event.action == hs_event_cancel) {
+                    auto& mutablePacket = const_cast<::PlayerAuthInputPacket&>(packet);
+                    static_assert(sizeof(mutablePacket.mInputData) == sizeof(std::uint64_t));
+                    auto* const bits = reinterpret_cast<std::uint64_t*>(&mutablePacket.mInputData);
+                    *bits &= ~(std::uint64_t{1}
+                               << static_cast<unsigned>(::PlayerAuthInputPacket::InputData::MissedSwing));
+                }
+            }
+        }
+        forward();
+    } catch (...) {
+        if (!forwarded) {
+            try {
+                forward();
+            } catch (...) {
+            }
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------- command event
+
+::MCRESULT hs_executeCommandDetour(::MinecraftCommands const* self, ::CommandContext& context, bool suppressOutput)
+{
+    auto const  original  = g_executeCommandOriginal.load(std::memory_order_acquire);
+    auto const  cancelled = ::MCRESULT{false, ::MCCATEGORY::Minecraft, 7};
+    if (original == nullptr) {
+        return cancelled;
+    }
+    bool forwarded = false;
+    auto forward = [&]() {
+        forwarded = true;
+        return original(self, context, suppressOutput);
+    };
+    try {
+        ::CommandOrigin* origin = context.mOrigin.get();
+        if (origin == nullptr || origin->getOriginType() != ::CommandOriginType::Player) {
+            return forward();
+        }
+        ::Actor* entity = origin->getEntity();
+        if (entity == nullptr || !hs_isPlayer(entity)) {
+            return forward();
+        }
+        auto* const player = static_cast<::Player*>(entity);
+        if (auto ticket = hs_admit()) {
+            std::string const name = hs_playerName(player);
+            std::string const xuid = hs_playerXuid(player);
+            std::string const sent = context.mCommand;
+            std::array<char, hs_rewriteCapacity> rewrite{};
+            HosihikariEvent event{};
+            hs_begin(event, hs_event_player_command, player);
+            hs_setIdentity(event, name, xuid);
+            event.command = hs_view(sent);
+            hs_setRewrite(event, rewrite.data(), rewrite.size());
+            hs_invoke(ticket.callback, ticket.user_data, event);
+            if (event.action == hs_event_cancel) {
+                return cancelled;
+            }
+            if (event.action == hs_event_rewrite && event.rewrite_size > 0 && event.rewrite_size <= rewrite.size()) {
+                std::string replacement{rewrite.data(), event.rewrite_size};
+                hs_commandScope scope(context, std::move(replacement));
+                return forward();
+            }
+        }
+        return forward();
+    } catch (...) {
+        if (!forwarded) {
+            try {
+                return forward();
+            } catch (...) {
+                return cancelled;
+            }
+        }
+        return cancelled;
+    }
+}
+
+// ---------------------------------------------------------------------------- death events
+
+void hs_mobDieDetour(void* self, ::ActorDamageSource const& source)
+{
+    auto const original = g_mobDieOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    try {
+        // Player deaths are published from Player::die; a Mob::$die call on a player is skipped.
+        if (!hs_isPlayer(self)) {
+            if (auto ticket = hs_admit()) {
+                hs_deathFields fields;
+                hs_readDeathFields(self, source, fields);
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_entity_death, nullptr);
+                hs_fillDeathEvent(event, nullptr, nullptr, nullptr, fields);
+                hs_invoke(ticket.callback, ticket.user_data, event);
+            }
+        }
+    } catch (...) {
+    }
+    original(self, source);
+}
+
+void hs_playerDieDetour(void* self, ::ActorDamageSource const& source)
+{
+    auto const original = g_playerDieOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    try {
+        if (auto ticket = hs_admit()) {
+            auto* const       player = static_cast<::Player*>(self);
+            std::string const name   = hs_playerName(player);
+            std::string const xuid   = hs_playerXuid(player);
+            hs_deathFields    fields;
+            hs_readDeathFields(self, source, fields);
+            if (fields.entityType.empty()) {
+                fields.entityType = "minecraft:player";
+            }
+            HosihikariEvent event{};
+            hs_begin(event, hs_event_entity_death, player);
+            hs_fillDeathEvent(event, player, &name, &xuid, fields);
+            hs_invoke(ticket.callback, ticket.user_data, event);
+        }
+    } catch (...) {
+    }
+    original(self, source);
+}
+
+// ---------------------------------------------------------------------------- item events
+
+bool hs_dropDetour(::Player* self, ::ItemStack const& item, bool randomize)
+{
+    auto const original = g_dropOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return false;
+    }
+    bool cancelled = false;
+    try {
+        if (auto ticket = hs_admit()) {
+            std::string const name     = hs_playerName(self);
+            std::string const xuid     = hs_playerXuid(self);
+            std::string const world    = hs_worldName(self);
+            std::string const itemType = hs_itemTypeName(item);
+            std::int32_t      x        = 0;
+            std::int32_t      y        = 0;
+            std::int32_t      z        = 0;
+            hs_actorBlockPos(self, x, y, z);
+            HosihikariEvent event{};
+            hs_begin(event, hs_event_player_drop_item, self);
+            hs_setIdentity(event, name, xuid);
+            event.world     = hs_view(world);
+            event.x         = x;
+            event.y         = y;
+            event.z         = z;
+            event.item_type = hs_view(itemType);
+            event.amount    = static_cast<std::int32_t>(item.mCount);
+            hs_invoke(ticket.callback, ticket.user_data, event);
+            cancelled = event.action == hs_event_cancel;
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return false;
+    }
+    return original(self, item, randomize);
+}
+
+bool hs_takeDetour(::Player* self, ::Actor& itemActor, int orgCount, int favoredSlot)
+{
+    auto const original = g_takeOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return false;
+    }
+    bool cancelled = false;
+    try {
+        if (hs_actorTypeName(&itemActor) == "minecraft:item") {
+            if (auto ticket = hs_admit()) {
+                auto const&       stack    = hs_itemActorAccess::stackOf(static_cast<::ItemActor&>(itemActor));
+                std::string const name     = hs_playerName(self);
+                std::string const xuid     = hs_playerXuid(self);
+                std::string const world    = hs_worldName(self);
+                std::string const itemType = hs_itemTypeName(stack);
+                std::int32_t      x        = 0;
+                std::int32_t      y        = 0;
+                std::int32_t      z        = 0;
+                hs_actorBlockPos(self, x, y, z);
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_player_pickup_item, self);
+                hs_setIdentity(event, name, xuid);
+                event.world     = hs_view(world);
+                event.x         = x;
+                event.y         = y;
+                event.z         = z;
+                event.item_type = hs_view(itemType);
+                event.amount    = orgCount > 0 ? orgCount : static_cast<std::int32_t>(stack.mCount);
+                hs_invoke(ticket.callback, ticket.user_data, event);
+                cancelled = event.action == hs_event_cancel;
+            }
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return false;
+    }
+    return original(self, itemActor, orgCount, favoredSlot);
+}
+
 // ---------------------------------------------------------------------------- install state
 
+enum hs_hookIndex : int {
+    hs_hook_join = 0,
+    hs_hook_leave,
+    hs_hook_chat,
+    hs_hook_authInput,
+    hs_hook_playerWillDestroy,
+    hs_hook_checkBlockPermissions,
+    hs_hook_useItemOn,
+    hs_hook_survivalUseItemOn,
+    hs_hook_startDestroyBlock,
+    hs_hook_survivalStartDestroyBlock,
+    hs_hook_baseUseItem,
+    hs_hook_executeCommand,
+    hs_hook_mobDie,
+    hs_hook_playerDie,
+    hs_hook_playerDrop,
+    hs_hook_playerTake,
+    hs_hook_count
+};
+
+struct hs_hookTarget {
+    std::uintptr_t rva;
+    void*          detour;
+};
+
+hs_hookTarget const g_hookTargets[hs_hook_count] = {
+    {hs_joinRva, reinterpret_cast<void*>(&hs_joinDetour)},
+    {hs_leaveRva, reinterpret_cast<void*>(&hs_leaveDetour)},
+    {hs_chatRva, reinterpret_cast<void*>(&hs_chatDetour)},
+    {hs_authInputRva, reinterpret_cast<void*>(&hs_authInputDetour)},
+    {hs_playerWillDestroyRva, reinterpret_cast<void*>(&hs_playerWillDestroyDetour)},
+    {hs_checkBlockPermissionsRva, reinterpret_cast<void*>(&hs_checkBlockPermissionsDetour)},
+    {hs_useItemOnRva, reinterpret_cast<void*>(&hs_useItemOnDetour)},
+    {hs_survivalUseItemOnRva, reinterpret_cast<void*>(&hs_survivalUseItemOnDetour)},
+    {hs_startDestroyBlockRva, reinterpret_cast<void*>(&hs_startDestroyBlockDetour)},
+    {hs_survivalStartDestroyBlockRva, reinterpret_cast<void*>(&hs_survivalStartDestroyBlockDetour)},
+    {hs_baseUseItemRva, reinterpret_cast<void*>(&hs_baseUseItemDetour)},
+    {hs_executeCommandRva, reinterpret_cast<void*>(&hs_executeCommandDetour)},
+    {hs_mobDieRva, reinterpret_cast<void*>(&hs_mobDieDetour)},
+    {hs_playerDieRva, reinterpret_cast<void*>(&hs_playerDieDetour)},
+    {hs_playerDropRva, reinterpret_cast<void*>(&hs_dropDetour)},
+    {hs_playerTakeRva, reinterpret_cast<void*>(&hs_takeDetour)},
+};
+
 std::mutex g_installMutex;
-void*      g_joinHandle  = nullptr;
-void*      g_leaveHandle = nullptr;
-void*      g_chatHandle  = nullptr;
+void*      g_hookHandles[hs_hook_count] = {};
+
+void hs_storeOriginal(int index, void* original)
+{
+    switch (index) {
+    case hs_hook_join:
+        g_joinOriginal.store(reinterpret_cast<hs_joinFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_leave:
+        g_leaveOriginal.store(reinterpret_cast<hs_leaveFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_chat:
+        g_chatOriginal.store(reinterpret_cast<hs_chatFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_authInput:
+        g_authInputOriginal.store(reinterpret_cast<hs_authInputFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_playerWillDestroy:
+        g_playerWillDestroyOriginal.store(
+            reinterpret_cast<hs_playerWillDestroyFn>(original),
+            std::memory_order_release
+        );
+        break;
+    case hs_hook_checkBlockPermissions:
+        g_checkBlockPermissionsOriginal.store(
+            reinterpret_cast<hs_checkBlockPermissionsFn>(original),
+            std::memory_order_release
+        );
+        break;
+    case hs_hook_useItemOn:
+        g_useItemOnOriginal.store(reinterpret_cast<hs_useItemOnFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_survivalUseItemOn:
+        g_survivalUseItemOnOriginal.store(reinterpret_cast<hs_useItemOnFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_startDestroyBlock:
+        g_startDestroyOriginal.store(
+            reinterpret_cast<hs_startDestroyBlockFn>(original),
+            std::memory_order_release
+        );
+        break;
+    case hs_hook_survivalStartDestroyBlock:
+        g_survivalStartDestroyOriginal.store(
+            reinterpret_cast<hs_startDestroyBlockFn>(original),
+            std::memory_order_release
+        );
+        break;
+    case hs_hook_baseUseItem:
+        g_baseUseItemOriginal.store(reinterpret_cast<hs_baseUseItemFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_executeCommand:
+        g_executeCommandOriginal.store(reinterpret_cast<hs_executeCommandFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_mobDie:
+        g_mobDieOriginal.store(reinterpret_cast<hs_dieFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_playerDie:
+        g_playerDieOriginal.store(reinterpret_cast<hs_dieFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_playerDrop:
+        g_dropOriginal.store(reinterpret_cast<hs_dropFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_playerTake:
+        g_takeOriginal.store(reinterpret_cast<hs_takeFn>(original), std::memory_order_release);
+        break;
+    default:
+        break;
+    }
+}
 
 }  // namespace
 
@@ -468,74 +1834,42 @@ HOSIHIKARI_SHIM_EXPORT int hosihikari_bedrock_event_attach(void* callback, void*
             return -3;
         }
 
-        void* joinHandle    = nullptr;
-        void* joinOriginal  = nullptr;
-        void* leaveHandle   = nullptr;
-        void* leaveOriginal = nullptr;
-        void* chatHandle    = nullptr;
-        void* chatOriginal  = nullptr;
-        auto rollback = [&]() {
-            if (chatHandle != nullptr) {
-                hosihikari_bedrock_hook_unhook(chatHandle, 0);
-                chatHandle = nullptr;
-            }
-            if (leaveHandle != nullptr) {
-                hosihikari_bedrock_hook_unhook(leaveHandle, 0);
-                leaveHandle = nullptr;
-            }
-            if (joinHandle != nullptr) {
-                hosihikari_bedrock_hook_unhook(joinHandle, 0);
-                joinHandle = nullptr;
+        auto rollback = [&](int count) {
+            for (int index = 0; index < count; ++index) {
+                if (g_hookHandles[index] != nullptr) {
+                    hosihikari_bedrock_hook_unhook(g_hookHandles[index], 0);
+                    g_hookHandles[index] = nullptr;
+                }
             }
         };
 
-        if (hosihikari_bedrock_hook_prepare(
-                reinterpret_cast<void*>(base + hs_joinRva),
-                reinterpret_cast<void*>(&hs_joinDetour),
-                0,
-                1,
-                &joinHandle,
-                &joinOriginal
-            )
-            != 0) {
-            return -4;
-        }
-        if (hosihikari_bedrock_hook_prepare(
-                reinterpret_cast<void*>(base + hs_leaveRva),
-                reinterpret_cast<void*>(&hs_leaveDetour),
-                0,
-                1,
-                &leaveHandle,
-                &leaveOriginal
-            )
-            != 0) {
-            rollback();
-            return -4;
-        }
-        if (hosihikari_bedrock_hook_prepare(
-                reinterpret_cast<void*>(base + hs_chatRva),
-                reinterpret_cast<void*>(&hs_chatDetour),
-                0,
-                1,
-                &chatHandle,
-                &chatOriginal
-            )
-            != 0) {
-            rollback();
-            return -4;
+        void* originals[hs_hook_count] = {};
+        for (int index = 0; index < hs_hook_count; ++index) {
+            if (hosihikari_bedrock_hook_prepare(
+                    reinterpret_cast<void*>(base + g_hookTargets[index].rva),
+                    g_hookTargets[index].detour,
+                    0,
+                    1,
+                    &g_hookHandles[index],
+                    &originals[index]
+                )
+                != 0) {
+                rollback(index);
+                return -4;
+            }
         }
 
         // The detours may run as soon as their target is patched, so the trampoline slots are
         // published before the first commit.
-        g_joinOriginal.store(reinterpret_cast<hs_joinFn>(joinOriginal), std::memory_order_release);
-        g_leaveOriginal.store(reinterpret_cast<hs_leaveFn>(leaveOriginal), std::memory_order_release);
-        g_chatOriginal.store(reinterpret_cast<hs_chatFn>(chatOriginal), std::memory_order_release);
+        for (int index = 0; index < hs_hook_count; ++index) {
+            hs_storeOriginal(index, originals[index]);
+        }
 
-        if (hosihikari_bedrock_hook_commit(joinHandle) != 0
-            || hosihikari_bedrock_hook_commit(leaveHandle) != 0
-            || hosihikari_bedrock_hook_commit(chatHandle) != 0) {
-            rollback();
-            return -5;
+        for (int index = 0; index < hs_hook_count; ++index) {
+            if (hosihikari_bedrock_hook_commit(g_hookHandles[index]) != 0) {
+                rollback(hs_hook_count);
+                return -5;
+            }
         }
 
         {
@@ -544,9 +1878,6 @@ HOSIHIKARI_SHIM_EXPORT int hosihikari_bedrock_event_attach(void* callback, void*
             g_userData  = user_data;
             g_accepting.store(true, std::memory_order_release);
         }
-        g_joinHandle  = joinHandle;
-        g_leaveHandle = leaveHandle;
-        g_chatHandle  = chatHandle;
         return 0;
     } catch (std::exception const& error) {
         setLastError(error.what());
@@ -569,17 +1900,11 @@ HOSIHIKARI_SHIM_EXPORT void hosihikari_bedrock_event_detach() noexcept
         if (!active) {
             return;
         }
-        if (g_chatHandle != nullptr) {
-            hosihikari_bedrock_hook_unhook(g_chatHandle, 1);
-            g_chatHandle = nullptr;
-        }
-        if (g_leaveHandle != nullptr) {
-            hosihikari_bedrock_hook_unhook(g_leaveHandle, 1);
-            g_leaveHandle = nullptr;
-        }
-        if (g_joinHandle != nullptr) {
-            hosihikari_bedrock_hook_unhook(g_joinHandle, 1);
-            g_joinHandle = nullptr;
+        for (int index = hs_hook_count - 1; index >= 0; --index) {
+            if (g_hookHandles[index] != nullptr) {
+                hosihikari_bedrock_hook_unhook(g_hookHandles[index], 1);
+                g_hookHandles[index] = nullptr;
+            }
         }
         // A detach requested from inside a callback cannot wait for itself; the gate is closed,
         // so no further admission happens and the callback finishes normally.
