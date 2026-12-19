@@ -42,7 +42,7 @@ public sealed unsafe partial class RTPVideoFrameSenderInterface : global::System
 
     public static RTPVideoFrameSenderInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTPVideoFrameSenderInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_117eec22((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_117eec22((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,12 +58,12 @@ public sealed unsafe partial class RTPVideoFrameSenderInterface : global::System
 
     public void SetVideoLayersAllocationAfterTransformation(global::Hosihikari.Binding.Bedrock.Interop.webrtc.VideoLayersAllocation allocation)
     {
-        NativeMethods.TablePtr->C5.hs_method_8f1ad572((void*)__hosihikari_shim_handle, (void*)allocation.Handle);
+        NativeMethods.TablePtr->C6.hs_method_8f1ad572((void*)__hosihikari_shim_handle, (void*)allocation.Handle);
     }
 
     public void SetVideoStructureAfterTransformation(global::Hosihikari.Binding.Bedrock.Interop.webrtc.FrameDependencyStructure? video_structure)
     {
-        NativeMethods.TablePtr->C5.hs_method_cbdbc3d1((void*)__hosihikari_shim_handle, (void*)(video_structure?.Handle ?? 0));
+        NativeMethods.TablePtr->C6.hs_method_cbdbc3d1((void*)__hosihikari_shim_handle, (void*)(video_structure?.Handle ?? 0));
     }
 
 
@@ -73,7 +73,7 @@ public sealed unsafe partial class RTPVideoFrameSenderInterface : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_b22081a4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_b22081a4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

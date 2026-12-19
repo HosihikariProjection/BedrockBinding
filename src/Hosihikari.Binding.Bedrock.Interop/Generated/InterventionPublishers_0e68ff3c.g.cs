@@ -50,7 +50,7 @@ public sealed unsafe partial class InterventionPublishers : global::System.IDisp
 
     public static InterventionPublishers? Create(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver_Nested.InterventionPublishers arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_a5368235((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_a5368235((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,43 +63,43 @@ public sealed unsafe partial class InterventionPublishers : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mBegin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b4daf910((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b4daf910((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCleanup_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6e0ae9d3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6e0ae9d3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCopyComplete_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_aebe67e8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_aebe67e8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelDataFinalize_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3b93afef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3b93afef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelDataMutation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_3725229a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_3725229a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPreFileRemoval_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6bb84fe8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6bb84fe8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPrePackage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bf21a7b6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bf21a7b6((void*)__hosihikari_shim_handle);
     }
 
 
@@ -109,7 +109,7 @@ public sealed unsafe partial class InterventionPublishers : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_0e68ff3c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_0e68ff3c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,25 +43,25 @@ public sealed unsafe partial class RTCVideoSourceStats : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk21585f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_19ac1d63((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_19ac1d63((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkefc653_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2eebbad3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2eebbad3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1769ac_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_e0cedf79((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_e0cedf79((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk39fdb3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_22b4e29c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_22b4e29c((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -86,7 +86,7 @@ public sealed unsafe partial class RTCVideoSourceStats : global::System.IDisposa
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute[] AttributesImpl(ulong additional_capacity)
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_e65059b4((void*)__hosihikari_shim_handle, additional_capacity);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_e65059b4((void*)__hosihikari_shim_handle, additional_capacity);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -98,7 +98,7 @@ public sealed unsafe partial class RTCVideoSourceStats : global::System.IDisposa
 
     public static RTCVideoSourceStats? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_df71cf1e();
+        var handle = NativeMethods.TablePtr->C6.hs_create_df71cf1e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -110,7 +110,7 @@ public sealed unsafe partial class RTCVideoSourceStats : global::System.IDisposa
 
     public static RTCVideoSourceStats? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCVideoSourceStats arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2e07b713((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_2e07b713((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -135,30 +135,30 @@ public sealed unsafe partial class RTCVideoSourceStats : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk86ba63_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_86ec135a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_86ec135a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8c3196_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_395c76f1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_395c76f1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka82c6d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2b721a89((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2b721a89((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc5f557_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0639df03((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0639df03((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCVideoSourceStats? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCVideoSourceStats arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_30d16778((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_30d16778((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -169,7 +169,7 @@ public sealed unsafe partial class RTCVideoSourceStats : global::System.IDisposa
 
     public nint? type()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6eaa0f60((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6eaa0f60((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -185,7 +185,7 @@ public sealed unsafe partial class RTCVideoSourceStats : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_2f295b75((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_2f295b75((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

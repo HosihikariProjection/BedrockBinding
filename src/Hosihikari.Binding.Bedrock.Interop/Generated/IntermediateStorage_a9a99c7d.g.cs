@@ -42,7 +42,7 @@ public sealed unsafe partial class IntermediateStorage : global::System.IDisposa
 
     public static IntermediateStorage? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_63025202();
+        var handle = NativeMethods.TablePtr->C4.hs_create_63025202();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class IntermediateStorage : global::System.IDisposa
 
     public static IntermediateStorage? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemCustomComponentUseOnEvent_Nested.IntermediateStorage arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_77dfc27a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_77dfc27a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,52 +67,52 @@ public sealed unsafe partial class IntermediateStorage : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f9454d20((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f9454d20((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_086ef78f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_086ef78f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9929bac2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9929bac2((void*)__hosihikari_shim_handle);
     }
 
     public byte mFace
     {
-        get => NativeMethods.TablePtr->C3.hs_get_e7a43f80((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_e7a43f80((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFaceLocation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fe5533fc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fe5533fc((void*)__hosihikari_shim_handle);
     }
 
     public byte mHandSlot
     {
-        get => NativeMethods.TablePtr->C3.hs_get_a001b9e5((void*)__hosihikari_shim_handle);
+        get => NativeMethods.TablePtr->C4.hs_get_a001b9e5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mItemStack_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_87f0db98((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_87f0db98((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mRegion_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6f477fef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6f477fef((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemCustomComponentUseOnEvent_Nested.IntermediateStorage? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemCustomComponentUseOnEvent_Nested.IntermediateStorage arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a012dee0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a012dee0((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -128,7 +128,7 @@ public sealed unsafe partial class IntermediateStorage : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a9a99c7d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a9a99c7d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

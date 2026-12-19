@@ -42,32 +42,32 @@ public sealed unsafe partial class MolangEvalStackState : global::System.IDispos
 
     public ulong mBreakIndexStackSize
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a70ffad3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_a70ffad3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a70ffad3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_a70ffad3((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mContinueIndexStackSize
     {
-        get => NativeMethods.TablePtr->C2.hs_get_fc91777b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_fc91777b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_fc91777b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_fc91777b((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mDataStackSize
     {
-        get => NativeMethods.TablePtr->C2.hs_get_90c9c30c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_90c9c30c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_90c9c30c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_90c9c30c((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mMissingVariableOrActorIndexStackSize
     {
-        get => NativeMethods.TablePtr->C2.hs_get_7ea1b33e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_7ea1b33e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_7ea1b33e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_7ea1b33e((void*)__hosihikari_shim_handle, value);
     }
 
     public ulong mPublicAccessModeStackSize
     {
-        get => NativeMethods.TablePtr->C2.hs_get_17543773((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_17543773((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_17543773((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_17543773((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -76,7 +76,7 @@ public sealed unsafe partial class MolangEvalStackState : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_797ab067((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_797ab067((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

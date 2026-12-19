@@ -46,7 +46,7 @@ public sealed unsafe partial class InternalRecord : global::System.IDisposable
 
     public static InternalRecord? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_2bde12d9();
+        var handle = NativeMethods.TablePtr->C6.hs_create_2bde12d9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class InternalRecord : global::System.IDisposable
 
     public static InternalRecord? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCStatsCollector_Nested.InternalRecord arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_00018171((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_00018171((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class InternalRecord : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk166b9a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a0aeebfa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a0aeebfa((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3a67c1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_029c6bcf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_029c6bcf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka87b81_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d9e85e0e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d9e85e0e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCStatsCollector_Nested.InternalRecord? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCStatsCollector_Nested.InternalRecord arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_390bf1b8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_390bf1b8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class InternalRecord : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_cbb6b09a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_cbb6b09a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

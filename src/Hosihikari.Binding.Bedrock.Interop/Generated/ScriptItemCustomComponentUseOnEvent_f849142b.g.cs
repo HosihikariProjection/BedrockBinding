@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptItemCustomComponentUseOnEvent : global:
 
     public static ScriptItemCustomComponentUseOnEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemCustomComponentUseOnEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d426719a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d426719a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,44 +59,44 @@ public sealed unsafe partial class ScriptItemCustomComponentUseOnEvent : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_18dc2f5d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_18dc2f5d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUsedBlockPermutation_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3f7a43b4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3f7a43b4((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bfd15411((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bfd15411((void*)__hosihikari_shim_handle);
     }
 
     public int mFace
     {
-        get => NativeMethods.TablePtr->C3.hs_get_c34f7ab0((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_c34f7ab0((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_c34f7ab0((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_c34f7ab0((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFaceLocationAbsolute_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d308e33d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d308e33d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFaceLocationRelative_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7505d26c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7505d26c((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScriptItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_071e773a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_071e773a((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -105,7 +105,7 @@ public sealed unsafe partial class ScriptItemCustomComponentUseOnEvent : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f849142b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f849142b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

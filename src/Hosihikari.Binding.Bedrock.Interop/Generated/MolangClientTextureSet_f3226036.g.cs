@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangClientTextureSet : global::System.IDisp
 
     public static MolangClientTextureSet? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_fd7d4784();
+        var handle = NativeMethods.TablePtr->C3.hs_create_fd7d4784();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,24 +55,24 @@ public sealed unsafe partial class MolangClientTextureSet : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mColorTextureDataWeakPtr_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_62f8500d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_62f8500d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2fd1f8ef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2fd1f8ef((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPBRData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_1e854993((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_1e854993((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangClientTextureSet? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MolangClientTextureSet rhs)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f74b43e6((void*)__hosihikari_shim_handle, (void*)rhs.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f74b43e6((void*)__hosihikari_shim_handle, (void*)rhs.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -88,7 +88,7 @@ public sealed unsafe partial class MolangClientTextureSet : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f3226036((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f3226036((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

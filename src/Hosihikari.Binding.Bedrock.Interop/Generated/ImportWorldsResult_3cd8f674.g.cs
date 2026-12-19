@@ -42,7 +42,7 @@ public sealed unsafe partial class ImportWorldsResult : global::System.IDisposab
 
     public static ImportWorldsResult? Create(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver_Nested.ImportWorldsResult arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_a4a218bc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_a4a218bc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,14 +54,14 @@ public sealed unsafe partial class ImportWorldsResult : global::System.IDisposab
 
     public int outcome
     {
-        get => NativeMethods.TablePtr->C1.hs_get_06735989((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_06735989((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_06735989((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_06735989((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint worlds_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_19c192b7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_19c192b7((void*)__hosihikari_shim_handle);
     }
 
 
@@ -71,7 +71,7 @@ public sealed unsafe partial class ImportWorldsResult : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_3cd8f674((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_3cd8f674((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

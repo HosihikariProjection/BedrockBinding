@@ -42,12 +42,12 @@ public sealed unsafe partial class RTCStatsCollectorCallback : global::System.ID
 
     public void OnStatsDelivered(nint report)
     {
-        NativeMethods.TablePtr->C5.hs_method_6f063f9e((void*)__hosihikari_shim_handle, (void*)report);
+        NativeMethods.TablePtr->C6.hs_method_6f063f9e((void*)__hosihikari_shim_handle, (void*)report);
     }
 
     public static RTCStatsCollectorCallback? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCStatsCollectorCallback arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_eab4ff4d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_eab4ff4d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class RTCStatsCollectorCallback : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_6fec698e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_6fec698e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

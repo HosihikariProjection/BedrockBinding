@@ -42,50 +42,50 @@ public sealed unsafe partial class ExportData : global::System.IDisposable
 
     public int mExportType
     {
-        get => NativeMethods.TablePtr->C1.hs_get_4fdac145((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_4fdac145((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_4fdac145((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_4fdac145((void*)__hosihikari_shim_handle, value);
     }
 
     public nint mLevelData
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_ef1180fe((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_ef1180fe((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_ef1180fe((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_ef1180fe((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_1fb62d1e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_1fb62d1e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelStorage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_9e2af014((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_9e2af014((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOwnedLevelData_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4136bd2a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4136bd2a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mResult_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_bff8d285((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_bff8d285((void*)__hosihikari_shim_handle);
     }
 
     public ulong mTotalFileCount
     {
-        get => NativeMethods.TablePtr->C1.hs_get_1f6d2274((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_1f6d2274((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_1f6d2274((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_1f6d2274((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWorldPath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_b2e7fd0e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_b2e7fd0e((void*)__hosihikari_shim_handle);
     }
 
 
@@ -95,7 +95,7 @@ public sealed unsafe partial class ExportData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_b92e9c3c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_b92e9c3c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

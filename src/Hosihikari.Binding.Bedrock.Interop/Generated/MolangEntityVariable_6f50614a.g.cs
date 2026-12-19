@@ -46,7 +46,7 @@ public sealed unsafe partial class MolangEntityVariable : global::System.IDispos
 
     public static MolangEntityVariable? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_59b16b03();
+        var handle = NativeMethods.TablePtr->C3.hs_create_59b16b03();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,8 +62,8 @@ public sealed unsafe partial class MolangEntityVariable : global::System.IDispos
 
     public ushort mMolangVariableIndex
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d7a5d25c((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d7a5d25c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d7a5d25c((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d7a5d25c((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -72,7 +72,7 @@ public sealed unsafe partial class MolangEntityVariable : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_6f50614a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_6f50614a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

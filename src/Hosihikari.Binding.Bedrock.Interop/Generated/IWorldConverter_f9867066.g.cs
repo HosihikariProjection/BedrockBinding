@@ -42,7 +42,7 @@ public sealed unsafe partial class IWorldConverter : global::System.IDisposable
 
     public static IWorldConverter? Create(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver_Nested.IWorldConverter arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_a04609de((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_a04609de((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,12 +58,12 @@ public sealed unsafe partial class IWorldConverter : global::System.IDisposable
 
     public void enqueueConvertImportingWorldTasks(global::Hosihikari.Binding.Abi.SharedHandle? sharedResult, global::Hosihikari.Binding.Abi.SharedHandle? progress, global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Threading.Async_void_ prevTaskHandle)
     {
-        NativeMethods.TablePtr->C1.hs_method_fb33384b((void*)__hosihikari_shim_handle, sharedResult?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), progress?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)prevTaskHandle.Handle);
+        NativeMethods.TablePtr->C2.hs_method_fb33384b((void*)__hosihikari_shim_handle, sharedResult?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), progress?.ToNative() ?? default(global::Hosihikari.Binding.Abi.SharedHandleData), (void*)prevTaskHandle.Handle);
     }
 
     public bool prepareEditorProjectForSaveSnapshot(global::Hosihikari.Binding.Bedrock.Interop.Level level, global::Hosihikari.Binding.Bedrock.Interop.Core.PathBuffer_std__basic_string_char__ generatedLevelDataFile)
     {
-        return NativeMethods.TablePtr->C1.hs_method_8e1d4e05((void*)__hosihikari_shim_handle, (void*)level.Handle, (void*)generatedLevelDataFile.Handle) != 0;
+        return NativeMethods.TablePtr->C2.hs_method_8e1d4e05((void*)__hosihikari_shim_handle, (void*)level.Handle, (void*)generatedLevelDataFile.Handle) != 0;
     }
 
     public bool shouldCopyWorldForConversion(string levelId)
@@ -81,7 +81,7 @@ public sealed unsafe partial class IWorldConverter : global::System.IDisposable
         global::System.Text.Encoding.UTF8.GetBytes(levelId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C1.hs_method_f135463c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C2.hs_method_f135463c((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -92,7 +92,7 @@ public sealed unsafe partial class IWorldConverter : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_f9867066((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_f9867066((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -58,7 +58,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
 
     public nint? _ctor(int arg0, global::Hosihikari.Binding.Bedrock.Interop.mce.Color color)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_482a03ec((void*)__hosihikari_shim_handle, arg0, (void*)color.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_482a03ec((void*)__hosihikari_shim_handle, arg0, (void*)color.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
 
     public nint? _ctor(int arg0, global::Hosihikari.Binding.Bedrock.Interop.Vec2 vec)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_0818599d((void*)__hosihikari_shim_handle, arg0, (void*)vec.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0818599d((void*)__hosihikari_shim_handle, arg0, (void*)vec.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -100,7 +100,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
 
     public nint? _ctor(int arg0, global::Hosihikari.Binding.Bedrock.Interop.Vec3 vec)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b37cacf0((void*)__hosihikari_shim_handle, arg0, (void*)vec.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b37cacf0((void*)__hosihikari_shim_handle, arg0, (void*)vec.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,7 +111,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
 
     public static MolangMemberArray? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9c853883();
+        var handle = NativeMethods.TablePtr->C3.hs_create_9c853883();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -139,7 +139,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
 
     public static MolangMemberArray? Create(int arg0, global::Hosihikari.Binding.Bedrock.Interop.mce.Color color)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c00239fc(arg0, (void*)color.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c00239fc(arg0, (void*)color.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -171,7 +171,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
 
     public static MolangMemberArray? Create(int arg0, global::Hosihikari.Binding.Bedrock.Interop.Vec2 vec)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_1a6ecc9b(arg0, (void*)vec.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_1a6ecc9b(arg0, (void*)vec.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -183,7 +183,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
 
     public static MolangMemberArray? Create(int arg0, global::Hosihikari.Binding.Bedrock.Interop.Vec3 vec)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5e3265f0(arg0, (void*)vec.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_5e3265f0(arg0, (void*)vec.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -195,7 +195,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
 
     public static MolangMemberArray? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangMemberArray arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_5dc4d7c9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_5dc4d7c9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -216,7 +216,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mMembers_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e80098b0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e80098b0((void*)__hosihikari_shim_handle);
     }
 
 
@@ -226,7 +226,7 @@ public sealed unsafe partial class MolangMemberArray : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_11740b85((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_11740b85((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

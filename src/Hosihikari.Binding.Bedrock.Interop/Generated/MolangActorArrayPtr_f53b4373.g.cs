@@ -46,7 +46,7 @@ public sealed unsafe partial class MolangActorArrayPtr : global::System.IDisposa
 
     public static MolangActorArrayPtr? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_bed16e00();
+        var handle = NativeMethods.TablePtr->C3.hs_create_bed16e00();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class MolangActorArrayPtr : global::System.IDisposa
 
     public static MolangActorArrayPtr? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangActorArrayPtr arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9fa66882((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_9fa66882((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class MolangActorArrayPtr : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mActors_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_bf6bdb54((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_bf6bdb54((void*)__hosihikari_shim_handle);
     }
 
 
@@ -85,7 +85,7 @@ public sealed unsafe partial class MolangActorArrayPtr : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f53b4373((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f53b4373((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

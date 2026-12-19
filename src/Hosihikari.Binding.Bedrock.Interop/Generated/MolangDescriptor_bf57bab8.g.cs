@@ -82,7 +82,7 @@ public sealed unsafe partial class MolangDescriptor : global::System.IDisposable
 
     public static MolangDescriptor? Create(global::Hosihikari.Binding.Bedrock.Interop.MolangDescriptor arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c2a7c98e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_c2a7c98e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,40 +102,40 @@ public sealed unsafe partial class MolangDescriptor : global::System.IDisposable
 
     public string getFullName()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_52fa8554((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_52fa8554((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public ulong getHash()
     {
-        return NativeMethods.TablePtr->C2.hs_method_a9be276b((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_a9be276b((void*)__hosihikari_shim_handle);
     }
 
     public byte getType()
     {
-        return NativeMethods.TablePtr->C2.hs_method_40fe4768((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_40fe4768((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mExpressionTags_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_43b1e879((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_43b1e879((void*)__hosihikari_shim_handle);
     }
 
     public bool sameItem(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor_Nested.ItemEntry otherItem, bool arg1)
     {
-        return NativeMethods.TablePtr->C2.hs_method_65c2319f((void*)__hosihikari_shim_handle, (void*)otherItem.Handle, arg1) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_65c2319f((void*)__hosihikari_shim_handle, (void*)otherItem.Handle, arg1) != 0;
     }
 
     public bool sameItems(global::Hosihikari.Binding.Bedrock.Interop.ItemDescriptor_Nested.BaseDescriptor otherDescriptor, bool compareAux)
     {
-        return NativeMethods.TablePtr->C2.hs_method_fe599b92((void*)__hosihikari_shim_handle, (void*)otherDescriptor.Handle, compareAux) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_fe599b92((void*)__hosihikari_shim_handle, (void*)otherDescriptor.Handle, compareAux) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.CompoundTag? save()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_95aaa9c9((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_95aaa9c9((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -146,12 +146,12 @@ public sealed unsafe partial class MolangDescriptor : global::System.IDisposable
 
     public void serialize(global::Hosihikari.Binding.Bedrock.Interop.BinaryStream stream)
     {
-        NativeMethods.TablePtr->C2.hs_method_075e5260((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        NativeMethods.TablePtr->C3.hs_method_075e5260((void*)__hosihikari_shim_handle, (void*)stream.Handle);
     }
 
     public void serialize(global::Hosihikari.Binding.Bedrock.Interop.Json.Value val)
     {
-        NativeMethods.TablePtr->C2.hs_method_7a361130((void*)__hosihikari_shim_handle, (void*)val.Handle);
+        NativeMethods.TablePtr->C3.hs_method_7a361130((void*)__hosihikari_shim_handle, (void*)val.Handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value return type 'std::map<std::basic_string<char>, std::basic_string<char>>' requires --link-carrier or --virtual-dispatch.", false)]
@@ -165,7 +165,7 @@ public sealed unsafe partial class MolangDescriptor : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_bf57bab8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_bf57bab8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
