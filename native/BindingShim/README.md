@@ -64,27 +64,73 @@ jump thunk, endbr64/short-Jcc shapes, refusals).
 ## Player events
 
 `event_bridge.{h,cpp}` exports `hosihikari_bedrock_event_attach`, `hosihikari_bedrock_event_detach`
-and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Three detours on
-`ServerNetworkHandler` installed through `hook_bridge` feed it: `handle(NetworkIdentifier const&,
-TextPacket const&)` (chat, RVA 8989008 win / 79097792 linux), `handle(NetworkIdentifier const&,
-SetLocalPlayerAsInitializedPacket const&)` (join, 8981248 / 79115040), and `onDisconnect`
-(leave, 8991872 / 79119488). `Player::getName()` is a delay import
-(`?getName@Player@@QEBAAEBV?$basic_string@...@@XZ`, RVA 0x19DF2A0 in `command_resolver.inc`);
-`Player::getXuid()` is called by its pinned address (27131264 / 109759584) with the generated
-table's ABI, because the header supplement's virtual layout is not trusted here. All three
-prologues were disassembled from the shipped 1.21.3.01 image before pinning.
+and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Sixteen detours
+installed through `hook_bridge` feed it. Every target is called by a pinned raw address (win /
+linux RVA, extracted from the shipped 1.21.3.01 image through the carrier's generated address
+table), because the monolithic server exports nothing to the header-called delay imports.
 
-Attach is single-owner and transactional: the three targets are prepared before any commit, a
+| Event | Hook target | RVAs (win / linux) |
+| --- | --- | --- |
+| join (0) | `ServerNetworkHandler::handle(NetworkIdentifier const&, SetLocalPlayerAsInitializedPacket const&)` | 8981248 / 79115040 |
+| leave (1) | `ServerNetworkHandler::onDisconnect(NetworkIdentifier const&)` | 8991872 / 79119488 |
+| chat (2) | `ServerNetworkHandler::handle(NetworkIdentifier const&, TextPacket const&)` | 8989008 / 79097792 |
+| block_break (3) | `Block::playerWillDestroy(Player&, BlockPos const&)` | 29063696 / 121185392 |
+| block_place (4) | `BlockSource::checkBlockPermissions(Actor&, BlockPos const&, uchar, ItemStackBase const&, bool)` | 28337056 / 114728288 |
+| player_interact (5), right-click block | `GameMode::useItemOn` and `SurvivalMode::useItemOn` | 26526144 / 110533408, 26528464 / 110541040 |
+| player_interact (5), left-click block | `GameMode::startDestroyBlock` and `SurvivalMode::startDestroyBlock` | 26519104 / 110523616, 26519968 / 110540480 |
+| player_interact (5), right-click air | `GameMode::baseUseItem` (only outside a `useItemOn` call) | 26477360 / 110535488 |
+| player_interact (5), left-click air | `ServerNetworkHandler::handle(NetworkIdentifier const&, PlayerAuthInputPacket const&)` | 8974160 / 79177280 |
+| player_command (6) | `MinecraftCommands::executeCommand(CommandContext&, bool)` | 13659360 / 81673040 |
+| entity_death (7) | `Mob::die` and `Player::die` | 26271296 / 109002848, 27116688 / 109681424 |
+| player_drop_item (8) | `Player::drop(ItemStack const&, bool)` | 27118064 / 109728624 |
+| player_pickup_item (9) | `Player::take(Actor&, int, int)` | 27179184 / 109697232 |
+
+The reading helpers (block serialization NBT, item type name, actor type name, position,
+dimension, block source, unique id, auth-input bits, damage cause) are likewise called by pinned
+addresses. `Player::getName()` stays a delay import (`?getName@Player@@QEBAAEBV?$basic_string@...
+@@XZ`, RVA 0x19DF2A0 in `command_resolver.inc`); `Player::getXuid()` is called by its pinned
+address (27131264 / 109759584) with the generated table's ABI, because the header supplement's
+virtual layout is not trusted here. The v1 prologues were disassembled from the shipped image;
+the v2 targets are pinned from the generated address table and await a live smoke.
+
+Attach is single-owner and transactional: all sixteen targets are prepared before any commit, a
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
-closes an admission gate, removes the hooks, then waits (bounded) for in-flight callbacks to
-drain before forgetting the callback. The event record (`HosihikariEvent`, version 1) carries
-`size`/`version`, player pointer (borrowed for the callback), UTF-8 name/xuid/message views, a
-4096-byte rewrite buffer and an action out-field (allow, cancel, rewrite; chat only).
+closes an admission gate, removes the hooks (reverse order), then waits (bounded) for in-flight
+callbacks to drain before forgetting the callback. The event record (`HosihikariEvent`, version
+2, 280 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
+player pointer borrowed for the callback, UTF-8 name/xuid/message views, a 4096-byte rewrite
+buffer and `rewrite_size`) and appends, in order: killer pointer and killer name/xuid views,
+`world` view (Overworld / Nether / TheEnd, else the decimal dimension id), block coordinates
+`x`/`y`/`z`, `block_type`/`block_states` views, `item_type` view and `amount`, `has_block`,
+`interact_action`, `is_player`, and `entity_type`/`damage_type`/`command` views. Offsets are
+fixed by `static_assert`s in `event_bridge.cpp`; kinds that do not use an appended field leave
+it zeroed (or an empty string view, `block_states` reads `"{}"`).
 
 Join fires after the vanilla handler ran and only once per tracked `NetworkIdentifier` (a
 duplicate initialization packet is ignored). Leave fires before `onDisconnect` using the identity
 cached at join time, once per connection that joined; connections that never sent the
 initialization packet do not produce a leave. Chat covers player `TextPacket(Chat)` only; a
 cancel skips the vanilla handler and its broadcast, and a rewrite swaps `mMessage` around the
-synchronous vanilla call and restores the original text afterwards. Windows is the verified
-surface; Linux still ships no managed carrier payload.
+synchronous vanilla call and restores the original text afterwards.
+
+Block break fires from `playerWillDestroy` for the destroying player; a cancel makes the hook
+return null (the vanilla result for "not destroyed"). Block place fires from
+`checkBlockPermissions` only while a `useItemOn` call is active (mirroring LeviLamina's gate) and
+only for players; the block info is read from the carried item's block when it has one, else the
+item type name with empty states; a cancel makes the hook return false. Player interact maps
+`useItemOn` and `SurvivalMode::useItemOn` to right-click block (the nested call fires once),
+`startDestroyBlock` and its survival override to left-click block, `baseUseItem` outside a
+`useItemOn` call to right-click air, and the auth input packet's MissedSwing input to left-click
+air; air interactions carry `has_block = 0`, zero coordinates and an empty block type. A cancel
+returns the vanilla "no interaction" value (`InteractionResult{Fail}` / false) and, for
+left-click air, clears the MissedSwing bit before the vanilla handler runs. Player command fires
+only for player-origin commands (origin type Player and an entity that is a player); rewrite
+swaps `context.mCommand` around the vanilla call, and cancel returns the commands-disabled
+result. Entity death fires from `Mob::die` (non-player mobs skip the player hook) and
+`Player::die` before the vanilla death handling; the killer is attributed through the damage
+source's entity unique ids matched against the registry of joined players, so only an online
+player who joined under the attached callback appears as `killer`. Drop fires from `Player::drop`
+with the stack's item type name and count; pickup fires from `Player::take` when the taken actor
+is an item entity, with the item's type name and count (the requested count when positive). Both
+honour cancel by returning false. Windows is the verified surface; Linux still ships no managed
+carrier payload.

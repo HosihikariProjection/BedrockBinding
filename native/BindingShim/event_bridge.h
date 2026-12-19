@@ -1,11 +1,15 @@
 // Player event bridge for the Bedrock surface.
 //
-// The self-hosted carrier has no event source of its own, so three inline hooks on
-// ServerNetworkHandler feed the managed event capability: handle(TextPacket) for player chat,
-// handle(SetLocalPlayerAsInitializedPacket) for a player entering the world, and onDisconnect
-// for leaves. This header carries the callback layout shared with the managed adapter
-// (Hosihikari.Extension.Event.Bedrock). It is deliberately local to the shim rather than part
-// of the shared binding ABI.
+// The self-hosted carrier has no event source of its own, so inline hooks through the shared hook
+// bridge feed the managed event capability. This header carries the callback layout shared with
+// the managed adapter (Hosihikari.Extension.Event.Bedrock). It is deliberately local to the shim
+// rather than part of the shared binding ABI.
+//
+// Version 1 covered player join, leave and chat (ServerNetworkHandler hooks). Version 2 appends a
+// fixed field block after the original 96-byte record for the block, interaction, command, death
+// and item events; the join/leave/chat fields keep their meaning, and kinds that do not use an
+// appended field leave it zeroed (or an empty string view). The size field tells the adapter how
+// much of the record the shim filled.
 #pragma once
 
 #include <cstddef>
@@ -16,36 +20,71 @@
 extern "C" {
 
 enum HosihikariEventKind : std::int32_t {
-    hs_event_join  = 0,
-    hs_event_leave = 1,
-    hs_event_chat  = 2,
+    hs_event_join              = 0,
+    hs_event_leave             = 1,
+    hs_event_chat              = 2,
+    hs_event_block_break       = 3, // cancel: suppress the block destruction
+    hs_event_block_place       = 4, // cancel: suppress the placement
+    hs_event_player_interact   = 5, // cancel: suppress the interaction
+    hs_event_player_command    = 6, // cancel: skip execution; rewrite: run the rewritten line
+    hs_event_entity_death      = 7, // allow only
+    hs_event_player_drop_item  = 8, // cancel: suppress the drop
+    hs_event_player_pickup_item = 9, // cancel: suppress the pickup
 };
 
 enum HosihikariEventAction : std::int32_t {
     hs_event_allow   = 0,
-    hs_event_cancel  = 1, // chat: suppress the vanilla broadcast
-    hs_event_rewrite = 2, // chat: broadcast the bytes written to `rewrite`
+    hs_event_cancel  = 1, // chat: suppress the vanilla broadcast; command: skip execution; others: cancel
+    hs_event_rewrite = 2, // chat/command: use the bytes written to `rewrite`
 };
 
-constexpr std::uint32_t hs_event_version = 1;
+// Interaction action values match the player interact contract's enum.
+enum HosihikariInteractAction : std::int32_t {
+    hs_interact_left_click_block  = 0,
+    hs_interact_right_click_block = 1,
+    hs_interact_left_click_air    = 2,
+    hs_interact_right_click_air   = 3,
+};
 
+constexpr std::uint32_t hs_event_version = 2;
+
+// Version 1 prefix (96 bytes). Fields keep their version-1 offsets and meaning.
 struct HosihikariEvent {
     std::uint32_t         size;    // sizeof(HosihikariEvent)
     std::uint32_t         version; // hs_event_version
     std::int32_t          kind;    // HosihikariEventKind
-    std::int32_t          action;  // out: HosihikariEventAction (chat only)
-    void*                 player;  // ServerPlayer*, borrowed for the callback only
+    std::int32_t          action;  // out: HosihikariEventAction
+    void*                 player;  // Player*, borrowed for the callback only; may be null (non-player death)
     HosihikariStringView  name;    // UTF-8, borrowed
     HosihikariStringView  xuid;    // UTF-8, borrowed; may be empty
     HosihikariStringView  message; // chat only, UTF-8, borrowed
-    char*                 rewrite; // chat only, out buffer owned by the shim
+    char*                 rewrite; // chat/command: out buffer owned by the shim
     std::size_t           rewrite_capacity;
     std::size_t           rewrite_size; // out: bytes written; 0 = no rewrite
+
+    // Version 2 additions, in declaration order at the tail of the version-1 record.
+    void*                 killer;          // entity_death: killer Player* when attributed to an online player, else null
+    HosihikariStringView  killer_name;     // entity_death: killer player name, borrowed; may be empty
+    HosihikariStringView  killer_xuid;     // entity_death: killer player xuid, borrowed; may be empty
+    HosihikariStringView  world;           // Overworld / Nether / TheEnd (dimension id otherwise)
+    std::int32_t          x;               // block coordinates (block/interact target, or entity position)
+    std::int32_t          y;
+    std::int32_t          z;
+    HosihikariStringView  block_type;      // e.g. minecraft:stone; empty when no block
+    HosihikariStringView  block_states;    // UTF-8 JSON object (bool/string/int values); "{}" when empty
+    HosihikariStringView  item_type;       // drop/pickup: item type name
+    std::int32_t          amount;          // drop/pickup: item count
+    std::int32_t          has_block;       // player_interact: 1 when the interaction targeted a block
+    std::int32_t          interact_action; // player_interact: HosihikariInteractAction
+    std::int32_t          is_player;       // entity_death: 1 when the dead entity is a player
+    HosihikariStringView  entity_type;     // entity_death: canonical entity type name
+    HosihikariStringView  damage_type;     // entity_death: snake_case damage cause
+    HosihikariStringView  command;         // player_command: original command line, UTF-8, borrowed
 };
 
 typedef void (*HosihikariEventCallback)(void* user_data, HosihikariEvent* event);
 
-// Installs the three hooks and registers the single owner callback. Re-attaching with the same
+// Installs the hooks and registers the single owner callback. Re-attaching with the same
 // callback and user data is a no-op; a different owner fails. Returns 0 on success.
 HOSIHIKARI_SHIM_EXPORT int hosihikari_bedrock_event_attach(void* callback, void* user_data) noexcept;
 
