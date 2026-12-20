@@ -42,7 +42,7 @@ public sealed unsafe partial class StructurePoolBlockTagPredicateAlwaysTrue : gl
 
     public static StructurePoolBlockTagPredicateAlwaysTrue? Create(global::Hosihikari.Binding.Bedrock.Interop.StructurePoolBlockTagPredicateAlwaysTrue arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_e9106254((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_e9106254((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,12 +54,12 @@ public sealed unsafe partial class StructurePoolBlockTagPredicateAlwaysTrue : gl
 
     public void appendMetadataKey(global::Hosihikari.Binding.Bedrock.Interop.Util.XXHash arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_3ecb4f3d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_3ecb4f3d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public bool test(global::Hosihikari.Binding.Bedrock.Interop.Block arg0, global::Hosihikari.Binding.Bedrock.Interop.CompoundTag arg1)
     {
-        return NativeMethods.TablePtr->C4.hs_method_8b5f1000((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_8b5f1000((void*)__hosihikari_shim_handle, (void*)arg0.Handle, (void*)arg1.Handle) != 0;
     }
 
 
@@ -69,7 +69,7 @@ public sealed unsafe partial class StructurePoolBlockTagPredicateAlwaysTrue : gl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_a4fc2ef5((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_a4fc2ef5((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class FileAccessTransforms : global::System.IDispos
 
     public static FileAccessTransforms? Create(global::Hosihikari.Binding.Bedrock.Interop.FileAccessTransforms arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_37c09416((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_37c09416((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -68,7 +68,7 @@ public sealed unsafe partial class FileAccessTransforms : global::System.IDispos
     {
         fixed (byte* __hs_vectorData0 = stream)
         {
-            return NativeMethods.TablePtr->C1.hs_method_bbf5deb2((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(stream?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C2.hs_method_bbf5deb2((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(stream?.Length ?? 0)) != 0;
         }
     }
 
@@ -76,7 +76,7 @@ public sealed unsafe partial class FileAccessTransforms : global::System.IDispos
     {
         fixed (byte* __hs_vectorData0 = stream)
         {
-            return NativeMethods.TablePtr->C1.hs_method_e4645ade((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(stream?.Length ?? 0)) != 0;
+            return NativeMethods.TablePtr->C2.hs_method_e4645ade((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(stream?.Length ?? 0)) != 0;
         }
     }
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class FileAccessTransforms : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_2fd73586((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_2fd73586((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

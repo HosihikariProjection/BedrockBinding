@@ -54,7 +54,7 @@ public sealed unsafe partial class ExpressionNode : global::System.IDisposable
 
     public static ExpressionNode? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_067ae486();
+        var handle = NativeMethods.TablePtr->C3.hs_create_067ae486();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -143,31 +143,31 @@ public sealed unsafe partial class ExpressionNode : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4e6e98_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e7300a8e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e7300a8e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk56c08e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e297fbb7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e297fbb7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk731c4e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d8b2e392((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d8b2e392((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka6816f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_9d7b12c7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_9d7b12c7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf560f0_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_f02d9de9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_f02d9de9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -180,7 +180,7 @@ public sealed unsafe partial class ExpressionNode : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.ExpressionNode? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.ExpressionNode arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_f825c48e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_f825c48e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -256,7 +256,7 @@ public sealed unsafe partial class ExpressionNode : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_af6dfdfc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_af6dfdfc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -4446,7 +4446,7 @@ public sealed unsafe partial class IMinecraftEventing : global::System.IDisposab
         }
     }
 
-    public void fireEventSignalMessagePerformance(string signinId, nint messagePerformanceEvent)
+    public void fireEventSignalMessagePerformance(string signinId, global::Hosihikari.Binding.Bedrock.Interop.MessagePerformance messagePerformanceEvent)
     {
         var __hs_stringByteCount0 = global::System.Text.Encoding.UTF8.GetByteCount(signinId);
         scoped global::System.Span<byte> __hs_stringBytes0;
@@ -4461,7 +4461,7 @@ public sealed unsafe partial class IMinecraftEventing : global::System.IDisposab
         global::System.Text.Encoding.UTF8.GetBytes(signinId, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            NativeMethods.TablePtr->C2.hs_method_e9321936((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)messagePerformanceEvent);
+            NativeMethods.TablePtr->C2.hs_method_e9321936((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0, (void*)messagePerformanceEvent.Handle);
         }
     }
 

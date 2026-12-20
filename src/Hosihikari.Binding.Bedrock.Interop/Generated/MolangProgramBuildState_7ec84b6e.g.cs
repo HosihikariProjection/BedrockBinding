@@ -42,7 +42,7 @@ public sealed unsafe partial class MolangProgramBuildState : global::System.IDis
 
     public static MolangProgramBuildState? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_0c516c49();
+        var handle = NativeMethods.TablePtr->C3.hs_create_0c516c49();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class MolangProgramBuildState : global::System.IDis
 
     public static MolangProgramBuildState? Create(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.MolangProgramBuildState arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_abac43b4((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_abac43b4((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,24 +75,24 @@ public sealed unsafe partial class MolangProgramBuildState : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk9b2202_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d048670e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d048670e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkae9e01_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6033e567((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6033e567((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkbfb61c_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a8f48243((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a8f48243((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.MolangProgramBuildState? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.MolangProgramBuildState arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_81c17cef((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_81c17cef((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -131,7 +131,7 @@ public sealed unsafe partial class MolangProgramBuildState : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_7ec84b6e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_7ec84b6e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

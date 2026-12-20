@@ -123,43 +123,43 @@ public sealed unsafe partial class MobVariableIndexComponent : global::System.ID
     public ushort mIsTootingGoatHorn
     {
         get => NativeMethods.TablePtr->C2.hs_get_b92b4463((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_b92b4463((void*)__hosihikari_shim_handle, value);
+        set => NativeMethods.TablePtr->C3.hs_set_b92b4463((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mIsUsingBrush
     {
-        get => NativeMethods.TablePtr->C2.hs_get_bf2682dc((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_bf2682dc((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_bf2682dc((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_bf2682dc((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mLeftArmSwimAmount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d7ac805a((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_d7ac805a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d7ac805a((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_d7ac805a((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mRightArmSwimAmount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_2008054b((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_2008054b((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_2008054b((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_2008054b((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mSwimAmount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_b9912773((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_b9912773((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_b9912773((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_b9912773((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mUseItemIntervalProgress
     {
-        get => NativeMethods.TablePtr->C2.hs_get_811fa55e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_811fa55e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_811fa55e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_811fa55e((void*)__hosihikari_shim_handle, value);
     }
 
     public ushort mUseItemStartupProgress
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1dcd8f16((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_1dcd8f16((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1dcd8f16((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_1dcd8f16((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()

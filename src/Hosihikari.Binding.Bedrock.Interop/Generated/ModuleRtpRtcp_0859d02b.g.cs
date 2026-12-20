@@ -42,7 +42,7 @@ public sealed unsafe partial class ModuleRtpRtcp : global::System.IDisposable
 
     public static ModuleRtpRtcp? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPReceiver_Nested.ModuleRtpRtcp arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b7b82258((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_b7b82258((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -56,7 +56,7 @@ public sealed unsafe partial class ModuleRtpRtcp : global::System.IDisposable
     {
         fixed (ushort* __hs_vectorData0 = nack_sequence_numbers)
         {
-            NativeMethods.TablePtr->C5.hs_method_d7a77b99((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(nack_sequence_numbers?.Length ?? 0));
+            NativeMethods.TablePtr->C6.hs_method_d7a77b99((void*)__hosihikari_shim_handle, __hs_vectorData0, (nuint)(nack_sequence_numbers?.Length ?? 0));
         }
     }
 
@@ -66,7 +66,7 @@ public sealed unsafe partial class ModuleRtpRtcp : global::System.IDisposable
 
     public void OnRequestSendReport()
     {
-        NativeMethods.TablePtr->C5.hs_method_ca9214ad((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_ca9214ad((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value vector parameters are not supported by symbol dispatch.", false)]
@@ -80,7 +80,7 @@ public sealed unsafe partial class ModuleRtpRtcp : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_0859d02b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_0859d02b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

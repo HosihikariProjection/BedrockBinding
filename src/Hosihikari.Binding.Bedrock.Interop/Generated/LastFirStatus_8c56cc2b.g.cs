@@ -42,7 +42,7 @@ public sealed unsafe partial class LastFirStatus : global::System.IDisposable
 
     public static LastFirStatus? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_90ccc4fa();
+        var handle = NativeMethods.TablePtr->C6.hs_create_90ccc4fa();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class LastFirStatus : global::System.IDisposable
 
     public static LastFirStatus? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPReceiver_Nested.LastFirStatus arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_781e8957((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_781e8957((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class LastFirStatus : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk35d576_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8a7f4576((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8a7f4576((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk43d0d1_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_d5f1fe2d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_d5f1fe2d((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPReceiver_Nested.LastFirStatus? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPReceiver_Nested.LastFirStatus arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c1f3ca4a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c1f3ca4a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class LastFirStatus : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_8c56cc2b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_8c56cc2b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

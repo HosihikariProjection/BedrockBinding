@@ -46,7 +46,7 @@ public sealed unsafe partial class ScriptItemCompleteUseAfterEvent : global::Sys
 
     public static ScriptItemCompleteUseAfterEvent? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_54f1215f();
+        var handle = NativeMethods.TablePtr->C4.hs_create_54f1215f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class ScriptItemCompleteUseAfterEvent : global::Sys
 
     public static ScriptItemCompleteUseAfterEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptItemCompleteUseAfterEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8803a368((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_8803a368((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,21 +82,21 @@ public sealed unsafe partial class ScriptItemCompleteUseAfterEvent : global::Sys
 
     public int mUseDuration
     {
-        get => NativeMethods.TablePtr->C3.hs_get_b3cbeb14((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_b3cbeb14((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_b3cbeb14((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_b3cbeb14((void*)__hosihikari_shim_handle, value);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScriptItem_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f6f3fbc7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f6f3fbc7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4f5527ce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4f5527ce((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -105,7 +105,7 @@ public sealed unsafe partial class ScriptItemCompleteUseAfterEvent : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_7b2100ad((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_7b2100ad((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

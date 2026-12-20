@@ -43,25 +43,25 @@ public sealed unsafe partial class ScriptInventoryComponent : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRef_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4a483c79((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4a483c79((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7fa4dae5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7fa4dae5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_efd8fba4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_efd8fba4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cd7907c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cd7907c9((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -78,7 +78,7 @@ public sealed unsafe partial class ScriptInventoryComponent : global::System.IDi
 
     public static ScriptInventoryComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptInventoryComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e5663947((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e5663947((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,7 +90,7 @@ public sealed unsafe partial class ScriptInventoryComponent : global::System.IDi
 
     public bool _isValid()
     {
-        return NativeMethods.TablePtr->C3.hs_method_61ded9c0((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_61ded9c0((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -128,7 +128,7 @@ public sealed unsafe partial class ScriptInventoryComponent : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mScriptContainer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0d72b102((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0d72b102((void*)__hosihikari_shim_handle);
     }
 
 
@@ -138,7 +138,7 @@ public sealed unsafe partial class ScriptInventoryComponent : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_646a1cd7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_646a1cd7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

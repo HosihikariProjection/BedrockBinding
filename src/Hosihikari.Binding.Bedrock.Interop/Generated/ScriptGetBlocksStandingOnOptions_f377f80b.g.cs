@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptGetBlocksStandingOnOptions : global::Sy
 
     public static ScriptGetBlocksStandingOnOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptGetBlocksStandingOnOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8116e7dd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_8116e7dd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,13 +59,13 @@ public sealed unsafe partial class ScriptGetBlocksStandingOnOptions : global::Sy
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockFilter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9f49b292((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9f49b292((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIgnoreThinBlocks_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3e25b014((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3e25b014((void*)__hosihikari_shim_handle);
     }
 
 
@@ -75,7 +75,7 @@ public sealed unsafe partial class ScriptGetBlocksStandingOnOptions : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_f377f80b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_f377f80b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

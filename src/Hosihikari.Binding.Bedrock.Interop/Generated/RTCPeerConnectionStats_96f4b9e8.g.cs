@@ -62,7 +62,7 @@ public sealed unsafe partial class RTCPeerConnectionStats : global::System.IDisp
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute[] AttributesImpl(ulong additional_capacity)
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_263aaab1((void*)__hosihikari_shim_handle, additional_capacity);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_263aaab1((void*)__hosihikari_shim_handle, additional_capacity);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -74,7 +74,7 @@ public sealed unsafe partial class RTCPeerConnectionStats : global::System.IDisp
 
     public static RTCPeerConnectionStats? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_743b27be();
+        var handle = NativeMethods.TablePtr->C6.hs_create_743b27be();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -86,7 +86,7 @@ public sealed unsafe partial class RTCPeerConnectionStats : global::System.IDisp
 
     public static RTCPeerConnectionStats? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPeerConnectionStats arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_32cae2ca((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_32cae2ca((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -111,18 +111,18 @@ public sealed unsafe partial class RTCPeerConnectionStats : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk2e2e2d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_17c0d186((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_17c0d186((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd014a8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_49aaa025((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_49aaa025((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPeerConnectionStats? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPeerConnectionStats arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_4343487c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_4343487c((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -133,7 +133,7 @@ public sealed unsafe partial class RTCPeerConnectionStats : global::System.IDisp
 
     public nint? type()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_6c7cbb0b((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_6c7cbb0b((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -146,13 +146,13 @@ public sealed unsafe partial class RTCPeerConnectionStats : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1769ac_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_ef0267e6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_ef0267e6((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk39fdb3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_de04bc36((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_de04bc36((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -161,7 +161,7 @@ public sealed unsafe partial class RTCPeerConnectionStats : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_96f4b9e8((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_96f4b9e8((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
