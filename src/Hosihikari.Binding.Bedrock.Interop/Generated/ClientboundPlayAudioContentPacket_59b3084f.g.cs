@@ -102,7 +102,7 @@ public sealed unsafe partial class ClientboundPlayAudioContentPacket : global::S
 
     public static ClientboundPlayAudioContentPacket? Create(global::Hosihikari.Binding.Bedrock.Interop.ClientboundPlayAudioContentPacket arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_c6d4fde3((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_c6d4fde3((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class ClientboundPlayAudioContentPacket : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_61217358((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_61217358((void*)__hosihikari_shim_handle, (void*)stream.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,7 +125,7 @@ public sealed unsafe partial class ClientboundPlayAudioContentPacket : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream, global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx reflectionCtx)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_15ae3a79((void*)__hosihikari_shim_handle, (void*)stream.Handle, (void*)reflectionCtx.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_15ae3a79((void*)__hosihikari_shim_handle, (void*)stream.Handle, (void*)reflectionCtx.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,39 +136,39 @@ public sealed unsafe partial class ClientboundPlayAudioContentPacket : global::S
 
     public bool disallowBatching()
     {
-        return NativeMethods.TablePtr->C0.hs_method_cd1b1c9f((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_cd1b1c9f((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int getId()
     {
-        return NativeMethods.TablePtr->C0.hs_method_c3b6c0a5((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_c3b6c0a5((void*)__hosihikari_shim_handle);
     }
 
     public ulong getMaxSize()
     {
-        return NativeMethods.TablePtr->C0.hs_method_ba7ad31f((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_ba7ad31f((void*)__hosihikari_shim_handle);
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_589d069b((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_589d069b((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public int getSerializationMode()
     {
-        return NativeMethods.TablePtr->C0.hs_method_dd907eea((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_dd907eea((void*)__hosihikari_shim_handle);
     }
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C0.hs_method_96682f20((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_96682f20((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int mSerializationMode
     {
-        get => NativeMethods.TablePtr->C0.hs_get_d1d5a233((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C0.hs_set_d1d5a233((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C1.hs_get_d1d5a233((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C1.hs_set_d1d5a233((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream bitStream, global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx reflectionCtx)
@@ -280,7 +280,7 @@ public sealed unsafe partial class ClientboundPlayAudioContentPacket : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_59b3084f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_59b3084f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

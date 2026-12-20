@@ -66,7 +66,7 @@ public sealed unsafe partial class RTCMediaSourceStats : global::System.IDisposa
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute[] AttributesImpl(ulong additional_capacity)
     {
-        var __hs_view = NativeMethods.TablePtr->C5.hs_method_be9cc63e((void*)__hosihikari_shim_handle, additional_capacity);
+        var __hs_view = NativeMethods.TablePtr->C6.hs_method_be9cc63e((void*)__hosihikari_shim_handle, additional_capacity);
         var __hs_items = (void**)__hs_view.Data;
         var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute>() : new global::Hosihikari.Binding.Bedrock.Interop.webrtc.Attribute[checked((int)__hs_view.Size)];
         for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
@@ -78,7 +78,7 @@ public sealed unsafe partial class RTCMediaSourceStats : global::System.IDisposa
 
     public static RTCMediaSourceStats? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_511d0807();
+        var handle = NativeMethods.TablePtr->C6.hs_create_511d0807();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -107,18 +107,18 @@ public sealed unsafe partial class RTCMediaSourceStats : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk21585f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8bcf2280((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8bcf2280((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkefc653_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_9571487e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_9571487e((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCMediaSourceStats? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCMediaSourceStats arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_dc425d1e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_dc425d1e((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class RTCMediaSourceStats : global::System.IDisposa
 
     public nint? type()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_2aec19af((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_2aec19af((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -142,13 +142,13 @@ public sealed unsafe partial class RTCMediaSourceStats : global::System.IDisposa
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1769ac_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b829b2d2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b829b2d2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk39fdb3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8421f906((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8421f906((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -157,7 +157,7 @@ public sealed unsafe partial class RTCMediaSourceStats : global::System.IDisposa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_0db52297((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_0db52297((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -43,7 +43,7 @@ public sealed unsafe partial class FileArchiver : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mControlBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_a99c3eb6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_a99c3eb6((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -72,7 +72,7 @@ public sealed unsafe partial class FileArchiver : global::System.IDisposable
 
     public static FileArchiver? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_70f500ca();
+        var handle = NativeMethods.TablePtr->C2.hs_create_70f500ca();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -88,7 +88,7 @@ public sealed unsafe partial class FileArchiver : global::System.IDisposable
 
     public static FileArchiver? Create(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_2a36c3d0((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_2a36c3d0((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -163,7 +163,7 @@ public sealed unsafe partial class FileArchiver : global::System.IDisposable
         {
             fixed (byte* __hs_stringData1 = __hs_stringBytes1)
             {
-                var __hs_shared = NativeMethods.TablePtr->C1.hs_method_5642720e((void*)__hosihikari_shim_handle, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_vectorData0, (nuint)(types?.Length ?? 0));
+                var __hs_shared = NativeMethods.TablePtr->C2.hs_method_5642720e((void*)__hosihikari_shim_handle, __hs_stringData1, (nuint)__hs_stringByteCount1, __hs_vectorData0, (nuint)(types?.Length ?? 0));
                 return global::Hosihikari.Binding.Abi.SharedHandle.FromNative(__hs_shared);
             }
         }
@@ -171,97 +171,97 @@ public sealed unsafe partial class FileArchiver : global::System.IDisposable
 
     public int mCurrentState
     {
-        get => NativeMethods.TablePtr->C1.hs_get_286860e8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_286860e8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_286860e8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_286860e8((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mDisplayMessageCallback_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_293b3d99((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_293b3d99((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEduCloudImportInfo_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_11ed5082((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_11ed5082((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mFilePathManager_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_c9c03ca0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_c9c03ca0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mIOTaskGroup_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_6430cb23((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_6430cb23((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsEditorModeEnabled
     {
-        get => NativeMethods.TablePtr->C1.hs_get_c75f6337((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C1.hs_set_c75f6337((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_c75f6337((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C2.hs_set_c75f6337((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mKeyProvider_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8ced1e4a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8ced1e4a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelDbEnv_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_04150065((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_04150065((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelListCache_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_df0dd55a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_df0dd55a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelStorageSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_453d1cd3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_453d1cd3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mProgress_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2dfdf2ab((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2dfdf2ab((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mResourcePackRepository_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_d4a2416e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_d4a2416e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStateLock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_8bb65e64((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_8bb65e64((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSuccessfullyFiledArchives_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_2f8f17cf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_2f8f17cf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mWorldConverter_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_1b3c5874((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_1b3c5874((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FileArchiver? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_d0bac816((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_d0bac816((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -277,7 +277,7 @@ public sealed unsafe partial class FileArchiver : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_678de490((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_678de490((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

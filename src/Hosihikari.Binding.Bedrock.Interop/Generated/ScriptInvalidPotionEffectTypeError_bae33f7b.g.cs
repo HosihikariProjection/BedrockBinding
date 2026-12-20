@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptInvalidPotionEffectTypeError : global::
 
     public static ScriptInvalidPotionEffectTypeError? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptInvalidPotionEffectTypeError arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_1c1d7ffe((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_1c1d7ffe((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -60,43 +60,43 @@ public sealed unsafe partial class ScriptInvalidPotionEffectTypeError : global::
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1599d8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_74a6de8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_74a6de8b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk364254_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0f3df13f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0f3df13f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk724204_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_95d4eab2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_95d4eab2((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7b9e22_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b3782c25((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b3782c25((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka1db66_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_468698c3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_468698c3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkacfaf5_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cd05dbe9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cd05dbe9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkaf2820_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fb0de5c7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fb0de5c7((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -105,7 +105,7 @@ public sealed unsafe partial class ScriptInvalidPotionEffectTypeError : global::
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_bae33f7b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_bae33f7b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

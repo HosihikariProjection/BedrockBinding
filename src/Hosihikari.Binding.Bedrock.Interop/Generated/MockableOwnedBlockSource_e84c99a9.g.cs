@@ -42,7 +42,7 @@ public sealed unsafe partial class MockableOwnedBlockSource : global::System.IDi
 
     public static MockableOwnedBlockSource? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_132a5d38();
+        var handle = NativeMethods.TablePtr->C3.hs_create_132a5d38();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class MockableOwnedBlockSource : global::System.IDi
 
     public static MockableOwnedBlockSource? Create(global::Hosihikari.Binding.Bedrock.Interop.MockableOwnedBlockSource arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_7506784a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_7506784a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class MockableOwnedBlockSource : global::System.IDi
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk261323_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3a5595f9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3a5595f9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc6081e_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_50e0bdd1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_50e0bdd1((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MockableOwnedBlockSource? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MockableOwnedBlockSource arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_616f77b8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_616f77b8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class MockableOwnedBlockSource : global::System.IDi
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_e84c99a9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_e84c99a9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

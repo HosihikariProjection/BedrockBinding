@@ -42,32 +42,32 @@ public sealed unsafe partial class MobWalkAnimationComponent : global::System.ID
 
     public float mMovementThisTick
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e0a52679((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_e0a52679((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_e0a52679((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_e0a52679((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWalkAnimPos
     {
-        get => NativeMethods.TablePtr->C2.hs_get_57ce8daa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_57ce8daa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_57ce8daa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_57ce8daa((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWalkAnimSpeed
     {
-        get => NativeMethods.TablePtr->C2.hs_get_556087d2((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_556087d2((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_556087d2((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_556087d2((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWalkAnimSpeedMultiplier
     {
-        get => NativeMethods.TablePtr->C2.hs_get_bf3ef781((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_bf3ef781((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_bf3ef781((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_bf3ef781((void*)__hosihikari_shim_handle, value);
     }
 
     public float mWalkAnimSpeedO
     {
-        get => NativeMethods.TablePtr->C2.hs_get_bea73c9e((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_bea73c9e((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_bea73c9e((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_bea73c9e((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -76,7 +76,7 @@ public sealed unsafe partial class MobWalkAnimationComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_572dc0e0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_572dc0e0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class CopyWorldResult : global::System.IDisposable
 
     public static CopyWorldResult? Create()
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_5ec3461c();
+        var handle = NativeMethods.TablePtr->C2.hs_create_5ec3461c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class CopyWorldResult : global::System.IDisposable
 
     public static CopyWorldResult? Create(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver_Nested.CopyWorldResult arg0)
     {
-        var handle = NativeMethods.TablePtr->C1.hs_create_1bea212e((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C2.hs_create_1bea212e((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class CopyWorldResult : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint copiedLevelId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_4dfcd2b7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_4dfcd2b7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint copiedLevelPath_Address
     {
-        get => (nint)NativeMethods.TablePtr->C1.hs_get_785e4a72((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C2.hs_get_785e4a72((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.FileArchiver_Nested.CopyWorldResult? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.FileArchiver_Nested.CopyWorldResult arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_9d556fad((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_9d556fad((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,8 +89,8 @@ public sealed unsafe partial class CopyWorldResult : global::System.IDisposable
 
     public int outcome
     {
-        get => NativeMethods.TablePtr->C1.hs_get_b8074b05((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C1.hs_set_b8074b05((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C2.hs_get_b8074b05((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C2.hs_set_b8074b05((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -100,7 +100,7 @@ public sealed unsafe partial class CopyWorldResult : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C1.hs_destroy_afadf59c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C2.hs_destroy_afadf59c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

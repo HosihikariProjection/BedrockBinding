@@ -50,7 +50,7 @@ public sealed unsafe partial class StructurePlacementInfo : global::System.IDisp
 
     public static StructurePlacementInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_8a07c194();
+        var handle = NativeMethods.TablePtr->C5.hs_create_8a07c194();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class StructurePlacementInfo : global::System.IDisp
 
     public static StructurePlacementInfo? Create(global::Hosihikari.Binding.Bedrock.Interop.StructurePlacementInfo arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_4ced1647((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_4ced1647((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,25 +99,25 @@ public sealed unsafe partial class StructurePlacementInfo : global::System.IDisp
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockPlacementInfos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_63307cce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_63307cce((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockVolume_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_aeb9fc02((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_aeb9fc02((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOrigin_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_70c4ece1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_70c4ece1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSize_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_73d58923((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_73d58923((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -131,7 +131,7 @@ public sealed unsafe partial class StructurePlacementInfo : global::System.IDisp
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_be602147((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_be602147((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -102,7 +102,7 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
 
     public static CompiledExpressionWithoutContentScope? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_55d94c80();
+        var handle = NativeMethods.TablePtr->C3.hs_create_55d94c80();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
 
     public static CompiledExpressionWithoutContentScope? Create(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.CompiledExpressionWithoutContentScope arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_a999e167((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_a999e167((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -130,7 +130,7 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? evalGeneric(global::Hosihikari.Binding.Bedrock.Interop.RenderParams @params)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_409721d0((void*)__hosihikari_shim_handle, (void*)@params.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_409721d0((void*)__hosihikari_shim_handle, (void*)@params.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -141,23 +141,23 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
 
     public string getExpressionString()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_a82e6884((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_a82e6884((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public short getMolangVersion()
     {
-        return NativeMethods.TablePtr->C2.hs_method_a2d25622((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_a2d25622((void*)__hosihikari_shim_handle);
     }
 
     public short getOp()
     {
-        return NativeMethods.TablePtr->C2.hs_method_0c1c37b5((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_0c1c37b5((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.SourceTree? getSource()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_fe1acb49((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_fe1acb49((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -169,7 +169,7 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? getValueIfConstant()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_311cd5e9((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_311cd5e9((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -180,56 +180,56 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
 
     public bool hasVariableAssignments()
     {
-        return NativeMethods.TablePtr->C2.hs_method_7c697291((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_7c697291((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isConstantValue()
     {
-        return NativeMethods.TablePtr->C2.hs_method_0b272440((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_0b272440((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isInitialized()
     {
-        return NativeMethods.TablePtr->C2.hs_method_629daa9e((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_629daa9e((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C2.hs_method_d7efb633((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_d7efb633((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk611e1d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_d3ab352e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_d3ab352e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6e071f_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_43c9af26((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_43c9af26((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkae4a90_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e8de356b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e8de356b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf29fd3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_a5244151((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_a5244151((void*)__hosihikari_shim_handle);
     }
 
     public bool needsToCompile()
     {
-        return NativeMethods.TablePtr->C2.hs_method_abd63015((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_abd63015((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.CompiledExpressionWithoutContentScope? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.CompiledExpressionWithoutContentScope arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_513de5d8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_513de5d8((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -244,7 +244,7 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? toJson()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_23853e88((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_23853e88((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -255,7 +255,7 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
 
     public void validateArrayVariables()
     {
-        NativeMethods.TablePtr->C2.hs_method_4f37f418((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_4f37f418((void*)__hosihikari_shim_handle);
     }
 
 
@@ -265,7 +265,7 @@ public sealed unsafe partial class CompiledExpressionWithoutContentScope : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_1d191b4b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_1d191b4b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

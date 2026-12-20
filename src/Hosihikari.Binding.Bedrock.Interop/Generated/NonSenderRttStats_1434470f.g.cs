@@ -42,7 +42,7 @@ public sealed unsafe partial class NonSenderRttStats : global::System.IDisposabl
 
     public static NonSenderRttStats? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_7c9a10cb();
+        var handle = NativeMethods.TablePtr->C6.hs_create_7c9a10cb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class NonSenderRttStats : global::System.IDisposabl
 
     public static NonSenderRttStats? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPReceiver_Nested.NonSenderRttStats arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3b5ea28a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_3b5ea28a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,24 +67,24 @@ public sealed unsafe partial class NonSenderRttStats : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk59dd82_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_47ba1d50((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_47ba1d50((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk5a1536_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_03013fe4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_03013fe4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkca9896_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_40296ef6((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_40296ef6((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPReceiver_Nested.NonSenderRttStats? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCPReceiver_Nested.NonSenderRttStats arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7aedcdea((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_7aedcdea((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -99,7 +99,7 @@ public sealed unsafe partial class NonSenderRttStats : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_1434470f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_1434470f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

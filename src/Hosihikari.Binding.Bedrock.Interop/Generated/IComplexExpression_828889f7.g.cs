@@ -42,7 +42,7 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
 
     public static IComplexExpression? Create(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.IComplexExpression arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_2cc3cafe((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_2cc3cafe((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? evalGeneric(global::Hosihikari.Binding.Bedrock.Interop.RenderParams @params)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_02a350a5((void*)__hosihikari_shim_handle, (void*)@params.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_02a350a5((void*)__hosihikari_shim_handle, (void*)@params.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -69,23 +69,23 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
 
     public string getExpressionString()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_f32c2e5f((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_f32c2e5f((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public short getMolangVersion()
     {
-        return NativeMethods.TablePtr->C2.hs_method_132c32ef((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_132c32ef((void*)__hosihikari_shim_handle);
     }
 
     public short getOp()
     {
-        return NativeMethods.TablePtr->C2.hs_method_0362893f((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_0362893f((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.SourceTree? getSource()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_03b69df9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_03b69df9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? getValueIfConstant()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_edcad9d9((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_edcad9d9((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,27 +108,27 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
 
     public bool hasVariableAssignments()
     {
-        return NativeMethods.TablePtr->C2.hs_method_1ded2946((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_1ded2946((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isConstantValue()
     {
-        return NativeMethods.TablePtr->C2.hs_method_915ba6b1((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_915ba6b1((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isInitialized()
     {
-        return NativeMethods.TablePtr->C2.hs_method_f2e28d47((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_f2e28d47((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C2.hs_method_9fe55cbd((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_9fe55cbd((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool needsToCompile()
     {
-        return NativeMethods.TablePtr->C2.hs_method_9ee05380((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_9ee05380((void*)__hosihikari_shim_handle) != 0;
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: map key type 'HashedString' is not supported.", false)]
@@ -137,7 +137,7 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? toJson()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_84282015((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_84282015((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -148,7 +148,7 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
 
     public void validateArrayVariables()
     {
-        NativeMethods.TablePtr->C2.hs_method_141a9a28((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_141a9a28((void*)__hosihikari_shim_handle);
     }
 
 
@@ -158,7 +158,7 @@ public sealed unsafe partial class IComplexExpression : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_828889f7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_828889f7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

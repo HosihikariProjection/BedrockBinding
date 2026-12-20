@@ -42,7 +42,7 @@ public sealed unsafe partial class StructurePoolActorPredicateAlwaysTrue : globa
 
     public static StructurePoolActorPredicateAlwaysTrue? Create(global::Hosihikari.Binding.Bedrock.Interop.StructurePoolActorPredicateAlwaysTrue arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_998246a8((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_998246a8((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class StructurePoolActorPredicateAlwaysTrue : globa
 
     public void appendMetadataKey(global::Hosihikari.Binding.Bedrock.Interop.Util.XXHash arg0)
     {
-        NativeMethods.TablePtr->C4.hs_method_28c77866((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        NativeMethods.TablePtr->C5.hs_method_28c77866((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
     }
 
     public bool test(string arg0)
@@ -72,7 +72,7 @@ public sealed unsafe partial class StructurePoolActorPredicateAlwaysTrue : globa
         global::System.Text.Encoding.UTF8.GetBytes(arg0, __hs_stringBytes0);
         fixed (byte* __hs_stringData0 = __hs_stringBytes0)
         {
-            return NativeMethods.TablePtr->C4.hs_method_fcf3f4cc((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
+            return NativeMethods.TablePtr->C5.hs_method_fcf3f4cc((void*)__hosihikari_shim_handle, __hs_stringData0, (nuint)__hs_stringByteCount0) != 0;
         }
     }
 
@@ -83,7 +83,7 @@ public sealed unsafe partial class StructurePoolActorPredicateAlwaysTrue : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_51c0ef19((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_51c0ef19((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

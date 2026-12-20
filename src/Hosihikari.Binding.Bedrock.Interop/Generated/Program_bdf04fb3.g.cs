@@ -50,7 +50,7 @@ public sealed unsafe partial class Program : global::System.IDisposable
 
     public static Program? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_6bd01699();
+        var handle = NativeMethods.TablePtr->C3.hs_create_6bd01699();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class Program : global::System.IDisposable
 
     public static Program? Create(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.Program arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_6a10be31((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_6a10be31((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -83,19 +83,19 @@ public sealed unsafe partial class Program : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkb55123_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_de19f059((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_de19f059((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkdf34c4_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e5c9007e((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e5c9007e((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkebc975_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_958d2326((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_958d2326((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -109,7 +109,7 @@ public sealed unsafe partial class Program : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_bdf04fb3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_bdf04fb3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

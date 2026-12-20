@@ -50,7 +50,7 @@ public sealed unsafe partial class StructureTemplateData : global::System.IDispo
 
     public static string DEFAULT_PALETTE_NAME()
     {
-        var __hs_view = NativeMethods.TablePtr->C4.hs_method_7846dd39();
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_7846dd39();
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
@@ -233,7 +233,7 @@ public sealed unsafe partial class StructureTemplateData : global::System.IDispo
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_0af9c6a6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_0af9c6a6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

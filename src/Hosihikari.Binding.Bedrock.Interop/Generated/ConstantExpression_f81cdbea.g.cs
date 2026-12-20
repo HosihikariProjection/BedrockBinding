@@ -106,7 +106,7 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
 
     public static ConstantExpression? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_c42820a9();
+        var handle = NativeMethods.TablePtr->C3.hs_create_c42820a9();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
 
     public static ConstantExpression? Create(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.ConstantExpression arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_da79189b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_da79189b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -134,7 +134,7 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? evalGeneric(global::Hosihikari.Binding.Bedrock.Interop.RenderParams arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_2525ff3b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_2525ff3b((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -145,23 +145,23 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
 
     public string getExpressionString()
     {
-        var __hs_view = NativeMethods.TablePtr->C2.hs_method_a97153cb((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C3.hs_method_a97153cb((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public short getMolangVersion()
     {
-        return NativeMethods.TablePtr->C2.hs_method_ed19cec5((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_ed19cec5((void*)__hosihikari_shim_handle);
     }
 
     public short getOp()
     {
-        return NativeMethods.TablePtr->C2.hs_method_6b249521((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C3.hs_method_6b249521((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.SourceTree? getSource()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_bf6cbeb5((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bf6cbeb5((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -173,7 +173,7 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
     public global::Hosihikari.Binding.Bedrock.Interop.MolangScriptArg? getValueIfConstant()
     {
         var __hs_hasValue = false;
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_bc5926a6((void*)__hosihikari_shim_handle, &__hs_hasValue);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_bc5926a6((void*)__hosihikari_shim_handle, &__hs_hasValue);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -184,38 +184,38 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
 
     public bool hasVariableAssignments()
     {
-        return NativeMethods.TablePtr->C2.hs_method_726215d6((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_726215d6((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isConstantValue()
     {
-        return NativeMethods.TablePtr->C2.hs_method_a6000465((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_a6000465((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isInitialized()
     {
-        return NativeMethods.TablePtr->C2.hs_method_0de820dd((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_0de820dd((void*)__hosihikari_shim_handle) != 0;
     }
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C2.hs_method_557f4638((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_557f4638((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk181be6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e4b6e833((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e4b6e833((void*)__hosihikari_shim_handle);
     }
 
     public bool needsToCompile()
     {
-        return NativeMethods.TablePtr->C2.hs_method_185d9ad9((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C3.hs_method_185d9ad9((void*)__hosihikari_shim_handle) != 0;
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Molang.details.ConstantExpression? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.Molang.details.ConstantExpression arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_41c39398((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_41c39398((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -230,7 +230,7 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
 
     public global::Hosihikari.Binding.Bedrock.Interop.Json.Value? toJson()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_6729a0c8((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_6729a0c8((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -241,7 +241,7 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
 
     public void validateArrayVariables()
     {
-        NativeMethods.TablePtr->C2.hs_method_12a5626d((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C3.hs_method_12a5626d((void*)__hosihikari_shim_handle);
     }
 
 
@@ -251,7 +251,7 @@ public sealed unsafe partial class ConstantExpression : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_f81cdbea((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_f81cdbea((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

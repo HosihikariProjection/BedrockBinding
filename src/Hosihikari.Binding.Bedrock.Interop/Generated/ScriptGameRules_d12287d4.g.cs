@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptGameRules : global::System.IDisposable
 
     public static ScriptGameRules? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptGameRules arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_3ee5039d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_3ee5039d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class ScriptGameRules : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_28717690((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_28717690((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -72,7 +72,7 @@ public sealed unsafe partial class ScriptGameRules : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d12287d4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d12287d4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

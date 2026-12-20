@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptIsTamedComponentFactory : global::Syste
 
     public static ScriptIsTamedComponentFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptIsTamedComponentFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_8270788c((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_8270788c((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ScriptIsTamedComponentFactory : global::Syste
 
     public bool hasComponent(global::Hosihikari.Binding.Bedrock.Interop.WeakEntityRef entity)
     {
-        return NativeMethods.TablePtr->C3.hs_method_f7c82af6((void*)__hosihikari_shim_handle, (void*)entity.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_f7c82af6((void*)__hosihikari_shim_handle, (void*)entity.Handle) != 0;
     }
 
 
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptIsTamedComponentFactory : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_1c028ff7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_1c028ff7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
