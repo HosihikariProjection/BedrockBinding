@@ -46,7 +46,7 @@ public sealed unsafe partial class QueuedPacket : global::System.IDisposable
 
     public static QueuedPacket? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_1e7b16b7();
+        var handle = NativeMethods.TablePtr->C6.hs_create_1e7b16b7();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class QueuedPacket : global::System.IDisposable
 
     public static QueuedPacket? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PrioritizedPacketQueue_Nested.QueuedPacket arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_cedda673((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_cedda673((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class QueuedPacket : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3c7bfe_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1881090d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1881090d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk885886_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_59077578((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_59077578((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk92bd57_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_0ca00fef((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_0ca00fef((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PrioritizedPacketQueue_Nested.QueuedPacket? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PrioritizedPacketQueue_Nested.QueuedPacket arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_8e262846((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_8e262846((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -104,7 +104,7 @@ public sealed unsafe partial class QueuedPacket : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d546a3fd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d546a3fd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

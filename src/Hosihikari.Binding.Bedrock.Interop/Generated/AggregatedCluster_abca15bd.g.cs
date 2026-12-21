@@ -42,7 +42,7 @@ public sealed unsafe partial class AggregatedCluster : global::System.IDisposabl
 
     public static AggregatedCluster? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f1704c3b();
+        var handle = NativeMethods.TablePtr->C6.hs_create_f1704c3b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class AggregatedCluster : global::System.IDisposabl
 
     public static AggregatedCluster? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ProbeBitrateEstimator_Nested.AggregatedCluster arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_f9ba77ed((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_f9ba77ed((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,54 +67,54 @@ public sealed unsafe partial class AggregatedCluster : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk3b313b_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a875a3b9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a875a3b9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk42b3b6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_07e83862((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_07e83862((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk43c015_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_5e43410b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_5e43410b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4eaa0a_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_91e332e7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_91e332e7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk76e2c6_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6f5739a5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6f5739a5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkc303f2_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_3bc7e3bf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_3bc7e3bf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkcf4cff_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_1ea12bbf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_1ea12bbf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkd143ee_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_25209b64((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_25209b64((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.ProbeBitrateEstimator_Nested.AggregatedCluster? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.ProbeBitrateEstimator_Nested.AggregatedCluster arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_51916968((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_51916968((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -129,7 +129,7 @@ public sealed unsafe partial class AggregatedCluster : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_abca15bd((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_abca15bd((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

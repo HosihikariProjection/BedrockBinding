@@ -46,7 +46,7 @@ public sealed unsafe partial class PriorityValue : global::System.IDisposable
 
     public static PriorityValue? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_31b5a59b();
+        var handle = NativeMethods.TablePtr->C6.hs_create_31b5a59b();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class PriorityValue : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_a5640edc((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_a5640edc((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

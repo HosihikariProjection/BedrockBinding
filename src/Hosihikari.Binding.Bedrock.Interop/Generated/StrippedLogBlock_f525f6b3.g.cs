@@ -406,13 +406,13 @@ public sealed unsafe partial class StrippedLogBlock : global::System.IDisposable
 
     public int getVariant(global::Hosihikari.Binding.Bedrock.Interop.Block block)
     {
-        return NativeMethods.TablePtr->C4.hs_method_d4b11343((void*)__hosihikari_shim_handle, (void*)block.Handle);
+        return NativeMethods.TablePtr->C5.hs_method_d4b11343((void*)__hosihikari_shim_handle, (void*)block.Handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMapColors_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_3c00d37b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_3c00d37b((void*)__hosihikari_shim_handle);
     }
 
 
