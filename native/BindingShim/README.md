@@ -118,7 +118,10 @@ Block break fires from `playerWillDestroy` for the destroying player; a cancel m
 return null (the vanilla result for "not destroyed"). Block place fires from
 `checkBlockPermissions` only while a `useItemOn` call is active (mirroring LeviLamina's gate) and
 only for players; the block info is read from the carried item's block when it has one, else the
-item type name with empty states; a cancel makes the hook return false. Player interact maps
+item type name with empty states; a cancel makes the hook return false. Both block events fill
+`item_type` with the held stack's serialized item name (block break reads the player's carried
+item, block place reads the `checkBlockPermissions` stack argument); an empty hand leaves the
+view empty. Player interact maps
 `useItemOn` and `SurvivalMode::useItemOn` to right-click block (the nested call fires once),
 `startDestroyBlock` and its survival override to left-click block, `baseUseItem` outside a
 `useItemOn` call to right-click air, and the auth input packet's MissedSwing input to left-click

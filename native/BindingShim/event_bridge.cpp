@@ -16,7 +16,8 @@
 //     and restores the original text afterwards;
 //   - block_break cancels by returning nullptr from Block::playerWillDestroy; block_place
 //     cancels by returning false from BlockSource::checkBlockPermissions and only fires while a
-//     GameMode::useItemOn call (the placing interaction) is on the stack;
+//     GameMode::useItemOn call (the placing interaction) is on the stack. Both fill item_type
+//     with the held stack's serialized item name (empty view when the hand is empty);
 //   - player_interact fires LeftClickBlock from GameMode::startDestroyBlock, RightClickBlock
 //     from GameMode::useItemOn (survival overrides share a depth guard so one click fires once),
 //     RightClickAir from GameMode::baseUseItem outside a block interaction, and LeftClickAir
@@ -1238,6 +1239,8 @@ void hs_chatDetour(void* self, ::NetworkIdentifier const& source, ::TextPacket c
             event.z            = pos.z;
             event.block_type   = hs_view(type);
             event.block_states = hs_view(states);
+            std::string const itemType = hs_carriedItemTypeName(&player);
+            event.item_type = hs_view(itemType);
             hs_invoke(ticket.callback, ticket.user_data, event);
             cancelled = event.action == hs_event_cancel;
         }
@@ -1289,6 +1292,8 @@ bool hs_checkBlockPermissionsDetour(
                 event.z            = pos.z;
                 event.block_type   = hs_view(type);
                 event.block_states = hs_view(states);
+                std::string const itemType = hs_itemTypeName(item);
+                event.item_type = hs_view(itemType);
                 hs_invoke(ticket.callback, ticket.user_data, event);
                 cancelled = event.action == hs_event_cancel;
             }
