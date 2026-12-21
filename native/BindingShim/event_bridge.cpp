@@ -20,7 +20,10 @@
 //   - player_interact fires LeftClickBlock from GameMode::startDestroyBlock, RightClickBlock
 //     from GameMode::useItemOn (survival overrides share a depth guard so one click fires once),
 //     RightClickAir from GameMode::baseUseItem outside a block interaction, and LeftClickAir
-//     from the MissedSwing input of PlayerAuthInputPacket (cancel clears the input bit);
+//     from the MissedSwing input of PlayerAuthInputPacket (cancel clears the input bit).
+//     Each action fills item_type with the interaction stack's item serialized name, or an
+//     empty view when the hand is empty (right-click uses the stack argument; left-click reads
+//     the player's carried item);
 //   - player_command covers engine commands whose CommandOrigin is a player; cancel skips the
 //     vanilla execution and rewrite swaps CommandContext::mCommand around the call;
 //   - entity_death fires before Mob::die / Player::die runs (Player::die is not double-reported
@@ -130,6 +133,8 @@ constexpr std::uintptr_t hs_playerTakeRva = 27179184; // ?take@Player@@QEAA_NAEA
 
 constexpr std::uintptr_t hs_blockSerializationIdRva = 26496592; // ?getSerializationId@Block@@QEBAAEBVCompoundTag@@XZ
 constexpr std::uintptr_t hs_itemStackGetItemRva = 28709744; // ?getItem@ItemStackBase@@QEBAPEBVItem@@XZ
+constexpr std::uintptr_t hs_itemStackIsNullRva = 28725216; // ?isNull@ItemStackBase@@QEBA_NXZ
+constexpr std::uintptr_t hs_playerGetCarriedItemRva = 27124032; // ?getCarriedItem@Player@@UEBAAEBVItemStack@@XZ
 constexpr std::uintptr_t hs_itemSerializedNameRva = 30074032; // ?getSerializedName@Item@@QEBA?AV?$basic_string@...@@XZ
 constexpr std::uintptr_t hs_itemStackGetBlockRva = 5663840; // ?getBlock@ItemStackBase@@QEBAPEBVBlock@@XZ
 constexpr std::uintptr_t hs_actorIdentifierRva = 26936048; // ?getActorIdentifier@Actor@@QEBAAEBUActorDefinitionIdentifier@@XZ
@@ -165,6 +170,8 @@ constexpr std::uintptr_t hs_playerTakeRva = 109697232;
 
 constexpr std::uintptr_t hs_blockSerializationIdRva = 121191440;
 constexpr std::uintptr_t hs_itemStackGetItemRva = 120102288;
+constexpr std::uintptr_t hs_itemStackIsNullRva = 120127824;
+constexpr std::uintptr_t hs_playerGetCarriedItemRva = 109730000;
 constexpr std::uintptr_t hs_itemSerializedNameRva = 119355968;
 constexpr std::uintptr_t hs_itemStackGetBlockRva = 120144640;
 constexpr std::uintptr_t hs_actorIdentifierRva = 110248912;
@@ -621,6 +628,19 @@ void hs_readBlockInfo(::Block const& block, std::string& type, std::string& stat
 
 std::string hs_itemTypeName(::ItemStackBase const& stack)
 {
+    using IsNullFn = bool (*)(::ItemStackBase const*);
+    if (auto const isNull = hs_at<IsNullFn>(hs_itemStackIsNullRva); isNull != nullptr) {
+        try {
+            if (isNull(&stack)) {
+                return {};
+            }
+        } catch (...) {
+            return {};
+        }
+    }
+    if (stack.mCount == 0) {
+        return {};
+    }
     using GetItemFn = ::Item const* (*)(::ItemStackBase const*);
     auto const getItem = hs_at<GetItemFn>(hs_itemStackGetItemRva);
     if (getItem == nullptr) {
@@ -655,6 +675,27 @@ std::string hs_itemTypeName(::ItemStackBase const& stack)
     using DestroyFn = void (*)(std::string*);
     reinterpret_cast<DestroyFn>(base + hs_stringDtorRva)(value);
     return result;
+}
+
+std::string hs_carriedItemTypeName(::Player const* player)
+{
+    if (player == nullptr) {
+        return {};
+    }
+    using GetCarriedFn = ::ItemStackBase const* (*)(::Player const*);
+    auto const getCarried = hs_at<GetCarriedFn>(hs_playerGetCarriedItemRva);
+    if (getCarried == nullptr) {
+        return {};
+    }
+    try {
+        auto const* const stack = getCarried(player);
+        if (stack == nullptr) {
+            return {};
+        }
+        return hs_itemTypeName(*stack);
+    } catch (...) {
+        return {};
+    }
 }
 
 ::Block const* hs_itemBlock(::ItemStackBase const& stack)
@@ -1317,6 +1358,8 @@ bool hs_checkBlockPermissionsDetour(
                         event.z          = at.z;
                         event.block_type = hs_view(type);
                     }
+                    std::string const itemType = hs_itemTypeName(item);
+                    event.item_type = hs_view(itemType);
                     hs_invoke(ticket.callback, ticket.user_data, event);
                     cancelled = event.action == hs_event_cancel;
                 }
@@ -1417,6 +1460,8 @@ bool hs_runStartDestroyBlock(
                         event.z          = pos.z;
                         event.block_type = hs_view(type);
                     }
+                    std::string const itemType = hs_carriedItemTypeName(player);
+                    event.item_type = hs_view(itemType);
                     hs_invoke(ticket.callback, ticket.user_data, event);
                     cancelled = event.action == hs_event_cancel;
                 }
@@ -1479,6 +1524,8 @@ bool hs_baseUseItemDetour(::GameMode* self, ::ItemStack& item)
                     event.has_block       = 0;
                     event.interact_action = hs_interact_right_click_air;
                     event.block_states    = hs_emptyStatesView();
+                    std::string const itemType = hs_itemTypeName(item);
+                    event.item_type = hs_view(itemType);
                     hs_invoke(ticket.callback, ticket.user_data, event);
                     cancelled = event.action == hs_event_cancel;
                 }
@@ -1524,6 +1571,8 @@ void hs_authInputDetour(void* self, ::NetworkIdentifier const& source, ::PlayerA
                 event.has_block       = 0;
                 event.interact_action = hs_interact_left_click_air;
                 event.block_states    = hs_emptyStatesView();
+                std::string const itemType = hs_carriedItemTypeName(player);
+                event.item_type = hs_view(itemType);
                 hs_invoke(ticket.callback, ticket.user_data, event);
                 if (event.action == hs_event_cancel) {
                     auto& mutablePacket = const_cast<::PlayerAuthInputPacket&>(packet);

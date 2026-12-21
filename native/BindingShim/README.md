@@ -127,9 +127,13 @@ interactions carry `face` as `FacingID` (`-1` Unknown, `0..5` Down/Up/North/Sout
 the `useItemOn` / `startDestroyBlock` face parameter; right-click block also carries
 `has_clicked_position = 1` and the `clicked_x`/`clicked_y`/`clicked_z` block-local hit point
 (0..1 per axis, normalized inside the shim if BDS hands over world coordinates); air interactions
-leave `face = -1`, `has_clicked_position = 0` and the clicked coordinates zero. A cancel
-returns the vanilla "no interaction" value (`InteractionResult{Fail}` / false) and, for
-left-click air, clears the MissedSwing bit before the vanilla handler runs. Player command fires
+leave `face = -1`, `has_clicked_position = 0` and the clicked coordinates zero. All four
+interaction actions fill `item_type` with the serialized item name of the interaction stack
+(right-click block reads the `useItemOn` stack argument, right-click air reads the `baseUseItem`
+stack argument, left-click block and left-click air read the player's carried item); an empty
+hand leaves the view empty. A cancel returns the vanilla "no interaction" value
+(`InteractionResult{Fail}` / false) and, for left-click air, clears the MissedSwing bit before
+the vanilla handler runs. Player command fires
 only for player-origin commands (origin type Player and an entity that is a player); rewrite
 swaps `context.mCommand` around the vanilla call, and cancel returns the commands-disabled
 result. Entity death fires from `Mob::die` (non-player mobs skip the player hook) and

@@ -73,7 +73,7 @@ struct HosihikariEvent {
     std::int32_t          z;
     HosihikariStringView  block_type;      // e.g. minecraft:stone; empty when no block
     HosihikariStringView  block_states;    // UTF-8 JSON object (bool/string/int values); "{}" when empty
-    HosihikariStringView  item_type;       // drop/pickup: item type name
+    HosihikariStringView  item_type;       // drop/pickup/player_interact: item type name (interact empty hand: empty)
     std::int32_t          amount;          // drop/pickup: item count
     std::int32_t          has_block;       // player_interact: 1 when the interaction targeted a block
     std::int32_t          interact_action; // player_interact: HosihikariInteractAction
