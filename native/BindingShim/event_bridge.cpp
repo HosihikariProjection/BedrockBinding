@@ -17,7 +17,9 @@
 //   - block_break cancels by returning nullptr from Block::playerWillDestroy; block_place
 //     cancels by returning false from BlockSource::checkBlockPermissions and only fires while a
 //     GameMode::useItemOn call (the placing interaction) is on the stack. Both fill item_type
-//     with the held stack's serialized item name (empty view when the hand is empty);
+//     with the held stack's serialized item name (empty view when the hand is empty). block_place
+//     also fills the clicked face and, as of version 4, the replaced and against block snapshots
+//     (position, type and states), with x/y/z at the placed position;
 //   - player_interact fires LeftClickBlock from GameMode::startDestroyBlock, RightClickBlock
 //     from GameMode::useItemOn (survival overrides share a depth guard so one click fires once),
 //     RightClickAir from GameMode::baseUseItem outside a block interaction, and LeftClickAir
@@ -147,6 +149,7 @@ constexpr std::uintptr_t hs_actorIsPlayerRva = 26976672; // ?isPlayer@Actor@@QEB
 constexpr std::uintptr_t hs_blockSourceGetBlockRva = 28375344; // ?getBlock@BlockSource@@UEBAAEBVBlock@@AEBVBlockPos@@@Z
 constexpr std::uintptr_t hs_actorUniqueIdRva = 26952640; // ?getOrCreateUniqueID@Actor@@QEBAAEBUActorUniqueID@@XZ
 constexpr std::uintptr_t hs_blockIsAirRva = 29037952; // ?isAir@Block@@QEBA_NXZ
+constexpr std::uintptr_t hs_blockCanBeBuiltOverRva = 28994496; // ?canBeBuiltOver@Block@@QEBA_NAEAVBlockSource@@AEBVBlockPos@@@Z
 constexpr std::uintptr_t hs_authInputGetInputRva = 10649200; // ?getInput@PlayerAuthInputPacket@@QEBA_NW4InputData@1@@Z
 #else
 constexpr std::uintptr_t hs_chatRva    = 79097792;
@@ -184,10 +187,11 @@ constexpr std::uintptr_t hs_actorIsPlayerRva = 110269264;
 constexpr std::uintptr_t hs_blockSourceGetBlockRva = 114738336;
 constexpr std::uintptr_t hs_actorUniqueIdRva = 110251504;
 constexpr std::uintptr_t hs_blockIsAirRva = 121090304;
+constexpr std::uintptr_t hs_blockCanBeBuiltOverRva = 121190592;
 constexpr std::uintptr_t hs_authInputGetInputRva = 78558000;
 #endif
 
-static_assert(sizeof(HosihikariEvent) == 304, "HosihikariEvent v3 layout changed");
+static_assert(sizeof(HosihikariEvent) == 392, "HosihikariEvent v4 layout changed");
 static_assert(offsetof(HosihikariEvent, killer) == 96, "HosihikariEvent::killer offset changed");
 static_assert(offsetof(HosihikariEvent, world) == 136, "HosihikariEvent::world offset changed");
 static_assert(offsetof(HosihikariEvent, block_type) == 168, "HosihikariEvent::block_type offset changed");
@@ -204,6 +208,28 @@ static_assert(
 static_assert(offsetof(HosihikariEvent, clicked_x) == 288, "HosihikariEvent::clicked_x offset changed");
 static_assert(offsetof(HosihikariEvent, clicked_y) == 292, "HosihikariEvent::clicked_y offset changed");
 static_assert(offsetof(HosihikariEvent, clicked_z) == 296, "HosihikariEvent::clicked_z offset changed");
+static_assert(offsetof(HosihikariEvent, replaced_x) == 300, "HosihikariEvent::replaced_x offset changed");
+static_assert(offsetof(HosihikariEvent, replaced_y) == 304, "HosihikariEvent::replaced_y offset changed");
+static_assert(offsetof(HosihikariEvent, replaced_z) == 308, "HosihikariEvent::replaced_z offset changed");
+static_assert(
+    offsetof(HosihikariEvent, replaced_block_type) == 312,
+    "HosihikariEvent::replaced_block_type offset changed"
+);
+static_assert(
+    offsetof(HosihikariEvent, replaced_block_states) == 328,
+    "HosihikariEvent::replaced_block_states offset changed"
+);
+static_assert(offsetof(HosihikariEvent, against_x) == 344, "HosihikariEvent::against_x offset changed");
+static_assert(offsetof(HosihikariEvent, against_y) == 348, "HosihikariEvent::against_y offset changed");
+static_assert(offsetof(HosihikariEvent, against_z) == 352, "HosihikariEvent::against_z offset changed");
+static_assert(
+    offsetof(HosihikariEvent, against_block_type) == 360,
+    "HosihikariEvent::against_block_type offset changed"
+);
+static_assert(
+    offsetof(HosihikariEvent, against_block_states) == 376,
+    "HosihikariEvent::against_block_states offset changed"
+);
 static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
 static_assert(sizeof(::InteractionResult) == 4, "InteractionResult must be register-returned (no sret)");
 
@@ -322,6 +348,36 @@ void hs_begin(HosihikariEvent& event, std::int32_t kind, void* player)
 std::int32_t hs_faceId(uchar face)
 {
     return face <= 5 ? static_cast<std::int32_t>(face) : -1;
+}
+
+// FacingID offsets: Down 0, Up 1, North 2, South 3, West 4, East 5.
+bool hs_faceOffset(uchar face, int& dx, int& dy, int& dz)
+{
+    dx = 0;
+    dy = 0;
+    dz = 0;
+    switch (face) {
+    case 0:
+        dy = -1;
+        return true;
+    case 1:
+        dy = 1;
+        return true;
+    case 2:
+        dz = -1;
+        return true;
+    case 3:
+        dz = 1;
+        return true;
+    case 4:
+        dx = -1;
+        return true;
+    case 5:
+        dx = 1;
+        return true;
+    default:
+        return false;
+    }
 }
 
 // Sets the block-local click point (0..1 per axis) for a right-click block interaction. BDS hands
@@ -506,6 +562,37 @@ bool hs_blockIsAir(::Block const& block)
         return fn(&block);
     } catch (...) {
         return true;
+    }
+}
+
+// canBeBuiltOver(BlockSource&, BlockPos const&) const: true when the clicked block is replaceable.
+bool hs_canBeBuiltOver(::Block const* block, ::BlockSource* source, ::BlockPos const& pos)
+{
+    if (block == nullptr || source == nullptr) {
+        return false;
+    }
+    using Fn = bool (*)(::Block const*, ::BlockSource*, ::BlockPos const*);
+    auto const fn = hs_at<Fn>(hs_blockCanBeBuiltOverRva);
+    if (fn == nullptr) {
+        return false;
+    }
+    try {
+        return fn(block, source, &pos);
+    } catch (...) {
+        return false;
+    }
+}
+
+void hs_readBlockInfo(::Block const& block, std::string& type, std::string& statesJson);
+
+// Reads the block at `pos` into the snapshot strings. Missing blocks leave both views empty;
+// air blocks are reported with their serialization name and "{}" states like any other block.
+void hs_readBlockSnapshot(::BlockSource* source, ::BlockPos const& pos, std::string& type, std::string& statesJson)
+{
+    type.clear();
+    statesJson.clear();
+    if (auto const* const block = hs_blockAt(source, pos); block != nullptr) {
+        hs_readBlockInfo(*block, type, statesJson);
     }
 }
 
@@ -1283,15 +1370,57 @@ bool hs_checkBlockPermissionsDetour(
                     states = hs_emptyStates;
                     type   = hs_itemTypeName(item);
                 }
+                // checkBlockPermissions receives the clicked (against) block position and the
+                // clicked face. The placed position is the clicked position unless the clicked
+                // block is replaceable; otherwise it is one step along the face. The against
+                // block is one step opposite the face from the placed position (which is the
+                // clicked block in the normal case).
+                ::BlockPos placedPos  = pos;
+                ::BlockPos againstPos = pos;
+                int        dx         = 0;
+                int        dy         = 0;
+                int        dz         = 0;
+                if (hs_faceOffset(face, dx, dy, dz)) {
+                    auto const* const clicked = hs_blockAt(self, pos);
+                    bool const        replacesClicked =
+                        clicked != nullptr && !hs_blockIsAir(*clicked)
+                        && hs_canBeBuiltOver(clicked, self, pos);
+                    if (!replacesClicked) {
+                        placedPos.x += dx;
+                        placedPos.y += dy;
+                        placedPos.z += dz;
+                    }
+                    againstPos = placedPos;
+                    againstPos.x -= dx;
+                    againstPos.y -= dy;
+                    againstPos.z -= dz;
+                }
+                std::string replacedType;
+                std::string replacedStates;
+                std::string againstType;
+                std::string againstStates;
+                hs_readBlockSnapshot(self, placedPos, replacedType, replacedStates);
+                hs_readBlockSnapshot(self, againstPos, againstType, againstStates);
                 HosihikariEvent event{};
                 hs_begin(event, hs_event_block_place, player);
                 hs_setIdentity(event, name, xuid);
-                event.world        = hs_view(world);
-                event.x            = pos.x;
-                event.y            = pos.y;
-                event.z            = pos.z;
-                event.block_type   = hs_view(type);
-                event.block_states = hs_view(states);
+                event.world                 = hs_view(world);
+                event.x                     = placedPos.x;
+                event.y                     = placedPos.y;
+                event.z                     = placedPos.z;
+                event.block_type            = hs_view(type);
+                event.block_states          = hs_view(states);
+                event.face                  = hs_faceId(face);
+                event.replaced_x            = placedPos.x;
+                event.replaced_y            = placedPos.y;
+                event.replaced_z            = placedPos.z;
+                event.replaced_block_type   = hs_view(replacedType);
+                event.replaced_block_states = hs_view(replacedStates);
+                event.against_x             = againstPos.x;
+                event.against_y             = againstPos.y;
+                event.against_z             = againstPos.z;
+                event.against_block_type    = hs_view(againstType);
+                event.against_block_states  = hs_view(againstStates);
                 std::string const itemType = hs_itemTypeName(item);
                 event.item_type = hs_view(itemType);
                 hs_invoke(ticket.callback, ticket.user_data, event);
