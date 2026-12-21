@@ -46,7 +46,7 @@ public sealed unsafe partial class RTCCertificateGeneratorInterface : global::Sy
 
     public static RTCCertificateGeneratorInterface? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCCertificateGeneratorInterface arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_73f20fcb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_73f20fcb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,7 +63,7 @@ public sealed unsafe partial class RTCCertificateGeneratorInterface : global::Sy
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e7da4708((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e7da4708((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

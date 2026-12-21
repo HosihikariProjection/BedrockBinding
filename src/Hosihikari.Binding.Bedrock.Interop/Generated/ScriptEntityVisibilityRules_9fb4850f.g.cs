@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptEntityVisibilityRules : global::System.
 
     public static ScriptEntityVisibilityRules? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEntityVisibilityRules arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c363ece2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c363ece2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,7 +59,7 @@ public sealed unsafe partial class ScriptEntityVisibilityRules : global::System.
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_603a38a7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_603a38a7((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -81,7 +81,7 @@ public sealed unsafe partial class ScriptEntityVisibilityRules : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_9fb4850f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_9fb4850f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

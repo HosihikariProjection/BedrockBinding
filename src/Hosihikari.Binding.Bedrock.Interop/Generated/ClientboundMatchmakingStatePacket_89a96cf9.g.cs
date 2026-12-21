@@ -102,7 +102,7 @@ public sealed unsafe partial class ClientboundMatchmakingStatePacket : global::S
 
     public static ClientboundMatchmakingStatePacket? Create(global::Hosihikari.Binding.Bedrock.Interop.ClientboundMatchmakingStatePacket arg0)
     {
-        var handle = NativeMethods.TablePtr->C0.hs_create_a61a1dab((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C1.hs_create_a61a1dab((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class ClientboundMatchmakingStatePacket : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_ef39b4ac((void*)__hosihikari_shim_handle, (void*)stream.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_ef39b4ac((void*)__hosihikari_shim_handle, (void*)stream.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -125,7 +125,7 @@ public sealed unsafe partial class ClientboundMatchmakingStatePacket : global::S
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _read(global::Hosihikari.Binding.Bedrock.Interop.ReadOnlyBinaryStream stream, global::Hosihikari.Binding.Bedrock.Interop.cereal.ReflectionCtx reflectionCtx)
     {
-        var __hs_handle = NativeMethods.TablePtr->C0.hs_method_8e35baf8((void*)__hosihikari_shim_handle, (void*)stream.Handle, (void*)reflectionCtx.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C1.hs_method_8e35baf8((void*)__hosihikari_shim_handle, (void*)stream.Handle, (void*)reflectionCtx.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -136,33 +136,33 @@ public sealed unsafe partial class ClientboundMatchmakingStatePacket : global::S
 
     public bool disallowBatching()
     {
-        return NativeMethods.TablePtr->C0.hs_method_6ec6f6aa((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_6ec6f6aa((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int getId()
     {
-        return NativeMethods.TablePtr->C0.hs_method_1085f902((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_1085f902((void*)__hosihikari_shim_handle);
     }
 
     public ulong getMaxSize()
     {
-        return NativeMethods.TablePtr->C0.hs_method_4f431b21((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_4f431b21((void*)__hosihikari_shim_handle);
     }
 
     public string getName()
     {
-        var __hs_view = NativeMethods.TablePtr->C0.hs_method_f26814bc((void*)__hosihikari_shim_handle);
+        var __hs_view = NativeMethods.TablePtr->C1.hs_method_f26814bc((void*)__hosihikari_shim_handle);
         return global::System.Text.Encoding.UTF8.GetString(__hs_view.Data, checked((int)__hs_view.Size));
     }
 
     public int getSerializationMode()
     {
-        return NativeMethods.TablePtr->C0.hs_method_88a55a54((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C1.hs_method_88a55a54((void*)__hosihikari_shim_handle);
     }
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C0.hs_method_0c167089((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C1.hs_method_0c167089((void*)__hosihikari_shim_handle) != 0;
     }
 
     public int mSerializationMode
@@ -274,7 +274,7 @@ public sealed unsafe partial class ClientboundMatchmakingStatePacket : global::S
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C0.hs_destroy_89a96cf9((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C1.hs_destroy_89a96cf9((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

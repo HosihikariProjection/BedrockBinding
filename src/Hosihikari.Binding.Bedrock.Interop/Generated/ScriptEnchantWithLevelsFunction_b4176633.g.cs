@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptEnchantWithLevelsFunction : global::Sys
 
     public static ScriptEnchantWithLevelsFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_ff3b9b0c();
+        var handle = NativeMethods.TablePtr->C4.hs_create_ff3b9b0c();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptEnchantWithLevelsFunction : global::Sys
 
     public static ScriptEnchantWithLevelsFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantWithLevelsFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_d4aba9c7((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_d4aba9c7((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptEnchantWithLevelsFunction : global::Sys
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_0a4ab927((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_0a4ab927((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,12 +90,12 @@ public sealed unsafe partial class ScriptEnchantWithLevelsFunction : global::Sys
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7bee22af((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7bee22af((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantWithLevelsFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantWithLevelsFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_06bcd716((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_06bcd716((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,13 +108,13 @@ public sealed unsafe partial class ScriptEnchantWithLevelsFunction : global::Sys
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d73083a8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d73083a8((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_81958a34((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_81958a34((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptEnchantWithLevelsFunction : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_b4176633((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_b4176633((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

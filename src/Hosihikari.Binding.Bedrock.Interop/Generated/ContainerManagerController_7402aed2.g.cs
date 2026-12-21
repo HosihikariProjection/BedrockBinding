@@ -63,9 +63,9 @@ public sealed unsafe partial class ContainerManagerController : global::System.I
         return new global::Hosihikari.Binding.Bedrock.Interop.CreateContainerItemScope((nint)__hs_handle);
     }
 
-    public void _onContainerScreenAction(nint result)
+    public void _onContainerScreenAction(global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenActionResult result)
     {
-        NativeMethods.TablePtr->C1.hs_method_0361bbc9((void*)__hosihikari_shim_handle, (void*)result);
+        NativeMethods.TablePtr->C1.hs_method_0361bbc9((void*)__hosihikari_shim_handle, (void*)result.Handle);
     }
 
     public void _onItemAcquired(global::Hosihikari.Binding.Bedrock.Interop.ItemInstance stack, global::Hosihikari.Binding.Bedrock.Interop.SlotData srcSlot)
@@ -88,9 +88,9 @@ public sealed unsafe partial class ContainerManagerController : global::System.I
         NativeMethods.TablePtr->C1.hs_method_139d4394((void*)__hosihikari_shim_handle, (void*)stack.Handle, (void*)dstSlot.Handle);
     }
 
-    public void _updateItemStackRequest(byte arg0, nint arg1, global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestScope arg2)
+    public void _updateItemStackRequest(byte arg0, global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenActionResult arg1, global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestScope arg2)
     {
-        NativeMethods.TablePtr->C1.hs_method_a76aa3e0((void*)__hosihikari_shim_handle, arg0, (void*)arg1, (void*)arg2.Handle);
+        NativeMethods.TablePtr->C1.hs_method_a76aa3e0((void*)__hosihikari_shim_handle, arg0, (void*)arg1.Handle, (void*)arg2.Handle);
     }
 
     public void closeContainers()

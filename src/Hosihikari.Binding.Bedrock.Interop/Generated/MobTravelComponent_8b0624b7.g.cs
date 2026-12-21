@@ -42,7 +42,7 @@ public sealed unsafe partial class MobTravelComponent : global::System.IDisposab
 
     public static MobTravelComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.MobTravelComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_872efda2((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_872efda2((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,44 +54,44 @@ public sealed unsafe partial class MobTravelComponent : global::System.IDisposab
 
     public bool mDoesGroundFriction
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cd15f270((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_cd15f270((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_cd15f270((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_cd15f270((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mDoesVerticalFriction
     {
-        get => NativeMethods.TablePtr->C2.hs_get_d4fd1f23((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_d4fd1f23((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_d4fd1f23((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_d4fd1f23((void*)__hosihikari_shim_handle, value);
     }
 
     public float mFriction
     {
-        get => NativeMethods.TablePtr->C2.hs_get_f92b4cfa((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_f92b4cfa((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_f92b4cfa((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_f92b4cfa((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocalMovementVelocity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_2835bf76((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_2835bf76((void*)__hosihikari_shim_handle);
     }
 
     public float mMovementSpeed
     {
-        get => NativeMethods.TablePtr->C2.hs_get_5bc5fe81((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_5bc5fe81((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_5bc5fe81((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_5bc5fe81((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mPosBeforeMove_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7fdd4614((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7fdd4614((void*)__hosihikari_shim_handle);
     }
 
     public float mSlowdown
     {
-        get => NativeMethods.TablePtr->C2.hs_get_bd823209((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_bd823209((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_bd823209((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_bd823209((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -101,7 +101,7 @@ public sealed unsafe partial class MobTravelComponent : global::System.IDisposab
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8b0624b7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8b0624b7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptEventCommandMessageAfterEvent : global:
 
     public static ScriptEventCommandMessageAfterEvent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEventCommandMessageAfterEvent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_bbed7c93((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_bbed7c93((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,37 +59,37 @@ public sealed unsafe partial class ScriptEventCommandMessageAfterEvent : global:
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_d08552cf((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_d08552cf((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInitiatorEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_66428786((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_66428786((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMessage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_884d61c9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_884d61c9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSourceBlock_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_7f77fd2a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_7f77fd2a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSourceEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c49ce33c((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c49ce33c((void*)__hosihikari_shim_handle);
     }
 
     public int mSourceType
     {
-        get => NativeMethods.TablePtr->C3.hs_get_ab68a302((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_ab68a302((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_ab68a302((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_ab68a302((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -99,7 +99,7 @@ public sealed unsafe partial class ScriptEventCommandMessageAfterEvent : global:
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_d1e40db3((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_d1e40db3((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

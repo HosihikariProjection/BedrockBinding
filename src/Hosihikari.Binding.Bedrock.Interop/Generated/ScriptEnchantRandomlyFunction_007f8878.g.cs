@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptEnchantRandomlyFunction : global::Syste
 
     public static ScriptEnchantRandomlyFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fea61915();
+        var handle = NativeMethods.TablePtr->C4.hs_create_fea61915();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptEnchantRandomlyFunction : global::Syste
 
     public static ScriptEnchantRandomlyFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantRandomlyFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_42ad54eb((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_42ad54eb((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptEnchantRandomlyFunction : global::Syste
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_19fd0bd9((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_19fd0bd9((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,12 +90,12 @@ public sealed unsafe partial class ScriptEnchantRandomlyFunction : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_f0609e81((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_f0609e81((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantRandomlyFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantRandomlyFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_1b32b3fd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_1b32b3fd((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,13 +108,13 @@ public sealed unsafe partial class ScriptEnchantRandomlyFunction : global::Syste
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b474605d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b474605d((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_85483ad5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_85483ad5((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptEnchantRandomlyFunction : global::Syste
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_007f8878((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_007f8878((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

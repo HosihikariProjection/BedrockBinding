@@ -58,7 +58,7 @@ public sealed unsafe partial class RTCCertificateGenerator : global::System.IDis
 
     public static RTCCertificateGenerator? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_15fa7a6a();
+        var handle = NativeMethods.TablePtr->C6.hs_create_15fa7a6a();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -70,7 +70,7 @@ public sealed unsafe partial class RTCCertificateGenerator : global::System.IDis
 
     public static RTCCertificateGenerator? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCCertificateGenerator arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_13197c61((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_13197c61((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -87,18 +87,18 @@ public sealed unsafe partial class RTCCertificateGenerator : global::System.IDis
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk4162cd_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2919be18((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2919be18((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkf23f67_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8cfc3624((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8cfc3624((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCCertificateGenerator? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RTCCertificateGenerator arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_28209fd6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_28209fd6((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -114,7 +114,7 @@ public sealed unsafe partial class RTCCertificateGenerator : global::System.IDis
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_4b539e6f((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_4b539e6f((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

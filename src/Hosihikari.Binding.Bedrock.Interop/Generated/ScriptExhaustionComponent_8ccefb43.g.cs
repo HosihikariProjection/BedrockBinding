@@ -43,31 +43,31 @@ public sealed unsafe partial class ScriptExhaustionComponent : global::System.ID
     // The native field type is not projected; this is the address of the field storage.
     public nint mSharedAttribute_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c090f562((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c090f562((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRef_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_22333b41((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_22333b41((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mHandle_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a45aa2ed((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a45aa2ed((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a0d3f503((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a0d3f503((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2a453ae8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2a453ae8((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptExhaustionComponent : global::System.ID
 
     public static ScriptExhaustionComponent? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptExhaustionComponent arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e0c0ec6f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e0c0ec6f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -97,7 +97,7 @@ public sealed unsafe partial class ScriptExhaustionComponent : global::System.ID
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8ccefb43((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8ccefb43((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

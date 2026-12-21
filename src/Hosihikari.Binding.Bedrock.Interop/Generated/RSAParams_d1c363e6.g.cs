@@ -42,7 +42,7 @@ public sealed unsafe partial class RSAParams : global::System.IDisposable
 
     public static RSAParams? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_b1e20f3f();
+        var handle = NativeMethods.TablePtr->C6.hs_create_b1e20f3f();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class RSAParams : global::System.IDisposable
 
     public static RSAParams? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RSAParams arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_3e7b81a5((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_3e7b81a5((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,18 +67,18 @@ public sealed unsafe partial class RSAParams : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk61a0c3_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_501b4187((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_501b4187((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkddc7cf_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_2be55381((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_2be55381((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.RSAParams? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.RSAParams arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_5d3c08be((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_5d3c08be((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -93,7 +93,7 @@ public sealed unsafe partial class RSAParams : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_d1c363e6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_d1c363e6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

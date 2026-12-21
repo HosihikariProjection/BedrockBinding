@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptEntityWaypoint : global::System.IDispos
 
     public static ScriptEntityWaypoint? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEntityWaypoint arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_9ea7f490((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_9ea7f490((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,56 +78,56 @@ public sealed unsafe partial class ScriptEntityWaypoint : global::System.IDispos
 
     public bool isValid()
     {
-        return NativeMethods.TablePtr->C3.hs_method_74f19934((void*)__hosihikari_shim_handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_74f19934((void*)__hosihikari_shim_handle) != 0;
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a37aa3ce((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a37aa3ce((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4fc3a7a7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4fc3a7a7((void*)__hosihikari_shim_handle);
     }
 
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mColor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1b590402((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1b590402((void*)__hosihikari_shim_handle);
     }
 
     public bool mIsEnabled
     {
-        get => NativeMethods.TablePtr->C3.hs_get_8f8e251a((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C3.hs_set_8f8e251a((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_8f8e251a((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C4.hs_set_8f8e251a((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnRemoveEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_2387c99a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_2387c99a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSetPropertyEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_1adf33bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_1adf33bd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_841592d7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_841592d7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mTextureSelector_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8e73b945((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8e73b945((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -136,7 +136,7 @@ public sealed unsafe partial class ScriptEntityWaypoint : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_729c8f37((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_729c8f37((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

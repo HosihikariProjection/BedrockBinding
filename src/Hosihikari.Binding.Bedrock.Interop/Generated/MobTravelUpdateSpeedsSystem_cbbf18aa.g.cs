@@ -46,7 +46,7 @@ public sealed unsafe partial class MobTravelUpdateSpeedsSystem : global::System.
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_cbbf18aa((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_cbbf18aa((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

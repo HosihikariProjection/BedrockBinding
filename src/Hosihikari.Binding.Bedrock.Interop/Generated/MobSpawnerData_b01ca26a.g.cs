@@ -42,7 +42,7 @@ public sealed unsafe partial class MobSpawnerData : global::System.IDisposable
 
     public static MobSpawnerData? Create(global::Hosihikari.Binding.Bedrock.Interop.MobSpawnerData arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_0397e940((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_0397e940((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -59,32 +59,32 @@ public sealed unsafe partial class MobSpawnerData : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mIdentifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_6b4d1580((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_6b4d1580((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSelectEntity_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_77d6b870((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_77d6b870((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSpawnHerd_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_e3aa32d9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_e3aa32d9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSpawnRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_639d13cc((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_639d13cc((void*)__hosihikari_shim_handle);
     }
 
 
     public int mRandomWeight
     {
-        get => NativeMethods.TablePtr->C2.hs_get_cdc8cac9((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_cdc8cac9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_cdc8cac9((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_cdc8cac9((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -93,7 +93,7 @@ public sealed unsafe partial class MobSpawnerData : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_b01ca26a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_b01ca26a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

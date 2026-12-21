@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptExplorationMapFunction : global::System
 
     public static ScriptExplorationMapFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4f9752eb();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4f9752eb();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptExplorationMapFunction : global::System
 
     public static ScriptExplorationMapFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptExplorationMapFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_29851b74((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_29851b74((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptExplorationMapFunction : global::System
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_ee4a0bdb((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_ee4a0bdb((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,12 +90,12 @@ public sealed unsafe partial class ScriptExplorationMapFunction : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_6ed24564((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_6ed24564((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptExplorationMapFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptExplorationMapFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_123ce332((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_123ce332((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,13 +108,13 @@ public sealed unsafe partial class ScriptExplorationMapFunction : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_5dfa04d1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_5dfa04d1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_b728ac40((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_b728ac40((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptExplorationMapFunction : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_eeef4dc1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_eeef4dc1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

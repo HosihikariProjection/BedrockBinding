@@ -46,37 +46,37 @@ public sealed unsafe partial class StructurePiece : global::System.IDisposable
 
     public void _addHardcodedSpawnAreas(global::Hosihikari.Binding.Bedrock.Interop.LevelChunk chunk)
     {
-        NativeMethods.TablePtr->C4.hs_method_b6470752((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
+        NativeMethods.TablePtr->C5.hs_method_b6470752((void*)__hosihikari_shim_handle, (void*)chunk.Handle);
     }
 
     public bool _canBeReplaced(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, int x, int y, int z, global::Hosihikari.Binding.Bedrock.Interop.BoundingBox chunkBB)
     {
-        return NativeMethods.TablePtr->C4.hs_method_2585331b((void*)__hosihikari_shim_handle, (void*)region.Handle, x, y, z, (void*)chunkBB.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_2585331b((void*)__hosihikari_shim_handle, (void*)region.Handle, x, y, z, (void*)chunkBB.Handle) != 0;
     }
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C4.hs_method_8ff96c70((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_8ff96c70((void*)__hosihikari_shim_handle);
     }
 
     public void _generateBox(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BoundingBox chunkBB, int x0, int y0, int z0, int x1, int y1, int z1, global::Hosihikari.Binding.Bedrock.Interop.Block edgeBlock, global::Hosihikari.Binding.Bedrock.Interop.Block fillBlock, bool skipAir)
     {
-        NativeMethods.TablePtr->C4.hs_method_caf9fd0b((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)chunkBB.Handle, x0, y0, z0, x1, y1, z1, (void*)edgeBlock.Handle, (void*)fillBlock.Handle, skipAir);
+        NativeMethods.TablePtr->C5.hs_method_caf9fd0b((void*)__hosihikari_shim_handle, (void*)region.Handle, (void*)chunkBB.Handle, x0, y0, z0, x1, y1, z1, (void*)edgeBlock.Handle, (void*)fillBlock.Handle, skipAir);
     }
 
     public int _getType()
     {
-        return NativeMethods.TablePtr->C4.hs_method_15340d67((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_15340d67((void*)__hosihikari_shim_handle);
     }
 
     public int _getWorldX(int x, int z)
     {
-        return NativeMethods.TablePtr->C4.hs_method_12f4e76f((void*)__hosihikari_shim_handle, x, z);
+        return NativeMethods.TablePtr->C5.hs_method_12f4e76f((void*)__hosihikari_shim_handle, x, z);
     }
 
     public int _getWorldZ(int x, int z)
     {
-        return NativeMethods.TablePtr->C4.hs_method_e61fa48f((void*)__hosihikari_shim_handle, x, z);
+        return NativeMethods.TablePtr->C5.hs_method_e61fa48f((void*)__hosihikari_shim_handle, x, z);
     }
 
     public bool _isInInvalidLocation(global::Hosihikari.Binding.Bedrock.Interop.BlockSource region, global::Hosihikari.Binding.Bedrock.Interop.BoundingBox chunkBB)
@@ -232,7 +232,7 @@ public sealed unsafe partial class StructurePiece : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_5c11ea0a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_5c11ea0a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptEventCommandMessageAfterEventIntermedia
 
     public static ScriptEventCommandMessageAfterEventIntermediateData? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_4c6e9904();
+        var handle = NativeMethods.TablePtr->C4.hs_create_4c6e9904();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptEventCommandMessageAfterEventIntermedia
 
     public static ScriptEventCommandMessageAfterEventIntermediateData? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEventCommandMessageAfterEventIntermediateData arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_fdce3cbd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_fdce3cbd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,42 +67,42 @@ public sealed unsafe partial class ScriptEventCommandMessageAfterEventIntermedia
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockObject_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_62d8a6a3((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_62d8a6a3((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInitiator_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a49bfe05((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a49bfe05((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevel_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_0a7059e5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_0a7059e5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMessageId_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_51ea92fe((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_51ea92fe((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMessageValue_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_698cc2fb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_698cc2fb((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSourceActor_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_dc8143de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_dc8143de((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEventCommandMessageAfterEventIntermediateData? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEventCommandMessageAfterEventIntermediateData arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_38b59c2a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_38b59c2a((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -118,7 +118,7 @@ public sealed unsafe partial class ScriptEventCommandMessageAfterEventIntermedia
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_a2e5df90((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_a2e5df90((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

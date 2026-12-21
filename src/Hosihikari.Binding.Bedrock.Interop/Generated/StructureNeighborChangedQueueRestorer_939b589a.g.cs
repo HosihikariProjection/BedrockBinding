@@ -46,7 +46,7 @@ public sealed unsafe partial class StructureNeighborChangedQueueRestorer : globa
 
     public static StructureNeighborChangedQueueRestorer? Create(global::Hosihikari.Binding.Bedrock.Interop.StructureNeighborChangedQueueRestorer arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_6b9dcb5f((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_6b9dcb5f((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,13 +63,13 @@ public sealed unsafe partial class StructureNeighborChangedQueueRestorer : globa
     // The native field type is not projected; this is the address of the field storage.
     public nint mPendingRecords_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_56c40e81((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_56c40e81((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mQueues_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_21e06533((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_21e06533((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -83,7 +83,7 @@ public sealed unsafe partial class StructureNeighborChangedQueueRestorer : globa
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_939b589a((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_939b589a((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
