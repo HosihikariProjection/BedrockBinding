@@ -43,13 +43,13 @@ public sealed unsafe partial class ScriptEnderInventoryComponentContainer : glob
     // The native field type is not projected; this is the address of the field storage.
     public nint mContainerRules_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_9584b7e9((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_9584b7e9((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_c96d7c6d((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_c96d7c6d((void*)__hosihikari_shim_handle);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -66,7 +66,7 @@ public sealed unsafe partial class ScriptEnderInventoryComponentContainer : glob
 
     public static ScriptEnderInventoryComponentContainer? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnderInventoryComponentContainer arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_527dc30b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_527dc30b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -78,7 +78,7 @@ public sealed unsafe partial class ScriptEnderInventoryComponentContainer : glob
 
     public global::Hosihikari.Binding.Bedrock.Interop.ItemContext? _getItemContext(int slot)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_a3a4d8f3((void*)__hosihikari_shim_handle, slot);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_a3a4d8f3((void*)__hosihikari_shim_handle, slot);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -89,7 +89,7 @@ public sealed unsafe partial class ScriptEnderInventoryComponentContainer : glob
 
     public global::Hosihikari.Binding.Bedrock.Interop.Container? _tryGetContainer()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_725f6228((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_725f6228((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -102,7 +102,7 @@ public sealed unsafe partial class ScriptEnderInventoryComponentContainer : glob
     // The native field type is not projected; this is the address of the field storage.
     public nint mEntityRef_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a1818f84((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a1818f84((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -111,7 +111,7 @@ public sealed unsafe partial class ScriptEnderInventoryComponentContainer : glob
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_60272c96((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_60272c96((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

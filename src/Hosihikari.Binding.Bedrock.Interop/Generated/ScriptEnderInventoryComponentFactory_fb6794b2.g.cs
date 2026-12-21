@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptEnderInventoryComponentFactory : global
 
     public static ScriptEnderInventoryComponentFactory? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnderInventoryComponentFactory arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_6c4b188a((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_6c4b188a((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class ScriptEnderInventoryComponentFactory : global
 
     public bool hasComponent(global::Hosihikari.Binding.Bedrock.Interop.WeakEntityRef entity)
     {
-        return NativeMethods.TablePtr->C3.hs_method_a9dde64e((void*)__hosihikari_shim_handle, (void*)entity.Handle) != 0;
+        return NativeMethods.TablePtr->C4.hs_method_a9dde64e((void*)__hosihikari_shim_handle, (void*)entity.Handle) != 0;
     }
 
 
@@ -76,7 +76,7 @@ public sealed unsafe partial class ScriptEnderInventoryComponentFactory : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_fb6794b2((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_fb6794b2((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

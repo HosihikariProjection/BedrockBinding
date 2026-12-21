@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptExplosionDecayFunction : global::System
 
     public static ScriptExplosionDecayFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_a7964d60();
+        var handle = NativeMethods.TablePtr->C4.hs_create_a7964d60();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptExplosionDecayFunction : global::System
 
     public static ScriptExplosionDecayFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptExplosionDecayFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_811b44cd((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_811b44cd((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptExplosionDecayFunction : global::System
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_fda7f7de((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_fda7f7de((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,12 +90,12 @@ public sealed unsafe partial class ScriptExplosionDecayFunction : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_bd2157de((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_bd2157de((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptExplosionDecayFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptExplosionDecayFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_411bae48((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_411bae48((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,13 +108,13 @@ public sealed unsafe partial class ScriptExplosionDecayFunction : global::System
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_33942b76((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_33942b76((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fd692f65((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fd692f65((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptExplosionDecayFunction : global::System
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_21d2d342((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_21d2d342((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

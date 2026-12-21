@@ -68,9 +68,9 @@ public sealed unsafe partial class AnvilContainerManagerController : global::Sys
         NativeMethods.TablePtr->C0.hs_method_a4c6bc94((void*)__hosihikari_shim_handle, (void*)stack.Handle, (void*)srcSlot.Handle);
     }
 
-    public void _updateItemStackRequest(byte arg0, nint result, global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestScope requestScope)
+    public void _updateItemStackRequest(byte arg0, global::Hosihikari.Binding.Bedrock.Interop.ContainerScreenActionResult result, global::Hosihikari.Binding.Bedrock.Interop.ItemStackRequestScope requestScope)
     {
-        NativeMethods.TablePtr->C0.hs_method_344c4532((void*)__hosihikari_shim_handle, arg0, (void*)result, (void*)requestScope.Handle);
+        NativeMethods.TablePtr->C0.hs_method_344c4532((void*)__hosihikari_shim_handle, arg0, (void*)result.Handle, (void*)requestScope.Handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Safety.RedactableString? getItemName()

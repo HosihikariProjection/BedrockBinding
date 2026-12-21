@@ -42,7 +42,7 @@ public sealed unsafe partial class PendingRecord : global::System.IDisposable
 
     public static PendingRecord? Create(global::Hosihikari.Binding.Bedrock.Interop.StructureNeighborChangedQueueRestorer_Nested.PendingRecord arg0)
     {
-        var handle = NativeMethods.TablePtr->C4.hs_create_099032ad((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C5.hs_create_099032ad((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -55,24 +55,24 @@ public sealed unsafe partial class PendingRecord : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mNotifiedPos_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_5cbb3c72((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_5cbb3c72((void*)__hosihikari_shim_handle);
     }
 
     public nint mPayload
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_607919da((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_607919da((void*)__hosihikari_shim_handle);
     }
 
     public nint mQueue
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_73318d77((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_73318d77((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_73318d77((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_73318d77((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     public long mSequence
     {
-        get => NativeMethods.TablePtr->C4.hs_get_175dfd60((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_175dfd60((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_175dfd60((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_175dfd60((void*)__hosihikari_shim_handle, value);
     }
 
 
@@ -82,7 +82,7 @@ public sealed unsafe partial class PendingRecord : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_e7401723((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_e7401723((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
