@@ -46,7 +46,7 @@ public sealed unsafe partial class StreamQueue : global::System.IDisposable
 
     public static StreamQueue? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_71ae36f6();
+        var handle = NativeMethods.TablePtr->C6.hs_create_71ae36f6();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -58,7 +58,7 @@ public sealed unsafe partial class StreamQueue : global::System.IDisposable
 
     public static StreamQueue? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PrioritizedPacketQueue_Nested.StreamQueue arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_fbdae23b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_fbdae23b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,24 +71,24 @@ public sealed unsafe partial class StreamQueue : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk27b62d_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_cc97f242((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_cc97f242((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk43db29_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_253226fa((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_253226fa((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk471ff8_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_48600e6a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_48600e6a((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PrioritizedPacketQueue_Nested.StreamQueue? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PrioritizedPacketQueue_Nested.StreamQueue arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_7e84a923((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_7e84a923((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -103,7 +103,7 @@ public sealed unsafe partial class StreamQueue : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_4b065bb1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_4b065bb1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
