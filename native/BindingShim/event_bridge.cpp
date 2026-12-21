@@ -179,7 +179,7 @@ constexpr std::uintptr_t hs_blockIsAirRva = 121090304;
 constexpr std::uintptr_t hs_authInputGetInputRva = 78558000;
 #endif
 
-static_assert(sizeof(HosihikariEvent) == 280, "HosihikariEvent v2 layout changed");
+static_assert(sizeof(HosihikariEvent) == 304, "HosihikariEvent v3 layout changed");
 static_assert(offsetof(HosihikariEvent, killer) == 96, "HosihikariEvent::killer offset changed");
 static_assert(offsetof(HosihikariEvent, world) == 136, "HosihikariEvent::world offset changed");
 static_assert(offsetof(HosihikariEvent, block_type) == 168, "HosihikariEvent::block_type offset changed");
@@ -188,6 +188,14 @@ static_assert(offsetof(HosihikariEvent, item_type) == 200, "HosihikariEvent::ite
 static_assert(offsetof(HosihikariEvent, has_block) == 220, "HosihikariEvent::has_block offset changed");
 static_assert(offsetof(HosihikariEvent, entity_type) == 232, "HosihikariEvent::entity_type offset changed");
 static_assert(offsetof(HosihikariEvent, command) == 264, "HosihikariEvent::command offset changed");
+static_assert(offsetof(HosihikariEvent, face) == 280, "HosihikariEvent::face offset changed");
+static_assert(
+    offsetof(HosihikariEvent, has_clicked_position) == 284,
+    "HosihikariEvent::has_clicked_position offset changed"
+);
+static_assert(offsetof(HosihikariEvent, clicked_x) == 288, "HosihikariEvent::clicked_x offset changed");
+static_assert(offsetof(HosihikariEvent, clicked_y) == 292, "HosihikariEvent::clicked_y offset changed");
+static_assert(offsetof(HosihikariEvent, clicked_z) == 296, "HosihikariEvent::clicked_z offset changed");
 static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
 static_assert(sizeof(::InteractionResult) == 4, "InteractionResult must be register-returned (no sret)");
 
@@ -299,6 +307,38 @@ void hs_begin(HosihikariEvent& event, std::int32_t kind, void* player)
     event.kind    = kind;
     event.action  = hs_event_allow;
     event.player  = player;
+    event.face    = -1; // Unknown unless the interaction path supplies a block face
+}
+
+// FacingID: Unknown = -1, Down = 0 .. East = 5.
+std::int32_t hs_faceId(uchar face)
+{
+    return face <= 5 ? static_cast<std::int32_t>(face) : -1;
+}
+
+// Sets the block-local click point (0..1 per axis) for a right-click block interaction. BDS hands
+// useItemOn a hit point that is normally already block-local; if a build passes world
+// coordinates instead, subtract the integer block position.
+void hs_setClickedPosition(HosihikariEvent& event, ::BlockPos const& at, ::Vec3 const& hit)
+{
+    auto const inUnit = [](float value) { return value >= -0.001f && value <= 1.001f; };
+    float      x      = hit.x;
+    float      y      = hit.y;
+    float      z      = hit.z;
+    if (!(inUnit(x) && inUnit(y) && inUnit(z))) {
+        float const localX = x - static_cast<float>(at.x);
+        float const localY = y - static_cast<float>(at.y);
+        float const localZ = z - static_cast<float>(at.z);
+        if (inUnit(localX) && inUnit(localY) && inUnit(localZ)) {
+            x = localX;
+            y = localY;
+            z = localZ;
+        }
+    }
+    event.has_clicked_position = 1;
+    event.clicked_x            = x;
+    event.clicked_y            = y;
+    event.clicked_z            = z;
 }
 
 void hs_setIdentity(HosihikariEvent& event, std::string const& name, std::string const& xuid)
@@ -1268,6 +1308,8 @@ bool hs_checkBlockPermissionsDetour(
                     event.world           = hs_view(world);
                     event.has_block       = hasBlock ? 1 : 0;
                     event.interact_action = hs_interact_right_click_block;
+                    event.face            = hs_faceId(face);
+                    hs_setClickedPosition(event, at, hit);
                     event.block_states    = hs_view(states);
                     if (hasBlock) {
                         event.x          = at.x;
@@ -1367,6 +1409,7 @@ bool hs_runStartDestroyBlock(
                     event.world           = hs_view(world);
                     event.has_block       = hasBlock ? 1 : 0;
                     event.interact_action = hs_interact_left_click_block;
+                    event.face            = hs_faceId(face);
                     event.block_states    = hs_view(states);
                     if (hasBlock) {
                         event.x          = pos.x;

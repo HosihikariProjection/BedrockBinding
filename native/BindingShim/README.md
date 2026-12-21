@@ -97,14 +97,15 @@ Attach is single-owner and transactional: all sixteen targets are prepared befor
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
 closes an admission gate, removes the hooks (reverse order), then waits (bounded) for in-flight
 callbacks to drain before forgetting the callback. The event record (`HosihikariEvent`, version
-2, 280 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
+3, 304 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
 player pointer borrowed for the callback, UTF-8 name/xuid/message views, a 4096-byte rewrite
 buffer and `rewrite_size`) and appends, in order: killer pointer and killer name/xuid views,
 `world` view (Overworld / Nether / TheEnd, else the decimal dimension id), block coordinates
 `x`/`y`/`z`, `block_type`/`block_states` views, `item_type` view and `amount`, `has_block`,
-`interact_action`, `is_player`, and `entity_type`/`damage_type`/`command` views. Offsets are
-fixed by `static_assert`s in `event_bridge.cpp`; kinds that do not use an appended field leave
-it zeroed (or an empty string view, `block_states` reads `"{}"`).
+`interact_action`, `is_player`, `entity_type`/`damage_type`/`command` views, the interaction
+`face`, `has_clicked_position` and the `clicked_x`/`clicked_y`/`clicked_z` block-local hit point.
+Offsets are fixed by `static_assert`s in `event_bridge.cpp`; kinds that do not use an appended
+field leave it zeroed (or an empty string view, `block_states` reads `"{}"`, `face` reads `-1`).
 
 Join fires after the vanilla handler ran and only once per tracked `NetworkIdentifier` (a
 duplicate initialization packet is ignored). Leave fires before `onDisconnect` using the identity
@@ -121,7 +122,12 @@ item type name with empty states; a cancel makes the hook return false. Player i
 `useItemOn` and `SurvivalMode::useItemOn` to right-click block (the nested call fires once),
 `startDestroyBlock` and its survival override to left-click block, `baseUseItem` outside a
 `useItemOn` call to right-click air, and the auth input packet's MissedSwing input to left-click
-air; air interactions carry `has_block = 0`, zero coordinates and an empty block type. A cancel
+air; air interactions carry `has_block = 0`, zero coordinates and an empty block type. Block
+interactions carry `face` as `FacingID` (`-1` Unknown, `0..5` Down/Up/North/South/West/East) from
+the `useItemOn` / `startDestroyBlock` face parameter; right-click block also carries
+`has_clicked_position = 1` and the `clicked_x`/`clicked_y`/`clicked_z` block-local hit point
+(0..1 per axis, normalized inside the shim if BDS hands over world coordinates); air interactions
+leave `face = -1`, `has_clicked_position = 0` and the clicked coordinates zero. A cancel
 returns the vanilla "no interaction" value (`InteractionResult{Fail}` / false) and, for
 left-click air, clears the MissedSwing bit before the vanilla handler runs. Player command fires
 only for player-origin commands (origin type Player and an entity that is a player); rewrite
