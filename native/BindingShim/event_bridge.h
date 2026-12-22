@@ -11,8 +11,10 @@
 // appended field leave it zeroed (or an empty string view). Version 3 appends the interaction
 // face and block-local click position; earlier fields keep their offsets and meaning. Version 4
 // appends the block-place replaced and against block snapshots after the version 3 record;
-// earlier fields keep their offsets and meaning. The size field tells the adapter how much of
-// the record the shim filled.
+// earlier fields keep their offsets and meaning. Version 5 appends the entity-death killer
+// entity id/type and the player death message (text and parameter JSON array) after the
+// version 4 record; earlier fields keep their offsets and meaning. The size field tells the
+// adapter how much of the record the shim filled.
 #pragma once
 
 #include <cstddef>
@@ -49,7 +51,7 @@ enum HosihikariInteractAction : std::int32_t {
     hs_interact_right_click_air   = 3,
 };
 
-constexpr std::uint32_t hs_event_version = 4;
+constexpr std::uint32_t hs_event_version = 5;
 
 // Version 1 prefix (96 bytes). Fields keep their version-1 offsets and meaning.
 struct HosihikariEvent {
@@ -102,6 +104,12 @@ struct HosihikariEvent {
     std::int32_t          against_z;
     HosihikariStringView  against_block_type;   // block_place: block at against_* (air included); else empty
     HosihikariStringView  against_block_states; // UTF-8 JSON object for the against block; empty when unknown
+
+    // Version 5 additions, in declaration order at the tail of the version-4 record.
+    std::int64_t          killer_entity_id;           // entity_death: killer entity unique id (attributed, else direct); 0 when absent
+    HosihikariStringView  killer_entity_type;         // entity_death: canonical killer entity type (e.g. minecraft:zombie); empty when unknown
+    HosihikariStringView  death_message;              // player entity_death: death message key or literal text; empty on mob death
+    HosihikariStringView  death_message_parameters;   // player entity_death: UTF-8 JSON array of parameter strings; empty on mob death
 };
 
 typedef void (*HosihikariEventCallback)(void* user_data, HosihikariEvent* event);

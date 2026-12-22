@@ -97,7 +97,7 @@ Attach is single-owner and transactional: all sixteen targets are prepared befor
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
 closes an admission gate, removes the hooks (reverse order), then waits (bounded) for in-flight
 callbacks to drain before forgetting the callback. The event record (`HosihikariEvent`, version
-4, 392 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
+5, 448 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
 player pointer borrowed for the callback, UTF-8 name/xuid/message views, a 4096-byte rewrite
 buffer and `rewrite_size`) and appends, in order: killer pointer and killer name/xuid views,
 `world` view (Overworld / Nether / TheEnd, else the decimal dimension id), block coordinates
@@ -106,7 +106,9 @@ buffer and `rewrite_size`) and appends, in order: killer pointer and killer name
 `face`, `has_clicked_position` and the `clicked_x`/`clicked_y`/`clicked_z` block-local hit point,
 then the block-place replaced and against block snapshots: `replaced_x`/`replaced_y`/`replaced_z`,
 `replaced_block_type`/`replaced_block_states`, `against_x`/`against_y`/`against_z`,
-`against_block_type`/`against_block_states`. Offsets are fixed by `static_assert`s in
+`against_block_type`/`against_block_states`, then the entity-death additions:
+`killer_entity_id` (int64), `killer_entity_type`, `death_message` and
+`death_message_parameters`. Offsets are fixed by `static_assert`s in
 `event_bridge.cpp`; kinds that do not use an appended field leave it zeroed (or an empty string
 view, `block_states` reads `"{}"`, `face` reads `-1`).
 
@@ -153,7 +155,17 @@ swaps `context.mCommand` around the vanilla call, and cancel returns the command
 result. Entity death fires from `Mob::die` (non-player mobs skip the player hook) and
 `Player::die` before the vanilla death handling; the killer is attributed through the damage
 source's entity unique ids matched against the registry of joined players, so only an online
-player who joined under the attached callback appears as `killer`. Drop fires from `Player::drop`
+player who joined under the attached callback appears as `killer`. Entity death also fills the
+version 5 killer entity fields: `killer_entity_id` and `killer_entity_type` come from the
+attributed damage source (`getEntityUniqueID` / `getEntityType`) when its id is non-zero or its
+type is not `Undefined`, otherwise from the direct damaging source
+(`getDamagingEntityUniqueID` / `getDamagingEntityType`); the `ActorType` enum is mapped to the
+canonical entity identifier (`minecraft:...`), leaving the type empty for categories, unknown
+values and missing killer data. Player death additionally calls
+`ActorDamageSource::getDeathMessage` with the player name and actor before the vanilla hook and
+fills `death_message` with the returned text key/literal and `death_message_parameters` with a
+UTF-8 JSON array of the parameter strings (`[]` when there are none); a throwing call leaves
+both views empty, and mob death leaves both empty. Drop fires from `Player::drop`
 with the stack's item type name and count; pickup fires from `Player::take` when the taken actor
 is an item entity, with the item's type name and count (the requested count when positive). Both
 honour cancel by returning false. Windows is the verified surface; Linux still ships no managed
