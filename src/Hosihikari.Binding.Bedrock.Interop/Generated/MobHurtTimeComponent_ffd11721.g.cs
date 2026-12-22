@@ -42,8 +42,8 @@ public sealed unsafe partial class MobHurtTimeComponent : global::System.IDispos
 
     public int mValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_a1af90c8((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_a1af90c8((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_a1af90c8((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_a1af90c8((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class MobHurtTimeComponent : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_ffd11721((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_ffd11721((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

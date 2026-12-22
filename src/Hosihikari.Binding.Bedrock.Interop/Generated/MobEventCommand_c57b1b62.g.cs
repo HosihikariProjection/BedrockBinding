@@ -93,19 +93,19 @@ public sealed unsafe partial class MobEventCommand : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mMobEventName_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_35a7f917((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_35a7f917((void*)__hosihikari_shim_handle);
     }
 
     public bool mValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_eb366e03((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_eb366e03((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_eb366e03((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_eb366e03((void*)__hosihikari_shim_handle, value);
     }
 
     public bool mValueWasSet
     {
-        get => NativeMethods.TablePtr->C2.hs_get_bf167aa9((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_bf167aa9((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_bf167aa9((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_bf167aa9((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: by-value record parameters are not supported by symbol dispatch.", false)]

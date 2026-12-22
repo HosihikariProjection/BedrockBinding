@@ -55,18 +55,18 @@ public sealed unsafe partial class ScriptEnchantInfo : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mEnchantment_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_cd7a6523((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_cd7a6523((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelRange_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_8947ae37((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_8947ae37((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_63fe16b2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_63fe16b2((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -82,7 +82,7 @@ public sealed unsafe partial class ScriptEnchantInfo : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_17686e9c((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_17686e9c((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -54,7 +54,7 @@ public sealed unsafe partial class JumpFromGroundSystem : global::System.IDispos
 
     public static JumpFromGroundSystem? Create(global::Hosihikari.Binding.Bedrock.Interop.MobJumpFromGroundSystemImpl.JumpFromGroundSystem arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_9ea3c12b((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_9ea3c12b((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -67,17 +67,17 @@ public sealed unsafe partial class JumpFromGroundSystem : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_46d098a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_46d098a0((void*)__hosihikari_shim_handle);
     }
 
     public void singleTick(nint context, global::Hosihikari.Binding.Bedrock.Interop.StrictEntityContext entity)
     {
-        NativeMethods.TablePtr->C2.hs_method_cadd7329((void*)__hosihikari_shim_handle, (void*)context, (void*)entity.Handle);
+        NativeMethods.TablePtr->C3.hs_method_cadd7329((void*)__hosihikari_shim_handle, (void*)context, (void*)entity.Handle);
     }
 
     public void tick(nint context)
     {
-        NativeMethods.TablePtr->C2.hs_method_0a6b1da3((void*)__hosihikari_shim_handle, (void*)context);
+        NativeMethods.TablePtr->C3.hs_method_0a6b1da3((void*)__hosihikari_shim_handle, (void*)context);
     }
 
 
@@ -87,7 +87,7 @@ public sealed unsafe partial class JumpFromGroundSystem : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_7a476931((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_7a476931((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

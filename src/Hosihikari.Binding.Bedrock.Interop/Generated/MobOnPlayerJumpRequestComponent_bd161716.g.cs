@@ -42,8 +42,8 @@ public sealed unsafe partial class MobOnPlayerJumpRequestComponent : global::Sys
 
     public int mJumpAmount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_e7d227e3((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_e7d227e3((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_e7d227e3((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_e7d227e3((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class MobOnPlayerJumpRequestComponent : global::Sys
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_bd161716((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_bd161716((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

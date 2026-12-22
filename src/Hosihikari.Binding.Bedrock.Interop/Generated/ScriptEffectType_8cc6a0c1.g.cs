@@ -54,7 +54,7 @@ public sealed unsafe partial class ScriptEffectType : global::System.IDisposable
 
     public nint mEffect
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_a4449c90((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_a4449c90((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -63,7 +63,7 @@ public sealed unsafe partial class ScriptEffectType : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_8cc6a0c1((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_8cc6a0c1((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptEaseOptions : global::System.IDisposabl
 
     public static ScriptEaseOptions? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEaseOptions arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_e0671033((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_e0671033((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -63,13 +63,13 @@ public sealed unsafe partial class ScriptEaseOptions : global::System.IDisposabl
     // The native field type is not projected; this is the address of the field storage.
     public nint mEasingTime_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_83801450((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_83801450((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mEasingType_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_3c21bdae((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_3c21bdae((void*)__hosihikari_shim_handle);
     }
 
 
@@ -79,7 +79,7 @@ public sealed unsafe partial class ScriptEaseOptions : global::System.IDisposabl
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_65ecbc9e((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_65ecbc9e((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
