@@ -42,7 +42,7 @@ public sealed unsafe partial class ScriptEffects : global::System.IDisposable
 
     public static ScriptEffects? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEffects arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_c201a874((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_c201a874((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -71,7 +71,7 @@ public sealed unsafe partial class ScriptEffects : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mEffects_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_fa417b0b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_fa417b0b((void*)__hosihikari_shim_handle);
     }
 
 
@@ -81,7 +81,7 @@ public sealed unsafe partial class ScriptEffects : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_3073e58d((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_3073e58d((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

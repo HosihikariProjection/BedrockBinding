@@ -42,8 +42,8 @@ public sealed unsafe partial class MobRotationComponent : global::System.IDispos
 
     public float mValue
     {
-        get => NativeMethods.TablePtr->C2.hs_get_00a76155((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_00a76155((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_00a76155((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_00a76155((void*)__hosihikari_shim_handle, value);
     }
 
     public void Dispose()
@@ -52,7 +52,7 @@ public sealed unsafe partial class MobRotationComponent : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_4396e1ba((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_4396e1ba((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

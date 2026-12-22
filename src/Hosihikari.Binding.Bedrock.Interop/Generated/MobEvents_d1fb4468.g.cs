@@ -50,7 +50,7 @@ public sealed unsafe partial class MobEvents : global::System.IDisposable
 
     public static MobEvents? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_e3812250();
+        var handle = NativeMethods.TablePtr->C3.hs_create_e3812250();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -66,7 +66,7 @@ public sealed unsafe partial class MobEvents : global::System.IDisposable
 
     public static MobEvents? Create(global::Hosihikari.Binding.Bedrock.Interop.MobEvents arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_b47b0eba((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_b47b0eba((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,49 +90,49 @@ public sealed unsafe partial class MobEvents : global::System.IDisposable
 
     public bool mEventsEnabled
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1c6e793c((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_1c6e793c((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1c6e793c((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_1c6e793c((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLevelStorage_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b348d67b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b348d67b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMobEvents_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_59fd5d24((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_59fd5d24((void*)__hosihikari_shim_handle);
     }
 
     public bool mNeedsToSave
     {
-        get => NativeMethods.TablePtr->C2.hs_get_1e0fe305((void*)__hosihikari_shim_handle) != 0;
-        set => NativeMethods.TablePtr->C2.hs_set_1e0fe305((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_1e0fe305((void*)__hosihikari_shim_handle) != 0;
+        set => NativeMethods.TablePtr->C3.hs_set_1e0fe305((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnLevelStorageManagerStartLeaveGameSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_38ab64a0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_38ab64a0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mOnSaveSubscription_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_999373c7((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_999373c7((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSaveTimer_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_8c108677((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_8c108677((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MobEvents? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MobEvents arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_df8c195d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_df8c195d((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -152,7 +152,7 @@ public sealed unsafe partial class MobEvents : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_d1fb4468((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_d1fb4468((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

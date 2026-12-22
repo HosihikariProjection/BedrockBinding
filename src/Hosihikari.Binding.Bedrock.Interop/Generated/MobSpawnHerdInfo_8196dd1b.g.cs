@@ -54,7 +54,7 @@ public sealed unsafe partial class MobSpawnHerdInfo : global::System.IDisposable
 
     public static MobSpawnHerdInfo? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_42c6542e();
+        var handle = NativeMethods.TablePtr->C3.hs_create_42c6542e();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,42 +75,42 @@ public sealed unsafe partial class MobSpawnHerdInfo : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mHerdEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_7101380b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_7101380b((void*)__hosihikari_shim_handle);
     }
 
     public uint mHerdEventSkipCount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_0504e024((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_0504e024((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_0504e024((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_0504e024((void*)__hosihikari_shim_handle, value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mInitialEvent_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b0fb650b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b0fb650b((void*)__hosihikari_shim_handle);
     }
 
     public uint mInitialEventCount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_6ae4f4ad((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_6ae4f4ad((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_6ae4f4ad((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_6ae4f4ad((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mMaxCount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_c7677756((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_c7677756((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_c7677756((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_c7677756((void*)__hosihikari_shim_handle, value);
     }
 
     public uint mMinCount
     {
-        get => NativeMethods.TablePtr->C2.hs_get_492f94c7((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C2.hs_set_492f94c7((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C3.hs_get_492f94c7((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C3.hs_set_492f94c7((void*)__hosihikari_shim_handle, value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.MobSpawnHerdInfo? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.MobSpawnHerdInfo arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_b62b3e1f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_b62b3e1f((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -126,7 +126,7 @@ public sealed unsafe partial class MobSpawnHerdInfo : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_8196dd1b((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_8196dd1b((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

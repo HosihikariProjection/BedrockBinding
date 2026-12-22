@@ -46,7 +46,7 @@ public sealed unsafe partial class JumpViews : global::System.IDisposable
 
     public static JumpViews? Create()
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_3038df24();
+        var handle = NativeMethods.TablePtr->C3.hs_create_3038df24();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class JumpViews : global::System.IDisposable
 
     public static JumpViews? Create(global::Hosihikari.Binding.Bedrock.Interop.MobJumpFromGroundSystemImpl.JumpViews arg0)
     {
-        var handle = NativeMethods.TablePtr->C2.hs_create_73c71df9((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C3.hs_create_73c71df9((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,43 +75,43 @@ public sealed unsafe partial class JumpViews : global::System.IDisposable
     // The native field type is not projected; this is the address of the field storage.
     public nint mBlockSource_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b436f606((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b436f606((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mCollisionViews_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_338f926f((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_338f926f((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLavaSlimeView_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_cb7e28bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_cb7e28bd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mLocalPlayerView_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_3da67a8b((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_3da67a8b((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mMainView_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_22c1cbc1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_22c1cbc1((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mModifier_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_b1ba28e4((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_b1ba28e4((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mSquidView_Address
     {
-        get => (nint)NativeMethods.TablePtr->C2.hs_get_818e35cb((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C3.hs_get_818e35cb((void*)__hosihikari_shim_handle);
     }
 
 
@@ -121,7 +121,7 @@ public sealed unsafe partial class JumpViews : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C2.hs_destroy_5e284ea4((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C3.hs_destroy_5e284ea4((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

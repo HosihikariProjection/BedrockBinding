@@ -42,17 +42,17 @@ public sealed unsafe partial class PlanarYuvBuffer : global::System.IDisposable
 
     public int ChromaHeight()
     {
-        return NativeMethods.TablePtr->C5.hs_method_f6a28cb8((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_f6a28cb8((void*)__hosihikari_shim_handle);
     }
 
     public int ChromaWidth()
     {
-        return NativeMethods.TablePtr->C5.hs_method_fc3fcd75((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_fc3fcd75((void*)__hosihikari_shim_handle);
     }
 
     public static PlanarYuvBuffer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PlanarYuvBuffer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_5c699c5d((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_5c699c5d((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,17 +64,17 @@ public sealed unsafe partial class PlanarYuvBuffer : global::System.IDisposable
 
     public int StrideU()
     {
-        return NativeMethods.TablePtr->C5.hs_method_bcb11e52((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_bcb11e52((void*)__hosihikari_shim_handle);
     }
 
     public int StrideV()
     {
-        return NativeMethods.TablePtr->C5.hs_method_85c5c246((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_85c5c246((void*)__hosihikari_shim_handle);
     }
 
     public int StrideY()
     {
-        return NativeMethods.TablePtr->C5.hs_method_935fc84a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_935fc84a((void*)__hosihikari_shim_handle);
     }
 
 
@@ -84,7 +84,7 @@ public sealed unsafe partial class PlanarYuvBuffer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_870a4579((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_870a4579((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

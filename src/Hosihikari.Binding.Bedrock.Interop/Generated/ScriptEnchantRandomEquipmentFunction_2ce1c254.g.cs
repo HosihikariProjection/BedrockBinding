@@ -50,7 +50,7 @@ public sealed unsafe partial class ScriptEnchantRandomEquipmentFunction : global
 
     public static ScriptEnchantRandomEquipmentFunction? Create()
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_eb8f208d();
+        var handle = NativeMethods.TablePtr->C4.hs_create_eb8f208d();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -62,7 +62,7 @@ public sealed unsafe partial class ScriptEnchantRandomEquipmentFunction : global
 
     public static ScriptEnchantRandomEquipmentFunction? Create(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantRandomEquipmentFunction arg0)
     {
-        var handle = NativeMethods.TablePtr->C3.hs_create_65f6a905((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C4.hs_create_65f6a905((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -74,7 +74,7 @@ public sealed unsafe partial class ScriptEnchantRandomEquipmentFunction : global
 
     public global::Hosihikari.Binding.Bedrock.Interop.LootItemFunction? _getFunction()
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_55621ee3((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_55621ee3((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -90,12 +90,12 @@ public sealed unsafe partial class ScriptEnchantRandomEquipmentFunction : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mFunction_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_821cc442((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_821cc442((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantRandomEquipmentFunction? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.ScriptModuleMinecraft.ScriptEnchantRandomEquipmentFunction arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C3.hs_method_91b72b67((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C4.hs_method_91b72b67((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -108,13 +108,13 @@ public sealed unsafe partial class ScriptEnchantRandomEquipmentFunction : global
     // The native field type is not projected; this is the address of the field storage.
     public nint mConditions_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_4b8b1ee0((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_4b8b1ee0((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mScope_Address
     {
-        get => (nint)NativeMethods.TablePtr->C3.hs_get_ec792b59((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C4.hs_get_ec792b59((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -123,7 +123,7 @@ public sealed unsafe partial class ScriptEnchantRandomEquipmentFunction : global
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_2ce1c254((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_2ce1c254((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

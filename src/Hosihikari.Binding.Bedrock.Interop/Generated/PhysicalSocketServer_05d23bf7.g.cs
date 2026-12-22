@@ -70,7 +70,7 @@ public sealed unsafe partial class PhysicalSocketServer : global::System.IDispos
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket? CreateSocket(int family, int type)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_fa1d389b((void*)__hosihikari_shim_handle, family, type);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_fa1d389b((void*)__hosihikari_shim_handle, family, type);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -85,7 +85,7 @@ public sealed unsafe partial class PhysicalSocketServer : global::System.IDispos
 
     public static PhysicalSocketServer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PhysicalSocketServer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_68e8f283((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_68e8f283((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -101,17 +101,17 @@ public sealed unsafe partial class PhysicalSocketServer : global::System.IDispos
 
     public bool Wait(global::Hosihikari.Binding.Bedrock.Interop.webrtc.TimeDelta max_wait_duration, bool process_io)
     {
-        return NativeMethods.TablePtr->C5.hs_method_fae9bc9e((void*)__hosihikari_shim_handle, (void*)max_wait_duration.Handle, process_io) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_fae9bc9e((void*)__hosihikari_shim_handle, (void*)max_wait_duration.Handle, process_io) != 0;
     }
 
     public void WakeUp()
     {
-        NativeMethods.TablePtr->C5.hs_method_af6cac58((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C6.hs_method_af6cac58((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket? WrapSocket(ulong s)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_e1004e17((void*)__hosihikari_shim_handle, s);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_e1004e17((void*)__hosihikari_shim_handle, s);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -123,60 +123,60 @@ public sealed unsafe partial class PhysicalSocketServer : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk1c1f41_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8b6cda35((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8b6cda35((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk674f21_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_22889e04((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_22889e04((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk6ec854_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_80ba4f99((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_80ba4f99((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk8eccc7_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_6aafb423((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_6aafb423((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk93b169_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_bd54a4bd((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_bd54a4bd((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnka10274_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_8e734a41((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_8e734a41((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkac15cd_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_251595a5((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_251595a5((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnkae9a13_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_475dc44a((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_475dc44a((void*)__hosihikari_shim_handle);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnke75485_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_b7e35aa2((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_b7e35aa2((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.PhysicalSocketServer? operator_assign(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PhysicalSocketServer arg0)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_81675335((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_81675335((void*)__hosihikari_shim_handle, (void*)arg0.Handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -189,7 +189,7 @@ public sealed unsafe partial class PhysicalSocketServer : global::System.IDispos
     // The native field type is not projected; this is the address of the field storage.
     public nint mUnk7207ad_Address
     {
-        get => (nint)NativeMethods.TablePtr->C5.hs_get_a0e52fc1((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C6.hs_get_a0e52fc1((void*)__hosihikari_shim_handle);
     }
 
     public void Dispose()
@@ -198,7 +198,7 @@ public sealed unsafe partial class PhysicalSocketServer : global::System.IDispos
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_05d23bf7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_05d23bf7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

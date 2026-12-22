@@ -42,7 +42,7 @@ public sealed unsafe partial class PlanarYuv8Buffer : global::System.IDisposable
 
     public nint? DataU()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_b2d72cc2((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_b2d72cc2((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -53,7 +53,7 @@ public sealed unsafe partial class PlanarYuv8Buffer : global::System.IDisposable
 
     public nint? DataV()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_f3d72226((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_f3d72226((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -64,7 +64,7 @@ public sealed unsafe partial class PlanarYuv8Buffer : global::System.IDisposable
 
     public nint? DataY()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_292f5b4f((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_292f5b4f((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -75,7 +75,7 @@ public sealed unsafe partial class PlanarYuv8Buffer : global::System.IDisposable
 
     public static PlanarYuv8Buffer? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PlanarYuv8Buffer arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_9b168a53((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_9b168a53((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -92,7 +92,7 @@ public sealed unsafe partial class PlanarYuv8Buffer : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_e30a85e7((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_e30a85e7((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

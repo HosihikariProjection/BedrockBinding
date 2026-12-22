@@ -42,8 +42,8 @@ public sealed unsafe partial class ScriptDuration : global::System.IDisposable
 
     public int mValue
     {
-        get => NativeMethods.TablePtr->C3.hs_get_6559e243((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C3.hs_set_6559e243((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C4.hs_get_6559e243((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C4.hs_set_6559e243((void*)__hosihikari_shim_handle, value);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -56,7 +56,7 @@ public sealed unsafe partial class ScriptDuration : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C3.hs_destroy_5c46f9e0((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C4.hs_destroy_5c46f9e0((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
