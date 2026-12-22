@@ -97,15 +97,18 @@ Attach is single-owner and transactional: all sixteen targets are prepared befor
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
 closes an admission gate, removes the hooks (reverse order), then waits (bounded) for in-flight
 callbacks to drain before forgetting the callback. The event record (`HosihikariEvent`, version
-3, 304 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
+4, 392 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
 player pointer borrowed for the callback, UTF-8 name/xuid/message views, a 4096-byte rewrite
 buffer and `rewrite_size`) and appends, in order: killer pointer and killer name/xuid views,
 `world` view (Overworld / Nether / TheEnd, else the decimal dimension id), block coordinates
 `x`/`y`/`z`, `block_type`/`block_states` views, `item_type` view and `amount`, `has_block`,
 `interact_action`, `is_player`, `entity_type`/`damage_type`/`command` views, the interaction
-`face`, `has_clicked_position` and the `clicked_x`/`clicked_y`/`clicked_z` block-local hit point.
-Offsets are fixed by `static_assert`s in `event_bridge.cpp`; kinds that do not use an appended
-field leave it zeroed (or an empty string view, `block_states` reads `"{}"`, `face` reads `-1`).
+`face`, `has_clicked_position` and the `clicked_x`/`clicked_y`/`clicked_z` block-local hit point,
+then the block-place replaced and against block snapshots: `replaced_x`/`replaced_y`/`replaced_z`,
+`replaced_block_type`/`replaced_block_states`, `against_x`/`against_y`/`against_z`,
+`against_block_type`/`against_block_states`. Offsets are fixed by `static_assert`s in
+`event_bridge.cpp`; kinds that do not use an appended field leave it zeroed (or an empty string
+view, `block_states` reads `"{}"`, `face` reads `-1`).
 
 Join fires after the vanilla handler ran and only once per tracked `NetworkIdentifier` (a
 duplicate initialization packet is ignored). Leave fires before `onDisconnect` using the identity
@@ -118,7 +121,15 @@ Block break fires from `playerWillDestroy` for the destroying player; a cancel m
 return null (the vanilla result for "not destroyed"). Block place fires from
 `checkBlockPermissions` only while a `useItemOn` call is active (mirroring LeviLamina's gate) and
 only for players; the block info is read from the carried item's block when it has one, else the
-item type name with empty states; a cancel makes the hook return false. Both block events fill
+item type name with empty states; a cancel makes the hook return false. `checkBlockPermissions`
+receives the clicked block position and face; block place reports `x`/`y`/`z` (and `replaced_*`)
+at the placed position and `against_*` at the block placed against. The placed position is one
+step from the clicked position along `face` unless the clicked block is replaceable
+(`Block::canBeBuiltOver`, RVAs 28994496 / 121190592), in which case it is the clicked position;
+the against position is one step opposite `face` from the placed position. `replaced_*` snapshots
+the block at the placed position before placement (air included) and `against_*` the block at the
+against position; a missing block leaves the views empty. `face` is filled for block place too
+(`-1` when the face parameter is not 0..5). Both block events fill
 `item_type` with the held stack's serialized item name (block break reads the player's carried
 item, block place reads the `checkBlockPermissions` stack argument); an empty hand leaves the
 view empty. Player interact maps

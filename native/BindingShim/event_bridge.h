@@ -9,8 +9,10 @@
 // fixed field block after the original 96-byte record for the block, interaction, command, death
 // and item events; the join/leave/chat fields keep their meaning, and kinds that do not use an
 // appended field leave it zeroed (or an empty string view). Version 3 appends the interaction
-// face and block-local click position; earlier fields keep their offsets and meaning. The size
-// field tells the adapter how much of the record the shim filled.
+// face and block-local click position; earlier fields keep their offsets and meaning. Version 4
+// appends the block-place replaced and against block snapshots after the version 3 record;
+// earlier fields keep their offsets and meaning. The size field tells the adapter how much of
+// the record the shim filled.
 #pragma once
 
 #include <cstddef>
@@ -47,7 +49,7 @@ enum HosihikariInteractAction : std::int32_t {
     hs_interact_right_click_air   = 3,
 };
 
-constexpr std::uint32_t hs_event_version = 3;
+constexpr std::uint32_t hs_event_version = 4;
 
 // Version 1 prefix (96 bytes). Fields keep their version-1 offsets and meaning.
 struct HosihikariEvent {
@@ -83,11 +85,23 @@ struct HosihikariEvent {
     HosihikariStringView  command;         // player_command: original command line, UTF-8, borrowed
 
     // Version 3 additions, in declaration order at the tail of the version-2 record.
-    std::int32_t          face;                 // player_interact: FacingID (-1 Unknown, 0 Down..5 East); air/other -1
+    std::int32_t          face;                 // player_interact/block_place: FacingID (-1 Unknown, 0 Down..5 East); air/other -1
     std::int32_t          has_clicked_position; // player_interact right-click block: 1 when clicked_* is valid
     float                 clicked_x;            // right-click block: block-local hit point, 0..1 per axis
     float                 clicked_y;
     float                 clicked_z;
+
+    // Version 4 additions, in declaration order at the tail of the version-3 record.
+    std::int32_t          replaced_x; // block_place: replaced (placed-at) block coordinates; other kinds 0
+    std::int32_t          replaced_y;
+    std::int32_t          replaced_z;
+    HosihikariStringView  replaced_block_type;   // block_place: block at replaced_* before placement (air included); else empty
+    HosihikariStringView  replaced_block_states; // UTF-8 JSON object for the replaced block; empty when unknown
+    std::int32_t          against_x; // block_place: block the new block is placed against; other kinds 0
+    std::int32_t          against_y;
+    std::int32_t          against_z;
+    HosihikariStringView  against_block_type;   // block_place: block at against_* (air included); else empty
+    HosihikariStringView  against_block_states; // UTF-8 JSON object for the against block; empty when unknown
 };
 
 typedef void (*HosihikariEventCallback)(void* user_data, HosihikariEvent* event);
