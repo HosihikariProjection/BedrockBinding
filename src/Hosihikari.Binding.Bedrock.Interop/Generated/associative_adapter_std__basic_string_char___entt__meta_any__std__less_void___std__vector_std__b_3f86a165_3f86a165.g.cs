@@ -72,15 +72,16 @@ public sealed unsafe partial class associative_adapter_std__basic_string_char___
     public nint find_28db9e93(nint key) =>
         throw new global::System.NotSupportedException("BindingShim cannot project this member: by-value return type 'brstd::associative_adapter<std::basic_string<char>, entt::meta_any, std::less<void>, std::vector<std::basic_string<char>>, std::vector<entt::meta_any>>::iterator_impl<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<std::basic_string<char>>>>, std::_Vector_iterator<std::_Vector_val<std::_Simple_types<entt::meta_any>>>, std::pair<const std::basic_string<char> &, entt::meta_any &>>' requires --link-carrier or --virtual-dispatch.");
 
-    public nint? keys()
+    public string[] keys()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_58674101((void*)__hosihikari_shim_handle);
-        if (__hs_handle == null)
+        var __hs_view = NativeMethods.TablePtr->C5.hs_method_58674101((void*)__hosihikari_shim_handle);
+        var __hs_items = (global::Hosihikari.Binding.Abi.StringView*)__hs_view.Data;
+        var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<string>() : new string[checked((int)__hs_view.Size)];
+        for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
         {
-            NativeMethods.GetLastError();
-            return null;
+            __hs_result[__hs_i] = global::System.Text.Encoding.UTF8.GetString(__hs_items[__hs_i].Data, checked((int)__hs_items[__hs_i].Size));
         }
-        return (nint)__hs_handle;
+        return __hs_result;
     }
 
     public const bool no_mapped_container = false;
