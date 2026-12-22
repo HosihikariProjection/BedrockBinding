@@ -30,7 +30,9 @@
 //   - player_command covers engine commands whose CommandOrigin is a player; cancel skips the
 //     vanilla execution and rewrite swaps CommandContext::mCommand around the call;
 //   - entity_death fires before Mob::die / Player::die runs (Player::die is not double-reported
-//     through Mob::die);
+//     through Mob::die). As of version 5 it also carries the killer entity id/type (attributed
+//     source, else direct damaging source) and, on player death, the death message text and
+//     parameter JSON array;
 //   - player_drop_item cancels Player::drop by returning false; player_pickup_item cancels
 //     Player::take by returning false for item actors only.
 //
@@ -191,7 +193,7 @@ constexpr std::uintptr_t hs_blockCanBeBuiltOverRva = 121190592;
 constexpr std::uintptr_t hs_authInputGetInputRva = 78558000;
 #endif
 
-static_assert(sizeof(HosihikariEvent) == 392, "HosihikariEvent v4 layout changed");
+static_assert(sizeof(HosihikariEvent) == 448, "HosihikariEvent v5 layout changed");
 static_assert(offsetof(HosihikariEvent, killer) == 96, "HosihikariEvent::killer offset changed");
 static_assert(offsetof(HosihikariEvent, world) == 136, "HosihikariEvent::world offset changed");
 static_assert(offsetof(HosihikariEvent, block_type) == 168, "HosihikariEvent::block_type offset changed");
@@ -229,6 +231,16 @@ static_assert(
 static_assert(
     offsetof(HosihikariEvent, against_block_states) == 376,
     "HosihikariEvent::against_block_states offset changed"
+);
+static_assert(offsetof(HosihikariEvent, killer_entity_id) == 392, "HosihikariEvent::killer_entity_id offset changed");
+static_assert(
+    offsetof(HosihikariEvent, killer_entity_type) == 400,
+    "HosihikariEvent::killer_entity_type offset changed"
+);
+static_assert(offsetof(HosihikariEvent, death_message) == 416, "HosihikariEvent::death_message offset changed");
+static_assert(
+    offsetof(HosihikariEvent, death_message_parameters) == 432,
+    "HosihikariEvent::death_message_parameters offset changed"
 );
 static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
 static_assert(sizeof(::InteractionResult) == 4, "InteractionResult must be register-returned (no sret)");
@@ -638,6 +650,23 @@ std::string hs_jsonEscape(std::string_view input)
     return out;
 }
 
+std::string hs_jsonStringArray(std::vector<std::string> const& items)
+{
+    std::string out = "[";
+    bool        first = true;
+    for (auto const& item : items) {
+        if (!first) {
+            out += ',';
+        }
+        first = false;
+        out += '"';
+        out += hs_jsonEscape(item);
+        out += '"';
+    }
+    out += ']';
+    return out;
+}
+
 std::string hs_statesJson(::CompoundTag const& states)
 {
     std::string out = "{";
@@ -889,6 +918,280 @@ std::string hs_damageCauseName(::ActorDamageCause cause)
     }
 }
 
+std::string hs_actorTypeName(::ActorType type)
+{
+    switch (type) {
+    case ::ActorType::Chicken:
+        return "minecraft:chicken";
+    case ::ActorType::Cow:
+        return "minecraft:cow";
+    case ::ActorType::Pig:
+        return "minecraft:pig";
+    case ::ActorType::Sheep:
+        return "minecraft:sheep";
+    case ::ActorType::Wolf:
+        return "minecraft:wolf";
+    case ::ActorType::Villager:
+        return "minecraft:villager";
+    case ::ActorType::MushroomCow:
+        return "minecraft:mooshroom";
+    case ::ActorType::Squid:
+        return "minecraft:squid";
+    case ::ActorType::Rabbit:
+        return "minecraft:rabbit";
+    case ::ActorType::Bat:
+        return "minecraft:bat";
+    case ::ActorType::IronGolem:
+        return "minecraft:iron_golem";
+    case ::ActorType::SnowGolem:
+        return "minecraft:snow_golem";
+    case ::ActorType::Ocelot:
+        return "minecraft:ocelot";
+    case ::ActorType::Horse:
+        return "minecraft:horse";
+    case ::ActorType::Donkey:
+        return "minecraft:donkey";
+    case ::ActorType::Mule:
+        return "minecraft:mule";
+    case ::ActorType::SkeletonHorse:
+        return "minecraft:skeleton_horse";
+    case ::ActorType::ZombieHorse:
+        return "minecraft:zombie_horse";
+    case ::ActorType::PolarBear:
+        return "minecraft:polar_bear";
+    case ::ActorType::Llama:
+        return "minecraft:llama";
+    case ::ActorType::Parrot:
+        return "minecraft:parrot";
+    case ::ActorType::Dolphin:
+        return "minecraft:dolphin";
+    case ::ActorType::Zombie:
+        return "minecraft:zombie";
+    case ::ActorType::Creeper:
+        return "minecraft:creeper";
+    case ::ActorType::Skeleton:
+        return "minecraft:skeleton";
+    case ::ActorType::Spider:
+        return "minecraft:spider";
+    case ::ActorType::PigZombie:
+        return "minecraft:zombie_pigman";
+    case ::ActorType::Slime:
+        return "minecraft:slime";
+    case ::ActorType::EnderMan:
+        return "minecraft:enderman";
+    case ::ActorType::Silverfish:
+        return "minecraft:silverfish";
+    case ::ActorType::CaveSpider:
+        return "minecraft:cave_spider";
+    case ::ActorType::Ghast:
+        return "minecraft:ghast";
+    case ::ActorType::LavaSlime:
+        return "minecraft:magma_cube";
+    case ::ActorType::Blaze:
+        return "minecraft:blaze";
+    case ::ActorType::ZombieVillager:
+        return "minecraft:zombie_villager";
+    case ::ActorType::Witch:
+        return "minecraft:witch";
+    case ::ActorType::Stray:
+        return "minecraft:stray";
+    case ::ActorType::Husk:
+        return "minecraft:husk";
+    case ::ActorType::WitherSkeleton:
+        return "minecraft:wither_skeleton";
+    case ::ActorType::Guardian:
+        return "minecraft:guardian";
+    case ::ActorType::ElderGuardian:
+        return "minecraft:elder_guardian";
+    case ::ActorType::Npc:
+        return "minecraft:npc";
+    case ::ActorType::WitherBoss:
+        return "minecraft:wither";
+    case ::ActorType::Dragon:
+        return "minecraft:ender_dragon";
+    case ::ActorType::Shulker:
+        return "minecraft:shulker";
+    case ::ActorType::Endermite:
+        return "minecraft:endermite";
+    case ::ActorType::Agent:
+        return "minecraft:agent";
+    case ::ActorType::Vindicator:
+        return "minecraft:vindicator";
+    case ::ActorType::Phantom:
+        return "minecraft:phantom";
+    case ::ActorType::IllagerBeast:
+        return "minecraft:ravager";
+    case ::ActorType::ArmorStand:
+        return "minecraft:armor_stand";
+    case ::ActorType::TripodCamera:
+        return "minecraft:tripod_camera";
+    case ::ActorType::Player:
+        return "minecraft:player";
+    case ::ActorType::ItemEntity:
+        return "minecraft:item";
+    case ::ActorType::PrimedTnt:
+        return "minecraft:tnt";
+    case ::ActorType::FallingBlock:
+        return "minecraft:falling_block";
+    case ::ActorType::MovingBlock:
+        return "minecraft:moving_block";
+    case ::ActorType::ExperiencePotion:
+        return "minecraft:xp_bottle";
+    case ::ActorType::Experience:
+        return "minecraft:xp_orb";
+    case ::ActorType::EyeOfEnder:
+        return "minecraft:eye_of_ender_signal";
+    case ::ActorType::EnderCrystal:
+        return "minecraft:ender_crystal";
+    case ::ActorType::FireworksRocket:
+        return "minecraft:fireworks_rocket";
+    case ::ActorType::Trident:
+        return "minecraft:thrown_trident";
+    case ::ActorType::Turtle:
+        return "minecraft:turtle";
+    case ::ActorType::Cat:
+        return "minecraft:cat";
+    case ::ActorType::ShulkerBullet:
+        return "minecraft:shulker_bullet";
+    case ::ActorType::FishingHook:
+        return "minecraft:fishing_hook";
+    case ::ActorType::Chalkboard:
+        return "minecraft:chalkboard";
+    case ::ActorType::DragonFireball:
+        return "minecraft:dragon_fireball";
+    case ::ActorType::Arrow:
+        return "minecraft:arrow";
+    case ::ActorType::Snowball:
+        return "minecraft:snowball";
+    case ::ActorType::ThrownEgg:
+        return "minecraft:egg";
+    case ::ActorType::Painting:
+        return "minecraft:painting";
+    case ::ActorType::MinecartRideable:
+        return "minecraft:minecart";
+    case ::ActorType::LargeFireball:
+        return "minecraft:fireball";
+    case ::ActorType::ThrownPotion:
+        return "minecraft:splash_potion";
+    case ::ActorType::Enderpearl:
+        return "minecraft:ender_pearl";
+    case ::ActorType::LeashKnot:
+        return "minecraft:leash_knot";
+    case ::ActorType::WitherSkull:
+        return "minecraft:wither_skull";
+    case ::ActorType::BoatRideable:
+        return "minecraft:boat";
+    case ::ActorType::WitherSkullDangerous:
+        return "minecraft:wither_skull_dangerous";
+    case ::ActorType::LightningBolt:
+        return "minecraft:lightning_bolt";
+    case ::ActorType::SmallFireball:
+        return "minecraft:small_fireball";
+    case ::ActorType::AreaEffectCloud:
+        return "minecraft:area_effect_cloud";
+    case ::ActorType::MinecartHopper:
+        return "minecraft:hopper_minecart";
+    case ::ActorType::MinecartTNT:
+        return "minecraft:tnt_minecart";
+    case ::ActorType::MinecartChest:
+        return "minecraft:chest_minecart";
+    case ::ActorType::MinecartFurnace:
+        return "minecraft:furnace_minecart";
+    case ::ActorType::MinecartCommandBlock:
+        return "minecraft:command_block_minecart";
+    case ::ActorType::LingeringPotion:
+        return "minecraft:lingering_potion";
+    case ::ActorType::LlamaSpit:
+        return "minecraft:llama_spit";
+    case ::ActorType::EvocationFang:
+        return "minecraft:evocation_fang";
+    case ::ActorType::EvocationIllager:
+        return "minecraft:evocation_illager";
+    case ::ActorType::Vex:
+        return "minecraft:vex";
+    case ::ActorType::IceBomb:
+        return "minecraft:ice_bomb";
+    case ::ActorType::Balloon:
+        return "minecraft:balloon";
+    case ::ActorType::Pufferfish:
+        return "minecraft:pufferfish";
+    case ::ActorType::Salmon:
+        return "minecraft:salmon";
+    case ::ActorType::Drowned:
+        return "minecraft:drowned";
+    case ::ActorType::Tropicalfish:
+        return "minecraft:tropicalfish";
+    case ::ActorType::Fish:
+        return "minecraft:fish";
+    case ::ActorType::Panda:
+        return "minecraft:panda";
+    case ::ActorType::Pillager:
+        return "minecraft:pillager";
+    case ::ActorType::VillagerV2:
+        return "minecraft:villager_v2";
+    case ::ActorType::ZombieVillagerV2:
+        return "minecraft:zombie_villager_v2";
+    case ::ActorType::Shield:
+        return "minecraft:shield";
+    case ::ActorType::WanderingTrader:
+        return "minecraft:wandering_trader";
+    case ::ActorType::Lectern:
+        return "minecraft:lectern";
+    case ::ActorType::ElderGuardianGhost:
+        return "minecraft:elder_guardian";
+    case ::ActorType::Fox:
+        return "minecraft:fox";
+    case ::ActorType::Bee:
+        return "minecraft:bee";
+    case ::ActorType::Piglin:
+        return "minecraft:piglin";
+    case ::ActorType::Hoglin:
+        return "minecraft:hoglin";
+    case ::ActorType::Strider:
+        return "minecraft:strider";
+    case ::ActorType::Zoglin:
+        return "minecraft:zoglin";
+    case ::ActorType::PiglinBrute:
+        return "minecraft:piglin_brute";
+    case ::ActorType::Goat:
+        return "minecraft:goat";
+    case ::ActorType::GlowSquid:
+        return "minecraft:glow_squid";
+    case ::ActorType::Axolotl:
+        return "minecraft:axolotl";
+    case ::ActorType::Warden:
+        return "minecraft:warden";
+    case ::ActorType::Frog:
+        return "minecraft:frog";
+    case ::ActorType::Tadpole:
+        return "minecraft:tadpole";
+    case ::ActorType::Allay:
+        return "minecraft:allay";
+    case ::ActorType::ChestBoatRideable:
+        return "minecraft:chest_boat";
+    case ::ActorType::TraderLlama:
+        return "minecraft:trader_llama";
+    case ::ActorType::Camel:
+        return "minecraft:camel";
+    case ::ActorType::Sniffer:
+        return "minecraft:sniffer";
+    case ::ActorType::Breeze:
+        return "minecraft:breeze";
+    case ::ActorType::BreezeWindChargeProjectile:
+        return "minecraft:breeze_wind_charge_projectile";
+    case ::ActorType::Armadillo:
+        return "minecraft:armadillo";
+    case ::ActorType::WindChargeProjectile:
+        return "minecraft:wind_charge_projectile";
+    case ::ActorType::Bogged:
+        return "minecraft:bogged";
+    case ::ActorType::OminousItemSpawner:
+        return "minecraft:ominous_item_spawner";
+    default:
+        return {};
+    }
+}
+
 // ---------------------------------------------------------------------------- player helpers
 
 ::ServerPlayer* hs_playerFor(void* self, ::NetworkIdentifier const& source, ::SubClientId subId)
@@ -1023,6 +1326,10 @@ struct hs_deathFields {
     std::int32_t x{0};
     std::int32_t y{0};
     std::int32_t z{0};
+    std::int64_t killerEntityId{0};
+    std::string  killerEntityType;
+    std::string  deathMessage;
+    std::string  deathMessageParameters;
 };
 
 void hs_readDeathFields(void* actor, ::ActorDamageSource const& source, hs_deathFields& fields)
@@ -1043,6 +1350,24 @@ void hs_readDeathFields(void* actor, ::ActorDamageSource const& source, hs_death
         fields.killer = nullptr;
         fields.killerName.clear();
         fields.killerXuid.clear();
+    }
+    try {
+        auto const attributedId   = source.getEntityUniqueID();
+        auto const attributedType = source.getEntityType();
+        if (attributedId.id != 0 || attributedType != ::ActorType::Undefined) {
+            fields.killerEntityId   = attributedId.id;
+            fields.killerEntityType = hs_actorTypeName(attributedType);
+        } else {
+            auto const directId   = source.getDamagingEntityUniqueID();
+            auto const directType = source.getDamagingEntityType();
+            if (directId.id != 0 || directType != ::ActorType::Undefined) {
+                fields.killerEntityId   = directId.id;
+                fields.killerEntityType = hs_actorTypeName(directType);
+            }
+        }
+    } catch (...) {
+        fields.killerEntityId = 0;
+        fields.killerEntityType.clear();
     }
 }
 
@@ -1069,6 +1394,10 @@ void hs_fillDeathEvent(
     if (identityName != nullptr) {
         hs_setIdentity(event, *identityName, identityXuid != nullptr ? *identityXuid : std::string{});
     }
+    event.killer_entity_id         = fields.killerEntityId;
+    event.killer_entity_type       = hs_view(fields.killerEntityType);
+    event.death_message            = hs_view(fields.deathMessage);
+    event.death_message_parameters = hs_view(fields.deathMessageParameters);
 }
 
 // ---------------------------------------------------------------------------- hook trampolines
@@ -1825,6 +2154,14 @@ void hs_playerDieDetour(void* self, ::ActorDamageSource const& source)
             hs_readDeathFields(self, source, fields);
             if (fields.entityType.empty()) {
                 fields.entityType = "minecraft:player";
+            }
+            try {
+                auto const message                 = source.getDeathMessage(name, player);
+                fields.deathMessage                = message.first;
+                fields.deathMessageParameters      = hs_jsonStringArray(message.second);
+            } catch (...) {
+                fields.deathMessage.clear();
+                fields.deathMessageParameters.clear();
             }
             HosihikariEvent event{};
             hs_begin(event, hs_event_entity_death, player);
