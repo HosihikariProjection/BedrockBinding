@@ -154,7 +154,7 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket? Accept(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress? out_addr)
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_85123a67((void*)__hosihikari_shim_handle, (void*)(out_addr?.Handle ?? 0));
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_85123a67((void*)__hosihikari_shim_handle, (void*)(out_addr?.Handle ?? 0));
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -165,32 +165,32 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
 
     public int Bind(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress bind_addr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_9ff601f6((void*)__hosihikari_shim_handle, (void*)bind_addr.Handle);
+        return NativeMethods.TablePtr->C6.hs_method_9ff601f6((void*)__hosihikari_shim_handle, (void*)bind_addr.Handle);
     }
 
     public int Close()
     {
-        return NativeMethods.TablePtr->C5.hs_method_a7af387c((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_a7af387c((void*)__hosihikari_shim_handle);
     }
 
     public int Connect(global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress addr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_ed66a2ed((void*)__hosihikari_shim_handle, (void*)addr.Handle);
+        return NativeMethods.TablePtr->C6.hs_method_ed66a2ed((void*)__hosihikari_shim_handle, (void*)addr.Handle);
     }
 
     public bool Create(int family, int type)
     {
-        return NativeMethods.TablePtr->C5.hs_method_fd6d422d((void*)__hosihikari_shim_handle, family, type) != 0;
+        return NativeMethods.TablePtr->C6.hs_method_fd6d422d((void*)__hosihikari_shim_handle, family, type) != 0;
     }
 
     public void DisableEvents(byte events)
     {
-        NativeMethods.TablePtr->C5.hs_method_a4027f4a((void*)__hosihikari_shim_handle, events);
+        NativeMethods.TablePtr->C6.hs_method_a4027f4a((void*)__hosihikari_shim_handle, events);
     }
 
     public ulong DoAccept(ulong socket, nint addr, nint addrlen)
     {
-        return NativeMethods.TablePtr->C5.hs_method_9a5a8c39((void*)__hosihikari_shim_handle, socket, (void*)addr, (void*)addrlen);
+        return NativeMethods.TablePtr->C6.hs_method_9a5a8c39((void*)__hosihikari_shim_handle, socket, (void*)addr, (void*)addrlen);
     }
 
     [global::System.Obsolete("BindingShim cannot project this member: the carrier annotates this member MCNAPI, so the run time does not export it.", false)]
@@ -199,27 +199,27 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
 
     public int DoSend(ulong socket, nint buf, int len, int flags)
     {
-        return NativeMethods.TablePtr->C5.hs_method_5ef9a44a((void*)__hosihikari_shim_handle, socket, (void*)buf, len, flags);
+        return NativeMethods.TablePtr->C6.hs_method_5ef9a44a((void*)__hosihikari_shim_handle, socket, (void*)buf, len, flags);
     }
 
     public int DoSendTo(ulong socket, nint buf, int len, int flags, nint dest_addr, int addrlen)
     {
-        return NativeMethods.TablePtr->C5.hs_method_e0528f51((void*)__hosihikari_shim_handle, socket, (void*)buf, len, flags, (void*)dest_addr, addrlen);
+        return NativeMethods.TablePtr->C6.hs_method_e0528f51((void*)__hosihikari_shim_handle, socket, (void*)buf, len, flags, (void*)dest_addr, addrlen);
     }
 
     public void EnableEvents(byte events)
     {
-        NativeMethods.TablePtr->C5.hs_method_061b944f((void*)__hosihikari_shim_handle, events);
+        NativeMethods.TablePtr->C6.hs_method_061b944f((void*)__hosihikari_shim_handle, events);
     }
 
     public int GetError()
     {
-        return NativeMethods.TablePtr->C5.hs_method_6a9a2017((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_6a9a2017((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress? GetLocalAddress()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_bf3816ad((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_bf3816ad((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -230,12 +230,12 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
 
     public int GetOption(int opt, nint value)
     {
-        return NativeMethods.TablePtr->C5.hs_method_90f1ff29((void*)__hosihikari_shim_handle, opt, (void*)value);
+        return NativeMethods.TablePtr->C6.hs_method_90f1ff29((void*)__hosihikari_shim_handle, opt, (void*)value);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress? GetRemoteAddress()
     {
-        var __hs_handle = NativeMethods.TablePtr->C5.hs_method_c2df7896((void*)__hosihikari_shim_handle);
+        var __hs_handle = NativeMethods.TablePtr->C6.hs_method_c2df7896((void*)__hosihikari_shim_handle);
         if (__hs_handle == null)
         {
             NativeMethods.GetLastError();
@@ -246,17 +246,17 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
 
     public int GetState()
     {
-        return NativeMethods.TablePtr->C5.hs_method_0ee4bbe5((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C6.hs_method_0ee4bbe5((void*)__hosihikari_shim_handle);
     }
 
     public int Listen(int backlog)
     {
-        return NativeMethods.TablePtr->C5.hs_method_3d87c0eb((void*)__hosihikari_shim_handle, backlog);
+        return NativeMethods.TablePtr->C6.hs_method_3d87c0eb((void*)__hosihikari_shim_handle, backlog);
     }
 
     public static PhysicalSocket? Create()
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_01f2f271();
+        var handle = NativeMethods.TablePtr->C6.hs_create_01f2f271();
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -268,7 +268,7 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
 
     public static PhysicalSocket? Create(global::Hosihikari.Binding.Bedrock.Interop.webrtc.PhysicalSocket arg0)
     {
-        var handle = NativeMethods.TablePtr->C5.hs_create_34dccbfc((void*)arg0.Handle);
+        var handle = NativeMethods.TablePtr->C6.hs_create_34dccbfc((void*)arg0.Handle);
         if (handle == null)
         {
             NativeMethods.GetLastError();
@@ -284,27 +284,27 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
 
     public int Recv(nint buffer, ulong length, nint timestamp)
     {
-        return NativeMethods.TablePtr->C5.hs_method_dce00b4c((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)timestamp);
+        return NativeMethods.TablePtr->C6.hs_method_dce00b4c((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)timestamp);
     }
 
     public int RecvFrom(nint buffer, ulong length, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress? out_addr, nint timestamp)
     {
-        return NativeMethods.TablePtr->C5.hs_method_f668f221((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)(out_addr?.Handle ?? 0), (void*)timestamp);
+        return NativeMethods.TablePtr->C6.hs_method_f668f221((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)(out_addr?.Handle ?? 0), (void*)timestamp);
     }
 
     public int RecvFrom(global::Hosihikari.Binding.Bedrock.Interop.webrtc.Socket_Nested.ReceiveBuffer buffer)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a948feb8((void*)__hosihikari_shim_handle, (void*)buffer.Handle);
+        return NativeMethods.TablePtr->C6.hs_method_a948feb8((void*)__hosihikari_shim_handle, (void*)buffer.Handle);
     }
 
     public int Send(nint pv, ulong cb)
     {
-        return NativeMethods.TablePtr->C5.hs_method_26aea2ac((void*)__hosihikari_shim_handle, (void*)pv, cb);
+        return NativeMethods.TablePtr->C6.hs_method_26aea2ac((void*)__hosihikari_shim_handle, (void*)pv, cb);
     }
 
     public int SendTo(nint buffer, ulong length, global::Hosihikari.Binding.Bedrock.Interop.webrtc.SocketAddress addr)
     {
-        return NativeMethods.TablePtr->C5.hs_method_a4409daf((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)addr.Handle);
+        return NativeMethods.TablePtr->C6.hs_method_a4409daf((void*)__hosihikari_shim_handle, (void*)buffer, length, (void*)addr.Handle);
     }
 
     public void SetEnabledEvents(byte events)
@@ -438,7 +438,7 @@ public sealed unsafe partial class PhysicalSocket : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C5.hs_destroy_4bf8d7f6((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C6.hs_destroy_4bf8d7f6((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;

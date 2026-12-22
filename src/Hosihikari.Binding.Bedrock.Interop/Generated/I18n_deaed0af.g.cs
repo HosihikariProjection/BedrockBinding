@@ -326,15 +326,16 @@ public sealed unsafe partial class I18n : global::System.IDisposable
         }
     }
 
-    public nint? getSupportedLanguageCodes()
+    public string[] getSupportedLanguageCodes()
     {
-        var __hs_handle = NativeMethods.TablePtr->C2.hs_method_1fa11bf4((void*)__hosihikari_shim_handle);
-        if (__hs_handle == null)
+        var __hs_view = NativeMethods.TablePtr->C2.hs_method_1fa11bf4((void*)__hosihikari_shim_handle);
+        var __hs_items = (global::Hosihikari.Binding.Abi.StringView*)__hs_view.Data;
+        var __hs_result = __hs_view.Size == 0 ? global::System.Array.Empty<string>() : new string[checked((int)__hs_view.Size)];
+        for (var __hs_i = 0; __hs_i < __hs_result.Length; __hs_i++)
         {
-            NativeMethods.GetLastError();
-            return null;
+            __hs_result[__hs_i] = global::System.Text.Encoding.UTF8.GetString(__hs_items[__hs_i].Data, checked((int)__hs_items[__hs_i].Size));
         }
-        return (nint)__hs_handle;
+        return __hs_result;
     }
 
     public bool hasPackKeyEntry(global::Hosihikari.Binding.Bedrock.Interop.PackManifest manifest, string key)

@@ -66,20 +66,20 @@ public sealed unsafe partial class PlayerRideInLavaInOverworldAchievementTracker
 
     public nint mPlayer
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_d047abee((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_d047abee((void*)__hosihikari_shim_handle, (void*)value);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_d047abee((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_d047abee((void*)__hosihikari_shim_handle, (void*)value);
     }
 
     // The native field type is not projected; this is the address of the field storage.
     public nint mStartPosInLava_Address
     {
-        get => (nint)NativeMethods.TablePtr->C4.hs_get_25129eb8((void*)__hosihikari_shim_handle);
+        get => (nint)NativeMethods.TablePtr->C5.hs_get_25129eb8((void*)__hosihikari_shim_handle);
     }
 
     public byte mState
     {
-        get => NativeMethods.TablePtr->C4.hs_get_5281e617((void*)__hosihikari_shim_handle);
-        set => NativeMethods.TablePtr->C4.hs_set_5281e617((void*)__hosihikari_shim_handle, value);
+        get => NativeMethods.TablePtr->C5.hs_get_5281e617((void*)__hosihikari_shim_handle);
+        set => NativeMethods.TablePtr->C5.hs_set_5281e617((void*)__hosihikari_shim_handle, value);
     }
 
 

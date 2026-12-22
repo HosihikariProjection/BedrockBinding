@@ -46,22 +46,22 @@ public sealed unsafe partial class StringTag : global::System.IDisposable
 
     public void _dtor()
     {
-        NativeMethods.TablePtr->C4.hs_method_83f013eb((void*)__hosihikari_shim_handle);
+        NativeMethods.TablePtr->C5.hs_method_83f013eb((void*)__hosihikari_shim_handle);
     }
 
     public bool _equals(global::Hosihikari.Binding.Bedrock.Interop.Tag rhs)
     {
-        return NativeMethods.TablePtr->C4.hs_method_9ed63323((void*)__hosihikari_shim_handle, (void*)rhs.Handle) != 0;
+        return NativeMethods.TablePtr->C5.hs_method_9ed63323((void*)__hosihikari_shim_handle, (void*)rhs.Handle) != 0;
     }
 
     public byte _getId()
     {
-        return NativeMethods.TablePtr->C4.hs_method_e97bb78a((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_e97bb78a((void*)__hosihikari_shim_handle);
     }
 
     public ulong _hash()
     {
-        return NativeMethods.TablePtr->C4.hs_method_2d5a84bf((void*)__hosihikari_shim_handle);
+        return NativeMethods.TablePtr->C5.hs_method_2d5a84bf((void*)__hosihikari_shim_handle);
     }
 
     public global::Hosihikari.Binding.Bedrock.Interop.Bedrock.Result_void__std__error_code_? _load(global::Hosihikari.Binding.Bedrock.Interop.IDataInput dis)
@@ -214,7 +214,7 @@ public sealed unsafe partial class StringTag : global::System.IDisposable
         {
             if (_ownsHandle)
             {
-                NativeMethods.TablePtr->C4.hs_destroy_bf13c235((void*)__hosihikari_shim_handle);
+                NativeMethods.TablePtr->C5.hs_destroy_bf13c235((void*)__hosihikari_shim_handle);
             }
 
             __hosihikari_shim_handle = 0;
