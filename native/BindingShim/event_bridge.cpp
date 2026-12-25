@@ -34,7 +34,8 @@
 //     source, else direct damaging source) and, on player death, the death message text and
 //     parameter JSON array;
 //   - player_drop_item cancels Player::drop by returning false; player_pickup_item cancels
-//     Player::take by returning false for item actors only.
+//     Player::take by returning false for item actors only. As of version 6 both carry the moved
+//     stack's data value and display name/lore read from mUserData; pickup also carries favoredSlot.
 //
 // RVAs are the pinned 1.21.3.01 ones, recovered from the shipped public PDB as offset + 0x1000
 // and cross-checked against the generated table.
@@ -69,8 +70,10 @@
 #include "mc/math/Vec3.h"
 #include "mc/nbt/ByteTag.h"
 #include "mc/nbt/CompoundTag.h"
+#include "mc/nbt/CompoundTagVariant.h"
 #include "mc/nbt/Int64Tag.h"
 #include "mc/nbt/IntTag.h"
+#include "mc/nbt/ListTag.h"
 #include "mc/nbt/ShortTag.h"
 #include "mc/nbt/StringTag.h"
 #include "mc/network/NetworkIdentifier.h"
@@ -193,7 +196,7 @@ constexpr std::uintptr_t hs_blockCanBeBuiltOverRva = 121190592;
 constexpr std::uintptr_t hs_authInputGetInputRva = 78558000;
 #endif
 
-static_assert(sizeof(HosihikariEvent) == 448, "HosihikariEvent v5 layout changed");
+static_assert(sizeof(HosihikariEvent) == 488, "HosihikariEvent v6 layout changed");
 static_assert(offsetof(HosihikariEvent, killer) == 96, "HosihikariEvent::killer offset changed");
 static_assert(offsetof(HosihikariEvent, world) == 136, "HosihikariEvent::world offset changed");
 static_assert(offsetof(HosihikariEvent, block_type) == 168, "HosihikariEvent::block_type offset changed");
@@ -242,6 +245,13 @@ static_assert(
     offsetof(HosihikariEvent, death_message_parameters) == 432,
     "HosihikariEvent::death_message_parameters offset changed"
 );
+static_assert(offsetof(HosihikariEvent, item_data) == 448, "HosihikariEvent::item_data offset changed");
+static_assert(offsetof(HosihikariEvent, item_slot) == 452, "HosihikariEvent::item_slot offset changed");
+static_assert(
+    offsetof(HosihikariEvent, item_display_name) == 456,
+    "HosihikariEvent::item_display_name offset changed"
+);
+static_assert(offsetof(HosihikariEvent, item_lore) == 472, "HosihikariEvent::item_lore offset changed");
 static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
 static_assert(sizeof(::InteractionResult) == 4, "InteractionResult must be register-returned (no sret)");
 
@@ -348,12 +358,13 @@ HosihikariStringView hs_emptyStatesView()
 void hs_begin(HosihikariEvent& event, std::int32_t kind, void* player)
 {
     event         = HosihikariEvent{};
-    event.size    = sizeof(HosihikariEvent);
-    event.version = hs_event_version;
-    event.kind    = kind;
-    event.action  = hs_event_allow;
-    event.player  = player;
-    event.face    = -1; // Unknown unless the interaction path supplies a block face
+    event.size      = sizeof(HosihikariEvent);
+    event.version   = hs_event_version;
+    event.kind      = kind;
+    event.action    = hs_event_allow;
+    event.player    = player;
+    event.face      = -1; // Unknown unless the interaction path supplies a block face
+    event.item_slot = -1; // Unknown unless the pickup path supplies the favored slot
 }
 
 // FacingID: Unknown = -1, Down = 0 .. East = 5.
@@ -665,6 +676,48 @@ std::string hs_jsonStringArray(std::vector<std::string> const& items)
     }
     out += ']';
     return out;
+}
+
+struct hs_itemMeta {
+    std::int32_t data{0};
+    std::string  displayName;
+    std::string  loreJson;
+};
+
+// Reads the moved stack's aux value and display NBT directly (display.Name StringTag, display.Lore
+// ListTag of strings) so the bridge calls no out-of-line getCustomName/getCustomLore symbols.
+hs_itemMeta hs_readItemMeta(::ItemStackBase const& stack)
+{
+    hs_itemMeta meta;
+    meta.data = static_cast<std::int32_t>(stack.mAuxValue);
+    ::CompoundTag const* root = stack.mUserData.get();
+    if (root == nullptr) {
+        return meta;
+    }
+    auto const displayIt = root->mTags.find(std::string{"display"});
+    if (displayIt == root->mTags.end() || !displayIt->second.hold(::Tag::Type::Compound)) {
+        return meta;
+    }
+    ::CompoundTag const& display = displayIt->second.get<::CompoundTag>();
+    auto const           nameIt  = display.mTags.find(std::string{"Name"});
+    if (nameIt != display.mTags.end() && nameIt->second.hold(::Tag::Type::String)) {
+        auto const& name = nameIt->second.get<::StringTag>();
+        meta.displayName.assign(name.data(), name.size());
+    }
+    auto const loreIt = display.mTags.find(std::string{"Lore"});
+    if (loreIt != display.mTags.end() && loreIt->second.hold(::Tag::Type::List)) {
+        auto const&              list = loreIt->second.get<::ListTag>();
+        std::vector<std::string> lines;
+        for (auto const& entry : list) {
+            if (!entry || entry->getId() != ::Tag::Type::String) {
+                continue;
+            }
+            auto const& line = static_cast<::StringTag const&>(*entry);
+            lines.emplace_back(line.data(), line.size());
+        }
+        meta.loreJson = hs_jsonStringArray(lines);
+    }
+    return meta;
 }
 
 std::string hs_statesJson(::CompoundTag const& states)
@@ -2188,6 +2241,7 @@ bool hs_dropDetour(::Player* self, ::ItemStack const& item, bool randomize)
             std::string const xuid     = hs_playerXuid(self);
             std::string const world    = hs_worldName(self);
             std::string const itemType = hs_itemTypeName(item);
+            hs_itemMeta const meta     = hs_readItemMeta(item);
             std::int32_t      x        = 0;
             std::int32_t      y        = 0;
             std::int32_t      z        = 0;
@@ -2195,12 +2249,16 @@ bool hs_dropDetour(::Player* self, ::ItemStack const& item, bool randomize)
             HosihikariEvent event{};
             hs_begin(event, hs_event_player_drop_item, self);
             hs_setIdentity(event, name, xuid);
-            event.world     = hs_view(world);
-            event.x         = x;
-            event.y         = y;
-            event.z         = z;
-            event.item_type = hs_view(itemType);
-            event.amount    = static_cast<std::int32_t>(item.mCount);
+            event.world             = hs_view(world);
+            event.x                 = x;
+            event.y                 = y;
+            event.z                 = z;
+            event.item_type         = hs_view(itemType);
+            event.amount            = static_cast<std::int32_t>(item.mCount);
+            event.item_data         = meta.data;
+            event.item_slot         = -1;
+            event.item_display_name = hs_view(meta.displayName);
+            event.item_lore         = hs_view(meta.loreJson);
             hs_invoke(ticket.callback, ticket.user_data, event);
             cancelled = event.action == hs_event_cancel;
         }
@@ -2227,6 +2285,7 @@ bool hs_takeDetour(::Player* self, ::Actor& itemActor, int orgCount, int favored
                 std::string const xuid     = hs_playerXuid(self);
                 std::string const world    = hs_worldName(self);
                 std::string const itemType = hs_itemTypeName(stack);
+                hs_itemMeta const meta     = hs_readItemMeta(stack);
                 std::int32_t      x        = 0;
                 std::int32_t      y        = 0;
                 std::int32_t      z        = 0;
@@ -2234,12 +2293,16 @@ bool hs_takeDetour(::Player* self, ::Actor& itemActor, int orgCount, int favored
                 HosihikariEvent event{};
                 hs_begin(event, hs_event_player_pickup_item, self);
                 hs_setIdentity(event, name, xuid);
-                event.world     = hs_view(world);
-                event.x         = x;
-                event.y         = y;
-                event.z         = z;
-                event.item_type = hs_view(itemType);
-                event.amount    = orgCount > 0 ? orgCount : static_cast<std::int32_t>(stack.mCount);
+                event.world             = hs_view(world);
+                event.x                 = x;
+                event.y                 = y;
+                event.z                 = z;
+                event.item_type         = hs_view(itemType);
+                event.amount            = orgCount > 0 ? orgCount : static_cast<std::int32_t>(stack.mCount);
+                event.item_data         = meta.data;
+                event.item_slot         = static_cast<std::int32_t>(favoredSlot);
+                event.item_display_name = hs_view(meta.displayName);
+                event.item_lore         = hs_view(meta.loreJson);
                 hs_invoke(ticket.callback, ticket.user_data, event);
                 cancelled = event.action == hs_event_cancel;
             }

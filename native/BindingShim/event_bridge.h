@@ -13,8 +13,9 @@
 // appends the block-place replaced and against block snapshots after the version 3 record;
 // earlier fields keep their offsets and meaning. Version 5 appends the entity-death killer
 // entity id/type and the player death message (text and parameter JSON array) after the
-// version 4 record; earlier fields keep their offsets and meaning. The size field tells the
-// adapter how much of the record the shim filled.
+// version 4 record; earlier fields keep their offsets and meaning. Version 6 appends drop/pickup
+// item metadata and the pickup slot hint after the version 5 record; earlier fields keep their
+// offsets and meaning. The size field tells the adapter how much of the record the shim filled.
 #pragma once
 
 #include <cstddef>
@@ -51,7 +52,7 @@ enum HosihikariInteractAction : std::int32_t {
     hs_interact_right_click_air   = 3,
 };
 
-constexpr std::uint32_t hs_event_version = 5;
+constexpr std::uint32_t hs_event_version = 6;
 
 // Version 1 prefix (96 bytes). Fields keep their version-1 offsets and meaning.
 struct HosihikariEvent {
@@ -110,6 +111,12 @@ struct HosihikariEvent {
     HosihikariStringView  killer_entity_type;         // entity_death: canonical killer entity type (e.g. minecraft:zombie); empty when unknown
     HosihikariStringView  death_message;              // player entity_death: death message key or literal text; empty on mob death
     HosihikariStringView  death_message_parameters;   // player entity_death: UTF-8 JSON array of parameter strings; empty on mob death
+
+    // Version 6 additions, in declaration order at the tail of the version-5 record.
+    std::int32_t          item_data;          // drop/pickup: moved stack aux/data value; other kinds 0
+    std::int32_t          item_slot;          // pickup: favoredSlot argument; drop and other kinds -1
+    HosihikariStringView  item_display_name;  // drop/pickup: display.Name raw UTF-8; may be empty
+    HosihikariStringView  item_lore;          // drop/pickup: display.Lore as UTF-8 JSON string array; empty when absent
 };
 
 typedef void (*HosihikariEventCallback)(void* user_data, HosihikariEvent* event);

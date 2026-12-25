@@ -97,7 +97,7 @@ Attach is single-owner and transactional: all sixteen targets are prepared befor
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
 closes an admission gate, removes the hooks (reverse order), then waits (bounded) for in-flight
 callbacks to drain before forgetting the callback. The event record (`HosihikariEvent`, version
-5, 448 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
+6, 488 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
 player pointer borrowed for the callback, UTF-8 name/xuid/message views, a 4096-byte rewrite
 buffer and `rewrite_size`) and appends, in order: killer pointer and killer name/xuid views,
 `world` view (Overworld / Nether / TheEnd, else the decimal dimension id), block coordinates
@@ -108,9 +108,10 @@ then the block-place replaced and against block snapshots: `replaced_x`/`replace
 `replaced_block_type`/`replaced_block_states`, `against_x`/`against_y`/`against_z`,
 `against_block_type`/`against_block_states`, then the entity-death additions:
 `killer_entity_id` (int64), `killer_entity_type`, `death_message` and
-`death_message_parameters`. Offsets are fixed by `static_assert`s in
-`event_bridge.cpp`; kinds that do not use an appended field leave it zeroed (or an empty string
-view, `block_states` reads `"{}"`, `face` reads `-1`).
+`death_message_parameters`, then the drop/pickup additions: `item_data` (`+448`),
+`item_slot` (`+452`), `item_display_name` (`+456`) and `item_lore` (`+472`). Offsets are fixed by
+`static_assert`s in `event_bridge.cpp`; kinds that do not use an appended field leave it zeroed
+(or an empty string view, `block_states` reads `"{}"`, `face` and `item_slot` read `-1`).
 
 Join fires after the vanilla handler ran and only once per tracked `NetworkIdentifier` (a
 duplicate initialization packet is ignored). Leave fires before `onDisconnect` using the identity
@@ -168,5 +169,10 @@ UTF-8 JSON array of the parameter strings (`[]` when there are none); a throwing
 both views empty, and mob death leaves both empty. Drop fires from `Player::drop`
 with the stack's item type name and count; pickup fires from `Player::take` when the taken actor
 is an item entity, with the item's type name and count (the requested count when positive). Both
-honour cancel by returning false. Windows is the verified surface; Linux still ships no managed
+honour cancel by returning false. As of version 6 both also fill `item_data` from the stack's
+`mAuxValue`, `item_display_name` from `mUserData`'s `display.Name` (raw UTF-8) and `item_lore`
+from `display.Lore` as a UTF-8 JSON string array (empty when absent); these are read directly
+from the stack's NBT rather than through out-of-line `getCustomName`/`getCustomLore` calls.
+Pickup stores the `take` argument `favoredSlot` in `item_slot` as the destination hint; drop
+leaves `item_slot` at `-1`. Windows is the verified surface; Linux still ships no managed
 carrier payload.
