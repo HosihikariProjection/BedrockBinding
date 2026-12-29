@@ -106,6 +106,7 @@ if [ -n "$levilamina_root" ]; then
     defines+=(-DFMT_HEADER_ONLY)
     sources+=("$script_root/command_director.cpp")
     sources+=("$script_root/event_bridge.cpp")
+    sources+=("$script_root/container_bridge.cpp")
 fi
 sources+=("$script_root/inline_hook.cpp")
 sources+=("$script_root/hook_bridge.cpp")

@@ -112,6 +112,11 @@ if (-not $SkipCommandDirector) {
     & cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $Compile"
     if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the event bridge." }
     $Objects += $EventObject
+    $ContainerObject = [System.IO.Path]::ChangeExtension($Output, ".container_bridge.obj")
+    $Compile = "`"$ClangCl`" $CommonFlags /c `"$(Join-Path $PSScriptRoot 'container_bridge.cpp')`" /I `"$ShimDirectory`" $IncludeArgs /Fo:`"$ContainerObject`""
+    & cmd.exe /c "`"$DevCmd`" -arch=x64 -host_arch=x64 -no_logo >nul 2>&1 && $Compile"
+    if ($LASTEXITCODE -ne 0) { throw "clang-cl could not compile the container bridge." }
+    $Objects += $ContainerObject
 }
 
 if ([string]::IsNullOrWhiteSpace($BedrockRuntimeData)) {
@@ -199,7 +204,7 @@ for ($Attempt = 1; $Attempt -le 8; $Attempt++) {
 }
 
 Remove-Item $LinkLog -Force -ErrorAction SilentlyContinue
-Remove-Item $TableObject, $CommandObject, $EventObject -Force -ErrorAction SilentlyContinue
+Remove-Item $TableObject, $CommandObject, $EventObject, $ContainerObject -Force -ErrorAction SilentlyContinue
 
 if ($TestHookBridge) {
     $TestObject = [System.IO.Path]::ChangeExtension($Output, ".hook_tests.obj")

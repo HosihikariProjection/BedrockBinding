@@ -61,6 +61,33 @@ Its prologue was disassembled from the shipped 1.21.3.01 PDB before pinning.
 tail and middle inserts, out-of-order and duplicate unhook, restore, prepare rollback, foreign
 jump thunk, endbr64/short-Jcc shapes, refusals).
 
+## Container transactions
+
+`container_bridge.{h,cpp}` exports `hosihikari_bedrock_container_attach`,
+`hosihikari_bedrock_container_detach` and `hosihikari_bedrock_container_last_error` (backing the
+managed container transaction capability). The record layouts mirror the Endstone container
+bridge: the pre-execution version 4 `HosihikariContainerTransactionEvent` (104 bytes) carries a
+borrowed array of version 4 `HosihikariContainerTransactionChange` records (80 bytes each), and
+the post-success version 3 `HosihikariContainerEvent` is 160 bytes per changed stack. The
+callback is `void (*)(void*, HosihikariContainerEvent*)` for both forms; `size` and `version`
+identify the record. A cancel on the pre-execution record suppresses the transaction, and a
+non-zero `write_amount` rewrites the moved amount when the paired actions can be rewritten.
+
+The shipped 1.21.3 server routes legacy transactions through
+`InventoryTransaction::executeFull` (RVA 29169776 win / 120373216 linux), which the bridge
+detours through `hook_bridge`. Open container coordinates come from the player's
+`ContainerManagerModel` (`Player+0x750` shared_ptr, manager `+0x8` player, `+0x28` container id,
+`+0x29` container type, `+0x70` 40-byte `ContainerScreenContext`); both the manager back-pointer
+and the screen player pointer must match the transaction player before the coordinates are
+trusted.
+
+Live 1.21.3 probes confirm that the bridge attaches and patches `executeFull`, and that a real
+chest deposit over the modern `ItemStackRequest` path succeeds (`item_stack_response` ok, item
+moved from inventory to the open container), but the request never calls `executeFull`; the
+modern `ItemStackNetManagerServer` path is not observed by the bridge yet. Pending follow-up:
+hook the modern request handler so deposits and withdrawals through the inventory screen fire
+the pre-execution and success records.
+
 ## Player events
 
 `event_bridge.{h,cpp}` exports `hosihikari_bedrock_event_attach`, `hosihikari_bedrock_event_detach`
