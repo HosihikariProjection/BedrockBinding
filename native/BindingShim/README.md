@@ -75,18 +75,36 @@ non-zero `write_amount` rewrites the moved amount when the paired actions can be
 
 The shipped 1.21.3 server routes legacy transactions through
 `InventoryTransaction::executeFull` (RVA 29169776 win / 120373216 linux), which the bridge
-detours through `hook_bridge`. Open container coordinates come from the player's
-`ContainerManagerModel` (`Player+0x750` shared_ptr, manager `+0x8` player, `+0x28` container id,
-`+0x29` container type, `+0x70` 40-byte `ContainerScreenContext`); both the manager back-pointer
-and the screen player pointer must match the transaction player before the coordinates are
-trusted.
+detours through `hook_bridge`. Real chest deposits and withdrawals use the modern
+`ItemStackRequest` path, which never calls `executeFull`; the bridge therefore also detours
+`ItemStackRequestActionHandler::handleRequestAction` (RVA 26498048 win / 110600624 linux). For
+transfer actions (take 0, place 1, swap 2) it reads `ItemStackRequestActionTransferBase` fields
+from the action object (`mAmount` at `+0x12`, source slot type/slot at `+0x18`/`+0x19`, net id
+at `+0x20`, destination slot type/slot at `+0x38`/`+0x39`, net id at `+0x40`), identifies the
+container side against player slot types, reads the moved stack from the player inventory
+(`Player::getInventory` RVA 27126640 win / 109733856 linux plus Container vtable slot 7) or the
+open container manager (vtable slot 8), emits the version 4 record, and cancels by returning
+`ItemStackNetResult::Error` (1) without calling the original handler. A `write_amount` rewrite
+changes the action's amount byte before the original runs; amounts above the available source
+count (or above 255) are ignored and the original amount executes. After the handler returns
+success, one version 3 record is emitted per applied container-side change using the effective
+action amount. Action types outside take/place/swap (and cursor-only transfers whose player slot
+cannot be read) fall through to the original handler without a record.
 
-Live 1.21.3 probes confirm that the bridge attaches and patches `executeFull`, and that a real
-chest deposit over the modern `ItemStackRequest` path succeeds (`item_stack_response` ok, item
-moved from inventory to the open container), but the request never calls `executeFull`; the
-modern `ItemStackNetManagerServer` path is not observed by the bridge yet. Pending follow-up:
-hook the modern request handler so deposits and withdrawals through the inventory screen fire
-the pre-execution and success records.
+Open container coordinates come from the player's `ContainerManagerModel` (`Player+0x750`
+shared_ptr, manager `+0x8` player, `+0x28` container id, `+0x29` container type, `+0x70`
+40-byte `ContainerScreenContext`); both the manager back-pointer and the screen player pointer
+must match the transaction player before the coordinates are trusted.
+
+Live 1.21.3 probes (self-hosted Windows server plus a bedrock-protocol bot, chest at 0,100,0)
+verified the modern path end to end: deposit (inventory to container) and withdraw (container to
+inventory) each emit v4 with slot 0, player slot 0, item `minecraft:diamond`, amount 5,
+`has_block=1` at 0,100,0, container id 2, and a matching v3 after the `ok` response; cancel
+returns an error response with no v3 while the server keeps the original stack (a follow-up
+request with the same stack id then deposits it intact); `write_amount=2` on a 5-item deposit or
+withdraw moves 2 and reports 2 in both the response and v3; `write_amount=9` is ignored and
+moves 5. The legacy `executeFull` hook remains installed for legacy transactions but is not
+exercised by the modern chest flow.
 
 ## Player events
 

@@ -1,10 +1,11 @@
 // Container transaction bridge for the Bedrock surface.
 //
-// The self-hosted 1.21.3 shim has no container event of its own, so a detour over the Bedrock
-// server's InventoryTransaction::executeFull feeds the managed event capability. Before the
-// original function runs, the bridge reports one version 4 transaction record so the callback
-// can cancel the transaction or rewrite change quantities; after a successful execution it
-// reports one version 3 record per net stack change, with the open block container's
+// The self-hosted 1.21.3 shim has no container event of its own, so detours over the Bedrock
+// server's legacy InventoryTransaction::executeFull and modern
+// ItemStackRequestActionHandler::handleRequestAction feed the managed event capability. Before
+// the action or transaction runs, the bridge reports one version 4 transaction record so the
+// callback can cancel it or rewrite change quantities; after a successful execution it reports
+// one version 3 record per net container-side stack change, with the open block container's
 // coordinates and container type when the player's open container manager can be read. The
 // record layouts and callback semantics match the Endstone container bridge. This header is
 // deliberately local to the shim rather than part of the shared binding ABI.

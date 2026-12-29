@@ -1,17 +1,28 @@
 // Container transaction bridge for the Bedrock surface (1.21.3.01).
 //
-// The 1.21.3 server has no public container transaction event. A detour over the server's
-// InventoryTransaction::executeFull (pinned RVA from the generated 1.21.3 table) reports the
-// container-side actions before the transaction runs (version 4, one transaction record) and,
-// after a successful execution, one version 3 record per net stack change. The version 4
-// callback may cancel the whole transaction (the detour then returns
-// InventoryTransactionError::ApiDenied without running the original function) or rewrite
-// individual change quantities before the original function runs.
+// The 1.21.3 server has no public container transaction event. Two detours feed the container
+// event capability, because 1.21.3 routes the two transaction families through different code:
 //
-// The record layouts and semantics mirror the Endstone container bridge. Two 1.21.3 layout
-// differences are handled here:
+//   - Legacy transactions go through InventoryTransaction::executeFull (win RVA 29169776 /
+//     linux 120373216): before execution one version 4 transaction record is reported, and after
+//     a successful execution one version 3 record is reported per net container-side stack
+//     change; a cancel skips executeFull and returns InventoryTransactionError::ApiDenied.
+//   - Modern ItemStackRequest transfers (the path a real chest click uses) never call
+//     executeFull. That path is intercepted at ItemStackRequestActionHandler::handleRequestAction
+//     (win RVA 26498048 / linux 110600624). For transfer actions (take 0 / place 1 / swap 2) the
+//     bridge reports a version 4 record before the action, cancels by returning
+//     ItemStackNetResult::Error before the action runs, rewrites the action amount byte for a
+//     write-back decision (ignored when it exceeds the available stack count), and reports one
+//     version 3 record per applied container-side change after a successful action.
+//
+// The record layouts and semantics mirror the Endstone container bridge. 1.21.3 layout notes:
 //   - InventoryTransaction::actions is the first member (offset 0x0) and InventoryAction exposes
 //     mSource/mSlot/mFromItem/mToItem publicly instead of accessors.
+//   - ItemStackRequestActionHandler's first member is Player&; ItemStackRequestAction starts with
+//     vptr + mActionType (uchar at +8); ItemStackRequestActionTransferBase stores
+//     mIsDstSerialized/mIsAmountSerialized/mAmount at +0x10/+0x11/+0x12, mSrc at +0x18
+//     (ContainerEnumName byte at +0, slot byte at +1, net id variant int at +0x20) and mDst at
+//     +0x38 (slot type +0, slot +1, net id variant int at +0x40).
 //   - The open container manager fields are at different offsets than 26.60.14. They were read
 //     from the 1.21.3 image: Player::getContainerManager reads the shared_ptr at Player+0x750;
 //     ContainerManagerModel::getPlayer returns [this+0x8]; getContainerId returns the signed
@@ -20,16 +31,19 @@
 //     ContainerScreenContext result into manager+0x70. ContainerScreenContext is {Player* at
 //     +0x0, screen container type int8 at +0x8, variant storage at +0x10, variant index int8 at
 //     +0x20}; index 2 is BlockPos (tryGetBlockActorPos checks it) and the BlockPos x/y/z are the
-//     first 12 bytes of the variant storage.
+//     first 12 bytes of the variant storage. Stack reads use Player::getInventory (RVA 27126640
+//     win / 109733856 linux) + Container vtable slot 7, and manager vtable slot 8
+//     (IContainerManager::getSlot).
 //
 // Coordinates and container type come from the player's open container manager. Both the
 // manager's player back-pointer and the screen context's player pointer must match the
 // transaction's player before the layout is trusted; otherwise the event still fires with
 // has_block = 0 and 0,0,0.
 //
-// Single owner: attach fails while another callback owns the hook. Detach closes an admission
-// gate, removes the hook, then waits (bounded) for in-flight callbacks to drain before clearing
-// the callback slot.
+// Single owner: attach fails while another callback owns the hooks. Both targets are prepared
+// before either commits; a failure rolls the chain back. Detach closes an admission gate, removes
+// the hooks, then waits (bounded) for in-flight callbacks to drain before clearing the callback
+// slot.
 
 #include <atomic>
 #include <chrono>
@@ -79,6 +93,8 @@ namespace {
 
 #if defined(_WIN32)
 constexpr std::uintptr_t hs_executeFullRva = 29169776; // ?executeFull@InventoryTransaction@@QEBA?AW4InventoryTransactionError@@AEAVPlayer@@_N@Z
+constexpr std::uintptr_t hs_requestActionRva = 26498048; // ?handleRequestAction@ItemStackRequestActionHandler@@QEAA?AW4ItemStackNetResult@@AEBVItemStackRequestAction@@@Z
+constexpr std::uintptr_t hs_getInventoryRva = 27126640; // ?getInventory@Player@@QEAAAEAVContainer@@XZ
 constexpr std::uintptr_t hs_itemStackGetItemRva = 28709744; // ?getItem@ItemStackBase@@QEBAPEBVItem@@XZ
 constexpr std::uintptr_t hs_itemStackIsNullRva = 28725216; // ?isNull@ItemStackBase@@QEBA_NXZ
 constexpr std::uintptr_t hs_itemSerializedNameRva = 30074032; // ?getSerializedName@Item@@QEBA?AV?$basic_string@...@@XZ
@@ -87,6 +103,8 @@ constexpr std::uintptr_t hs_getXuidRva = 27131264; // ?getXuid@Player@@UEBA?AV?$
 constexpr std::uintptr_t hs_actorDimensionIdRva = 26943312; // ?getDimensionId@Actor@@QEBA?AV?$AutomaticID@VDimension@@H@@XZ
 #else
 constexpr std::uintptr_t hs_executeFullRva = 120373216; // _ZNK20InventoryTransaction11executeFullER6Playerb
+constexpr std::uintptr_t hs_requestActionRva = 110600624; // _ZN29ItemStackRequestActionHandler19handleRequestActionERK22ItemStackRequestAction
+constexpr std::uintptr_t hs_getInventoryRva = 109733856; // _ZN6Player12getInventoryEv
 constexpr std::uintptr_t hs_itemStackGetItemRva = 120102288;
 constexpr std::uintptr_t hs_itemStackIsNullRva = 120127824;
 constexpr std::uintptr_t hs_itemSerializedNameRva = 119355968;
@@ -185,7 +203,9 @@ std::atomic<std::uint32_t> g_inflight{0};
 HosihikariContainerCallback g_callback = nullptr;
 void*                      g_userData = nullptr;
 std::atomic<void*>         g_original{nullptr};
+std::atomic<void*>         g_originalRequestAction{nullptr};
 void*                      g_hook = nullptr;
+void*                      g_hookRequestAction = nullptr;
 
 struct hs_admission {
     HosihikariContainerCallback callback{nullptr};
@@ -484,13 +504,15 @@ std::string hs_worldName(void const* actor)
     if (actor == nullptr) {
         return {};
     }
-    using Fn = ::DimensionType (*)(void const*);
+    // Actor::getDimensionId returns AutomaticID<Dimension, int> through the hidden return buffer in RDX.
+    using Fn = void (*)(void const*, std::int32_t*);
     auto const fn = hs_at<Fn>(hs_actorDimensionIdRva);
     if (fn == nullptr) {
         return {};
     }
     try {
-        int const id = static_cast<int>(fn(actor));
+        std::int32_t id = -1;
+        fn(actor, &id);
         switch (id) {
         case 0:
             return "Overworld";
@@ -563,6 +585,7 @@ struct hs_open_container {
     int  y              = 0;
     int  z              = 0;
     bool hasBlock       = false;
+    void const* manager = nullptr;
 };
 
 hs_open_container hs_readOpenContainer(::Player const& player)
@@ -598,6 +621,7 @@ hs_open_container hs_readOpenContainer(::Player const& player)
     result.valid         = true;
     result.containerId   = static_cast<int>(manager->containerId);
     result.containerType = static_cast<int>(manager->containerType);
+    result.manager       = manager;
     if (manager->screen.player == &player && manager->screen.ownerIndex == 2) {
         std::int32_t xyz[3]{};
         std::memcpy(xyz, manager->screen.ownerStorage, sizeof(xyz));
@@ -927,6 +951,299 @@ void hs_publishTransaction(::InventoryTransaction const& transaction, ::Player c
         event.player_slot              = change.player_slot;
         hs_emit(event, change.type, change.amount, change.action, change.data, change.player_slot,
             change.display_name, change.lore_json);
+    }
+}
+
+// ---------------------------------------------------------------------------- modern request path
+
+constexpr int hs_slotTypeArmor                = 0x06;
+constexpr int hs_slotTypeHotbarAndInventory   = 0x0c;
+constexpr int hs_slotTypeHotbar               = 0x1c;
+constexpr int hs_slotTypeInventory            = 0x1d;
+constexpr int hs_slotTypeOffhand              = 0x22;
+constexpr int hs_slotTypeCursor               = 0x3b;
+
+bool hs_isPlayerSlotType(int type)
+{
+    switch (type) {
+    case hs_slotTypeArmor:
+    case hs_slotTypeHotbarAndInventory:
+    case hs_slotTypeHotbar:
+    case hs_slotTypeInventory:
+    case hs_slotTypeOffhand:
+    case hs_slotTypeCursor:
+        return true;
+    default:
+        return false;
+    }
+}
+
+int hs_mapPlayerSlot(int type, int slot)
+{
+    switch (type) {
+    case hs_slotTypeHotbarAndInventory:
+        return slot >= 0 && slot < 36 ? slot : -1;
+    case hs_slotTypeHotbar:
+        return slot >= 0 && slot < 9 ? slot : -1;
+    case hs_slotTypeInventory:
+        return slot >= 0 && slot < 27 ? slot + 9 : -1;
+    default:
+        return -1;
+    }
+}
+
+::ItemStackBase const* hs_playerStack(void const* player, int slot)
+{
+    if (player == nullptr || slot < 0 || slot > 255) {
+        return nullptr;
+    }
+    using GetInventoryFn = void* (*)(void const*);
+    auto const getInventory = hs_at<GetInventoryFn>(hs_getInventoryRva);
+    if (getInventory == nullptr) {
+        return nullptr;
+    }
+    void* container = nullptr;
+    try {
+        container = getInventory(player);
+    } catch (...) {
+        return nullptr;
+    }
+    if (container == nullptr) {
+        return nullptr;
+    }
+    auto const* const vtbl = *reinterpret_cast<void* const* const*>(container);
+    if (vtbl == nullptr) {
+        return nullptr;
+    }
+    using GetItemFn = ::ItemStackBase const* (*)(void const*, int);
+    auto const getItem = reinterpret_cast<GetItemFn>(vtbl[7]);
+    if (getItem == nullptr) {
+        return nullptr;
+    }
+    try {
+        return getItem(container, slot);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+::ItemStackBase const* hs_managerStack(void const* manager, int slot)
+{
+    if (manager == nullptr || slot < 0 || slot > 255) {
+        return nullptr;
+    }
+    auto const* const vtbl = *reinterpret_cast<void* const* const*>(manager);
+    if (vtbl == nullptr) {
+        return nullptr;
+    }
+    using GetSlotFn = ::ItemStackBase const* (*)(void const*, int);
+    auto const getSlot = reinterpret_cast<GetSlotFn>(vtbl[8]);
+    if (getSlot == nullptr) {
+        return nullptr;
+    }
+    try {
+        return getSlot(manager, slot);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+struct hs_stack_snapshot {
+    bool        present = false;
+    int         count   = 0;
+    int         data    = 0;
+    std::string type;
+    std::string displayName;
+    std::string loreJson;
+};
+
+hs_stack_snapshot hs_snapshot(::ItemStackBase const* stack)
+{
+    hs_stack_snapshot snap;
+    if (stack == nullptr) {
+        return snap;
+    }
+    try {
+        if (!hs_stackPresent(*stack)) {
+            return snap;
+        }
+        auto const meta = hs_readItemMeta(*stack);
+        snap.present     = true;
+        snap.count       = static_cast<int>(stack->mCount);
+        snap.data        = meta.data;
+        snap.displayName = meta.displayName;
+        snap.loreJson    = meta.loreJson;
+        snap.type        = hs_itemTypeName(*stack);
+    } catch (...) {
+    }
+    return snap;
+}
+
+struct hs_isr_action {
+    bool transfer   = false;
+    int  type       = -1;
+    int  amount     = 0;
+    int  srcType    = -1;
+    int  srcSlot    = -1;
+    int  srcStackId = -1;
+    int  dstType    = -1;
+    int  dstSlot    = -1;
+    int  dstStackId = -1;
+};
+
+hs_isr_action hs_readIsrAction(void const* action)
+{
+    hs_isr_action a;
+    if (action == nullptr) {
+        return a;
+    }
+    auto const* const bytes = static_cast<std::uint8_t const*>(action);
+    a.type                  = static_cast<int>(bytes[8]);
+    if (a.type < 0 || a.type > 2) {
+        return a;
+    }
+    a.amount = static_cast<int>(bytes[0x12]);
+    a.srcType = static_cast<int>(bytes[0x18]);
+    a.srcSlot = static_cast<int>(bytes[0x19]);
+    std::memcpy(&a.srcStackId, bytes + 0x20, sizeof(a.srcStackId));
+    a.dstType = static_cast<int>(bytes[0x38]);
+    a.dstSlot = static_cast<int>(bytes[0x39]);
+    std::memcpy(&a.dstStackId, bytes + 0x40, sizeof(a.dstStackId));
+    a.transfer = true;
+    return a;
+}
+
+struct hs_isr_change {
+    int               action = 0;
+    int               slot   = -1;
+    int               playerSlot = -1;
+    int               amount = 0;
+    int               data   = 0;
+    std::string       type;
+    std::string       displayName;
+    std::string       loreJson;
+    hs_stack_snapshot stack;
+};
+
+struct hs_isr_plan {
+    bool                         valid          = false;
+    hs_isr_action                action;
+    hs_open_container            open;
+    int                          containerSlot  = -1;
+    int                          playerSlot     = -1;
+    int                          playerInvSlot  = -1;
+    bool                         canRewrite     = false;
+    int                          available      = 0;
+    hs_stack_snapshot            preContainer;
+    hs_stack_snapshot            prePlayer;
+    std::vector<hs_isr_change>   changes;
+};
+
+hs_isr_change hs_makeIsrChange(int action, int slot, int playerSlot, int amount, hs_stack_snapshot const& stack)
+{
+    hs_isr_change change;
+    change.action      = action;
+    change.slot        = slot;
+    change.playerSlot  = playerSlot;
+    change.amount      = amount;
+    change.data        = stack.data;
+    change.type        = stack.type;
+    change.displayName = stack.displayName;
+    change.loreJson    = stack.loreJson;
+    change.stack       = stack;
+    return change;
+}
+
+hs_isr_plan hs_planIsr(::Player const& player, hs_open_container const& open, hs_isr_action const& action)
+{
+    hs_isr_plan plan;
+    plan.action = action;
+    if (!action.transfer || action.type < 0 || action.type > 2) {
+        return plan;
+    }
+    bool const srcPlayer = hs_isPlayerSlotType(action.srcType);
+    bool const dstPlayer = hs_isPlayerSlotType(action.dstType);
+    if (srcPlayer == dstPlayer) {
+        return plan;
+    }
+    plan.open = open;
+    bool const adding = srcPlayer; // src is player, dst is container
+    int const  containerSlot = adding ? action.dstSlot : action.srcSlot;
+    int const  playerType    = adding ? action.srcType : action.dstType;
+    int const  playerSlot    = adding ? action.srcSlot : action.dstSlot;
+    plan.containerSlot       = containerSlot;
+    plan.playerSlot          = hs_mapPlayerSlot(playerType, playerSlot);
+    plan.playerInvSlot       = plan.playerSlot;
+
+    plan.preContainer = hs_snapshot(hs_managerStack(open.manager, containerSlot));
+    if (plan.playerInvSlot >= 0) {
+        plan.prePlayer = hs_snapshot(hs_playerStack(&player, plan.playerInvSlot));
+    }
+
+    if (action.type == 2) {
+        if (plan.preContainer.present && plan.preContainer.count > 0) {
+            plan.changes.push_back(hs_makeIsrChange(
+                hs_container_removed, containerSlot, plan.playerSlot, plan.preContainer.count, plan.preContainer));
+        }
+        if (plan.prePlayer.present && plan.prePlayer.count > 0) {
+            plan.changes.push_back(hs_makeIsrChange(
+                hs_container_added, containerSlot, plan.playerSlot, plan.prePlayer.count, plan.prePlayer));
+        }
+        plan.valid = !plan.changes.empty();
+        return plan;
+    }
+
+    int const requested = action.amount;
+    hs_stack_snapshot const& moved = adding ? plan.prePlayer : plan.preContainer;
+    int amount = requested;
+    if (amount <= 0 && moved.present) {
+        amount = moved.count;
+    }
+    if (amount <= 0) {
+        return plan;
+    }
+    int const changeAction = adding ? hs_container_added : hs_container_removed;
+    plan.changes.push_back(hs_makeIsrChange(changeAction, containerSlot, plan.playerSlot, amount, moved));
+    plan.available  = moved.present ? moved.count : 0;
+    plan.canRewrite = true;
+    plan.valid      = true;
+    return plan;
+}
+
+void hs_publishIsrSuccess(
+    ::Player const&                  player,
+    hs_isr_plan const&               plan,
+    std::vector<hs_isr_change> const& changes,
+    std::string const&               name,
+    std::string const&               xuid,
+    std::string const&               world
+)
+{
+    if (changes.empty()) {
+        if (hs_traceEnabled()) {
+            hs_trace("isr v3 no container change slot=" + std::to_string(plan.containerSlot));
+        }
+        return;
+    }
+    HosihikariContainerEvent base{};
+    base.size           = sizeof(HosihikariContainerEvent);
+    base.version        = hs_container_event_version;
+    base.player         = const_cast<::Player*>(&player);
+    base.player_name    = hs_view(name);
+    base.player_xuid    = hs_view(xuid);
+    base.world          = hs_view(world);
+    base.container_id   = plan.open.containerId;
+    base.container_type = plan.open.containerType;
+    base.has_block      = plan.open.hasBlock ? 1 : 0;
+    base.x              = plan.open.hasBlock ? plan.open.x : 0;
+    base.y              = plan.open.hasBlock ? plan.open.y : 0;
+    base.z              = plan.open.hasBlock ? plan.open.z : 0;
+    base.slot           = plan.containerSlot;
+    base.player_slot    = plan.playerSlot;
+    for (auto const& change : changes) {
+        HosihikariContainerEvent event = base;
+        hs_emit(event, change.type, change.amount, change.action, change.data, change.playerSlot,
+            change.displayName, change.loreJson);
     }
 }
 
@@ -1282,6 +1599,191 @@ std::int32_t hs_executeFullDetour(void const* self, ::Player* player, bool isSen
     return result;
 }
 
+std::int32_t hs_requestActionDetour(void* self, void const* action) noexcept
+{
+    using Fn = std::int32_t (*)(void*, void const*);
+    auto const original = g_originalRequestAction.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return 0;
+    }
+    if (self == nullptr || action == nullptr) {
+        return reinterpret_cast<Fn>(original)(self, action);
+    }
+
+    ::Player*   player  = nullptr;
+    hs_isr_plan plan;
+    bool        preValid  = false;
+    bool        cancelled = false;
+    std::string name;
+    std::string xuid;
+    std::string world;
+
+    try {
+        player = *reinterpret_cast<::Player* const*>(self);
+    } catch (...) {
+        player = nullptr;
+    }
+
+    try {
+        if (player != nullptr) {
+            auto const parsed = hs_readIsrAction(action);
+            if (parsed.transfer) {
+                auto const open = hs_readOpenContainer(*player);
+                plan            = hs_planIsr(*player, open, parsed);
+                if (plan.valid && !plan.changes.empty()) {
+                    preValid = true;
+                    name     = hs_playerName(*player);
+                    xuid     = hs_playerXuid(player);
+                    world    = hs_worldName(player);
+
+                    std::vector<HosihikariContainerTransactionChange> native;
+                    native.reserve(plan.changes.size());
+                    for (auto const& change : plan.changes) {
+                        HosihikariContainerTransactionChange item{};
+                        item.slot              = change.slot;
+                        item.player_slot       = change.playerSlot;
+                        item.amount            = change.amount;
+                        item.action            = change.action;
+                        item.item_data         = change.data;
+                        item.write_amount      = change.amount;
+                        item.reserved          = 0;
+                        item.pad               = 0;
+                        item.item_type         = hs_view(change.type);
+                        item.item_display_name = hs_view(change.displayName);
+                        item.item_lore         = hs_view(change.loreJson);
+                        native.push_back(item);
+                    }
+
+                    HosihikariContainerTransactionEvent event{};
+                    event.size           = sizeof(HosihikariContainerTransactionEvent);
+                    event.version        = hs_container_transaction_event_version;
+                    event.player         = player;
+                    event.player_name    = hs_view(name);
+                    event.player_xuid    = hs_view(xuid);
+                    event.world          = hs_view(world);
+                    event.x              = plan.open.hasBlock ? plan.open.x : 0;
+                    event.y              = plan.open.hasBlock ? plan.open.y : 0;
+                    event.z              = plan.open.hasBlock ? plan.open.z : 0;
+                    event.has_block      = plan.open.hasBlock ? 1 : 0;
+                    event.container_id   = plan.open.containerId;
+                    event.container_type = plan.open.containerType;
+                    event.change_count   = static_cast<std::uint32_t>(native.size());
+                    event.cancel         = 0;
+                    event.changes        = native.data();
+
+                    if (hs_traceEnabled()) {
+                        hs_trace("isr v4 pre player=" + name + " type=" + std::to_string(parsed.type) +
+                            " changes=" + std::to_string(native.size()) +
+                            " container_id=" + std::to_string(event.container_id) +
+                            " container_type=" + std::to_string(event.container_type) +
+                            " has_block=" + std::to_string(event.has_block) +
+                            " pos=" + std::to_string(event.x) + "," + std::to_string(event.y) + "," +
+                            std::to_string(event.z));
+                        for (std::size_t i = 0; i < native.size(); ++i) {
+                            auto const& item = native[i];
+                            hs_trace("isr v4 change index=" + std::to_string(i) +
+                                " slot=" + std::to_string(item.slot) +
+                                " player_slot=" + std::to_string(item.player_slot) +
+                                " action=" + std::to_string(item.action) +
+                                " amount=" + std::to_string(item.amount) +
+                                " item=" + plan.changes[i].type +
+                                " data=" + std::to_string(item.item_data) +
+                                " available=" + std::to_string(plan.available));
+                        }
+                    }
+
+                    {
+                        auto ticket = hs_admit();
+                        if (ticket) {
+                            try {
+                                ticket.callback(ticket.user_data, reinterpret_cast<HosihikariContainerEvent*>(&event));
+                            } catch (...) {
+                                if (hs_traceEnabled()) {
+                                    hs_trace("isr v4 callback threw");
+                                }
+                                event.cancel = 0;
+                                for (auto& item : native) {
+                                    item.write_amount = item.amount;
+                                }
+                            }
+                        }
+                    }
+
+                    if (event.cancel != 0) {
+                        cancelled = true;
+                        if (hs_traceEnabled()) {
+                            hs_trace("isr v4 cancel player=" + name +
+                                " changes=" + std::to_string(native.size()));
+                        }
+                        return 1;
+                    }
+
+                    if (plan.canRewrite && native.size() == 1) {
+                        int const writeAmount = native[0].write_amount;
+                        int const originalAmount = plan.changes[0].amount;
+                        if (writeAmount >= 1 && writeAmount != originalAmount) {
+                            if (writeAmount > plan.available || writeAmount > 255) {
+                                if (hs_traceEnabled()) {
+                                    hs_trace("isr v4 rewrite ignored slot=" + std::to_string(plan.containerSlot) +
+                                        " amount=" + std::to_string(originalAmount) +
+                                        " write=" + std::to_string(writeAmount) +
+                                        " available=" + std::to_string(plan.available));
+                                }
+                            } else {
+                                auto* const bytes = static_cast<std::uint8_t*>(const_cast<void*>(action));
+                                bytes[0x12] = static_cast<std::uint8_t>(writeAmount);
+                                if (hs_traceEnabled()) {
+                                    hs_trace("isr v4 rewrite slot=" + std::to_string(plan.containerSlot) +
+                                        " amount=" + std::to_string(originalAmount) +
+                                        " -> " + std::to_string(writeAmount));
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    } catch (...) {
+        if (hs_traceEnabled()) {
+            hs_trace("isr pre threw");
+        }
+    }
+
+    std::int32_t result = 0;
+    try {
+        result = reinterpret_cast<Fn>(original)(self, action);
+    } catch (...) {
+        return 0;
+    }
+
+    if (result == 0 && preValid && !cancelled && player != nullptr) {
+        try {
+            std::vector<hs_isr_change> applied;
+            if (plan.action.type == 2) {
+                applied = plan.changes;
+            } else {
+                int const actionAmount = static_cast<int>(static_cast<std::uint8_t const*>(action)[0x12]);
+                hs_isr_change change    = plan.changes[0];
+                change.amount           = actionAmount > 0 ? actionAmount : change.amount;
+                applied.push_back(std::move(change));
+            }
+            if (hs_traceEnabled()) {
+                hs_trace("isr post result=0 slot=" + std::to_string(plan.containerSlot) +
+                    " changes=" + std::to_string(applied.size()) +
+                    (applied.empty() ? std::string{} : " amount=" + std::to_string(applied.front().amount)));
+            }
+            hs_publishIsrSuccess(*player, plan, applied, name, xuid, world);
+        } catch (...) {
+            if (hs_traceEnabled()) {
+                hs_trace("isr publish threw");
+            }
+        }
+    } else if (hs_traceEnabled() && preValid) {
+        hs_trace("isr post result=" + std::to_string(result) + " slot=" + std::to_string(plan.containerSlot));
+    }
+    return result;
+}
+
 }  // namespace
 
 extern "C" {
@@ -1303,7 +1805,7 @@ int hosihikari_bedrock_container_attach(void* callback, void* user_data) noexcep
             setLastError("another callback already owns the container bridge");
             return -2;
         }
-        if (g_hook != nullptr) {
+        if (g_hook != nullptr || g_hookRequestAction != nullptr) {
             setLastError("a previous container hook is still installed");
             return -2;
         }
@@ -1312,36 +1814,67 @@ int hosihikari_bedrock_container_attach(void* callback, void* user_data) noexcep
             setLastError("the module base is unavailable");
             return -3;
         }
-        void* target   = static_cast<char*>(base) + hs_executeFullRva;
-        void* handle   = nullptr;
-        void* original = nullptr;
-        int const status = hosihikari_bedrock_hook_prepare(
-            target,
+        void* targetLegacy  = static_cast<char*>(base) + hs_executeFullRva;
+        void* targetRequest = static_cast<char*>(base) + hs_requestActionRva;
+        void* handleLegacy  = nullptr;
+        void* originalLegacy = nullptr;
+        void* handleRequest = nullptr;
+        void* originalRequest = nullptr;
+        int const legacyStatus = hosihikari_bedrock_hook_prepare(
+            targetLegacy,
             reinterpret_cast<void*>(&hs_executeFullDetour),
             100,
             1,
-            &handle,
-            &original
+            &handleLegacy,
+            &originalLegacy
         );
-        if (status != 0) {
+        if (legacyStatus != 0) {
             setLastError(hosihikari_bedrock_hook_last_error());
             return -4;
         }
-        g_original.store(original, std::memory_order_release);
-        int const commit = hosihikari_bedrock_hook_commit(handle);
-        if (commit != 0) {
+        int const requestStatus = hosihikari_bedrock_hook_prepare(
+            targetRequest,
+            reinterpret_cast<void*>(&hs_requestActionDetour),
+            100,
+            1,
+            &handleRequest,
+            &originalRequest
+        );
+        if (requestStatus != 0) {
+            setLastError(hosihikari_bedrock_hook_last_error());
+            hosihikari_bedrock_hook_unhook(handleLegacy, 0);
+            return -4;
+        }
+        g_original.store(originalLegacy, std::memory_order_release);
+        g_originalRequestAction.store(originalRequest, std::memory_order_release);
+        int legacyCommit = hosihikari_bedrock_hook_commit(handleLegacy);
+        if (legacyCommit != 0) {
             setLastError(hosihikari_bedrock_hook_last_error());
             g_original.store(nullptr, std::memory_order_release);
-            hosihikari_bedrock_hook_unhook(handle, 0);
+            g_originalRequestAction.store(nullptr, std::memory_order_release);
+            hosihikari_bedrock_hook_unhook(handleLegacy, 0);
+            hosihikari_bedrock_hook_unhook(handleRequest, 0);
             return -5;
         }
-        g_hook      = handle;
-        g_callback  = reinterpret_cast<HosihikariContainerCallback>(callback);
-        g_userData  = user_data;
+        int const requestCommit = hosihikari_bedrock_hook_commit(handleRequest);
+        if (requestCommit != 0) {
+            setLastError(hosihikari_bedrock_hook_last_error());
+            g_original.store(nullptr, std::memory_order_release);
+            g_originalRequestAction.store(nullptr, std::memory_order_release);
+            hosihikari_bedrock_hook_unhook(handleLegacy, 0);
+            hosihikari_bedrock_hook_unhook(handleRequest, 0);
+            return -5;
+        }
+        g_hook              = handleLegacy;
+        g_hookRequestAction = handleRequest;
+        g_callback          = reinterpret_cast<HosihikariContainerCallback>(callback);
+        g_userData          = user_data;
         g_accepting.store(true, std::memory_order_release);
         if (hs_traceEnabled()) {
-            hs_trace("attach raw_target=" + hs_hex(reinterpret_cast<std::uintptr_t>(target)) +
-                " original=" + hs_hex(reinterpret_cast<std::uintptr_t>(original)));
+            hs_trace("attach legacy_target=" + hs_hex(reinterpret_cast<std::uintptr_t>(targetLegacy)) +
+                " legacy_original=" + hs_hex(reinterpret_cast<std::uintptr_t>(originalLegacy)));
+            hs_trace("attach request_target=" + hs_hex(reinterpret_cast<std::uintptr_t>(targetRequest)) +
+                " request_original=" + hs_hex(reinterpret_cast<std::uintptr_t>(originalRequest)));
         }
         return 0;
     } catch (...) {
@@ -1353,15 +1886,21 @@ int hosihikari_bedrock_container_attach(void* callback, void* user_data) noexcep
 void hosihikari_bedrock_container_detach() noexcept
 {
     try {
-        void* handle = nullptr;
+        void* handleLegacy  = nullptr;
+        void* handleRequest = nullptr;
         {
             std::lock_guard lock{g_stateMutex};
             g_accepting.store(false, std::memory_order_release);
-            handle = g_hook;
-            g_hook = nullptr;
+            handleLegacy        = g_hook;
+            handleRequest       = g_hookRequestAction;
+            g_hook              = nullptr;
+            g_hookRequestAction = nullptr;
         }
-        if (handle != nullptr) {
-            hosihikari_bedrock_hook_unhook(handle, 1);
+        if (handleRequest != nullptr) {
+            hosihikari_bedrock_hook_unhook(handleRequest, 1);
+        }
+        if (handleLegacy != nullptr) {
+            hosihikari_bedrock_hook_unhook(handleLegacy, 1);
         }
         std::unique_lock lock{g_stateMutex};
         g_stateCv.wait_for(lock, std::chrono::seconds(2), [] {
@@ -1370,6 +1909,7 @@ void hosihikari_bedrock_container_detach() noexcept
         g_callback = nullptr;
         g_userData = nullptr;
         g_original.store(nullptr, std::memory_order_release);
+        g_originalRequestAction.store(nullptr, std::memory_order_release);
     } catch (...) {
     }
 }
