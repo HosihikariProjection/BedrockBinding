@@ -34,7 +34,7 @@ The shared table is one versioned `HosihikariBindingTableV1`. Field names are st
 
 The same header declares `hosihikari_bedrock_player_send_packet`: the projected `Player::sendNetworkPacket` is an empty stub on this server, so the shim makes that call through the player's virtual slot. The response decoder reaches `Json::Value` through delay imports, so those accessors sit in `command_resolver.inc` too.
 
-A hook is a 12-byte absolute jump. The displaced prologue is decoded first and the install is refused unless a whole-instruction boundary falls within the patch and every displaced instruction is a shape the decoder knows; relative branches and rip-relative operands are re-based onto the trampoline. Adding a hook means adding its RVA below and, on Windows, its imported symbol to `command_resolver.inc` when the body calls it directly.
+A hook is a 12-byte absolute jump. The displaced prologue is decoded first and the install is refused unless a whole-instruction boundary falls within the patch and every displaced instruction is a shape the decoder knows; relative branches and rip-relative operands are re-based onto the trampoline. Short (rel8) conditional jumps and `jmp rel8` are widened to an inverted-Jcc / absolute `jmp [rip]` pair in the trampoline, so they do not depend on the stub landing within ±127 bytes (or ±2 GiB) of the target; rel32 branches and rip-relative operands still require the stub to be within ±2 GiB. Adding a hook means adding its RVA below and, on Windows, its imported symbol to `command_resolver.inc` when the body calls it directly.
 
 
 ## General hook bridge and server tick
@@ -109,7 +109,7 @@ exercised by the modern chest flow.
 ## Player events
 
 `event_bridge.{h,cpp}` exports `hosihikari_bedrock_event_attach`, `hosihikari_bedrock_event_detach`
-and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Sixteen detours
+and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Nineteen detours
 installed through `hook_bridge` feed it. Every target is called by a pinned raw address (win /
 linux RVA, extracted from the shipped 1.21.3.01 image through the carrier's generated address
 table), because the monolithic server exports nothing to the header-called delay imports.
@@ -129,6 +129,9 @@ table), because the monolithic server exports nothing to the header-called delay
 | entity_death (7) | `Mob::die` and `Player::die` | 26271296 / 109002848, 27116688 / 109681424 |
 | player_drop_item (8) | `Player::drop(ItemStack const&, bool)` | 27118064 / 109728624 |
 | player_pickup_item (9) | `Player::take(Actor&, int, int)` | 27179184 / 109697232 |
+| entity_spawn (10) | `Spawner::spawnMob(BlockSource&, ActorDefinitionIdentifier const&, Actor*, Vec3 const&, bool, bool, bool)` | 28571040 / 119103504 |
+| entity_remove (11) | `Actor::remove()` | 27009744 / 110272352 |
+| entity_explode (12), block_explode (13) | `Level::explode(BlockSource&, Actor*, Vec3 const&, float, bool, bool, float, bool)` | 28035056 / 119564144 |
 
 The reading helpers (block serialization NBT, item type name, actor type name, position,
 dimension, block source, unique id, auth-input bits, damage cause) are likewise called by pinned
@@ -138,11 +141,11 @@ address (27131264 / 109759584) with the generated table's ABI, because the heade
 virtual layout is not trusted here. The v1 prologues were disassembled from the shipped image;
 the v2 targets are pinned from the generated address table and await a live smoke.
 
-Attach is single-owner and transactional: all sixteen targets are prepared before any commit, a
+Attach is single-owner and transactional: all nineteen targets are prepared before any commit, a
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
 closes an admission gate, removes the hooks (reverse order), then waits (bounded) for in-flight
 callbacks to drain before forgetting the callback. The event record (`HosihikariEvent`, version
-6, 488 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
+7, 496 bytes; kinds 0-9 keep reporting version 6 and the 488-byte legacy size) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
 player pointer borrowed for the callback, UTF-8 name/xuid/message views, a 4096-byte rewrite
 buffer and `rewrite_size`) and appends, in order: killer pointer and killer name/xuid views,
 `world` view (Overworld / Nether / TheEnd, else the decimal dimension id), block coordinates
@@ -154,7 +157,8 @@ then the block-place replaced and against block snapshots: `replaced_x`/`replace
 `against_block_type`/`against_block_states`, then the entity-death additions:
 `killer_entity_id` (int64), `killer_entity_type`, `death_message` and
 `death_message_parameters`, then the drop/pickup additions: `item_data` (`+448`),
-`item_slot` (`+452`), `item_display_name` (`+456`) and `item_lore` (`+472`). Offsets are fixed by
+`item_slot` (`+452`), `item_display_name` (`+456`) and `item_lore` (`+472`), then the version 7
+addition `entity_id` (`+488`, int64). Offsets are fixed by
 `static_assert`s in `event_bridge.cpp`; kinds that do not use an appended field leave it zeroed
 (or an empty string view, `block_states` reads `"{}"`, `face` and `item_slot` read `-1`).
 
@@ -221,3 +225,32 @@ from the stack's NBT rather than through out-of-line `getCustomName`/`getCustomL
 Pickup stores the `take` argument `favoredSlot` in `item_slot` as the destination hint; drop
 leaves `item_slot` at `-1`. Windows is the verified surface; Linux still ships no managed
 carrier payload.
+
+Version 7 adds four entity/block events. `entity_spawn` (kind 10) fires from
+`Spawner::spawnMob` before the mob is created, with `world`, floor coordinates,
+`entity_type` from the `ActorDefinitionIdentifier` passed to `spawnMob` and `entity_id = 0`
+(the actor does not exist yet); cancel returns null without calling the original, so no mob is
+spawned. `entity_remove` (kind 11) is observation-only and fires from `Actor::remove()` for
+non-player actors with `world`, position, `entity_type` and `entity_id` (the actor's
+`ActorUniqueID`); the original always runs. `Level::explode` emits `entity_explode` (kind 12)
+when the `source` actor is non-null, carrying the source actor's type and id, and
+`block_explode` (kind 13) when `source` is null, carrying `entity_id = 0`, the block at the
+floored explosion position (`block_type`/`block_states`, `"{}"` when the serialization tag has
+no states) and the block coordinates; cancelling either returns false without calling the
+original, suppressing the explosion. For kinds 10-13 `size = 496` and `version = 7`; all older
+kinds still write the version 6, 488-byte record.
+
+Live 1.21.3.01 Windows probe results (self-hosted server, console commands, raw P/Invoke probe
+plugin): `/summon zombie` and `/kill @e[type=zombie]` produced kind 7 and kind 11 (zombie
+`entity_id` from `getOrCreateUniqueID`), `/summon tnt` produced kind 12 with
+`entity_type=minecraft:tnt`, `entity_id` set, then kind 11 when the TNT actor was removed;
+cancelling kind 12 left a nearby zombie alive (control run killed it) and the TNT actor was
+still removed; summoning a wither and an ender crystal also produced kind 12 with their actor
+types; cancelling kind 13 left a stone block intact while the uncancelled path destroyed it.
+`Spawner::spawnMob` is not called by `/summon` or by a dispenser-fired spawn egg (those bypass
+it in 1.21.3); `entity_spawn` was verified by invoking the patched `Spawner::spawnMob` through
+`Level::getSpawner()` during a probe-only run, and cancelling kind 10 returned null with no new
+zombie spawned. `block_explode` was exercised through a probe-only null-source call to the
+patched `Level::explode`; no console-only vanilla trigger was found for the null-source path
+(TNT, wither and ender crystal all pass an actor). Player-origin skip on kind 11 was not
+exercised (no client was connected).

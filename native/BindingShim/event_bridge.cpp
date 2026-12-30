@@ -36,6 +36,13 @@
 //   - player_drop_item cancels Player::drop by returning false; player_pickup_item cancels
 //     Player::take by returning false for item actors only. As of version 6 both carry the moved
 //     stack's data value and display name/lore read from mUserData; pickup also carries favoredSlot.
+//   - entity_spawn fires from Spawner::spawnMob before creation; cancel returns null so no mob
+//     spawns. entity_remove fires from Actor::remove for non-player actors (allow only).
+//     entity_explode / block_explode fire from Level::explode for non-null / null source actors;
+//     cancel returns false, suppressing the explosion. Kinds 10-13 report version 7 and the
+//     496-byte record with entity_id at +488; kinds 0-9 keep version 6 and 488 bytes.
+//   - MinecraftCommands::executeCommand returns MCRESULT through a hidden result slot in RDX
+//     after `this` in RCX in the 1.21.3 image, so the detour passes that slot explicitly.
 //
 // RVAs are the pinned 1.21.3.01 ones, recovered from the shipped public PDB as offset + 0x1000
 // and cross-checked against the generated table.
@@ -156,6 +163,10 @@ constexpr std::uintptr_t hs_actorUniqueIdRva = 26952640; // ?getOrCreateUniqueID
 constexpr std::uintptr_t hs_blockIsAirRva = 29037952; // ?isAir@Block@@QEBA_NXZ
 constexpr std::uintptr_t hs_blockCanBeBuiltOverRva = 28994496; // ?canBeBuiltOver@Block@@QEBA_NAEAVBlockSource@@AEBVBlockPos@@@Z
 constexpr std::uintptr_t hs_authInputGetInputRva = 10649200; // ?getInput@PlayerAuthInputPacket@@QEBA_NW4InputData@1@@Z
+constexpr std::uintptr_t hs_spawnerSpawnMobRva = 28571040; // ?spawnMob@Spawner@@QEAAPEAVMob@@AEAVBlockSource@@AEBUActorDefinitionIdentifier@@PEAVActor@@AEBVVec3@@_N44@Z
+constexpr std::uintptr_t hs_actorRemoveRva = 27009744; // ?remove@Actor@@UEAAXXZ
+constexpr std::uintptr_t hs_levelExplodeRva = 28035056; // ?explode@Level@@UEAA_NAEAVBlockSource@@PEAVActor@@AEBVVec3@@M_N3M3@Z
+constexpr std::uintptr_t hs_blockSourceDimensionIdRva = 28378176; // ?getDimensionId@BlockSource@@UEBA?AV?$AutomaticID@VDimension@@H@@XZ
 #else
 constexpr std::uintptr_t hs_chatRva    = 79097792;
 constexpr std::uintptr_t hs_joinRva    = 79115040;
@@ -194,9 +205,13 @@ constexpr std::uintptr_t hs_actorUniqueIdRva = 110251504;
 constexpr std::uintptr_t hs_blockIsAirRva = 121090304;
 constexpr std::uintptr_t hs_blockCanBeBuiltOverRva = 121190592;
 constexpr std::uintptr_t hs_authInputGetInputRva = 78558000;
+constexpr std::uintptr_t hs_spawnerSpawnMobRva = 119103504;
+constexpr std::uintptr_t hs_actorRemoveRva = 110272352;
+constexpr std::uintptr_t hs_levelExplodeRva = 119564144;
+constexpr std::uintptr_t hs_blockSourceDimensionIdRva = 114729424;
 #endif
 
-static_assert(sizeof(HosihikariEvent) == 488, "HosihikariEvent v6 layout changed");
+static_assert(sizeof(HosihikariEvent) == 496, "HosihikariEvent v7 layout changed");
 static_assert(offsetof(HosihikariEvent, killer) == 96, "HosihikariEvent::killer offset changed");
 static_assert(offsetof(HosihikariEvent, world) == 136, "HosihikariEvent::world offset changed");
 static_assert(offsetof(HosihikariEvent, block_type) == 168, "HosihikariEvent::block_type offset changed");
@@ -252,6 +267,8 @@ static_assert(
     "HosihikariEvent::item_display_name offset changed"
 );
 static_assert(offsetof(HosihikariEvent, item_lore) == 472, "HosihikariEvent::item_lore offset changed");
+static_assert(offsetof(HosihikariEvent, entity_id) == 488, "HosihikariEvent::entity_id offset changed");
+static_assert(offsetof(HosihikariEvent, entity_id) == hs_event_size_v6, "legacy event size changed");
 static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
 static_assert(sizeof(::InteractionResult) == 4, "InteractionResult must be register-returned (no sret)");
 
@@ -357,9 +374,11 @@ HosihikariStringView hs_emptyStatesView()
 
 void hs_begin(HosihikariEvent& event, std::int32_t kind, void* player)
 {
+    // Kinds 0-9 keep the version-6 record shape; kinds 10-13 carry the version-7 entity id.
+    bool const current = kind >= hs_event_entity_spawn;
     event         = HosihikariEvent{};
-    event.size      = sizeof(HosihikariEvent);
-    event.version   = hs_event_version;
+    event.size      = current ? sizeof(HosihikariEvent) : hs_event_size_v6;
+    event.version   = current ? hs_event_version : hs_event_version_v6;
     event.kind      = kind;
     event.action    = hs_event_allow;
     event.player    = player;
@@ -455,9 +474,9 @@ void hs_setRewrite(HosihikariEvent& event, char* rewrite, std::size_t rewrite_ca
     return fn(actor);
 }
 
-std::string hs_actorTypeName(void const* actor)
+std::string hs_actorIdentifierTypeName(void const* identifier)
 {
-    if (actor == nullptr) {
+    if (identifier == nullptr) {
         return {};
     }
     using GetNameFn = std::string const& (*)(::ActorDefinitionIdentifier const*);
@@ -466,9 +485,21 @@ std::string hs_actorTypeName(void const* actor)
         return {};
     }
     try {
-        auto const& identifier = hs_actorIdentifier(actor);
-        auto const& name       = getCanonical(&identifier);
+        auto const& name = getCanonical(static_cast<::ActorDefinitionIdentifier const*>(identifier));
         return std::string{name};
+    } catch (...) {
+        return {};
+    }
+}
+
+std::string hs_actorTypeName(void const* actor)
+{
+    if (actor == nullptr) {
+        return {};
+    }
+    try {
+        auto const& identifier = hs_actorIdentifier(actor);
+        return hs_actorIdentifierTypeName(&identifier);
     } catch (...) {
         return {};
     }
@@ -513,28 +544,54 @@ void hs_actorBlockPos(void const* actor, std::int32_t& x, std::int32_t& y, std::
     }
 }
 
+std::string hs_dimensionName(int id)
+{
+    switch (id) {
+    case 0:
+        return "Overworld";
+    case 1:
+        return "Nether";
+    case 2:
+        return "TheEnd";
+    default:
+        return std::to_string(id);
+    }
+}
+
 std::string hs_worldName(void const* actor)
 {
     if (actor == nullptr) {
         return {};
     }
-    using Fn = ::DimensionType (*)(void const*);
+    // MSVC: a member returning an AutomaticID takes `this` in RCX and return storage in RDX.
+    using Fn = void (*)(void const*, std::int32_t*);
     auto const fn = hs_at<Fn>(hs_actorDimensionIdRva);
     if (fn == nullptr) {
         return {};
     }
     try {
-        int const id = static_cast<int>(fn(actor));
-        switch (id) {
-        case 0:
-            return "Overworld";
-        case 1:
-            return "Nether";
-        case 2:
-            return "TheEnd";
-        default:
-            return std::to_string(id);
-        }
+        std::int32_t id = 0;
+        fn(actor, &id);
+        return hs_dimensionName(id);
+    } catch (...) {
+        return {};
+    }
+}
+
+std::string hs_blockSourceWorldName(::BlockSource const* source)
+{
+    if (source == nullptr) {
+        return {};
+    }
+    using Fn = void (*)(void const*, std::int32_t*);
+    auto const fn = hs_at<Fn>(hs_blockSourceDimensionIdRva);
+    if (fn == nullptr) {
+        return {};
+    }
+    try {
+        std::int32_t id = 0;
+        fn(source, &id);
+        return hs_dimensionName(id);
     } catch (...) {
         return {};
     }
@@ -1473,10 +1530,16 @@ using hs_useItemOnFn =
     ::InteractionResult (*)(::GameMode*, ::ItemStack&, ::BlockPos const&, uchar, ::Vec3 const&, ::Block const*);
 using hs_startDestroyBlockFn = bool (*)(::GameMode*, ::BlockPos const&, uchar, bool&);
 using hs_baseUseItemFn = bool (*)(::GameMode*, ::ItemStack&);
-using hs_executeCommandFn = ::MCRESULT (*)(::MinecraftCommands const*, ::CommandContext&, bool);
+// The 1.21.3 build returns MCRESULT (4 bytes) through a hidden result pointer in RDX, after
+// `this` in RCX (the member-function sret slot), so the bridge passes the slot explicitly.
+using hs_executeCommandFn = void (*)(::MinecraftCommands const*, void*, ::CommandContext&, bool);
 using hs_dieFn = void (*)(void*, ::ActorDamageSource const&);
 using hs_dropFn = bool (*)(::Player*, ::ItemStack const&, bool);
 using hs_takeFn = bool (*)(::Player*, ::Actor&, int, int);
+using hs_spawnMobFn =
+    void* (*)(void*, ::BlockSource&, ::ActorDefinitionIdentifier const&, ::Actor*, ::Vec3 const&, bool, bool, bool);
+using hs_actorRemoveFn = void (*)(void*);
+using hs_levelExplodeFn = bool (*)(void*, ::BlockSource&, ::Actor*, ::Vec3 const&, float, bool, bool, float, bool);
 
 // The trampoline slot is a bridge stub pointing at the rest of the chain; stubs live for the
 // process, so the pointer is never cleared on detach (a detour already in flight may still use
@@ -1497,6 +1560,9 @@ std::atomic<hs_dieFn>                 g_mobDieOriginal{nullptr};
 std::atomic<hs_dieFn>                 g_playerDieOriginal{nullptr};
 std::atomic<hs_dropFn>                g_dropOriginal{nullptr};
 std::atomic<hs_takeFn>                g_takeOriginal{nullptr};
+std::atomic<hs_spawnMobFn>            g_spawnMobOriginal{nullptr};
+std::atomic<hs_actorRemoveFn>         g_actorRemoveOriginal{nullptr};
+std::atomic<hs_levelExplodeFn>        g_levelExplodeOriginal{nullptr};
 
 // Depth guards deduplicate the base/override pair (game mode and survival mode both expose
 // virtual entry points; the override may forward into the base).
@@ -2112,26 +2178,30 @@ void hs_authInputDetour(void* self, ::NetworkIdentifier const& source, ::PlayerA
 
 // ---------------------------------------------------------------------------- command event
 
-::MCRESULT hs_executeCommandDetour(::MinecraftCommands const* self, ::CommandContext& context, bool suppressOutput)
+void hs_executeCommandDetour(::MinecraftCommands const* self, void* result, ::CommandContext& context, bool suppressOutput)
 {
-    auto const  original  = g_executeCommandOriginal.load(std::memory_order_acquire);
-    auto const  cancelled = ::MCRESULT{false, ::MCCATEGORY::Minecraft, 7};
+    auto const original = g_executeCommandOriginal.load(std::memory_order_acquire);
+    ::MCRESULT const cancelled{false, ::MCCATEGORY::Minecraft, 7};
+    auto store = [&](::MCRESULT const& value) { std::memcpy(result, &value, sizeof(value)); };
     if (original == nullptr) {
-        return cancelled;
+        store(cancelled);
+        return;
     }
     bool forwarded = false;
     auto forward = [&]() {
         forwarded = true;
-        return original(self, context, suppressOutput);
+        original(self, result, context, suppressOutput);
     };
     try {
         ::CommandOrigin* origin = context.mOrigin.get();
         if (origin == nullptr || origin->getOriginType() != ::CommandOriginType::Player) {
-            return forward();
+            forward();
+            return;
         }
         ::Actor* entity = origin->getEntity();
         if (entity == nullptr || !hs_isPlayer(entity)) {
-            return forward();
+            forward();
+            return;
         }
         auto* const player = static_cast<::Player*>(entity);
         if (auto ticket = hs_admit()) {
@@ -2146,24 +2216,26 @@ void hs_authInputDetour(void* self, ::NetworkIdentifier const& source, ::PlayerA
             hs_setRewrite(event, rewrite.data(), rewrite.size());
             hs_invoke(ticket.callback, ticket.user_data, event);
             if (event.action == hs_event_cancel) {
-                return cancelled;
+                store(cancelled);
+                return;
             }
             if (event.action == hs_event_rewrite && event.rewrite_size > 0 && event.rewrite_size <= rewrite.size()) {
                 std::string replacement{rewrite.data(), event.rewrite_size};
                 hs_commandScope scope(context, std::move(replacement));
-                return forward();
+                forward();
+                return;
             }
         }
-        return forward();
+        forward();
     } catch (...) {
         if (!forwarded) {
             try {
-                return forward();
+                forward();
+                return;
             } catch (...) {
-                return cancelled;
             }
         }
-        return cancelled;
+        store(cancelled);
     }
 }
 
@@ -2315,6 +2387,153 @@ bool hs_takeDetour(::Player* self, ::Actor& itemActor, int orgCount, int favored
     return original(self, itemActor, orgCount, favoredSlot);
 }
 
+// ---------------------------------------------------------------------------- entity/explosion events
+
+void* hs_spawnMobDetour(
+    void*                              self,
+    ::BlockSource&                     source,
+    ::ActorDefinitionIdentifier const& identifier,
+    ::Actor*                           spawner,
+    ::Vec3 const&                      pos,
+    bool                               naturalSpawn,
+    bool                               surface,
+    bool                               fromSpawner
+)
+{
+    auto const original = g_spawnMobOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return nullptr;
+    }
+    bool cancelled = false;
+    try {
+        if (auto ticket = hs_admit()) {
+            std::string const world      = hs_blockSourceWorldName(&source);
+            std::string const entityType = hs_actorIdentifierTypeName(&identifier);
+            HosihikariEvent event{};
+            hs_begin(event, hs_event_entity_spawn, nullptr);
+            event.world       = hs_view(world);
+            event.x           = static_cast<std::int32_t>(std::floor(pos.x));
+            event.y           = static_cast<std::int32_t>(std::floor(pos.y));
+            event.z           = static_cast<std::int32_t>(std::floor(pos.z));
+            event.entity_type = hs_view(entityType);
+            event.entity_id   = 0; // the mob does not exist yet
+            hs_invoke(ticket.callback, ticket.user_data, event);
+            cancelled = event.action == hs_event_cancel;
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return nullptr;
+    }
+    return original(self, source, identifier, spawner, pos, naturalSpawn, surface, fromSpawner);
+}
+
+void hs_actorRemoveDetour(void* self)
+{
+    auto const original = g_actorRemoveOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    try {
+        if (self != nullptr && !hs_isPlayer(self)) {
+            if (auto ticket = hs_admit()) {
+                std::string const world      = hs_worldName(self);
+                std::string const entityType = hs_actorTypeName(self);
+                std::int32_t      x          = 0;
+                std::int32_t      y          = 0;
+                std::int32_t      z          = 0;
+                hs_actorBlockPos(self, x, y, z);
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_entity_remove, nullptr);
+                event.world       = hs_view(world);
+                event.x           = x;
+                event.y           = y;
+                event.z           = z;
+                event.entity_type = hs_view(entityType);
+                event.entity_id   = hs_actorUniqueId(self);
+                hs_invoke(ticket.callback, ticket.user_data, event);
+            }
+        }
+    } catch (...) {
+    }
+    original(self);
+}
+
+bool hs_levelExplodeDetour(
+    void*             self,
+    ::BlockSource&    region,
+    ::Actor*          source,
+    ::Vec3 const&     pos,
+    float             explosionRadius,
+    bool              fire,
+    bool              breaksBlocks,
+    float             maxResistance,
+    bool              allowUnderwater
+)
+{
+    auto const original = g_levelExplodeOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return false;
+    }
+    bool cancelled = false;
+    try {
+        if (auto ticket = hs_admit()) {
+            std::string const world = hs_blockSourceWorldName(&region);
+            std::int32_t const x    = static_cast<std::int32_t>(std::floor(pos.x));
+            std::int32_t const y    = static_cast<std::int32_t>(std::floor(pos.y));
+            std::int32_t const z    = static_cast<std::int32_t>(std::floor(pos.z));
+            HosihikariEvent event{};
+            std::string       entityType;
+            std::string       blockType;
+            std::string       blockStates;
+            if (source != nullptr) {
+                entityType = hs_actorTypeName(source);
+                hs_begin(event, hs_event_entity_explode, nullptr);
+                event.world       = hs_view(world);
+                event.x           = x;
+                event.y           = y;
+                event.z           = z;
+                event.entity_type = hs_view(entityType);
+                event.entity_id   = hs_actorUniqueId(source);
+            } else {
+                ::BlockPos        at{};
+                at.x = x;
+                at.y = y;
+                at.z = z;
+                hs_readBlockSnapshot(&region, at, blockType, blockStates);
+                if (blockStates.empty()) {
+                    blockStates = hs_emptyStates;
+                }
+                hs_begin(event, hs_event_block_explode, nullptr);
+                event.world        = hs_view(world);
+                event.x            = x;
+                event.y            = y;
+                event.z            = z;
+                event.block_type   = hs_view(blockType);
+                event.block_states = hs_view(blockStates);
+                event.entity_id    = 0;
+            }
+            hs_invoke(ticket.callback, ticket.user_data, event);
+            cancelled = event.action == hs_event_cancel;
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return false;
+    }
+    return original(
+        self,
+        region,
+        source,
+        pos,
+        explosionRadius,
+        fire,
+        breaksBlocks,
+        maxResistance,
+        allowUnderwater
+    );
+}
+
 // ---------------------------------------------------------------------------- install state
 
 enum hs_hookIndex : int {
@@ -2334,6 +2553,9 @@ enum hs_hookIndex : int {
     hs_hook_playerDie,
     hs_hook_playerDrop,
     hs_hook_playerTake,
+    hs_hook_spawnMob,
+    hs_hook_actorRemove,
+    hs_hook_levelExplode,
     hs_hook_count
 };
 
@@ -2359,6 +2581,9 @@ hs_hookTarget const g_hookTargets[hs_hook_count] = {
     {hs_playerDieRva, reinterpret_cast<void*>(&hs_playerDieDetour)},
     {hs_playerDropRva, reinterpret_cast<void*>(&hs_dropDetour)},
     {hs_playerTakeRva, reinterpret_cast<void*>(&hs_takeDetour)},
+    {hs_spawnerSpawnMobRva, reinterpret_cast<void*>(&hs_spawnMobDetour)},
+    {hs_actorRemoveRva, reinterpret_cast<void*>(&hs_actorRemoveDetour)},
+    {hs_levelExplodeRva, reinterpret_cast<void*>(&hs_levelExplodeDetour)},
 };
 
 std::mutex g_installMutex;
@@ -2426,6 +2651,15 @@ void hs_storeOriginal(int index, void* original)
         break;
     case hs_hook_playerTake:
         g_takeOriginal.store(reinterpret_cast<hs_takeFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_spawnMob:
+        g_spawnMobOriginal.store(reinterpret_cast<hs_spawnMobFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_actorRemove:
+        g_actorRemoveOriginal.store(reinterpret_cast<hs_actorRemoveFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_levelExplode:
+        g_levelExplodeOriginal.store(reinterpret_cast<hs_levelExplodeFn>(original), std::memory_order_release);
         break;
     default:
         break;

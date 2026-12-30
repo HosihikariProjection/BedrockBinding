@@ -489,9 +489,10 @@ std::uintptr_t module_base() { return resolve_module_base(); }
 namespace {
 
 bool relocate_disp32(
-    std::uint8_t* stub,
-    std::size_t   fieldOffset,
-    std::size_t   instructionEnd,
+    std::uint8_t*  stub,
+    std::size_t    fieldOffset,
+    std::size_t    targetInstructionEnd,
+    std::size_t    stubInstructionEnd,
     std::uintptr_t targetAddress,
     std::uintptr_t stubAddress
 )
@@ -499,8 +500,8 @@ bool relocate_disp32(
     std::int32_t displacement;
     std::memcpy(&displacement, stub + fieldOffset, sizeof(displacement));
     auto const destination =
-        static_cast<std::int64_t>(targetAddress + instructionEnd + displacement);
-    auto const patched = destination - static_cast<std::int64_t>(stubAddress + instructionEnd);
+        static_cast<std::int64_t>(targetAddress + targetInstructionEnd + displacement);
+    auto const patched = destination - static_cast<std::int64_t>(stubAddress + stubInstructionEnd);
     if (patched < INT32_MIN || patched > INT32_MAX) {
         return false;
     }
@@ -541,66 +542,101 @@ bool prepare_installation(
         return false;
     }
 
-    auto* const stub = static_cast<std::uint8_t*>(allocate_executable(covered + resume_size));
+    // Short branches cannot be re-based to the stub: VirtualAlloc may place the stub more than
+    // +-127 bytes (often more than 2 GiB) away from the target. Rewrite them as an absolute
+    // indirect jump, with an inverted short branch skipping it for conditional jumps.
+    std::size_t expandedSize = covered;
+    for (std::size_t index = 0; index < count; ++index) {
+        if (!plan[index].rel8) {
+            continue;
+        }
+        auto targetOffset = std::size_t{0};
+        for (std::size_t earlier = 0; earlier < index; ++earlier) {
+            targetOffset += plan[earlier].length;
+        }
+        auto const opcode = target[targetOffset + plan[index].branch_disp - 1];
+        expandedSize += opcode == 0xEB ? 12 : 14;
+    }
+
+    auto* const stub = static_cast<std::uint8_t*>(allocate_executable(expandedSize + resume_size));
     if (stub == nullptr) {
         error = "execute memory allocation failed";
         return false;
     }
     auto const targetAddress = reinterpret_cast<std::uintptr_t>(target);
     auto const stubAddress = reinterpret_cast<std::uintptr_t>(stub);
-    std::memcpy(stub, target, covered);
 
-    std::size_t offset = 0;
+    std::size_t targetOffset = 0;
+    std::size_t stubOffset = 0;
     for (std::size_t index = 0; index < count; ++index) {
         auto const& instruction = plan[index];
-        auto const instructionEnd = offset + instruction.length;
+        auto const targetInstructionEnd = targetOffset + instruction.length;
         if (instruction.rel8) {
             std::int8_t displacement;
-            std::memcpy(&displacement, stub + offset + instruction.branch_disp, 1);
+            std::memcpy(&displacement, target + targetOffset + instruction.branch_disp, 1);
+            auto const opcode = target[targetOffset + instruction.branch_disp - 1];
             auto const destination =
-                static_cast<std::int64_t>(targetAddress + instructionEnd + displacement);
-            auto const patched =
-                destination - static_cast<std::int64_t>(stubAddress + instructionEnd);
-            if (patched < INT8_MIN || patched > INT8_MAX) {
-                error = "short branch of ";
+                static_cast<std::uintptr_t>(targetAddress + targetInstructionEnd) + displacement;
+            if (opcode == 0xEB) {
+                stub[stubOffset] = 0xFF;
+                stub[stubOffset + 1] = 0x25;
+                stub[stubOffset + 2] = 0;
+                stub[stubOffset + 3] = 0;
+                stub[stubOffset + 4] = 0;
+                stub[stubOffset + 5] = 0;
+                std::memcpy(stub + stubOffset + 6, &destination, sizeof(destination));
+                stubOffset += 14;
+            } else {
+                std::uintptr_t const absolute = destination;
+                stub[stubOffset] = static_cast<std::uint8_t>(opcode ^ 0x01);
+                stub[stubOffset + 1] = 14;
+                stub[stubOffset + 2] = 0xFF;
+                stub[stubOffset + 3] = 0x25;
+                stub[stubOffset + 4] = 0;
+                stub[stubOffset + 5] = 0;
+                stub[stubOffset + 6] = 0;
+                stub[stubOffset + 7] = 0;
+                std::memcpy(stub + stubOffset + 8, &absolute, sizeof(absolute));
+                stubOffset += 16;
+            }
+        } else {
+            std::memcpy(stub + stubOffset, target + targetOffset, instruction.length);
+            auto const stubInstructionEnd = stubOffset + instruction.length;
+            if (instruction.rip_disp != no_offset
+                && !relocate_disp32(
+                    stub,
+                    stubOffset + instruction.rip_disp,
+                    targetInstructionEnd,
+                    stubInstructionEnd,
+                    targetAddress,
+                    stubAddress
+                )) {
+                error = "rip displacement of ";
                 error += label;
                 error += " does not fit the stub";
                 return false;
             }
-            auto const narrowed = static_cast<std::int8_t>(patched);
-            std::memcpy(stub + offset + instruction.branch_disp, &narrowed, 1);
+            if (instruction.branch_disp != no_offset && !instruction.rel8
+                && !relocate_disp32(
+                    stub,
+                    stubOffset + instruction.branch_disp,
+                    targetInstructionEnd,
+                    stubInstructionEnd,
+                    targetAddress,
+                    stubAddress
+                )) {
+                error = "branch displacement of ";
+                error += label;
+                error += " does not fit the stub";
+                return false;
+            }
+            stubOffset = stubInstructionEnd;
         }
-        if (instruction.rip_disp != no_offset
-            && !relocate_disp32(
-                stub,
-                offset + instruction.rip_disp,
-                instructionEnd,
-                targetAddress,
-                stubAddress
-            )) {
-            error = "rip displacement of ";
-            error += label;
-            error += " does not fit the stub";
-            return false;
-        }
-        if (instruction.branch_disp != no_offset && !instruction.rel8
-            && !relocate_disp32(
-                stub,
-                offset + instruction.branch_disp,
-                instructionEnd,
-                targetAddress,
-                stubAddress
-            )) {
-            error = "branch displacement of ";
-            error += label;
-            error += " does not fit the stub";
-            return false;
-        }
-        offset = instructionEnd;
+        targetOffset = targetInstructionEnd;
     }
 
     auto const resume = targetAddress + covered;
-    std::size_t cursor = covered;
+    std::size_t cursor = stubOffset;
     stub[cursor++] = 0xFF;
     stub[cursor++] = 0x25;
     stub[cursor++] = 0;
@@ -609,7 +645,7 @@ bool prepare_installation(
     stub[cursor++] = 0;
     std::memcpy(stub + cursor, &resume, sizeof(resume));
     cursor += sizeof(resume);
-    if (!protect_executable(stub, covered + resume_size)) {
+    if (!protect_executable(stub, expandedSize + resume_size)) {
         error = "stub protection failed";
         return false;
     }
