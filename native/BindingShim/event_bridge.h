@@ -15,7 +15,10 @@
 // entity id/type and the player death message (text and parameter JSON array) after the
 // version 4 record; earlier fields keep their offsets and meaning. Version 6 appends drop/pickup
 // item metadata and the pickup slot hint after the version 5 record; earlier fields keep their
-// offsets and meaning. The size field tells the adapter how much of the record the shim filled.
+// offsets and meaning. Version 7 appends the entity id used by the entity/block events (kinds
+// 10-13) after the version 6 record; earlier fields keep their offsets and meaning. Kinds 0-9
+// keep reporting version 6 and the 488-byte legacy size; kinds 10-13 report version 7 and the
+// full size. The size field tells the adapter how much of the record the shim filled.
 #pragma once
 
 #include <cstddef>
@@ -36,6 +39,10 @@ enum HosihikariEventKind : std::int32_t {
     hs_event_entity_death      = 7, // allow only
     hs_event_player_drop_item  = 8, // cancel: suppress the drop
     hs_event_player_pickup_item = 9, // cancel: suppress the pickup
+    hs_event_entity_spawn      = 10, // mob spawn path (Spawner::spawnMob); cancel: return null, no spawn
+    hs_event_entity_remove     = 11, // allow only; non-player actor remove
+    hs_event_entity_explode    = 12, // cancel: suppress the explosion
+    hs_event_block_explode     = 13, // cancel: suppress the explosion
 };
 
 enum HosihikariEventAction : std::int32_t {
@@ -52,7 +59,9 @@ enum HosihikariInteractAction : std::int32_t {
     hs_interact_right_click_air   = 3,
 };
 
-constexpr std::uint32_t hs_event_version = 6;
+constexpr std::uint32_t hs_event_version      = 7;
+constexpr std::uint32_t hs_event_version_v6   = 6;
+constexpr std::size_t   hs_event_size_v6      = 488;
 
 // Version 1 prefix (96 bytes). Fields keep their version-1 offsets and meaning.
 struct HosihikariEvent {
@@ -117,6 +126,9 @@ struct HosihikariEvent {
     std::int32_t          item_slot;          // pickup: favoredSlot argument; drop and other kinds -1
     HosihikariStringView  item_display_name;  // drop/pickup: display.Name raw UTF-8; may be empty
     HosihikariStringView  item_lore;          // drop/pickup: display.Lore as UTF-8 JSON string array; empty when absent
+
+    // Version 7 addition, in declaration order at the tail of the version-6 record.
+    std::int64_t          entity_id; // entity_spawn: 0 (mob not created yet); entity_remove/entity_explode: actor unique id; block_explode: 0
 };
 
 typedef void (*HosihikariEventCallback)(void* user_data, HosihikariEvent* event);
