@@ -16,9 +16,13 @@
 // version 4 record; earlier fields keep their offsets and meaning. Version 6 appends drop/pickup
 // item metadata and the pickup slot hint after the version 5 record; earlier fields keep their
 // offsets and meaning. Version 7 appends the entity id used by the entity/block events (kinds
-// 10-13) after the version 6 record; earlier fields keep their offsets and meaning. Kinds 0-9
-// keep reporting version 6 and the 488-byte legacy size; kinds 10-13 report version 7 and the
-// full size. The size field tells the adapter how much of the record the shim filled.
+// 10-13) after the version 6 record; earlier fields keep their offsets and meaning. Version 8
+// appends the knockback source/vector and teleport from/to fields for kinds 14-15 after the
+// version 7 record. Version 9 appends the cook item snapshots and piston direction after the
+// version 8 record for kinds 16-19. Kinds 0-9 keep reporting version 6 and the 488-byte legacy
+// size; kinds 10-13 report version 7 and 496 bytes; kinds 14-15 report version 8 and 576 bytes;
+// kinds 16-19 report version 9 and 624 bytes. The size field tells the adapter how much of the
+// record the shim filled.
 #pragma once
 
 #include <cstddef>
@@ -43,6 +47,12 @@ enum HosihikariEventKind : std::int32_t {
     hs_event_entity_remove     = 11, // allow only; non-player actor remove
     hs_event_entity_explode    = 12, // cancel: suppress the explosion
     hs_event_block_explode     = 13, // cancel: suppress the explosion
+    hs_event_entity_knockback  = 14, // knockback applied; cancel: restore the position delta
+    hs_event_entity_teleport   = 15, // cancel: skip the teleport; rewrite: use `to_*`
+    hs_event_block_cook        = 16, // cancel: skip finishing the campfire cook
+    hs_event_block_piston_extend = 17, // cancel: leave the piston unextended
+    hs_event_block_piston_retract = 18, // cancel: leave the piston unretracted
+    hs_event_leaves_decay      = 19, // cancel: keep the leaves block and its drops
 };
 
 enum HosihikariEventAction : std::int32_t {
@@ -59,9 +69,13 @@ enum HosihikariInteractAction : std::int32_t {
     hs_interact_right_click_air   = 3,
 };
 
-constexpr std::uint32_t hs_event_version      = 7;
+constexpr std::uint32_t hs_event_version      = 9;
+constexpr std::uint32_t hs_event_version_v8   = 8;
+constexpr std::uint32_t hs_event_version_v7   = 7;
 constexpr std::uint32_t hs_event_version_v6   = 6;
 constexpr std::size_t   hs_event_size_v6      = 488;
+constexpr std::size_t   hs_event_size_v7      = 496;
+constexpr std::size_t   hs_event_size_v8      = 576;
 
 // Version 1 prefix (96 bytes). Fields keep their version-1 offsets and meaning.
 struct HosihikariEvent {
@@ -129,6 +143,30 @@ struct HosihikariEvent {
 
     // Version 7 addition, in declaration order at the tail of the version-6 record.
     std::int64_t          entity_id; // entity_spawn: 0 (mob not created yet); entity_remove/entity_explode: actor unique id; block_explode: 0
+
+    // Version 8 additions, in declaration order at the tail of the version-7 record.
+    std::int64_t          source_entity_id;   // entity_knockback: source actor unique id; 0 when absent
+    HosihikariStringView  source_entity_type; // entity_knockback: canonical source entity type; empty when absent
+    float                 knockback_x;        // entity_knockback: change in the actor's position delta
+    float                 knockback_y;
+    float                 knockback_z;
+    float                 from_x;             // entity_teleport: actor position before the teleport
+    float                 from_y;
+    float                 from_z;
+    float                 from_yaw;
+    float                 from_pitch;
+    float                 to_x;               // entity_teleport: target position (write back to rewrite)
+    float                 to_y;
+    float                 to_z;
+    float                 to_yaw;
+    float                 to_pitch;
+
+    // Version 9 additions, in declaration order at the tail of the version-8 record.
+    HosihikariStringView  source_item_type;   // block_cook: cooking item type; other kinds empty
+    HosihikariStringView  result_item_type;   // block_cook: furnace recipe result type; empty when none
+    std::int32_t          direction;          // block_piston_extend/retract: FacingID; other kinds -1
+    std::int32_t          source_amount;      // block_cook: cooking item count; other kinds 0
+    std::int32_t          result_amount;      // block_cook: recipe result count; other kinds 0
 };
 
 typedef void (*HosihikariEventCallback)(void* user_data, HosihikariEvent* event);
