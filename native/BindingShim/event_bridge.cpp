@@ -373,7 +373,9 @@ static_assert(offsetof(HosihikariEvent, direction) == 608, "HosihikariEvent::dir
 static_assert(offsetof(HosihikariEvent, source_amount) == 612, "HosihikariEvent::source_amount offset changed");
 static_assert(offsetof(HosihikariEvent, result_amount) == 616, "HosihikariEvent::result_amount offset changed");
 static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
-static_assert(sizeof(::InteractionResult) == 4, "InteractionResult must be register-returned (no sret)");
+// InteractionResult is 4 bytes but 1.21.3 returns it through the hidden sret pointer in RDX;
+// the useItemOn detours model that slot explicitly.
+static_assert(sizeof(::InteractionResult) == 4, "InteractionResult layout changed");
 
 template <class Fn>
 Fn hs_at(std::uintptr_t rva)
@@ -1987,8 +1989,18 @@ using hs_authInputFn = void (*)(void*, ::NetworkIdentifier const&, ::PlayerAuthI
 using hs_playerWillDestroyFn = ::Block const* (*)(::Block const*, ::Player&, ::BlockPos const&);
 using hs_checkBlockPermissionsFn =
     bool (*)(::BlockSource*, ::Actor&, ::BlockPos const&, uchar, ::ItemStackBase const&, bool);
-using hs_useItemOnFn =
-    ::InteractionResult (*)(::GameMode*, ::ItemStack&, ::BlockPos const&, uchar, ::Vec3 const&, ::Block const*);
+// The 1.21.3 build returns InteractionResult through the hidden result pointer in RDX (the
+// member-function sret slot) even though the wrapper type is 4 bytes, so the bridge passes the
+// slot explicitly.
+using hs_useItemOnFn = ::InteractionResult* (*)(
+    ::GameMode*,
+    ::InteractionResult*,
+    ::ItemStack&,
+    ::BlockPos const&,
+    uchar,
+    ::Vec3 const&,
+    ::Block const*
+);
 using hs_startDestroyBlockFn = bool (*)(::GameMode*, ::BlockPos const&, uchar, bool&);
 using hs_baseUseItemFn = bool (*)(::GameMode*, ::ItemStack&);
 // The 1.21.3 build returns MCRESULT (4 bytes) through a hidden result pointer in RDX, after
@@ -2356,18 +2368,22 @@ bool hs_checkBlockPermissionsDetour(
 
 // ---------------------------------------------------------------------------- interaction events
 
-::InteractionResult hs_runUseItemOn(
-    ::GameMode*        self,
-    ::ItemStack&       item,
-    ::BlockPos const&  at,
-    uchar              face,
-    ::Vec3 const&      hit,
-    ::Block const*     targetBlock,
-    hs_useItemOnFn     original
+::InteractionResult* hs_runUseItemOn(
+    ::GameMode*          self,
+    ::InteractionResult* result,
+    ::ItemStack&         item,
+    ::BlockPos const&    at,
+    uchar                face,
+    ::Vec3 const&        hit,
+    ::Block const*       targetBlock,
+    hs_useItemOnFn       original
 )
 {
     if (original == nullptr) {
-        return ::InteractionResult{::InteractionResult::Result::Fail};
+        if (result != nullptr) {
+            *result = ::InteractionResult{::InteractionResult::Result::Fail};
+        }
+        return result;
     }
     bool const owner = g_useItemOnDepth == 0;
     hs_depthGuard depth{g_useItemOnDepth};
@@ -2421,22 +2437,27 @@ bool hs_checkBlockPermissionsDetour(
     } catch (...) {
     }
     if (cancelled) {
-        return ::InteractionResult{::InteractionResult::Result::Fail};
+        if (result != nullptr) {
+            *result = ::InteractionResult{::InteractionResult::Result::Fail};
+        }
+        return result;
     }
-    return original(self, item, at, face, hit, targetBlock);
+    return original(self, result, item, at, face, hit, targetBlock);
 }
 
-::InteractionResult hs_useItemOnDetour(
-    ::GameMode*        self,
-    ::ItemStack&       item,
-    ::BlockPos const&  at,
-    uchar              face,
-    ::Vec3 const&      hit,
-    ::Block const*     targetBlock
+::InteractionResult* hs_useItemOnDetour(
+    ::GameMode*          self,
+    ::InteractionResult* result,
+    ::ItemStack&         item,
+    ::BlockPos const&    at,
+    uchar                face,
+    ::Vec3 const&        hit,
+    ::Block const*       targetBlock
 )
 {
     return hs_runUseItemOn(
         self,
+        result,
         item,
         at,
         face,
@@ -2446,17 +2467,19 @@ bool hs_checkBlockPermissionsDetour(
     );
 }
 
-::InteractionResult hs_survivalUseItemOnDetour(
-    ::GameMode*        self,
-    ::ItemStack&       item,
-    ::BlockPos const&  at,
-    uchar              face,
-    ::Vec3 const&      hit,
-    ::Block const*     targetBlock
+::InteractionResult* hs_survivalUseItemOnDetour(
+    ::GameMode*          self,
+    ::InteractionResult* result,
+    ::ItemStack&         item,
+    ::BlockPos const&    at,
+    uchar                face,
+    ::Vec3 const&        hit,
+    ::Block const*       targetBlock
 )
 {
     return hs_runUseItemOn(
         self,
+        result,
         item,
         at,
         face,

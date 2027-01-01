@@ -147,7 +147,9 @@ addresses. `Player::getName()` stays a delay import (`?getName@Player@@QEBAAEBV?
 @@XZ`, RVA 0x19DF2A0 in `command_resolver.inc`); `Player::getXuid()` is called by its pinned
 address (27131264 / 109759584) with the generated table's ABI, because the header supplement's
 virtual layout is not trusted here. The v1 prologues were disassembled from the shipped image;
-the v2 targets are pinned from the generated address table and await a live smoke.
+the v2 targets are pinned from the generated address table and await a live smoke (the
+`useItemOn` detours have been exercised live on 1.21.3.01 with managed PlayerInteract events;
+1.21.3 returns `InteractionResult` through the hidden sret pointer in RDX, modeled explicitly).
 
 Attach is single-owner and transactional: all twenty-four targets are prepared before any commit, a
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
@@ -200,7 +202,8 @@ against position; a missing block leaves the views empty. `face` is filled for b
 `item_type` with the held stack's serialized item name (block break reads the player's carried
 item, block place reads the `checkBlockPermissions` stack argument); an empty hand leaves the
 view empty. Player interact maps
-`useItemOn` and `SurvivalMode::useItemOn` to right-click block (the nested call fires once),
+`useItemOn` and `SurvivalMode::useItemOn` to right-click block (the nested call fires once; both
+take the `InteractionResult` sret pointer as their second argument on 1.21.3),
 `startDestroyBlock` and its survival override to left-click block, `baseUseItem` outside a
 `useItemOn` call to right-click air, and the auth input packet's MissedSwing input to left-click
 air; air interactions carry `has_block = 0`, zero coordinates and an empty block type. Block
