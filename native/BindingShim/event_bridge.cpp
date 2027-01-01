@@ -41,6 +41,18 @@
 //     entity_explode / block_explode fire from Level::explode for non-null / null source actors;
 //     cancel returns false, suppressing the explosion. Kinds 10-13 report version 7 and the
 //     496-byte record with entity_id at +488; kinds 0-9 keep version 6 and 488 bytes.
+//   - entity_knockback (14) fires from Mob::knockback after the vanilla call, with the change in
+//     the actor's position delta as the knockback vector; cancel restores the captured delta.
+//     entity_teleport (15) fires from Actor::teleportTo for non-player actors before the call;
+//     cancel skips the vanilla call and a rewrite feeds the callback's to_* position to it. Kinds
+//     14-15 report version 8 and the 576-byte record.
+//   - block_cook (16) fires from CampfireBlockActor::_finishCooking before the vanilla call with
+//     the cooking item and furnace recipe result; cancel skips the vanilla call. block_piston_
+//     extend / block_piston_retract (17/18) fire from PistonBlockActor::tick before the vanilla
+//     call; cancel writes the sentinel state Endstone uses into mNewState. leaves_decay (19) fires
+//     from LeavesBlock::randomTick only when the vanilla decay pre-check says the leaves would
+//     decay; cancel skips the vanilla call so the block and drops stay. Kinds 16-19 report version
+//     9 and the 624-byte record.
 //   - MinecraftCommands::executeCommand returns MCRESULT through a hidden result slot in RDX
 //     after `this` in RCX in the 1.21.3 image, so the detour passes that slot explicitly.
 //
@@ -70,10 +82,12 @@
 
 #include "mc/codebuilder/MCRESULT.h"
 #include "mc/common/wrapper/InteractionResult.h"
+#include "mc/deps/core/string/HashedString.h"
 #include "mc/enums/SubClientId.h"
 #include "mc/enums/TextPacketType.h"
 #include "mc/enums/connection/DisconnectFailReason.h"
 #include "mc/entity/utilities/ActorDamageCause.h"
+#include "mc/math/Vec2.h"
 #include "mc/math/Vec3.h"
 #include "mc/nbt/ByteTag.h"
 #include "mc/nbt/CompoundTag.h"
@@ -101,11 +115,13 @@
 #include "mc/world/actor/item/ItemActor.h"
 #include "mc/world/actor/player/Player.h"
 #include "mc/world/gamemode/GameMode.h"
+#include "mc/world/item/ItemInstance.h"
 #include "mc/world/item/ItemStackBase.h"
 #include "mc/world/item/registry/ItemStack.h"
 #include "mc/world/level/BlockPos.h"
 #include "mc/world/level/BlockSource.h"
 #include "mc/world/level/block/Block.h"
+#include "mc/world/phys/AABB.h"
 
 // Included last: the carrier headers expect winsock/windows not to have defined min/max yet.
 #if defined(_WIN32)
@@ -167,6 +183,33 @@ constexpr std::uintptr_t hs_spawnerSpawnMobRva = 28571040; // ?spawnMob@Spawner@
 constexpr std::uintptr_t hs_actorRemoveRva = 27009744; // ?remove@Actor@@UEAAXXZ
 constexpr std::uintptr_t hs_levelExplodeRva = 28035056; // ?explode@Level@@UEAA_NAEAVBlockSource@@PEAVActor@@AEBVVec3@@M_N3M3@Z
 constexpr std::uintptr_t hs_blockSourceDimensionIdRva = 28378176; // ?getDimensionId@BlockSource@@UEBA?AV?$AutomaticID@VDimension@@H@@XZ
+constexpr std::uintptr_t hs_knockbackRva = 26313072; // ?knockback@Mob@@UEAAXPEAVActor@@HMMMMM@Z
+constexpr std::uintptr_t hs_teleportToRva = 27040096; // ?teleportTo@Actor@@UEAAXAEBVVec3@@_NHH1@Z
+constexpr std::uintptr_t hs_finishCookingRva = 34495856; // ?_finishCooking@CampfireBlockActor@@AEAAXAEAVBlockSource@@H@Z
+constexpr std::uintptr_t hs_pistonTickRva = 36437952; // ?tick@PistonBlockActor@@UEAAXAEAVBlockSource@@@Z
+constexpr std::uintptr_t hs_leavesRandomTickRva = 28868896; // ?randomTick@LeavesBlock@@UEBAXAEAVBlockSource@@AEBVBlockPos@@AEAVRandom@@@Z
+constexpr std::uintptr_t hs_actorGetPosDeltaRva = 26953600; // ?getPosDelta@Actor@@QEBAAEBVVec3@@XZ
+constexpr std::uintptr_t hs_actorSetPosDeltaRva = 26981008; // ?setPosDelta@Actor@@QEAAXAEBVVec3@@@Z
+constexpr std::uintptr_t hs_actorGetRotationRva = 26954512; // ?getRotation@Actor@@QEBAAEBVVec2@@XZ
+constexpr std::uintptr_t hs_blockActorPositionRva = 34538784; // ?getPosition@BlockActor@@QEBAAEBVBlockPos@@XZ
+constexpr std::uintptr_t hs_blockSourceGetDimensionRva = 13404624; // ?getDimension@BlockSource@@UEAAAEAVDimension@@XZ
+constexpr std::uintptr_t hs_dimensionIsRedstoneTickRva = 32816528; // ?isRedstoneTick@Dimension@@QEAA_NXZ
+constexpr std::uintptr_t hs_dimensionCircuitSystemRva = 32812064; // ?getCircuitSystem@Dimension@@QEAAAEAVCircuitSystem@@XZ
+constexpr std::uintptr_t hs_circuitGetStrengthRva = 34429264; // ?getStrength@CircuitSystem@@QEAAHAEBVBlockPos@@@Z
+constexpr std::uintptr_t hs_blockSourceGetLevelRva = 7219520; // ?getLevel@BlockSource@@QEBAAEAVLevel@@XZ
+constexpr std::uintptr_t hs_levelGetRecipesRva = 28048576; // ?getRecipes@Level@@UEBAAEAVRecipes@@XZ
+constexpr std::uintptr_t hs_campfireCookingItemRva = 34530256; // ?getCookingItem@CampfireBlockActor@@QEAAAEBVItemInstance@@H@Z
+constexpr std::uintptr_t hs_campfireTagRva = 34529472; // ?getCampfireTag@CampfireBlockActor@@QEBAAEBVHashedString@@AEBVBlockSource@@@Z
+constexpr std::uintptr_t hs_furnaceRecipeResultRva = 29912352; // ?getFurnaceRecipeResult@Recipes@@QEBA?AVItemInstance@@AEBVItemStackBase@@AEBVHashedString@@@Z
+constexpr std::uintptr_t hs_itemInstanceDtorRva = 2164880; // ??1ItemInstance@@UEAA@XZ
+constexpr std::uintptr_t hs_blockGetNameRva = 3091712; // ?getName@Block@@QEBAAEBVHashedString@@XZ
+constexpr std::uintptr_t hs_blockHasPropertyRva = 29035776; // ?hasProperty@Block@@QEBA_NW4BlockProperty@@@Z
+constexpr std::uintptr_t hs_blockGetStateBoolRva = 12158416; // ??$getState@_N@Block@@QEBA_NAEBVBlockState@@@Z
+constexpr std::uintptr_t hs_blockGetStateFacingRva = 28783968; // ??$getState@W4Name@Facing@@@Block@@QEBA?AW4Name@Facing@@AEBVBlockState@@@Z
+constexpr std::uintptr_t hs_blockSourceHasChunksAtRva = 28387744; // ?hasChunksAt@BlockSource@@UEBA_NAEBVAABB@@_N@Z
+constexpr std::uintptr_t hs_stateUpdateBitRva = 54688736; // ?UpdateBit@VanillaStates@@3V?$BlockStateVariant@_N@@B
+constexpr std::uintptr_t hs_statePersistentBitRva = 54687776; // ?PersistentBit@VanillaStates@@3V?$BlockStateVariant@_N@@B
+constexpr std::uintptr_t hs_stateFacingDirectionRva = 54686336; // ?FacingDirection@VanillaStates@@3V?$BlockStateVariant@H@@B
 #else
 constexpr std::uintptr_t hs_chatRva    = 79097792;
 constexpr std::uintptr_t hs_joinRva    = 79115040;
@@ -209,9 +252,37 @@ constexpr std::uintptr_t hs_spawnerSpawnMobRva = 119103504;
 constexpr std::uintptr_t hs_actorRemoveRva = 110272352;
 constexpr std::uintptr_t hs_levelExplodeRva = 119564144;
 constexpr std::uintptr_t hs_blockSourceDimensionIdRva = 114729424;
+constexpr std::uintptr_t hs_knockbackRva = 109002080;
+constexpr std::uintptr_t hs_teleportToRva = 110298864;
+// Private targets not in the Linux address table; skipped when zero.
+constexpr std::uintptr_t hs_finishCookingRva = 0;
+constexpr std::uintptr_t hs_pistonTickRva = 129242864;
+constexpr std::uintptr_t hs_leavesRandomTickRva = 0;
+constexpr std::uintptr_t hs_actorGetPosDeltaRva = 110267840;
+constexpr std::uintptr_t hs_actorSetPosDeltaRva = 110267600;
+constexpr std::uintptr_t hs_actorGetRotationRva = 110243456;
+constexpr std::uintptr_t hs_blockActorPositionRva = 127138896;
+constexpr std::uintptr_t hs_blockSourceGetDimensionRva = 114729408;
+constexpr std::uintptr_t hs_dimensionIsRedstoneTickRva = 122853616;
+constexpr std::uintptr_t hs_dimensionCircuitSystemRva = 122866432;
+constexpr std::uintptr_t hs_circuitGetStrengthRva = 129684896;
+constexpr std::uintptr_t hs_blockSourceGetLevelRva = 114727136;
+constexpr std::uintptr_t hs_levelGetRecipesRva = 119581328;
+constexpr std::uintptr_t hs_campfireCookingItemRva = 127200896;
+constexpr std::uintptr_t hs_campfireTagRva = 127202208;
+constexpr std::uintptr_t hs_furnaceRecipeResultRva = 117830640;
+constexpr std::uintptr_t hs_itemInstanceDtorRva = 0;
+constexpr std::uintptr_t hs_blockGetNameRva = 0;
+constexpr std::uintptr_t hs_blockHasPropertyRva = 121150096;
+constexpr std::uintptr_t hs_blockGetStateBoolRva = 0;
+constexpr std::uintptr_t hs_blockGetStateFacingRva = 0;
+constexpr std::uintptr_t hs_blockSourceHasChunksAtRva = 114736880;
+constexpr std::uintptr_t hs_stateUpdateBitRva = 0;
+constexpr std::uintptr_t hs_statePersistentBitRva = 0;
+constexpr std::uintptr_t hs_stateFacingDirectionRva = 0;
 #endif
 
-static_assert(sizeof(HosihikariEvent) == 496, "HosihikariEvent v7 layout changed");
+static_assert(sizeof(HosihikariEvent) == 624, "HosihikariEvent v9 layout changed");
 static_assert(offsetof(HosihikariEvent, killer) == 96, "HosihikariEvent::killer offset changed");
 static_assert(offsetof(HosihikariEvent, world) == 136, "HosihikariEvent::world offset changed");
 static_assert(offsetof(HosihikariEvent, block_type) == 168, "HosihikariEvent::block_type offset changed");
@@ -269,6 +340,38 @@ static_assert(
 static_assert(offsetof(HosihikariEvent, item_lore) == 472, "HosihikariEvent::item_lore offset changed");
 static_assert(offsetof(HosihikariEvent, entity_id) == 488, "HosihikariEvent::entity_id offset changed");
 static_assert(offsetof(HosihikariEvent, entity_id) == hs_event_size_v6, "legacy event size changed");
+static_assert(
+    offsetof(HosihikariEvent, source_entity_id) == 496,
+    "HosihikariEvent::source_entity_id offset changed"
+);
+static_assert(
+    offsetof(HosihikariEvent, source_entity_type) == 504,
+    "HosihikariEvent::source_entity_type offset changed"
+);
+static_assert(offsetof(HosihikariEvent, knockback_x) == 520, "HosihikariEvent::knockback_x offset changed");
+static_assert(offsetof(HosihikariEvent, knockback_y) == 524, "HosihikariEvent::knockback_y offset changed");
+static_assert(offsetof(HosihikariEvent, knockback_z) == 528, "HosihikariEvent::knockback_z offset changed");
+static_assert(offsetof(HosihikariEvent, from_x) == 532, "HosihikariEvent::from_x offset changed");
+static_assert(offsetof(HosihikariEvent, from_y) == 536, "HosihikariEvent::from_y offset changed");
+static_assert(offsetof(HosihikariEvent, from_z) == 540, "HosihikariEvent::from_z offset changed");
+static_assert(offsetof(HosihikariEvent, from_yaw) == 544, "HosihikariEvent::from_yaw offset changed");
+static_assert(offsetof(HosihikariEvent, from_pitch) == 548, "HosihikariEvent::from_pitch offset changed");
+static_assert(offsetof(HosihikariEvent, to_x) == 552, "HosihikariEvent::to_x offset changed");
+static_assert(offsetof(HosihikariEvent, to_y) == 556, "HosihikariEvent::to_y offset changed");
+static_assert(offsetof(HosihikariEvent, to_z) == 560, "HosihikariEvent::to_z offset changed");
+static_assert(offsetof(HosihikariEvent, to_yaw) == 564, "HosihikariEvent::to_yaw offset changed");
+static_assert(offsetof(HosihikariEvent, to_pitch) == 568, "HosihikariEvent::to_pitch offset changed");
+static_assert(
+    offsetof(HosihikariEvent, source_item_type) == 576,
+    "HosihikariEvent::source_item_type offset changed"
+);
+static_assert(
+    offsetof(HosihikariEvent, result_item_type) == 592,
+    "HosihikariEvent::result_item_type offset changed"
+);
+static_assert(offsetof(HosihikariEvent, direction) == 608, "HosihikariEvent::direction offset changed");
+static_assert(offsetof(HosihikariEvent, source_amount) == 612, "HosihikariEvent::source_amount offset changed");
+static_assert(offsetof(HosihikariEvent, result_amount) == 616, "HosihikariEvent::result_amount offset changed");
 static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
 static_assert(sizeof(::InteractionResult) == 4, "InteractionResult must be register-returned (no sret)");
 
@@ -276,7 +379,7 @@ template <class Fn>
 Fn hs_at(std::uintptr_t rva)
 {
     auto const base = hosihikari::inline_hook::module_base();
-    if (base == 0) {
+    if (base == 0 || rva == 0) {
         return nullptr;
     }
     return reinterpret_cast<Fn>(base + rva);
@@ -374,16 +477,29 @@ HosihikariStringView hs_emptyStatesView()
 
 void hs_begin(HosihikariEvent& event, std::int32_t kind, void* player)
 {
-    // Kinds 0-9 keep the version-6 record shape; kinds 10-13 carry the version-7 entity id.
-    bool const current = kind >= hs_event_entity_spawn;
+    // Kinds 0-9 keep the version-6 record shape; 10-13 carry entity_id (v7); 14-15 carry the
+    // knockback/teleport fields (v8); 16-19 carry the cook/piston fields (v9).
+    std::size_t size    = hs_event_size_v6;
+    std::uint32_t vers  = hs_event_version_v6;
+    if (kind >= hs_event_block_cook) {
+        size = sizeof(HosihikariEvent);
+        vers = hs_event_version;
+    } else if (kind >= hs_event_entity_knockback) {
+        size = hs_event_size_v8;
+        vers = hs_event_version_v8;
+    } else if (kind >= hs_event_entity_spawn) {
+        size = hs_event_size_v7;
+        vers = hs_event_version_v7;
+    }
     event         = HosihikariEvent{};
-    event.size      = current ? sizeof(HosihikariEvent) : hs_event_size_v6;
-    event.version   = current ? hs_event_version : hs_event_version_v6;
+    event.size      = size;
+    event.version   = vers;
     event.kind      = kind;
     event.action    = hs_event_allow;
     event.player    = player;
     event.face      = -1; // Unknown unless the interaction path supplies a block face
     event.item_slot = -1; // Unknown unless the pickup path supplies the favored slot
+    event.direction = -1; // Unknown unless the piston path supplies a direction
 }
 
 // FacingID: Unknown = -1, Down = 0 .. East = 5.
@@ -628,6 +744,309 @@ std::string hs_blockSourceWorldName(::BlockSource const* source)
         return &fn(source, pos);
     } catch (...) {
         return nullptr;
+    }
+}
+
+::Vec3 hs_actorPosition(void const* actor)
+{
+    if (actor == nullptr) {
+        return {};
+    }
+    using Fn = ::Vec3 const& (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorPositionRva);
+    if (fn == nullptr) {
+        return {};
+    }
+    try {
+        return fn(actor);
+    } catch (...) {
+        return {};
+    }
+}
+
+::Vec2 hs_actorRotation(void const* actor)
+{
+    if (actor == nullptr) {
+        return {};
+    }
+    using Fn = ::Vec2 const& (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorGetRotationRva);
+    if (fn == nullptr) {
+        return {};
+    }
+    try {
+        return fn(actor);
+    } catch (...) {
+        return {};
+    }
+}
+
+::Vec3 hs_actorPosDelta(void const* actor)
+{
+    if (actor == nullptr) {
+        return {};
+    }
+    using Fn = ::Vec3 const& (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_actorGetPosDeltaRva);
+    if (fn == nullptr) {
+        return {};
+    }
+    try {
+        return fn(actor);
+    } catch (...) {
+        return {};
+    }
+}
+
+void hs_actorSetPosDelta(void* actor, ::Vec3 const& delta)
+{
+    if (actor == nullptr) {
+        return;
+    }
+    using Fn = void (*)(void*, ::Vec3 const*);
+    auto const fn = hs_at<Fn>(hs_actorSetPosDeltaRva);
+    if (fn == nullptr) {
+        return;
+    }
+    try {
+        fn(actor, &delta);
+    } catch (...) {
+    }
+}
+
+std::string const& hs_blockTypeName(::Block const& block)
+{
+    static std::string const empty;
+    using Fn = ::HashedString const* (*)(::Block const*);
+    auto const fn = hs_at<Fn>(hs_blockGetNameRva);
+    if (fn == nullptr) {
+        return empty;
+    }
+    try {
+        auto const* const name = fn(&block);
+        return name != nullptr ? name->getString() : empty;
+    } catch (...) {
+        return empty;
+    }
+}
+
+bool hs_blockHasLeafProperty(::Block const& block)
+{
+    using Fn = bool (*)(::Block const*, std::uint64_t);
+    auto const fn = hs_at<Fn>(hs_blockHasPropertyRva);
+    if (fn == nullptr) {
+        return false;
+    }
+    try {
+        return fn(&block, std::uint64_t{1} << 5); // BlockProperty::Leaf
+    } catch (...) {
+        return false;
+    }
+}
+
+bool hs_blockStateBool(::Block const& block, std::uintptr_t stateRva)
+{
+    if (stateRva == 0) {
+        return false;
+    }
+    auto const base = hosihikari::inline_hook::module_base();
+    using Fn = bool (*)(void const*, void const*);
+    auto const fn = hs_at<Fn>(hs_blockGetStateBoolRva);
+    if (base == 0 || fn == nullptr) {
+        return false;
+    }
+    try {
+        return fn(&block, reinterpret_cast<void const*>(base + stateRva));
+    } catch (...) {
+        return false;
+    }
+}
+
+int hs_blockFacingDirection(::Block const& block)
+{
+    if (hs_stateFacingDirectionRva == 0) {
+        return -1;
+    }
+    auto const base = hosihikari::inline_hook::module_base();
+    using Fn = std::uint8_t (*)(void const*, void const*);
+    auto const fn = hs_at<Fn>(hs_blockGetStateFacingRva);
+    if (base == 0 || fn == nullptr) {
+        return -1;
+    }
+    try {
+        return static_cast<int>(fn(&block, reinterpret_cast<void const*>(base + hs_stateFacingDirectionRva)));
+    } catch (...) {
+        return -1;
+    }
+}
+
+::BlockPos const* hs_blockActorPosition(void const* actor)
+{
+    if (actor == nullptr) {
+        return nullptr;
+    }
+    using Fn = ::BlockPos const* (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_blockActorPositionRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return fn(actor);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+void* hs_blockSourceDimension(::BlockSource* source)
+{
+    if (source == nullptr) {
+        return nullptr;
+    }
+    using Fn = void* (*)(::BlockSource*);
+    auto const fn = hs_at<Fn>(hs_blockSourceGetDimensionRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return fn(source);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+bool hs_dimensionIsRedstoneTick(void* dimension)
+{
+    if (dimension == nullptr) {
+        return false;
+    }
+    using Fn = bool (*)(void*);
+    auto const fn = hs_at<Fn>(hs_dimensionIsRedstoneTickRva);
+    if (fn == nullptr) {
+        return false;
+    }
+    try {
+        return fn(dimension);
+    } catch (...) {
+        return false;
+    }
+}
+
+void* hs_dimensionCircuitSystem(void* dimension)
+{
+    if (dimension == nullptr) {
+        return nullptr;
+    }
+    using Fn = void* (*)(void*);
+    auto const fn = hs_at<Fn>(hs_dimensionCircuitSystemRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return fn(dimension);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+int hs_circuitStrength(void* circuit, ::BlockPos const* pos)
+{
+    if (circuit == nullptr || pos == nullptr) {
+        return -1;
+    }
+    using Fn = int (*)(void*, ::BlockPos const*);
+    auto const fn = hs_at<Fn>(hs_circuitGetStrengthRva);
+    if (fn == nullptr) {
+        return -1;
+    }
+    try {
+        return fn(circuit, pos);
+    } catch (...) {
+        return -1;
+    }
+}
+
+void* hs_blockSourceLevel(::BlockSource const* source)
+{
+    if (source == nullptr) {
+        return nullptr;
+    }
+    using Fn = void* (*)(::BlockSource const*);
+    auto const fn = hs_at<Fn>(hs_blockSourceGetLevelRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return fn(source);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+void const* hs_levelRecipes(void const* level)
+{
+    if (level == nullptr) {
+        return nullptr;
+    }
+    using Fn = void const* (*)(void const*);
+    auto const fn = hs_at<Fn>(hs_levelGetRecipesRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return fn(level);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+void const* hs_campfireCookingItem(void* campfire, int slot)
+{
+    if (campfire == nullptr) {
+        return nullptr;
+    }
+    using Fn = void const* (*)(void*, int);
+    auto const fn = hs_at<Fn>(hs_campfireCookingItemRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return fn(campfire, slot);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+void const* hs_campfireTag(void const* campfire, ::BlockSource const* region)
+{
+    if (campfire == nullptr || region == nullptr) {
+        return nullptr;
+    }
+    using Fn = void const* (*)(void const*, ::BlockSource const*);
+    auto const fn = hs_at<Fn>(hs_campfireTagRva);
+    if (fn == nullptr) {
+        return nullptr;
+    }
+    try {
+        return fn(campfire, region);
+    } catch (...) {
+        return nullptr;
+    }
+}
+
+bool hs_blockSourceHasChunksAt(::BlockSource* source, ::AABB const& box, bool loadChunks)
+{
+    if (source == nullptr) {
+        return false;
+    }
+    using Fn = bool (*)(::BlockSource*, ::AABB const*, bool);
+    auto const fn = hs_at<Fn>(hs_blockSourceHasChunksAtRva);
+    if (fn == nullptr) {
+        return false;
+    }
+    try {
+        return fn(source, &box, loadChunks);
+    } catch (...) {
+        return false;
     }
 }
 
@@ -904,12 +1323,54 @@ std::string hs_itemTypeName(::ItemStackBase const& stack)
     return result;
 }
 
+void hs_cookItemInfo(void const* itemPtr, std::string& type, std::int32_t& amount)
+{
+    type.clear();
+    amount = 0;
+    if (itemPtr == nullptr) {
+        return;
+    }
+    auto const& stack = *static_cast<::ItemStackBase const*>(itemPtr);
+    type              = hs_itemTypeName(stack);
+    if (!type.empty()) {
+        amount = static_cast<std::int32_t>(stack.mCount);
+    }
+}
+
+void hs_cookResultInfo(
+    ::BlockSource& region,
+    void*          campfire,
+    void const*    item,
+    std::string&   type,
+    std::int32_t&  amount
+)
+{
+    type.clear();
+    amount = 0;
+    if (campfire == nullptr || item == nullptr) {
+        return;
+    }
+    void const* const recipes = hs_levelRecipes(hs_blockSourceLevel(&region));
+    void const* const tag     = hs_campfireTag(campfire, &region);
+    using RecipeFn            = void (*)(void const*, void*, void const*, void const*);
+    auto const fn             = hs_at<RecipeFn>(hs_furnaceRecipeResultRva);
+    if (recipes == nullptr || tag == nullptr || fn == nullptr) {
+        return;
+    }
+    alignas(16) unsigned char storage[sizeof(::ItemInstance)]{};
+    fn(recipes, storage, item, tag);
+    hs_cookItemInfo(storage, type, amount);
+    using DtorFn = void (*)(void*);
+    if (auto const dtor = hs_at<DtorFn>(hs_itemInstanceDtorRva); dtor != nullptr) {
+        dtor(storage);
+    }
+}
+
 std::string hs_carriedItemTypeName(::Player const* player)
 {
     if (player == nullptr) {
         return {};
-    }
-    using GetCarriedFn = ::ItemStackBase const* (*)(::Player const*);
+    }    using GetCarriedFn = ::ItemStackBase const* (*)(::Player const*);
     auto const getCarried = hs_at<GetCarriedFn>(hs_playerGetCarriedItemRva);
     if (getCarried == nullptr) {
         return {};
@@ -1540,6 +2001,11 @@ using hs_spawnMobFn =
     void* (*)(void*, ::BlockSource&, ::ActorDefinitionIdentifier const&, ::Actor*, ::Vec3 const&, bool, bool, bool);
 using hs_actorRemoveFn = void (*)(void*);
 using hs_levelExplodeFn = bool (*)(void*, ::BlockSource&, ::Actor*, ::Vec3 const&, float, bool, bool, float, bool);
+using hs_knockbackFn = void (*)(void*, ::Actor*, int, float, float, float, float, float);
+using hs_teleportFn = void (*)(void*, ::Vec3 const&, bool, int, int, bool);
+using hs_finishCookingFn = void (*)(void*, ::BlockSource&, int);
+using hs_pistonTickFn = void (*)(void*, ::BlockSource&);
+using hs_leavesRandomTickFn = void (*)(void const*, ::BlockSource&, ::BlockPos const&, void*);
 
 // The trampoline slot is a bridge stub pointing at the rest of the chain; stubs live for the
 // process, so the pointer is never cleared on detach (a detour already in flight may still use
@@ -1563,6 +2029,11 @@ std::atomic<hs_takeFn>                g_takeOriginal{nullptr};
 std::atomic<hs_spawnMobFn>            g_spawnMobOriginal{nullptr};
 std::atomic<hs_actorRemoveFn>         g_actorRemoveOriginal{nullptr};
 std::atomic<hs_levelExplodeFn>        g_levelExplodeOriginal{nullptr};
+std::atomic<hs_knockbackFn>           g_knockbackOriginal{nullptr};
+std::atomic<hs_teleportFn>            g_teleportOriginal{nullptr};
+std::atomic<hs_finishCookingFn>       g_finishCookingOriginal{nullptr};
+std::atomic<hs_pistonTickFn>          g_pistonTickOriginal{nullptr};
+std::atomic<hs_leavesRandomTickFn>    g_leavesRandomTickOriginal{nullptr};
 
 // Depth guards deduplicate the base/override pair (game mode and survival mode both expose
 // virtual entry points; the override may forward into the base).
@@ -2534,6 +3005,469 @@ bool hs_levelExplodeDetour(
     );
 }
 
+// FacingID offsets: Down 0, Up 1, North 2, South 3, West 4, East 5. The block state stores
+// North/South and West/East in the opposite order, so the raw value is mapped before publishing.
+std::int32_t hs_mapFacing(std::int32_t raw)
+{
+    switch (raw) {
+    case 0:
+        return 0;
+    case 1:
+        return 1;
+    case 2:
+        return 3;
+    case 3:
+        return 2;
+    case 4:
+        return 5;
+    case 5:
+        return 4;
+    default:
+        return -1;
+    }
+}
+
+std::int32_t hs_oppositeFacing(std::int32_t face)
+{
+    switch (face) {
+    case 0:
+        return 1;
+    case 1:
+        return 0;
+    case 2:
+        return 3;
+    case 3:
+        return 2;
+    case 4:
+        return 5;
+    case 5:
+        return 4;
+    default:
+        return -1;
+    }
+}
+
+::BlockPos hs_offsetBlockPos(::BlockPos const& at, int dx, int dy, int dz)
+{
+    ::BlockPos pos{};
+    pos.x = at.x + dx;
+    pos.y = at.y + dy;
+    pos.z = at.z + dz;
+    return pos;
+}
+
+std::int32_t hs_blockDecayClass(::Block const& block)
+{
+    std::string const& name = hs_blockTypeName(block);
+    if (hs_blockHasLeafProperty(block) || name.ends_with("_leaves")) {
+        return -2;
+    }
+    if (name.ends_with("_log") || name.ends_with("_wood")) {
+        return 0;
+    }
+    return -1;
+}
+
+// Mirrors the vanilla LeavesBlock::randomTick distance check: leaves with the update bit set and
+// no persistent bit decay when no log/wood block sits within four steps; the check buffer stores
+// logs as 0, leaves as -2 and everything else as -1, and spreads leaf distances 1..4 outward.
+bool hs_shouldLeavesDecay(::BlockSource& region, ::BlockPos const& pos)
+{
+    ::Block const* const block = hs_blockAt(&region, pos);
+    if (block == nullptr) {
+        return false;
+    }
+    bool const updateBit  = hs_blockStateBool(*block, hs_stateUpdateBitRva);
+    bool const persistent = hs_blockStateBool(*block, hs_statePersistentBitRva);
+    if (!(updateBit && !persistent)) {
+        return false;
+    }
+    constexpr int r  = 4;
+    constexpr int r2 = r + 1;
+    constexpr int W  = r2 * 2 + 1;
+    constexpr int WW = W * W;
+    constexpr int WO = W / 2;
+
+    std::int8_t check[W * W * W]{};
+    ::AABB const box{
+        ::Vec3{
+            static_cast<float>(pos.x - r2),
+            static_cast<float>(pos.y - r2),
+            static_cast<float>(pos.z - r2)
+        },
+        ::Vec3{
+            static_cast<float>(pos.x + r2),
+            static_cast<float>(pos.y + r2),
+            static_cast<float>(pos.z + r2)
+        }
+    };
+    if (hs_blockSourceHasChunksAt(&region, box, false)) {
+        for (int xo = -r; xo <= r; ++xo) {
+            for (int yo = -r; yo <= r; ++yo) {
+                for (int zo = -r; zo <= r; ++zo) {
+                    auto const* const nearby = hs_blockAt(&region, hs_offsetBlockPos(pos, xo, yo, zo));
+                    check[(xo + WO) * WW + (yo + WO) * W + (zo + WO)] = static_cast<std::int8_t>(
+                        nearby != nullptr ? hs_blockDecayClass(*nearby) : -1
+                    );
+                }
+            }
+        }
+        for (int i = 1; i <= r; ++i) {
+            for (int xo = -r; xo <= r; ++xo) {
+                for (int yo = -r; yo <= r; ++yo) {
+                    for (int zo = -r; zo <= r; ++zo) {
+                        auto const index = (xo + WO) * WW + (yo + WO) * W + (zo + WO);
+                        if (check[index] != i - 1) {
+                            continue;
+                        }
+                        auto const grow = [&](int neighbour) {
+                            if (check[neighbour] == -2) {
+                                check[neighbour] = static_cast<std::int8_t>(i);
+                            }
+                        };
+                        grow((xo + WO - 1) * WW + (yo + WO) * W + (zo + WO));
+                        grow((xo + WO + 1) * WW + (yo + WO) * W + (zo + WO));
+                        grow((xo + WO) * WW + (yo + WO - 1) * W + (zo + WO));
+                        grow((xo + WO) * WW + (yo + WO + 1) * W + (zo + WO));
+                        grow((xo + WO) * WW + (yo + WO) * W + (zo + WO - 1));
+                        grow((xo + WO) * WW + (yo + WO) * W + (zo + WO + 1));
+                    }
+                }
+            }
+        }
+    }
+    return check[WO * WW + WO * W + WO] < 0;
+}
+
+void hs_knockbackDetour(
+    void*  self,
+    ::Actor* source,
+    int    damage,
+    float  xd,
+    float  zd,
+    float  a4,
+    float  a5,
+    float  a6
+)
+{
+    auto const original = g_knockbackOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    bool called = false;
+    try {
+        if (self != nullptr) {
+            if (auto ticket = hs_admit()) {
+                ::Vec3 const before = hs_actorPosDelta(self);
+                original(self, source, damage, xd, zd, a4, a5, a6);
+                called = true;
+                ::Vec3 const after = hs_actorPosDelta(self);
+
+                std::string const world      = hs_worldName(self);
+                std::string const entityType = hs_actorTypeName(self);
+                std::int32_t      x          = 0;
+                std::int32_t      y          = 0;
+                std::int32_t      z          = 0;
+                hs_actorBlockPos(self, x, y, z);
+                std::string sourceType;
+                if (source != nullptr) {
+                    sourceType = hs_actorTypeName(source);
+                }
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_entity_knockback, nullptr);
+                event.world              = hs_view(world);
+                event.x                  = x;
+                event.y                  = y;
+                event.z                  = z;
+                event.entity_type        = hs_view(entityType);
+                event.entity_id          = hs_actorUniqueId(self);
+                event.source_entity_id   = source != nullptr ? hs_actorUniqueId(source) : 0;
+                event.source_entity_type = hs_view(sourceType);
+                event.knockback_x        = after.x - before.x;
+                event.knockback_y        = after.y - before.y;
+                event.knockback_z        = after.z - before.z;
+                hs_invoke(ticket.callback, ticket.user_data, event);
+                if (event.action == hs_event_cancel) {
+                    hs_actorSetPosDelta(self, before);
+                }
+                return;
+            }
+        }
+    } catch (...) {
+    }
+    if (!called) {
+        try {
+            original(self, source, damage, xd, zd, a4, a5, a6);
+        } catch (...) {
+        }
+    }
+}
+
+void hs_teleportDetour(
+    void*           self,
+    ::Vec3 const&   pos,
+    bool            shouldStopRiding,
+    int             cause,
+    int             entityType,
+    bool            keepVelocity
+)
+{
+    auto const original = g_teleportOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    bool called = false;
+    try {
+        if (self != nullptr && !hs_isPlayer(self)) {
+            if (auto ticket = hs_admit()) {
+                std::string const world      = hs_worldName(self);
+                std::string const actorType  = hs_actorTypeName(self);
+                ::Vec3 const      position   = hs_actorPosition(self);
+                ::Vec2 const      rotation   = hs_actorRotation(self);
+                std::int32_t      x          = 0;
+                std::int32_t      y          = 0;
+                std::int32_t      z          = 0;
+                hs_actorBlockPos(self, x, y, z);
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_entity_teleport, nullptr);
+                event.world       = hs_view(world);
+                event.x           = x;
+                event.y           = y;
+                event.z           = z;
+                event.entity_type = hs_view(actorType);
+                event.entity_id   = hs_actorUniqueId(self);
+                event.from_x      = position.x;
+                event.from_y      = position.y;
+                event.from_z      = position.z;
+                event.from_yaw    = rotation.y;
+                event.from_pitch  = rotation.x;
+                event.to_x        = pos.x;
+                event.to_y        = pos.y;
+                event.to_z        = pos.z;
+                event.to_yaw      = rotation.y;
+                event.to_pitch    = rotation.x;
+                hs_invoke(ticket.callback, ticket.user_data, event);
+                if (event.action == hs_event_cancel) {
+                    return;
+                }
+                ::Vec3 const target{event.to_x, event.to_y, event.to_z};
+                called = true;
+                original(self, target, shouldStopRiding, cause, entityType, keepVelocity);
+                return;
+            }
+        }
+    } catch (...) {
+    }
+    if (!called) {
+        try {
+            original(self, pos, shouldStopRiding, cause, entityType, keepVelocity);
+        } catch (...) {
+        }
+    }
+}
+
+void hs_finishCookingDetour(void* self, ::BlockSource& region, int slot)
+{
+    auto const original = g_finishCookingOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    bool cancelled = false;
+    try {
+        if (self != nullptr) {
+            if (auto ticket = hs_admit()) {
+                ::BlockPos at{};
+                if (auto const* const position = hs_blockActorPosition(self); position != nullptr) {
+                    at = *position;
+                }
+                std::string const world = hs_blockSourceWorldName(&region);
+                std::string       blockType;
+                std::string       blockStates;
+                hs_readBlockSnapshot(&region, at, blockType, blockStates);
+                if (blockStates.empty()) {
+                    blockStates = hs_emptyStates;
+                }
+                std::string  sourceType;
+                std::string  resultType;
+                std::int32_t sourceAmount = 0;
+                std::int32_t resultAmount = 0;
+                void const* const item = hs_campfireCookingItem(self, slot);
+                hs_cookItemInfo(item, sourceType, sourceAmount);
+                hs_cookResultInfo(region, self, item, resultType, resultAmount);
+
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_block_cook, nullptr);
+                event.world            = hs_view(world);
+                event.x                = at.x;
+                event.y                = at.y;
+                event.z                = at.z;
+                event.block_type       = hs_view(blockType);
+                event.block_states     = hs_view(blockStates);
+                event.source_item_type = hs_view(sourceType);
+                event.result_item_type = hs_view(resultType);
+                event.source_amount    = sourceAmount;
+                event.result_amount    = resultAmount;
+                hs_invoke(ticket.callback, ticket.user_data, event);
+                cancelled = event.action == hs_event_cancel;
+            }
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return;
+    }
+    try {
+        original(self, region, slot);
+    } catch (...) {
+    }
+}
+
+// PistonBlockActor field offsets in 1.21.3 (from PistonBlockActor::tick): mProgress +0xcc,
+// mLastProgress +0xd0, mOldState +0xd6, mState +0xd7, mNewState +0xd8. The cancellable sentinels
+// 4 (extend cancelled) and 5 (retract cancelled) are the ones Endstone uses; the reset branches
+// above restore mNewState once the redstone input flips back.
+constexpr std::size_t   hs_pistonStateOffset    = 0xd7;
+constexpr std::size_t   hs_pistonNewStateOffset = 0xd8;
+constexpr unsigned char hs_pistonStateRetracted = 0;
+constexpr unsigned char hs_pistonStateExpanded  = 2;
+constexpr unsigned char hs_pistonExtendCancelled = 4;
+constexpr unsigned char hs_pistonRetractCancelled = 5;
+
+void hs_pistonTickDetour(void* self, ::BlockSource& region)
+{
+    auto const original = g_pistonTickOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    try {
+        if (self != nullptr) {
+            auto* const bytes = static_cast<unsigned char*>(self);
+            bool extending  = false;
+            bool retracting = false;
+            try {
+                void* const dimension = hs_blockSourceDimension(&region);
+                if (dimension != nullptr && hs_dimensionIsRedstoneTick(dimension)) {
+                    void* const circuit = hs_dimensionCircuitSystem(dimension);
+                    int const   strength =
+                        hs_circuitStrength(circuit, hs_blockActorPosition(self));
+                    if (strength != -1) {
+                        unsigned char const state    = bytes[hs_pistonStateOffset];
+                        unsigned char const newState = bytes[hs_pistonNewStateOffset];
+                        if (strength <= 0) {
+                            if (state == hs_pistonStateExpanded && newState == hs_pistonStateExpanded) {
+                                retracting = true;
+                            } else if (
+                                state == hs_pistonStateRetracted && newState == hs_pistonExtendCancelled
+                            ) {
+                                bytes[hs_pistonNewStateOffset] = hs_pistonStateRetracted;
+                            }
+                        } else {
+                            if (state == hs_pistonStateRetracted && newState == hs_pistonStateRetracted) {
+                                extending = true;
+                            } else if (
+                                state == hs_pistonStateExpanded && newState == hs_pistonRetractCancelled
+                            ) {
+                                bytes[hs_pistonNewStateOffset] = hs_pistonStateExpanded;
+                            }
+                        }
+                    }
+                }
+            } catch (...) {
+            }
+            if (extending || retracting) {
+                if (auto ticket = hs_admit()) {
+                    ::BlockPos at{};
+                    if (auto const* const position = hs_blockActorPosition(self); position != nullptr) {
+                        at = *position;
+                    }
+                    std::string const world = hs_blockSourceWorldName(&region);
+                    std::string       blockType;
+                    std::string       blockStates;
+                    hs_readBlockSnapshot(&region, at, blockType, blockStates);
+                    if (blockStates.empty()) {
+                        blockStates = hs_emptyStates;
+                    }
+                    std::int32_t direction = -1;
+                    if (auto const* const block = hs_blockAt(&region, at); block != nullptr) {
+                        direction = hs_mapFacing(hs_blockFacingDirection(*block));
+                    }
+                    if (retracting) {
+                        direction = hs_oppositeFacing(direction);
+                    }
+                    HosihikariEvent event{};
+                    hs_begin(
+                        event,
+                        extending ? hs_event_block_piston_extend : hs_event_block_piston_retract,
+                        nullptr
+                    );
+                    event.world        = hs_view(world);
+                    event.x            = at.x;
+                    event.y            = at.y;
+                    event.z            = at.z;
+                    event.block_type   = hs_view(blockType);
+                    event.block_states = hs_view(blockStates);
+                    event.direction    = direction;
+                    hs_invoke(ticket.callback, ticket.user_data, event);
+                    if (event.action == hs_event_cancel) {
+                        bytes[hs_pistonNewStateOffset] =
+                            extending ? hs_pistonExtendCancelled : hs_pistonRetractCancelled;
+                    }
+                }
+            }
+        }
+    } catch (...) {
+    }
+    try {
+        original(self, region);
+    } catch (...) {
+    }
+}
+
+void hs_leavesRandomTickDetour(
+    void const*      self,
+    ::BlockSource&   region,
+    ::BlockPos const& pos,
+    void*            random
+)
+{
+    auto const original = g_leavesRandomTickOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    bool cancelled = false;
+    try {
+        if (auto ticket = hs_admit()) {
+            if (hs_shouldLeavesDecay(region, pos)) {
+                std::string const world = hs_blockSourceWorldName(&region);
+                std::string       blockType;
+                std::string       blockStates;
+                hs_readBlockSnapshot(&region, pos, blockType, blockStates);
+                if (blockStates.empty()) {
+                    blockStates = hs_emptyStates;
+                }
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_leaves_decay, nullptr);
+                event.world        = hs_view(world);
+                event.x            = pos.x;
+                event.y            = pos.y;
+                event.z            = pos.z;
+                event.block_type   = hs_view(blockType);
+                event.block_states = hs_view(blockStates);
+                hs_invoke(ticket.callback, ticket.user_data, event);
+                cancelled = event.action == hs_event_cancel;
+            }
+        }
+    } catch (...) {
+    }
+    if (cancelled) {
+        return;
+    }
+    try {
+        original(self, region, pos, random);
+    } catch (...) {
+    }
+}
+
 // ---------------------------------------------------------------------------- install state
 
 enum hs_hookIndex : int {
@@ -2556,6 +3490,11 @@ enum hs_hookIndex : int {
     hs_hook_spawnMob,
     hs_hook_actorRemove,
     hs_hook_levelExplode,
+    hs_hook_knockback,
+    hs_hook_teleport,
+    hs_hook_finishCooking,
+    hs_hook_pistonTick,
+    hs_hook_leavesRandomTick,
     hs_hook_count
 };
 
@@ -2584,6 +3523,11 @@ hs_hookTarget const g_hookTargets[hs_hook_count] = {
     {hs_spawnerSpawnMobRva, reinterpret_cast<void*>(&hs_spawnMobDetour)},
     {hs_actorRemoveRva, reinterpret_cast<void*>(&hs_actorRemoveDetour)},
     {hs_levelExplodeRva, reinterpret_cast<void*>(&hs_levelExplodeDetour)},
+    {hs_knockbackRva, reinterpret_cast<void*>(&hs_knockbackDetour)},
+    {hs_teleportToRva, reinterpret_cast<void*>(&hs_teleportDetour)},
+    {hs_finishCookingRva, reinterpret_cast<void*>(&hs_finishCookingDetour)},
+    {hs_pistonTickRva, reinterpret_cast<void*>(&hs_pistonTickDetour)},
+    {hs_leavesRandomTickRva, reinterpret_cast<void*>(&hs_leavesRandomTickDetour)},
 };
 
 std::mutex g_installMutex;
@@ -2661,6 +3605,27 @@ void hs_storeOriginal(int index, void* original)
     case hs_hook_levelExplode:
         g_levelExplodeOriginal.store(reinterpret_cast<hs_levelExplodeFn>(original), std::memory_order_release);
         break;
+    case hs_hook_knockback:
+        g_knockbackOriginal.store(reinterpret_cast<hs_knockbackFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_teleport:
+        g_teleportOriginal.store(reinterpret_cast<hs_teleportFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_finishCooking:
+        g_finishCookingOriginal.store(
+            reinterpret_cast<hs_finishCookingFn>(original),
+            std::memory_order_release
+        );
+        break;
+    case hs_hook_pistonTick:
+        g_pistonTickOriginal.store(reinterpret_cast<hs_pistonTickFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_leavesRandomTick:
+        g_leavesRandomTickOriginal.store(
+            reinterpret_cast<hs_leavesRandomTickFn>(original),
+            std::memory_order_release
+        );
+        break;
     default:
         break;
     }
@@ -2705,6 +3670,11 @@ HOSIHIKARI_SHIM_EXPORT int hosihikari_bedrock_event_attach(void* callback, void*
 
         void* originals[hs_hook_count] = {};
         for (int index = 0; index < hs_hook_count; ++index) {
+            // Some targets are Windows-only in the address table; a zero RVA leaves the slot empty.
+            if (g_hookTargets[index].rva == 0) {
+                g_hookHandles[index] = nullptr;
+                continue;
+            }
             if (hosihikari_bedrock_hook_prepare(
                     reinterpret_cast<void*>(base + g_hookTargets[index].rva),
                     g_hookTargets[index].detour,
@@ -2726,6 +3696,9 @@ HOSIHIKARI_SHIM_EXPORT int hosihikari_bedrock_event_attach(void* callback, void*
         }
 
         for (int index = 0; index < hs_hook_count; ++index) {
+            if (g_hookHandles[index] == nullptr) {
+                continue;
+            }
             if (hosihikari_bedrock_hook_commit(g_hookHandles[index]) != 0) {
                 rollback(hs_hook_count);
                 return -5;

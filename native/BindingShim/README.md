@@ -109,7 +109,7 @@ exercised by the modern chest flow.
 ## Player events
 
 `event_bridge.{h,cpp}` exports `hosihikari_bedrock_event_attach`, `hosihikari_bedrock_event_detach`
-and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Nineteen detours
+and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Twenty-four detours
 installed through `hook_bridge` feed it. Every target is called by a pinned raw address (win /
 linux RVA, extracted from the shipped 1.21.3.01 image through the carrier's generated address
 table), because the monolithic server exports nothing to the header-called delay imports.
@@ -132,6 +132,14 @@ table), because the monolithic server exports nothing to the header-called delay
 | entity_spawn (10) | `Spawner::spawnMob(BlockSource&, ActorDefinitionIdentifier const&, Actor*, Vec3 const&, bool, bool, bool)` | 28571040 / 119103504 |
 | entity_remove (11) | `Actor::remove()` | 27009744 / 110272352 |
 | entity_explode (12), block_explode (13) | `Level::explode(BlockSource&, Actor*, Vec3 const&, float, bool, bool, float, bool)` | 28035056 / 119564144 |
+| entity_knockback (14) | `Mob::knockback(Actor*, int, float, float, float, float, float)` | 26313072 / 109002080 |
+| entity_teleport (15) | `Actor::teleportTo(Vec3 const&, bool, int, int, bool)` | 27040096 / 110298864 |
+| block_cook (16) | `CampfireBlockActor::_finishCooking(BlockSource&, int)` | 34495856 / 0 (private, Windows only) |
+| block_piston_extend (17), block_piston_retract (18) | `PistonBlockActor::tick(BlockSource&)` | 36437952 / 129242864 |
+| leaves_decay (19) | `LeavesBlock::randomTick(BlockSource&, BlockPos const&, Random&)` | 28868896 / 0 (private, Windows only) |
+
+Targets whose Linux RVA is zero are skipped during attach (their slot stays empty); the remaining
+hooks still install. The same skip applies to any helper that is only available on Windows.
 
 The reading helpers (block serialization NBT, item type name, actor type name, position,
 dimension, block source, unique id, auth-input bits, damage cause) are likewise called by pinned
@@ -141,11 +149,12 @@ address (27131264 / 109759584) with the generated table's ABI, because the heade
 virtual layout is not trusted here. The v1 prologues were disassembled from the shipped image;
 the v2 targets are pinned from the generated address table and await a live smoke.
 
-Attach is single-owner and transactional: all nineteen targets are prepared before any commit, a
+Attach is single-owner and transactional: all twenty-four targets are prepared before any commit, a
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
 closes an admission gate, removes the hooks (reverse order), then waits (bounded) for in-flight
 callbacks to drain before forgetting the callback. The event record (`HosihikariEvent`, version
-7, 496 bytes; kinds 0-9 keep reporting version 6 and the 488-byte legacy size) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
+9, 624 bytes; kinds 0-9 report version 6 and the 488-byte legacy size, kinds 10-13 version 7 and
+496 bytes, kinds 14-15 version 8 and 576 bytes, kinds 16-19 version 9 and 624 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
 player pointer borrowed for the callback, UTF-8 name/xuid/message views, a 4096-byte rewrite
 buffer and `rewrite_size`) and appends, in order: killer pointer and killer name/xuid views,
 `world` view (Overworld / Nether / TheEnd, else the decimal dimension id), block coordinates
@@ -158,9 +167,15 @@ then the block-place replaced and against block snapshots: `replaced_x`/`replace
 `killer_entity_id` (int64), `killer_entity_type`, `death_message` and
 `death_message_parameters`, then the drop/pickup additions: `item_data` (`+448`),
 `item_slot` (`+452`), `item_display_name` (`+456`) and `item_lore` (`+472`), then the version 7
-addition `entity_id` (`+488`, int64). Offsets are fixed by
+addition `entity_id` (`+488`, int64), then the version 8 additions: `source_entity_id` (`+496`,
+int64), `source_entity_type` (`+504`), `knockback_x`/`knockback_y`/`knockback_z` (`+520`/`+524`/`+528`),
+`from_x`/`from_y`/`from_z`/`from_yaw`/`from_pitch` (`+532`..`+548`) and
+`to_x`/`to_y`/`to_z`/`to_yaw`/`to_pitch` (`+552`..`+568`), then the version 9 additions:
+`source_item_type` (`+576`), `result_item_type` (`+592`), `direction` (`+608`, int32),
+`source_amount` (`+612`, int32) and `result_amount` (`+616`, int32). Offsets are fixed by
 `static_assert`s in `event_bridge.cpp`; kinds that do not use an appended field leave it zeroed
-(or an empty string view, `block_states` reads `"{}"`, `face` and `item_slot` read `-1`).
+(or an empty string view, `block_states` reads `"{}"`, `face`, `item_slot` and `direction` read
+`-1`).
 
 Join fires after the vanilla handler ran and only once per tracked `NetworkIdentifier` (a
 duplicate initialization packet is ignored). Leave fires before `onDisconnect` using the identity
@@ -254,3 +269,51 @@ zombie spawned. `block_explode` was exercised through a probe-only null-source c
 patched `Level::explode`; no console-only vanilla trigger was found for the null-source path
 (TNT, wither and ender crystal all pass an actor). Player-origin skip on kind 11 was not
 exercised (no client was connected).
+
+Version 8 adds `entity_knockback` (kind 14) and `entity_teleport` (kind 15). Knockback hooks the
+7-argument virtual `Mob::knockback` (the 4-/5-argument overloads and `ServerPlayer::knockback`
+reach the same body, so one application fires once): the original runs first and the event
+reports the change in the actor's position delta (`getPosDelta` before/after) alongside the
+actor and source type/id; cancelling restores the pre-call position delta (`setPosDelta`).
+Teleport hooks `Actor::teleportTo` and skips player actors; it fires before the original with
+`from_*` from the actor's current position and rotation (yaw/pitch are `rotation.y`/`rotation.x`)
+and `to_*` from the target position plus the current yaw/pitch. Cancelling skips the original;
+a rewrite applies the callback's `to_x`/`to_y`/`to_z` to the original target (the teleport
+signature carries no rotation, so `to_yaw`/`to_pitch` are reported but not applied), and a
+missing callback falls through to the unmodified arguments.
+
+Version 9 adds `block_cook` (kind 16), `block_piston_extend`/`block_piston_retract` (kinds 17/18)
+and `leaves_decay` (kind 19). Cook fires from `CampfireBlockActor::_finishCooking` before the
+original, with the campfire block snapshot at the block actor's position, the cooking stack from
+`getCookingItem(slot)` and the furnace recipe result from
+`Recipes::getFurnaceRecipeResult(item, getCampfireTag(region))`; cancelling skips the original.
+Piston hooks `PistonBlockActor::tick`; on a redstone tick with `CircuitSystem::getStrength(pos)`
+not `-1`, a powered retracted idle piston reports extend (`direction` = mapped
+`facing_direction`) and a powered-down expanded idle piston reports retract (opposite facing);
+`Block::getState<Facing::Name>` maps raw 2/3 and 4/5 swaps to FacingID (`-1` when unknown).
+Cancelling an extend or retract writes the same `mNewState` sentinels Endstone uses (4 / 5) before
+the original runs, and the next opposite-strength tick resets the sentinel so later transitions
+still fire. The 1.21.3 `PistonBlockActor` offsets used are `mState = +0xd7` and `mNewState = +0xd8`
+(retracted 0, expanded 2, energy sentinels 4/5). Leaves hooks `LeavesBlock::randomTick` and
+replicates the vanilla pre-check (`UpdateBit` set, `PersistentBit` clear, `hasChunksAt` over the
+±5 box, then the 4-step log/wood-to-leaf distance flood) before firing; the event carries the
+leaves block snapshot and cancelling skips the original, keeping the block and its drops. Cook and
+leaves depend on Windows-only state data; their Linux targets are skipped as zero RVAs.
+
+Live 1.21.3.01 Windows probe results (self-hosted server, console commands, raw P/Invoke probe
+plugin): summon + `/teleport` produced kind 15 (`from`/`to` positions, pig entity type/id);
+`/damage` with a zombie attacker produced kind 14 with the zombie as source and the pos-delta
+knockback vector; a powered piston produced kind 17 then kind 18 with `direction = 5` then `4`
+(and `facing_direction = 4` in `block_states`); `oak_leaves ["update_bit"=true,"persistent_bit"=false]`
+produced kind 19 with the block snapshot; a campfire fed raw beef through a probe-only
+`CampfireBlockActor::setItem` call produced kind 16 with `source_item_type = minecraft:beef`,
+`result_item_type = minecraft:cooked_beef`, amounts 1/1 and the campfire block states. A cancel
+run (`14,15,16,17,18,19`) confirmed the knockback cancel left the cow in place, the teleport cancel
+left the pig at its source block, the extend cancel left the stone in front of the piston, the
+leaves cancel kept the leaves block, and the cook cancel kept the raw beef in the campfire
+(re-firing each tick once its cook time elapsed); a retract-only cancel left the piston extended
+(`piston_arm_collision` at the head position after the redstone block was removed). With a probe
+teleport rewrite to `10 103 10`, the pig landed at and occupied that block (confirmed with
+`/execute at` + `/testforblock`), and the event logged `to_*` rewritten. No crash occurred across
+the runs. The Linux cook/leaves targets remain unverified until their private RVAs are added to
+the carrier's Linux address table.
