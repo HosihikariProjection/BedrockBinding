@@ -53,6 +53,16 @@
 //     from LeavesBlock::randomTick only when the vanilla decay pre-check says the leaves would
 //     decay; cancel skips the vanilla call so the block and drops stay. Kinds 16-19 report version
 //     9 and the 624-byte record.
+//   - chunk_load / chunk_unload (20/21) fire from LevelChunkEventManager::onChunkLoaded /
+//     onChunkDiscarded with the dimension name and chunk coordinates in x/z; chunk_load only
+//     reports chunks whose state is Loaded. weather_change / thunder_change (22/23) fire from
+//     LevelEventCoordinator::sendEvent for the LevelWeatherChangedEvent payload (both the command
+//     path and the natural weather cycle reach it), with the target state in state (0/1); cancel
+//     resets will_be_raining / will_be_lightning to the current is_raining / is_lightning.
+//     server_command (24) covers DedicatedServer-origin commands with sender name "Server";
+//     cancel skips execution and rewrite swaps CommandContext::mCommand. server_load (25) fires
+//     once from ServerInstanceEventCoordinator::sendServerThreadStarted. Kinds 20-25 report
+//     version 10 and the 632-byte record with state at +624.
 //   - MinecraftCommands::executeCommand returns MCRESULT through a hidden result slot in RDX
 //     after `this` in RCX in the 1.21.3 image, so the detour passes that slot explicitly.
 //
@@ -210,6 +220,14 @@ constexpr std::uintptr_t hs_blockSourceHasChunksAtRva = 28387744; // ?hasChunksA
 constexpr std::uintptr_t hs_stateUpdateBitRva = 54688736; // ?UpdateBit@VanillaStates@@3V?$BlockStateVariant@_N@@B
 constexpr std::uintptr_t hs_statePersistentBitRva = 54687776; // ?PersistentBit@VanillaStates@@3V?$BlockStateVariant@_N@@B
 constexpr std::uintptr_t hs_stateFacingDirectionRva = 54686336; // ?FacingDirection@VanillaStates@@3V?$BlockStateVariant@H@@B
+constexpr std::uintptr_t hs_levelSendEventRva = 25919568; // ?sendEvent@LevelEventCoordinator@@QEAA?AW4CoordinatorResult@@V?$EventRef@U?$MutableLevelGameplayEvent@W4CoordinatorResult@@@@@@@Z
+constexpr std::uintptr_t hs_chunkLoadedRva = 32434624; // ?onChunkLoaded@LevelChunkEventManager@@QEAAXAEAVChunkSource@@AEAVLevelChunk@@@Z
+constexpr std::uintptr_t hs_chunkDiscardedRva = 32434160; // ?onChunkDiscarded@LevelChunkEventManager@@QEAAXAEAVLevelChunk@@@Z
+constexpr std::uintptr_t hs_serverThreadStartedRva = 25925840; // ?sendServerThreadStarted@ServerInstanceEventCoordinator@@QEAAXAEAVServerInstance@@@Z
+constexpr std::uintptr_t hs_levelChunkGetDimensionRva = 6488240; // ?getDimension@LevelChunk@@QEBAAEAVDimension@@XZ
+constexpr std::uintptr_t hs_levelChunkGetPositionRva = 25135648; // ?getPosition@LevelChunk@@QEBAAEBVChunkPos@@XZ
+constexpr std::uintptr_t hs_levelChunkGetStateRva = 27437200; // ?getState@LevelChunk@@QEBAAEBU?$atomic@W4ChunkState@@@std@@XZ
+constexpr std::uintptr_t hs_dimensionGetIdRva = 32812304; // ?getDimensionId@Dimension@@UEBA?AV?$AutomaticID@VDimension@@H@@XZ
 #else
 constexpr std::uintptr_t hs_chatRva    = 79097792;
 constexpr std::uintptr_t hs_joinRva    = 79115040;
@@ -280,9 +298,17 @@ constexpr std::uintptr_t hs_blockSourceHasChunksAtRva = 114736880;
 constexpr std::uintptr_t hs_stateUpdateBitRva = 0;
 constexpr std::uintptr_t hs_statePersistentBitRva = 0;
 constexpr std::uintptr_t hs_stateFacingDirectionRva = 0;
+constexpr std::uintptr_t hs_levelSendEventRva = 0;
+constexpr std::uintptr_t hs_chunkLoadedRva = 122164736;
+constexpr std::uintptr_t hs_chunkDiscardedRva = 122164944;
+constexpr std::uintptr_t hs_serverThreadStartedRva = 112191632;
+constexpr std::uintptr_t hs_levelChunkGetDimensionRva = 124601696;
+constexpr std::uintptr_t hs_levelChunkGetPositionRva = 124546960;
+constexpr std::uintptr_t hs_levelChunkGetStateRva = 124619440;
+constexpr std::uintptr_t hs_dimensionGetIdRva = 122866336;
 #endif
 
-static_assert(sizeof(HosihikariEvent) == 624, "HosihikariEvent v9 layout changed");
+static_assert(sizeof(HosihikariEvent) == 632, "HosihikariEvent v10 layout changed");
 static_assert(offsetof(HosihikariEvent, killer) == 96, "HosihikariEvent::killer offset changed");
 static_assert(offsetof(HosihikariEvent, world) == 136, "HosihikariEvent::world offset changed");
 static_assert(offsetof(HosihikariEvent, block_type) == 168, "HosihikariEvent::block_type offset changed");
@@ -372,6 +398,8 @@ static_assert(
 static_assert(offsetof(HosihikariEvent, direction) == 608, "HosihikariEvent::direction offset changed");
 static_assert(offsetof(HosihikariEvent, source_amount) == 612, "HosihikariEvent::source_amount offset changed");
 static_assert(offsetof(HosihikariEvent, result_amount) == 616, "HosihikariEvent::result_amount offset changed");
+static_assert(offsetof(HosihikariEvent, padding) == 620, "HosihikariEvent::padding offset changed");
+static_assert(offsetof(HosihikariEvent, state) == hs_event_size_v9, "HosihikariEvent::state offset changed");
 static_assert(sizeof(::MCRESULT) == 4, "MCRESULT must be register-returned (no sret)");
 // InteractionResult is 4 bytes but 1.21.3 returns it through the hidden sret pointer in RDX;
 // the useItemOn detours model that slot explicitly.
@@ -480,12 +508,16 @@ HosihikariStringView hs_emptyStatesView()
 void hs_begin(HosihikariEvent& event, std::int32_t kind, void* player)
 {
     // Kinds 0-9 keep the version-6 record shape; 10-13 carry entity_id (v7); 14-15 carry the
-    // knockback/teleport fields (v8); 16-19 carry the cook/piston fields (v9).
+    // knockback/teleport fields (v8); 16-19 carry the cook/piston fields (v9); 20-25 carry the
+    // world-event state (v10).
     std::size_t size    = hs_event_size_v6;
     std::uint32_t vers  = hs_event_version_v6;
-    if (kind >= hs_event_block_cook) {
+    if (kind >= hs_event_chunk_load) {
         size = sizeof(HosihikariEvent);
         vers = hs_event_version;
+    } else if (kind >= hs_event_block_cook) {
+        size = hs_event_size_v9;
+        vers = hs_event_version_v9;
     } else if (kind >= hs_event_entity_knockback) {
         size = hs_event_size_v8;
         vers = hs_event_version_v8;
@@ -712,6 +744,71 @@ std::string hs_blockSourceWorldName(::BlockSource const* source)
         return hs_dimensionName(id);
     } catch (...) {
         return {};
+    }
+}
+
+std::string hs_levelChunkWorldName(void const* chunk)
+{
+    if (chunk == nullptr) {
+        return {};
+    }
+    using GetDimensionFn = void const* (*)(void const*);
+    using GetIdFn         = void (*)(void const*, std::int32_t*);
+    auto const getDimension = hs_at<GetDimensionFn>(hs_levelChunkGetDimensionRva);
+    auto const getId        = hs_at<GetIdFn>(hs_dimensionGetIdRva);
+    if (getDimension == nullptr || getId == nullptr) {
+        return {};
+    }
+    try {
+        void const* dimension = getDimension(chunk);
+        if (dimension == nullptr) {
+            return {};
+        }
+        std::int32_t id = 0;
+        getId(dimension, &id);
+        return hs_dimensionName(id);
+    } catch (...) {
+        return {};
+    }
+}
+
+void hs_levelChunkCoords(void const* chunk, std::int32_t& x, std::int32_t& z)
+{
+    x = 0;
+    z = 0;
+    if (chunk == nullptr) {
+        return;
+    }
+    using GetPositionFn = void const* (*)(void const*);
+    auto const getPosition = hs_at<GetPositionFn>(hs_levelChunkGetPositionRva);
+    if (getPosition == nullptr) {
+        return;
+    }
+    try {
+        auto const* pos = static_cast<std::int32_t const*>(getPosition(chunk));
+        if (pos != nullptr) {
+            x = pos[0];
+            z = pos[1];
+        }
+    } catch (...) {
+    }
+}
+
+std::uint8_t hs_levelChunkState(void const* chunk)
+{
+    if (chunk == nullptr) {
+        return 0;
+    }
+    using GetStateFn = void const* (*)(void const*);
+    auto const getState = hs_at<GetStateFn>(hs_levelChunkGetStateRva);
+    if (getState == nullptr) {
+        return 0;
+    }
+    try {
+        auto const* state = static_cast<std::uint8_t const*>(getState(chunk));
+        return state != nullptr ? *state : 0;
+    } catch (...) {
+        return 0;
     }
 }
 
@@ -2018,6 +2115,10 @@ using hs_teleportFn = void (*)(void*, ::Vec3 const&, bool, int, int, bool);
 using hs_finishCookingFn = void (*)(void*, ::BlockSource&, int);
 using hs_pistonTickFn = void (*)(void*, ::BlockSource&);
 using hs_leavesRandomTickFn = void (*)(void const*, ::BlockSource&, ::BlockPos const&, void*);
+using hs_levelSendEventFn = std::int32_t (*)(void*, void*);
+using hs_chunkLoadedFn = void (*)(void*, void*, void*);
+using hs_chunkDiscardedFn = void (*)(void*, void*);
+using hs_serverThreadStartedFn = void (*)(void*, void*);
 
 // The trampoline slot is a bridge stub pointing at the rest of the chain; stubs live for the
 // process, so the pointer is never cleared on detach (a detour already in flight may still use
@@ -2046,6 +2147,10 @@ std::atomic<hs_teleportFn>            g_teleportOriginal{nullptr};
 std::atomic<hs_finishCookingFn>       g_finishCookingOriginal{nullptr};
 std::atomic<hs_pistonTickFn>          g_pistonTickOriginal{nullptr};
 std::atomic<hs_leavesRandomTickFn>    g_leavesRandomTickOriginal{nullptr};
+std::atomic<hs_levelSendEventFn>      g_levelSendEventOriginal{nullptr};
+std::atomic<hs_chunkLoadedFn>         g_chunkLoadedOriginal{nullptr};
+std::atomic<hs_chunkDiscardedFn>      g_chunkDiscardedOriginal{nullptr};
+std::atomic<hs_serverThreadStartedFn> g_serverThreadStartedOriginal{nullptr};
 
 // Depth guards deduplicate the base/override pair (game mode and survival mode both expose
 // virtual entry points; the override may forward into the base).
@@ -2688,7 +2793,37 @@ void hs_executeCommandDetour(::MinecraftCommands const* self, void* result, ::Co
     };
     try {
         ::CommandOrigin* origin = context.mOrigin.get();
-        if (origin == nullptr || origin->getOriginType() != ::CommandOriginType::Player) {
+        if (origin == nullptr) {
+            forward();
+            return;
+        }
+        auto const originType = origin->getOriginType();
+        if (originType == ::CommandOriginType::DedicatedServer) {
+            if (auto ticket = hs_admit()) {
+                std::string const name = "Server";
+                std::string const sent = context.mCommand;
+                std::array<char, hs_rewriteCapacity> rewrite{};
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_server_command, nullptr);
+                event.name    = hs_view(name);
+                event.command = hs_view(sent);
+                hs_setRewrite(event, rewrite.data(), rewrite.size());
+                hs_invoke(ticket.callback, ticket.user_data, event);
+                if (event.action == hs_event_cancel) {
+                    store(cancelled);
+                    return;
+                }
+                if (event.action == hs_event_rewrite && event.rewrite_size > 0 && event.rewrite_size <= rewrite.size()) {
+                    std::string replacement{rewrite.data(), event.rewrite_size};
+                    hs_commandScope scope(context, std::move(replacement));
+                    forward();
+                    return;
+                }
+            }
+            forward();
+            return;
+        }
+        if (originType != ::CommandOriginType::Player) {
             forward();
             return;
         }
@@ -3491,6 +3626,161 @@ void hs_leavesRandomTickDetour(
     }
 }
 
+// ---------------------------------------------------------------------------- world events
+
+struct hs_weatherChangedEvent {
+    std::uint8_t is_raining;
+    std::uint8_t is_lightning;
+    std::uint8_t will_be_raining;
+    std::uint8_t will_be_lightning;
+    std::int32_t rain_time;
+    std::int32_t lightning_time;
+};
+static_assert(sizeof(hs_weatherChangedEvent) == 12, "LevelWeatherChangedEvent layout changed");
+static_assert(offsetof(hs_weatherChangedEvent, will_be_raining) == 2, "will_be_raining offset changed");
+static_assert(offsetof(hs_weatherChangedEvent, will_be_lightning) == 3, "will_be_lightning offset changed");
+
+// EventRef<MutableLevelGameplayEvent<CoordinatorResult>>: offset 0 holds the payload pointer
+// unless byte 0x10 marks an inline payload; the two weather callers use the pointer form.
+hs_weatherChangedEvent* hs_weatherEventPayload(void const* eventRef)
+{
+    if (eventRef == nullptr) {
+        return nullptr;
+    }
+    auto const* raw = static_cast<std::uint8_t const*>(eventRef);
+    if (raw[0x10] != 0) {
+        return reinterpret_cast<hs_weatherChangedEvent*>(const_cast<std::uint8_t*>(raw));
+    }
+    return reinterpret_cast<hs_weatherChangedEvent*>(*reinterpret_cast<void* const*>(raw));
+}
+
+void hs_fireWeatherChange(
+    std::int32_t   kind,
+    std::uint8_t   current,
+    std::uint8_t&  target,
+    std::string const& world
+)
+{
+    if (current == target) {
+        return;
+    }
+    if (auto ticket = hs_admit()) {
+        HosihikariEvent event{};
+        hs_begin(event, kind, nullptr);
+        event.world = hs_view(world);
+        event.state = target != 0 ? 1 : 0;
+        hs_invoke(ticket.callback, ticket.user_data, event);
+        if (event.action == hs_event_cancel) {
+            target = current;
+        }
+    }
+}
+
+std::int32_t hs_levelSendEventDetour(void* self, void* eventRef)
+{
+    auto const original = g_levelSendEventOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return 0;
+    }
+    try {
+        if (auto* const payload = hs_weatherEventPayload(eventRef); payload != nullptr) {
+            std::string const world = hs_dimensionName(0);
+            hs_fireWeatherChange(
+                hs_event_weather_change,
+                payload->is_raining,
+                payload->will_be_raining,
+                world
+            );
+            hs_fireWeatherChange(
+                hs_event_thunder_change,
+                payload->is_lightning,
+                payload->will_be_lightning,
+                world
+            );
+        }
+    } catch (...) {
+    }
+    return original(self, eventRef);
+}
+
+constexpr std::uint8_t hs_chunkStateLoaded = 9;
+
+void hs_chunkLoadedDetour(void* self, void* source, void* chunk)
+{
+    auto const original = g_chunkLoadedOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    try {
+        if (hs_levelChunkState(chunk) >= hs_chunkStateLoaded) {
+            if (auto ticket = hs_admit()) {
+                std::string const world = hs_levelChunkWorldName(chunk);
+                std::int32_t      x     = 0;
+                std::int32_t      z     = 0;
+                hs_levelChunkCoords(chunk, x, z);
+                HosihikariEvent event{};
+                hs_begin(event, hs_event_chunk_load, nullptr);
+                event.world = hs_view(world);
+                event.x     = x;
+                event.z     = z;
+                hs_invoke(ticket.callback, ticket.user_data, event);
+            }
+        }
+    } catch (...) {
+    }
+    try {
+        original(self, source, chunk);
+    } catch (...) {
+    }
+}
+
+void hs_chunkDiscardedDetour(void* self, void* chunk)
+{
+    auto const original = g_chunkDiscardedOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    try {
+        if (auto ticket = hs_admit()) {
+            std::string const world = hs_levelChunkWorldName(chunk);
+            std::int32_t      x     = 0;
+            std::int32_t      z     = 0;
+            hs_levelChunkCoords(chunk, x, z);
+            HosihikariEvent event{};
+            hs_begin(event, hs_event_chunk_unload, nullptr);
+            event.world = hs_view(world);
+            event.x     = x;
+            event.z     = z;
+            hs_invoke(ticket.callback, ticket.user_data, event);
+        }
+    } catch (...) {
+    }
+    try {
+        original(self, chunk);
+    } catch (...) {
+    }
+}
+
+void hs_serverThreadStartedDetour(void* self, void* instance)
+{
+    auto const original = g_serverThreadStartedOriginal.load(std::memory_order_acquire);
+    if (original == nullptr) {
+        return;
+    }
+    try {
+        if (auto ticket = hs_admit()) {
+            HosihikariEvent event{};
+            hs_begin(event, hs_event_server_load, nullptr);
+            hs_invoke(ticket.callback, ticket.user_data, event);
+        }
+    } catch (...) {
+    }
+    try {
+        original(self, instance);
+    } catch (...) {
+    }
+}
+
 // ---------------------------------------------------------------------------- install state
 
 enum hs_hookIndex : int {
@@ -3518,6 +3808,10 @@ enum hs_hookIndex : int {
     hs_hook_finishCooking,
     hs_hook_pistonTick,
     hs_hook_leavesRandomTick,
+    hs_hook_levelSendEvent,
+    hs_hook_chunkLoaded,
+    hs_hook_chunkDiscarded,
+    hs_hook_serverThreadStarted,
     hs_hook_count
 };
 
@@ -3551,6 +3845,10 @@ hs_hookTarget const g_hookTargets[hs_hook_count] = {
     {hs_finishCookingRva, reinterpret_cast<void*>(&hs_finishCookingDetour)},
     {hs_pistonTickRva, reinterpret_cast<void*>(&hs_pistonTickDetour)},
     {hs_leavesRandomTickRva, reinterpret_cast<void*>(&hs_leavesRandomTickDetour)},
+    {hs_levelSendEventRva, reinterpret_cast<void*>(&hs_levelSendEventDetour)},
+    {hs_chunkLoadedRva, reinterpret_cast<void*>(&hs_chunkLoadedDetour)},
+    {hs_chunkDiscardedRva, reinterpret_cast<void*>(&hs_chunkDiscardedDetour)},
+    {hs_serverThreadStartedRva, reinterpret_cast<void*>(&hs_serverThreadStartedDetour)},
 };
 
 std::mutex g_installMutex;
@@ -3646,6 +3944,24 @@ void hs_storeOriginal(int index, void* original)
     case hs_hook_leavesRandomTick:
         g_leavesRandomTickOriginal.store(
             reinterpret_cast<hs_leavesRandomTickFn>(original),
+            std::memory_order_release
+        );
+        break;
+    case hs_hook_levelSendEvent:
+        g_levelSendEventOriginal.store(
+            reinterpret_cast<hs_levelSendEventFn>(original),
+            std::memory_order_release
+        );
+        break;
+    case hs_hook_chunkLoaded:
+        g_chunkLoadedOriginal.store(reinterpret_cast<hs_chunkLoadedFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_chunkDiscarded:
+        g_chunkDiscardedOriginal.store(reinterpret_cast<hs_chunkDiscardedFn>(original), std::memory_order_release);
+        break;
+    case hs_hook_serverThreadStarted:
+        g_serverThreadStartedOriginal.store(
+            reinterpret_cast<hs_serverThreadStartedFn>(original),
             std::memory_order_release
         );
         break;
