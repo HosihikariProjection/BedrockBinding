@@ -19,10 +19,11 @@
 // 10-13) after the version 6 record; earlier fields keep their offsets and meaning. Version 8
 // appends the knockback source/vector and teleport from/to fields for kinds 14-15 after the
 // version 7 record. Version 9 appends the cook item snapshots and piston direction after the
-// version 8 record for kinds 16-19. Kinds 0-9 keep reporting version 6 and the 488-byte legacy
-// size; kinds 10-13 report version 7 and 496 bytes; kinds 14-15 report version 8 and 576 bytes;
-// kinds 16-19 report version 9 and 624 bytes. The size field tells the adapter how much of the
-// record the shim filled.
+// version 8 record for kinds 16-19. Version 10 appends the world-event state after the version 9
+// record for kinds 20-25. Kinds 0-9 keep reporting version 6 and the 488-byte legacy size; kinds
+// 10-13 report version 7 and 496 bytes; kinds 14-15 report version 8 and 576 bytes; kinds 16-19
+// report version 9 and 624 bytes; kinds 20-25 report version 10 and 632 bytes. The size field
+// tells the adapter how much of the record the shim filled.
 #pragma once
 
 #include <cstddef>
@@ -53,6 +54,12 @@ enum HosihikariEventKind : std::int32_t {
     hs_event_block_piston_extend = 17, // cancel: leave the piston unextended
     hs_event_block_piston_retract = 18, // cancel: leave the piston unretracted
     hs_event_leaves_decay      = 19, // cancel: keep the leaves block and its drops
+    hs_event_chunk_load        = 20, // allow only; chunk coordinates in x/z
+    hs_event_chunk_unload      = 21, // allow only; chunk coordinates in x/z
+    hs_event_weather_change    = 22, // cancel: keep the current rain state
+    hs_event_thunder_change    = 23, // cancel: keep the current lightning state
+    hs_event_server_command    = 24, // console commands; cancel skips, rewrite runs the new line
+    hs_event_server_load       = 25, // allow only; fired once after server startup completes
 };
 
 enum HosihikariEventAction : std::int32_t {
@@ -69,13 +76,15 @@ enum HosihikariInteractAction : std::int32_t {
     hs_interact_right_click_air   = 3,
 };
 
-constexpr std::uint32_t hs_event_version      = 9;
+constexpr std::uint32_t hs_event_version      = 10;
+constexpr std::uint32_t hs_event_version_v9   = 9;
 constexpr std::uint32_t hs_event_version_v8   = 8;
 constexpr std::uint32_t hs_event_version_v7   = 7;
 constexpr std::uint32_t hs_event_version_v6   = 6;
 constexpr std::size_t   hs_event_size_v6      = 488;
 constexpr std::size_t   hs_event_size_v7      = 496;
 constexpr std::size_t   hs_event_size_v8      = 576;
+constexpr std::size_t   hs_event_size_v9      = 624;
 
 // Version 1 prefix (96 bytes). Fields keep their version-1 offsets and meaning.
 struct HosihikariEvent {
@@ -167,6 +176,10 @@ struct HosihikariEvent {
     std::int32_t          direction;          // block_piston_extend/retract: FacingID; other kinds -1
     std::int32_t          source_amount;      // block_cook: cooking item count; other kinds 0
     std::int32_t          result_amount;      // block_cook: recipe result count; other kinds 0
+
+    // Version 10 additions, in declaration order at the tail of the version 9 record.
+    std::int32_t          padding;            // padding between the version 9 tail and state; keep 0
+    std::int32_t          state;              // weather/thunder: target state (0/1); other kinds 0
 };
 
 typedef void (*HosihikariEventCallback)(void* user_data, HosihikariEvent* event);

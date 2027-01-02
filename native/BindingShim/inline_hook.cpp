@@ -13,6 +13,10 @@
 #include <link.h>
 #include <sys/mman.h>
 #include <unistd.h>
+
+#if !defined(MAP_FIXED_NOREPLACE)
+#define MAP_FIXED_NOREPLACE 0x100000
+#endif
 #endif
 
 namespace hosihikari {
@@ -512,6 +516,84 @@ bool relocate_disp32(
 
 constexpr std::size_t resume_size = 14;
 
+// The trampoline replays the prologue with its RIP-relative and rel32 fields rewritten for the
+// new location, so it has to sit within signed 32-bit displacement of the target. A plain
+// VirtualAlloc may land anywhere in the process; allocate near the target instead.
+void* allocate_executable_near(std::uintptr_t anchor, std::size_t size)
+{
+#if defined(_WIN32)
+    SYSTEM_INFO info{};
+    ::GetSystemInfo(&info);
+    auto const granularity = info.dwAllocationGranularity != 0
+        ? static_cast<std::uintptr_t>(info.dwAllocationGranularity)
+        : 0x10000ULL;
+    constexpr std::uintptr_t reach = 0x70000000ULL;
+    auto const anchorPage = anchor & ~(granularity - 1);
+
+    auto try_span = [&](std::uintptr_t begin, std::uintptr_t end) -> void* {
+        auto cursor = begin;
+        while (cursor < end) {
+            MEMORY_BASIC_INFORMATION region{};
+            if (::VirtualQuery(reinterpret_cast<void*>(cursor), &region, sizeof(region)) == 0) {
+                break;
+            }
+            auto const regionBase = reinterpret_cast<std::uintptr_t>(region.BaseAddress);
+            auto const regionEnd = regionBase + region.RegionSize;
+            if (region.State == MEM_FREE) {
+                auto candidate = cursor > regionBase ? cursor : regionBase;
+                candidate = (candidate + granularity - 1) & ~(granularity - 1);
+                if (candidate < end && candidate + size <= regionEnd) {
+                    void* allocated = ::VirtualAlloc(
+                        reinterpret_cast<void*>(candidate), size, MEM_COMMIT | MEM_RESERVE, PAGE_READWRITE);
+                    if (allocated != nullptr) {
+                        return allocated;
+                    }
+                }
+            }
+            if (regionEnd <= cursor) {
+                break;
+            }
+            cursor = regionEnd;
+        }
+        return nullptr;
+    };
+
+    auto const low = anchor > reach ? anchor - reach : 0;
+    auto const high = anchor + reach < anchor ? ~static_cast<std::uintptr_t>(0) : anchor + reach;
+    if (void* allocated = try_span(anchorPage, high)) {
+        return allocated;
+    }
+    return try_span(low, anchorPage);
+#else
+    constexpr std::uintptr_t reach = 0x70000000ULL;
+    constexpr std::uintptr_t granularity = 0x10000ULL;
+    auto const pageSize = static_cast<std::uintptr_t>(::sysconf(_SC_PAGESIZE));
+    auto const aligned = (size + pageSize - 1) & ~(pageSize - 1);
+    auto const minimum = anchor > reach ? anchor - reach : granularity;
+    auto const maximum = anchor + reach;
+    for (std::uintptr_t delta = granularity; delta <= reach; delta += granularity) {
+        for (std::uintptr_t candidate : {anchor + delta, anchor - delta}) {
+            if (candidate < minimum || candidate >= maximum) {
+                continue;
+            }
+            candidate &= ~(granularity - 1);
+            void* memory = ::mmap(
+                reinterpret_cast<void*>(candidate),
+                aligned,
+                PROT_READ | PROT_WRITE,
+                MAP_PRIVATE | MAP_ANONYMOUS | MAP_FIXED_NOREPLACE,
+                -1,
+                0
+            );
+            if (memory != MAP_FAILED) {
+                return memory;
+            }
+        }
+    }
+    return allocate_executable(size);
+#endif
+}
+
 }  // namespace
 
 bool prepare_installation(
@@ -558,12 +640,13 @@ bool prepare_installation(
         expandedSize += opcode == 0xEB ? 12 : 14;
     }
 
-    auto* const stub = static_cast<std::uint8_t*>(allocate_executable(expandedSize + resume_size));
+    auto const targetAddress = reinterpret_cast<std::uintptr_t>(target);
+    auto* const stub =
+        static_cast<std::uint8_t*>(allocate_executable_near(targetAddress, expandedSize + resume_size));
     if (stub == nullptr) {
         error = "execute memory allocation failed";
         return false;
     }
-    auto const targetAddress = reinterpret_cast<std::uintptr_t>(target);
     auto const stubAddress = reinterpret_cast<std::uintptr_t>(stub);
 
     std::size_t targetOffset = 0;

@@ -34,7 +34,7 @@ The shared table is one versioned `HosihikariBindingTableV1`. Field names are st
 
 The same header declares `hosihikari_bedrock_player_send_packet`: the projected `Player::sendNetworkPacket` is an empty stub on this server, so the shim makes that call through the player's virtual slot. The response decoder reaches `Json::Value` through delay imports, so those accessors sit in `command_resolver.inc` too.
 
-A hook is a 12-byte absolute jump. The displaced prologue is decoded first and the install is refused unless a whole-instruction boundary falls within the patch and every displaced instruction is a shape the decoder knows; relative branches and rip-relative operands are re-based onto the trampoline. Short (rel8) conditional jumps and `jmp rel8` are widened to an inverted-Jcc / absolute `jmp [rip]` pair in the trampoline, so they do not depend on the stub landing within ±127 bytes (or ±2 GiB) of the target; rel32 branches and rip-relative operands still require the stub to be within ±2 GiB. Adding a hook means adding its RVA below and, on Windows, its imported symbol to `command_resolver.inc` when the body calls it directly.
+A hook is a 12-byte absolute jump. The displaced prologue is decoded first and the install is refused unless a whole-instruction boundary falls within the patch and every displaced instruction is a shape the decoder knows; relative branches and rip-relative operands are re-based onto the trampoline. Short (rel8) conditional jumps and `jmp rel8` are widened to an inverted-Jcc / absolute `jmp [rip]` pair in the trampoline, so they do not depend on the stub landing within ±127 bytes (or ±2 GiB) of the target; rel32 branches and rip-relative operands still require the stub to be within ±2 GiB, so the trampoline is allocated near the target (a plain `VirtualAlloc` may land far from the image). Adding a hook means adding its RVA below and, on Windows, its imported symbol to `command_resolver.inc` when the body calls it directly.
 
 
 ## General hook bridge and server tick
@@ -109,7 +109,7 @@ exercised by the modern chest flow.
 ## Player events
 
 `event_bridge.{h,cpp}` exports `hosihikari_bedrock_event_attach`, `hosihikari_bedrock_event_detach`
-and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Twenty-four detours
+and `hosihikari_bedrock_event_last_error` (backing the managed event adapter). Twenty-eight detours
 installed through `hook_bridge` feed it. Every target is called by a pinned raw address (win /
 linux RVA, extracted from the shipped 1.21.3.01 image through the carrier's generated address
 table), because the monolithic server exports nothing to the header-called delay imports.
@@ -137,6 +137,11 @@ table), because the monolithic server exports nothing to the header-called delay
 | block_cook (16) | `CampfireBlockActor::_finishCooking(BlockSource&, int)` | 34495856 / 0 (private, Windows only) |
 | block_piston_extend (17), block_piston_retract (18) | `PistonBlockActor::tick(BlockSource&)` | 36437952 / 129242864 |
 | leaves_decay (19) | `LeavesBlock::randomTick(BlockSource&, BlockPos const&, Random&)` | 28868896 / 0 (private, Windows only) |
+| chunk_load (20) | `LevelChunkEventManager::onChunkLoaded(ChunkSource&, LevelChunk&)` (state >= Loaded only) | 32434624 / 122164736 |
+| chunk_unload (21) | `LevelChunkEventManager::onChunkDiscarded(LevelChunk&)` | 32434160 / 122164944 |
+| weather_change (22), thunder_change (23) | `LevelEventCoordinator::sendEvent(EventRef<MutableLevelGameplayEvent<CoordinatorResult>>)` | 25919568 / 0 (overload absent from the Linux table) |
+| server_command (24) | `MinecraftCommands::executeCommand(CommandContext&, bool)` (same hook as player_command, DedicatedServer origin only) | 13659360 / 81673040 |
+| server_load (25) | `ServerInstanceEventCoordinator::sendServerThreadStarted(ServerInstance&)` | 25925840 / 112191632 |
 
 Targets whose Linux RVA is zero are skipped during attach (their slot stays empty); the remaining
 hooks still install. The same skip applies to any helper that is only available on Windows.
@@ -151,12 +156,13 @@ the v2 targets are pinned from the generated address table and await a live smok
 `useItemOn` detours have been exercised live on 1.21.3.01 with managed PlayerInteract events;
 1.21.3 returns `InteractionResult` through the hidden sret pointer in RDX, modeled explicitly).
 
-Attach is single-owner and transactional: all twenty-four targets are prepared before any commit, a
+Attach is single-owner and transactional: all twenty-eight targets are prepared before any commit, a
 failure rolls the chain back, and the same callback/user pair re-attaching is a no-op. Detach
 closes an admission gate, removes the hooks (reverse order), then waits (bounded) for in-flight
 callbacks to drain before forgetting the callback. The event record (`HosihikariEvent`, version
-9, 624 bytes; kinds 0-9 report version 6 and the 488-byte legacy size, kinds 10-13 version 7 and
-496 bytes, kinds 14-15 version 8 and 576 bytes, kinds 16-19 version 9 and 624 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
+10, 632 bytes; kinds 0-9 report version 6 and the 488-byte legacy size, kinds 10-13 version 7 and
+496 bytes, kinds 14-15 version 8 and 576 bytes, kinds 16-19 version 9 and 624 bytes, kinds 20-25
+version 10 and 632 bytes) starts with the unchanged 96-byte version-1 prefix (`size`/`version`, kind/action,
 player pointer borrowed for the callback, UTF-8 name/xuid/message views, a 4096-byte rewrite
 buffer and `rewrite_size`) and appends, in order: killer pointer and killer name/xuid views,
 `world` view (Overworld / Nether / TheEnd, else the decimal dimension id), block coordinates
@@ -174,7 +180,9 @@ int64), `source_entity_type` (`+504`), `knockback_x`/`knockback_y`/`knockback_z`
 `from_x`/`from_y`/`from_z`/`from_yaw`/`from_pitch` (`+532`..`+548`) and
 `to_x`/`to_y`/`to_z`/`to_yaw`/`to_pitch` (`+552`..`+568`), then the version 9 additions:
 `source_item_type` (`+576`), `result_item_type` (`+592`), `direction` (`+608`, int32),
-`source_amount` (`+612`, int32) and `result_amount` (`+616`, int32). Offsets are fixed by
+`source_amount` (`+612`, int32) and `result_amount` (`+616`, int32), then the version 10
+additions: `padding` (`+620`, int32, kept 0) and `state` (`+624`, int32; target 0/1 for
+weather/thunder, 0 for every other kind). Offsets are fixed by
 `static_assert`s in `event_bridge.cpp`; kinds that do not use an appended field leave it zeroed
 (or an empty string view, `block_states` reads `"{}"`, `face`, `item_slot` and `direction` read
 `-1`).
@@ -320,3 +328,40 @@ teleport rewrite to `10 103 10`, the pig landed at and occupied that block (conf
 `/execute at` + `/testforblock`), and the event logged `to_*` rewritten. No crash occurred across
 the runs. The Linux cook/leaves targets remain unverified until their private RVAs are added to
 the carrier's Linux address table.
+
+Version 10 adds `chunk_load` (kind 20), `chunk_unload` (kind 21), `weather_change` (kind 22),
+`thunder_change` (kind 23), `server_command` (kind 24) and `server_load` (kind 25). Chunk load
+hooks `LevelChunkEventManager::onChunkLoaded` and reports only chunks whose `LevelChunk::getState`
+is at least `Loaded` (9), matching Endstone's connector filter; chunk unload hooks
+`onChunkDiscarded` and reports every discarded chunk. Both read `world` from
+`LevelChunk::getDimension` / `Dimension::getDimensionId` (Overworld / Nether / TheEnd) and chunk
+coordinates from `LevelChunk::getPosition` (`x`/`z`; `y` stays 0). Weather and thunder hook the
+single `LevelEventCoordinator::sendEvent` funnel (1.21.3 has two callers: `Level::updateWeather`
+and `Weather::serverTick`), decode the `EventRef<MutableLevelGameplayEvent<CoordinatorResult>>`
+payload (`LevelWeatherChangedEvent`: `is_raining`/`is_lightning` current booleans and
+`will_be_raining`/`will_be_lightning` target booleans), report `world = Overworld` and `state`
+0/1 only when current differs from target, and honour cancel by rewriting the target boolean to
+the current one before the original runs. Server command extends the existing `executeCommand`
+detour: a `CommandOriginType::DedicatedServer` origin emits kind 24 with `name = Server`,
+`command` from the raw `context.mCommand` (console input keeps its leading `/`), the shared
+rewrite buffer (a non-empty replacement swaps `context.mCommand` around the vanilla call) and
+cancel (returns the commands-disabled result without running the command); player origins keep
+the player_command behaviour and other origins pass through. Server load hooks
+`ServerInstanceEventCoordinator::sendServerThreadStarted`, fires once before the original and
+carries no payload fields.
+
+Live 1.21.3.01 Windows probe results (self-hosted server, console commands, raw P/Invoke probe
+plugin): attach reported no error after the trampoline allocator was moved next to the target
+(the chunk and server-load prologues touch rip-relative stack-cookie globals within the displaced
+bytes); a run produced kind 25 once at startup, kind 24 for every console command (`name=Server`,
+`command` with the leading slash) including a rewrite of `/say hello` to
+`setblock 6 103 6 gold_block` confirmed with `/testforblock`, kinds 22/23 on
+`weather rain`/`clear`/`thunder`/`clear` with `world=Overworld` and `state` 1/0 (thunder fires
+kind 23 only when the lightning target differs), 35 kind 20 records with `state=9` for the spawn
+chunks, and kind 21 records when chunks were discarded (165 on `tickingarea remove` and 165 at
+shutdown; ticking-area chunk loads do not go through `onChunkLoaded` on 1.21.3, so only their
+discards are reported). Cancel runs confirmed kind 22 cancel keeps clear weather (two
+`weather rain` commands each reported state 1 and `weather clear` reported nothing), kind 23
+cancel keeps clear thunder (two `weather thunder` commands each reported kind 23 state 1 and
+`weather clear` only reported kind 22 state 0), and kind 24 cancel skipped a `setblock` while the
+following uncancelled `setblock` applied.
